@@ -139,6 +139,16 @@ export interface CultureNote {
   body: string; // markdown
 }
 
+/** Common saying (俗语) — one per lesson from HSK 3. */
+export interface Saying {
+  hanzi: string;
+  pinyin: string;
+  /** Literal translation. */
+  english: string;
+  /** What it means and when people say it. */
+  meaning: string;
+}
+
 /** Classroom expressions box — appears in early lessons (HSK 1 lessons 1, 2). */
 export interface ClassroomExpression {
   hanzi: string;
@@ -162,6 +172,7 @@ export interface Lesson {
   pinyinSection?: { drills: PinyinDrill[] };
   characters?: CharacterSection;
   application?: { prompt: Bilingual; activities?: string[] };
+  saying?: Saying;
   culture?: CultureNote;
   classroomExpressions?: ClassroomExpression[];
   /** Set when the lesson hasn't been authored yet — page shows a placeholder. */

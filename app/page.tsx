@@ -33,7 +33,7 @@ interface DashboardData {
   writing: TypeStats;
   streak: number;
   reviews_today: number;
-  coverage: { hsk1: CoverageBlock; hsk2: CoverageBlock };
+  coverage: { hsk1: CoverageBlock; hsk2: CoverageBlock; hsk3: CoverageBlock; hsk4: CoverageBlock };
   weakest: WeakestWord[];
 }
 
@@ -160,6 +160,8 @@ function SignedInStats({ data, fetching, totalDue }: { data: DashboardData; fetc
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
           <CoverageCard level={1} block={data.coverage.hsk1} />
           <CoverageCard level={2} block={data.coverage.hsk2} />
+          <CoverageCard level={3} block={data.coverage.hsk3} />
+          <CoverageCard level={4} block={data.coverage.hsk4} />
         </div>
       </Section>
 

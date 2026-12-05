@@ -59,7 +59,7 @@ function WritingInner() {
   const searchParams = useSearchParams();
 
   const [phase, setPhase] = useState<"setup" | "review" | "finished" | "loading">("loading");
-  const [level, setLevel] = useState<"all" | 1 | 2>("all");
+  const [level, setLevel] = useState<"all" | 1 | 2 | 3 | 4>("all");
   const [deckId, setDeckId] = useState<number | null>(() => {
     const d = searchParams.get("deck");
     return d && /^\d+$/.test(d) ? Number(d) : null;
@@ -81,7 +81,7 @@ function WritingInner() {
   const [gradeError, setGradeError] = useState<string | null>(null);
   const startedAt = useRef<number>(0);
 
-  const loadQueue = useCallback(async (lvl: "all" | 1 | 2 = level, deck: number | null = deckId) => {
+  const loadQueue = useCallback(async (lvl: "all" | 1 | 2 | 3 | 4 = level, deck: number | null = deckId) => {
     setError(null);
     try {
       const qs = `type=writing&limit=20${deck != null ? `&deck=${deck}` : lvl !== "all" ? `&level=${lvl}` : ""}`;
@@ -286,8 +286,8 @@ function WritingInner() {
 function Setup({
   level, onLevelChange, deckId, onDeckChange, queue, stats, seeded, error, onStart,
 }: {
-  level: "all" | 1 | 2;
-  onLevelChange: (l: "all" | 1 | 2) => void;
+  level: "all" | 1 | 2 | 3 | 4;
+  onLevelChange: (l: "all" | 1 | 2 | 3 | 4) => void;
   deckId: number | null;
   onDeckChange: (d: number | null) => void;
   queue: WritingCard[];
@@ -296,10 +296,12 @@ function Setup({
   error: string | null;
   onStart: () => void;
 }) {
-  const items: { key: "all" | 1 | 2; label: string }[] = [
+  const items: { key: "all" | 1 | 2 | 3 | 4; label: string }[] = [
     { key: "all", label: "All" },
     { key: 1,     label: "HSK 1" },
     { key: 2,     label: "HSK 2" },
+    { key: 3,     label: "HSK 3" },
+    { key: 4,     label: "HSK 4" },
   ];
   return (
     <div className="max-w-md mx-auto space-y-6 animate-fade-up">
@@ -315,7 +317,7 @@ function Setup({
       <DeckPicker value={deckId} onChange={onDeckChange} />
 
       {/* HSK level tabs (the HSK list only) */}
-      {deckId == null && <div className="grid grid-cols-3 gap-1 p-1 rounded-xl" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
+      {deckId == null && <div className="grid grid-cols-5 gap-1 p-1 rounded-xl" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
         {items.map(({ key, label }) => {
           const active = key === level;
           return (
@@ -346,7 +348,7 @@ function Setup({
 
       {seeded > 0 && (
         <div className="rounded-xl p-4 text-sm" style={{ background: "rgba(201,168,76,0.08)", border: "1px solid rgba(201,168,76,0.4)", color: "var(--text-primary)", fontFamily: "Spectral, serif" }}>
-          ✦ Seeded {seeded.toLocaleString()} new card{seeded === 1 ? "" : "s"} for HSK 1–2 words.
+          ✦ Seeded {seeded.toLocaleString()} new card{seeded === 1 ? "" : "s"} for HSK 1–4 words.
         </div>
       )}
 

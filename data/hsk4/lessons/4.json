@@ -1,0 +1,959 @@
+{
+  "id": "hsk4-4",
+  "level": 4,
+  "number": 4,
+  "title": {
+    "hanzi": "慢慢来，别着急",
+    "pinyin": "Mànmàn lái, bié zháojí",
+    "english": "Take it slow, don't rush"
+  },
+  "theme": "Careers & Money",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "找到工作",
+        "pinyin": "zhǎodào gōngzuò",
+        "english": "to find a job"
+      },
+      {
+        "hanzi": "赚钱",
+        "pinyin": "zhuàn qián",
+        "english": "to earn money"
+      },
+      {
+        "hanzi": "开一家店",
+        "pinyin": "kāi yì jiā diàn",
+        "english": "to open a shop"
+      },
+      {
+        "hanzi": "加班",
+        "pinyin": "jiā bān",
+        "english": "to work overtime"
+      },
+      {
+        "hanzi": "积累经验",
+        "pinyin": "jīlěi jīngyàn",
+        "english": "to build up experience"
+      },
+      {
+        "hanzi": "银行",
+        "pinyin": "yínháng",
+        "english": "bank"
+      },
+      {
+        "hanzi": "做生意",
+        "pinyin": "zuò shēngyi",
+        "english": "to do business"
+      },
+      {
+        "hanzi": "好消息",
+        "pinyin": "hǎo xiāoxi",
+        "english": "good news"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "新工作",
+        "english": "A new job"
+      },
+      "audioRef": "4-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，听说你找到了一份新工作，真为你高兴！",
+          "pinyin": "Wáng Míng, tīngshuō nǐ zhǎodàole yí fèn xīn gōngzuò, zhēn wèi nǐ gāoxìng!",
+          "english": "Wang Ming, I heard you found a new job — I'm really happy for you!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "谢谢！我原来以为找工作很容易，后来才知道这么难。",
+          "pinyin": "Xièxie! Wǒ yuánlái yǐwéi zhǎo gōngzuò hěn róngyì, hòulái cái zhīdào zhème nán.",
+          "english": "Thanks! I originally thought finding a job was easy; only later did I learn how hard it is."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "工资怎么样？",
+          "pinyin": "Gōngzī zěnmeyàng?",
+          "english": "How's the pay?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "刚开始工资不太高，但是做得好的话，每个月还有奖金。",
+          "pinyin": "Gāng kāishǐ gōngzī bú tài gāo, dànshì zuò de hǎo dehuà, měi ge yuè hái yǒu jiǎngjīn.",
+          "english": "The salary isn't very high at first, but if you do well there's a bonus every month."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我以为你会去你爸爸的公司呢，在那儿可以赚更多钱。",
+          "pinyin": "Wǒ yǐwéi nǐ huì qù nǐ bàba de gōngsī ne, zài nàr kěyǐ zhuàn gèng duō qián.",
+          "english": "I thought you'd go to your dad's company — you could earn more money there."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我不想太着急赚钱，先学点儿东西更重要。",
+          "pinyin": "Wǒ bù xiǎng tài zháojí zhuàn qián, xiān xué diǎnr dōngxi gèng zhòngyào.",
+          "english": "I don't want to rush into making money. Learning something first matters more."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "原来是这样，你想得真远。",
+          "pinyin": "Yuánlái shì zhèyàng, nǐ xiǎng de zhēn yuǎn.",
+          "english": "So that's why. You really think ahead."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_4_fen",
+          "hanzi": "份",
+          "pinyin": "fèn",
+          "pos": "m.",
+          "english": "m. (for jobs, newspapers, portions)"
+        },
+        {
+          "id": "hsk4_4_yuanlai",
+          "hanzi": "原来",
+          "pinyin": "yuánlái",
+          "pos": "adj.",
+          "english": "original; originally; so it turns out"
+        },
+        {
+          "id": "hsk4_4_yiwei",
+          "hanzi": "以为",
+          "pinyin": "yǐwéi",
+          "pos": "v.",
+          "english": "to think (often wrongly), to assume"
+        },
+        {
+          "id": "hsk4_4_gongzi",
+          "hanzi": "工资",
+          "pinyin": "gōngzī",
+          "pos": "n.",
+          "english": "pay, salary"
+        },
+        {
+          "id": "hsk4_4_jiangjin",
+          "hanzi": "奖金",
+          "pinyin": "jiǎngjīn",
+          "pos": "n.",
+          "english": "money award, bonus"
+        },
+        {
+          "id": "hsk4_4_zhuan",
+          "hanzi": "赚",
+          "pinyin": "zhuàn",
+          "pos": "v.",
+          "english": "to earn"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_4_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "问老师",
+        "english": "Asking the teacher"
+      },
+      "audioRef": "4-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "刘老师，我明年就毕业了，但是我还不知道做什么工作。",
+          "pinyin": "Liú lǎoshī, wǒ míngnián jiù bì yè le, dànshì wǒ hái bù zhīdào zuò shénme gōngzuò.",
+          "english": "Teacher Liu, I graduate next year, but I still don't know what job to do."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "别着急。刚毕业的时候，经验比工资更重要。",
+          "pinyin": "Bié zháojí. Gāng bì yè de shíhou, jīngyàn bǐ gōngzī gèng zhòngyào.",
+          "english": "Don't worry. When you've just graduated, experience matters more than salary."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "但是很多公司都要有经验的人，甚至有的公司要三年以上的经验。",
+          "pinyin": "Dànshì hěn duō gōngsī dōu yào yǒu jīngyàn de rén, shènzhì yǒude gōngsī yào sān nián yǐshàng de jīngyàn.",
+          "english": "But lots of companies want people with experience — some even want more than three years."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "经验是慢慢积累的。你可以先找个小公司，把学到的知识用到工作中。",
+          "pinyin": "Jīngyàn shì mànmàn jīlěi de. Nǐ kěyǐ xiān zhǎo ge xiǎo gōngsī, bǎ xuédào de zhīshi yòngdào gōngzuò zhōng.",
+          "english": "Experience builds up slowly. You could start at a small company and put what you've learned to use at work."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "有没有什么好方法？",
+          "pinyin": "Yǒu méiyǒu shénme hǎo fāngfǎ?",
+          "english": "Is there a good way to go about it?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "多问，多做，多想。一切都要从小事开始。",
+          "pinyin": "Duō wèn, duō zuò, duō xiǎng. Yíqiè dōu yào cóng xiǎo shì kāishǐ.",
+          "english": "Ask a lot, do a lot, think a lot. Everything starts with small things."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_4_jingyan",
+          "hanzi": "经验",
+          "pinyin": "jīngyàn",
+          "pos": "n.",
+          "english": "experience"
+        },
+        {
+          "id": "hsk4_4_shenzhi",
+          "hanzi": "甚至",
+          "pinyin": "shènzhì",
+          "pos": "conj.",
+          "english": "even, so far as to"
+        },
+        {
+          "id": "hsk4_4_jilei",
+          "hanzi": "积累",
+          "pinyin": "jīlěi",
+          "pos": "v.",
+          "english": "to accumulate"
+        },
+        {
+          "id": "hsk4_4_zhishi",
+          "hanzi": "知识",
+          "pinyin": "zhīshi",
+          "pos": "n.",
+          "english": "knowledge"
+        },
+        {
+          "id": "hsk4_4_fangfa",
+          "hanzi": "方法",
+          "pinyin": "fāngfǎ",
+          "pos": "n.",
+          "english": "method, way"
+        },
+        {
+          "id": "hsk4_4_yiqie",
+          "hanzi": "一切",
+          "pinyin": "yíqiè",
+          "pos": "pron.",
+          "english": "all, every"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_4_pn_liulaoshi",
+          "hanzi": "刘老师",
+          "pinyin": "Liú lǎoshī",
+          "english": "Teacher Liu"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "做生意",
+        "english": "Starting a business"
+      },
+      "audioRef": "4-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你知道吗？马克打算和朋友一起做生意。",
+          "pinyin": "Nǐ zhīdào ma? Mǎkè dǎsuàn hé péngyou yìqǐ zuò shēngyi.",
+          "english": "Did you know? Mark is planning to start a business with a friend."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我听他提过。他们的计划是开一家咖啡店。",
+          "pinyin": "Wǒ tīng tā tíguo. Tāmen de jìhuà shì kāi yì jiā kāfēi diàn.",
+          "english": "I've heard him mention it. Their plan is to open a café."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "做生意并不容易，谁也不能保证一定会成功。",
+          "pinyin": "Zuò shēngyi bìng bù róngyì, shéi yě bù néng bǎozhèng yídìng huì chénggōng.",
+          "english": "Running a business is not easy at all. Nobody can guarantee it'll succeed."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是啊，所以他们先做了很多调查，看看附近的人喜欢喝什么。",
+          "pinyin": "Shì a, suǒyǐ tāmen xiān zuòle hěn duō diàochá, kànkan fùjìn de rén xǐhuan hē shénme.",
+          "english": "Right, so first they did a lot of research to see what people nearby like to drink."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那钱呢？他们跟银行谈过了吗？",
+          "pinyin": "Nà qián ne? Tāmen gēn yínháng tánguo le ma?",
+          "english": "What about money? Have they talked to the bank?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "谈过了，听说很顺利。",
+          "pinyin": "Tánguo le, tīngshuō hěn shùnlì.",
+          "english": "They have. I hear it went smoothly."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_4_shengyi",
+          "hanzi": "生意",
+          "pinyin": "shēngyi",
+          "pos": "n.",
+          "english": "business, trade"
+        },
+        {
+          "id": "hsk4_4_ti",
+          "hanzi": "提",
+          "pinyin": "tí",
+          "pos": "v.",
+          "english": "to mention"
+        },
+        {
+          "id": "hsk4_4_jihua",
+          "hanzi": "计划",
+          "pinyin": "jìhuà",
+          "pos": "n./v.",
+          "english": "plan; to intend to"
+        },
+        {
+          "id": "hsk4_4_bing",
+          "hanzi": "并",
+          "pinyin": "bìng",
+          "pos": "adv.",
+          "english": "(before a negative) not at all, actually not"
+        },
+        {
+          "id": "hsk4_4_baozheng",
+          "hanzi": "保证",
+          "pinyin": "bǎozhèng",
+          "pos": "v.",
+          "english": "to guarantee"
+        },
+        {
+          "id": "hsk4_4_diaocha",
+          "hanzi": "调查",
+          "pinyin": "diàochá",
+          "pos": "v.",
+          "english": "to survey, to investigate; research"
+        },
+        {
+          "id": "hsk4_4_tan",
+          "hanzi": "谈",
+          "pinyin": "tán",
+          "pos": "v.",
+          "english": "to talk, to discuss"
+        },
+        {
+          "id": "hsk4_4_shunli",
+          "hanzi": "顺利",
+          "pinyin": "shùnlì",
+          "pos": "adj.",
+          "english": "smooth"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_4_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "忙乱的一周",
+        "english": "A hectic week"
+      },
+      "audioRef": "4-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "马克，你的桌子怎么这么乱？",
+          "pinyin": "Mǎkè, nǐ de zhuōzi zěnme zhème luàn?",
+          "english": "Mark, why is your desk such a mess?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "别提了！经理让我们按照新的计划做，这个星期我不得不天天加班。",
+          "pinyin": "Bié tí le! Jīnglǐ ràng wǒmen ànzhào xīn de jìhuà zuò, zhège xīngqī wǒ bù dé bù tiāntiān jiā bān.",
+          "english": "Don't ask! The manager wants us to follow the new plan, so this week I have to work overtime every day."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "什么时候要做完？",
+          "pinyin": "Shénme shíhou yào zuòwán?",
+          "english": "When does it have to be done?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "下个星期一。我想提前做完，这样周末就能好好休息了。",
+          "pinyin": "Xià ge xīngqīyī. Wǒ xiǎng tíqián zuòwán, zhèyàng zhōumò jiù néng hǎohāo xiūxi le.",
+          "english": "Next Monday. I want to finish early so I can have a proper rest at the weekend."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你也别太累了。我提醒你一下，记得按时吃饭。",
+          "pinyin": "Nǐ yě bié tài lèi le. Wǒ tíxǐng nǐ yíxià, jìde ànshí chī fàn.",
+          "english": "Don't wear yourself out. Just a reminder: remember to eat at regular times."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "放心吧，这是我的责任，我会做好的。",
+          "pinyin": "Fàngxīn ba, zhè shì wǒ de zérèn, wǒ huì zuòhǎo de.",
+          "english": "Don't worry — it's my responsibility, and I'll do it well."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_4_luan",
+          "hanzi": "乱",
+          "pinyin": "luàn",
+          "pos": "adj.",
+          "english": "messy, in disorder"
+        },
+        {
+          "id": "hsk4_4_anzhao",
+          "hanzi": "按照",
+          "pinyin": "ànzhào",
+          "pos": "prep.",
+          "english": "according to"
+        },
+        {
+          "id": "hsk4_4_budebu",
+          "hanzi": "不得不",
+          "pinyin": "bù dé bù",
+          "pos": "phrase",
+          "english": "to have to, to have no choice but"
+        },
+        {
+          "id": "hsk4_4_tiqian",
+          "hanzi": "提前",
+          "pinyin": "tíqián",
+          "pos": "v.",
+          "english": "to do (sth.) in advance or ahead of time"
+        },
+        {
+          "id": "hsk4_4_tixing",
+          "hanzi": "提醒",
+          "pinyin": "tí xǐng",
+          "pos": "v.",
+          "english": "to remind"
+        },
+        {
+          "id": "hsk4_4_anshi",
+          "hanzi": "按时",
+          "pinyin": "ànshí",
+          "pos": "adv.",
+          "english": "on time, on schedule"
+        },
+        {
+          "id": "hsk4_4_zeren",
+          "hanzi": "责任",
+          "pinyin": "zérèn",
+          "pos": "n.",
+          "english": "responsibility, duty"
+        }
+      ]
+    },
+    {
+      "situationNumber": 5,
+      "title": {
+        "hanzi": "一个好消息",
+        "english": "Some good news"
+      },
+      "audioRef": "4-5",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "今天收到了一个好消息：我们的咖啡店下个月就要开门了！",
+          "pinyin": "Jīntiān shōudàole yí ge hǎo xiāoxi: wǒmen de kāfēi diàn xià ge yuè jiù yào kāi mén le!",
+          "english": "Today I got some good news: our café is opening next month!"
+        },
+        {
+          "speaker": "",
+          "hanzi": "半年以前，我对做生意完全不了解，甚至不会做咖啡。",
+          "pinyin": "Bàn nián yǐqián, wǒ duì zuò shēngyi wánquán bù liǎojiě, shènzhì bú huì zuò kāfēi.",
+          "english": "Six months ago I knew nothing at all about business — I couldn't even make coffee."
+        },
+        {
+          "speaker": "",
+          "hanzi": "很多人问我，开店能赚多少钱。说实话，我现在还不知道能不能成功。",
+          "pinyin": "Hěn duō rén wèn wǒ, kāi diàn néng zhuàn duōshao qián. Shuō shíhuà, wǒ xiànzài hái bù zhīdào néng bu néng chénggōng.",
+          "english": "Lots of people ask me how much money a shop can make. To be honest, I still don't know whether it will succeed."
+        },
+        {
+          "speaker": "",
+          "hanzi": "但是我觉得，做自己喜欢的事，比赚钱更重要。",
+          "pinyin": "Dànshì wǒ juéde, zuò zìjǐ xǐhuan de shì, bǐ zhuàn qián gèng zhòngyào.",
+          "english": "But I think doing what you love matters more than making money."
+        },
+        {
+          "speaker": "",
+          "hanzi": "感谢每一个帮助过我的朋友！",
+          "pinyin": "Gǎnxiè měi yí ge bāngzhùguo wǒ de péngyou!",
+          "english": "Thank you to every friend who has helped me!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_4_xiaoxi",
+          "hanzi": "消息",
+          "pinyin": "xiāoxi",
+          "pos": "n.",
+          "english": "news"
+        },
+        {
+          "id": "hsk4_4_wanquan",
+          "hanzi": "完全",
+          "pinyin": "wánquán",
+          "pos": "adv.",
+          "english": "completely"
+        },
+        {
+          "id": "hsk4_4_chenggong",
+          "hanzi": "成功",
+          "pinyin": "chénggōng",
+          "pos": "adj.",
+          "english": "successful"
+        },
+        {
+          "id": "hsk4_4_ganxie",
+          "hanzi": "感谢",
+          "pinyin": "gǎnxiè",
+          "pos": "v.",
+          "english": "to thank"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk4_4_g_yiwei",
+      "number": 1,
+      "title": {
+        "hanzi": "动词“以为”",
+        "english": "以为: \"I Thought (But I Was Wrong)\""
+      },
+      "explanation": {
+        "hanzi": "“以为”表示对情况的判断，常常是跟事实不一样的判断。后面常有句子说明真实情况。",
+        "english": "以为 means \"to think, to assume\" — and usually the assumption turns out to be wrong: 我以为你会去你爸爸的公司 \"I thought you'd go to your dad's company (but you didn't)\". To give an opinion you still hold, use 认为 or 觉得 instead. A second clause with 原来, 没想到 or 其实 often reveals the truth."
+      },
+      "examples": [
+        {
+          "hanzi": "我以为你会去你爸爸的公司呢。",
+          "pinyin": "Wǒ yǐwéi nǐ huì qù nǐ bàba de gōngsī ne.",
+          "english": "I thought you'd go to your dad's company."
+        },
+        {
+          "hanzi": "我以为今天是星期五，其实是星期四。",
+          "pinyin": "Wǒ yǐwéi jīntiān shì xīngqīwǔ, qíshí shì xīngqīsì.",
+          "english": "I thought today was Friday, but it's actually Thursday."
+        },
+        {
+          "hanzi": "大家都以为他是老师，原来他是律师。",
+          "pinyin": "Dàjiā dōu yǐwéi tā shì lǎoshī, yuánlái tā shì lǜshī.",
+          "english": "Everyone thought he was a teacher — it turns out he's a lawyer."
+        },
+        {
+          "hanzi": "我以为这个工作很简单，没想到这么难。",
+          "pinyin": "Wǒ yǐwéi zhège gōngzuò hěn jiǎndān, méi xiǎngdào zhème nán.",
+          "english": "I assumed this job was simple; I didn't expect it to be so hard."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "以为 (错的想法)",
+          "真实情况 The truth"
+        ],
+        "rows": [
+          [
+            "我以为今天是星期五",
+            "其实是星期四"
+          ],
+          [
+            "大家都以为他是老师",
+            "原来他是律师"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_4_g_yuanlai",
+      "number": 2,
+      "title": {
+        "hanzi": "“原来”",
+        "english": "原来: \"Originally\" and \"So That's Why\""
+      },
+      "explanation": {
+        "hanzi": "“原来”有两个常用意思：一是“以前的、没有改变的”；二是表示发现了以前不知道的真实情况。",
+        "english": "原来 has two common uses. (1) \"Original, formerly\": 我原来住在北京 \"I used to live in Beijing\", 原来的计划 \"the original plan\". (2) \"So it turns out / so that's why\": you suddenly discover the truth — 原来是这样！\"Oh, so that's how it is!\" In use (2) it often comes at the start of the sentence."
+      },
+      "examples": [
+        {
+          "hanzi": "我原来以为找工作很容易。",
+          "pinyin": "Wǒ yuánlái yǐwéi zhǎo gōngzuò hěn róngyì.",
+          "english": "I originally thought finding a job was easy."
+        },
+        {
+          "hanzi": "他原来的工作是老师。",
+          "pinyin": "Tā yuánlái de gōngzuò shì lǎoshī.",
+          "english": "His original job was teaching."
+        },
+        {
+          "hanzi": "原来是这样，你想得真远。",
+          "pinyin": "Yuánlái shì zhèyàng, nǐ xiǎng de zhēn yuǎn.",
+          "english": "So that's why — you really think ahead."
+        },
+        {
+          "hanzi": "门没关，原来他忘了。",
+          "pinyin": "Mén méi guān, yuánlái tā wàng le.",
+          "english": "The door was open — it turns out he forgot."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "意思 Meaning",
+          "例子 Example"
+        ],
+        "rows": [
+          [
+            "以前的 former",
+            "我原来住在北京。"
+          ],
+          [
+            "发现真实情况 so it turns out",
+            "原来是这样！"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_4_g_bing",
+      "number": 3,
+      "title": {
+        "hanzi": "副词“并”",
+        "english": "并 + 不/没: \"Not at All, Actually Not\""
+      },
+      "explanation": {
+        "hanzi": "“并”用在“不、没”前面，加强否定的语气，表示事实跟别人想的不一样。",
+        "english": "并 before 不 or 没 makes a negation stronger. It corrects what someone thinks or expects: 做生意并不容易 \"business is not easy at all (whatever you might think)\". 并 never stands alone before a positive verb with this meaning — it always needs 不 or 没 after it."
+      },
+      "examples": [
+        {
+          "hanzi": "做生意并不容易。",
+          "pinyin": "Zuò shēngyi bìng bù róngyì.",
+          "english": "Doing business is not easy at all."
+        },
+        {
+          "hanzi": "他说他很忙，其实他并没有什么事。",
+          "pinyin": "Tā shuō tā hěn máng, qíshí tā bìng méiyǒu shénme shì.",
+          "english": "He says he's busy, but actually he has nothing much to do."
+        },
+        {
+          "hanzi": "工资高的工作并不一定是好工作。",
+          "pinyin": "Gōngzī gāo de gōngzuò bìng bù yídìng shì hǎo gōngzuò.",
+          "english": "A well-paid job isn't necessarily a good job."
+        },
+        {
+          "hanzi": "我并没有生气，你别担心。",
+          "pinyin": "Wǒ bìng méiyǒu shēngqì, nǐ bié dānxīn.",
+          "english": "I'm not angry at all, don't worry."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "并",
+          "不 / 没",
+          "动词 / 形容词"
+        ],
+        "rows": [
+          [
+            "做生意",
+            "并",
+            "不",
+            "容易"
+          ],
+          [
+            "我",
+            "并",
+            "没有",
+            "生气"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_4_g_anzhao",
+      "number": 4,
+      "title": {
+        "hanzi": "介词“按照”",
+        "english": "按照: \"According To\""
+      },
+      "explanation": {
+        "hanzi": "“按照”是介词，表示根据某种标准、要求或者计划去做。后面常是“计划、要求、时间、意思”等名词。",
+        "english": "按照 means \"according to, following\" — you act on the basis of a rule, plan or request. It is followed by a noun like 计划 (plan), 要求 (requirement), 时间 (time) or 意思 (wishes), and then the main verb: 按照新的计划做 \"do it according to the new plan\". 按照 can also open the sentence: 按照经理的要求，……"
+      },
+      "examples": [
+        {
+          "hanzi": "经理让我们按照新的计划做。",
+          "pinyin": "Jīnglǐ ràng wǒmen ànzhào xīn de jìhuà zuò.",
+          "english": "The manager wants us to work according to the new plan."
+        },
+        {
+          "hanzi": "请按照老师的要求写作业。",
+          "pinyin": "Qǐng ànzhào lǎoshī de yāoqiú xiě zuòyè.",
+          "english": "Please do your homework according to the teacher's instructions."
+        },
+        {
+          "hanzi": "按照公司的安排，我们下个月去北京。",
+          "pinyin": "Ànzhào gōngsī de ānpái, wǒmen xià ge yuè qù Běijīng.",
+          "english": "As the company has arranged, we're going to Beijing next month."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "按照",
+          "名词 Noun",
+          "动词 Verb"
+        ],
+        "rows": [
+          [
+            "按照",
+            "新的计划",
+            "做"
+          ],
+          [
+            "按照",
+            "老师的要求",
+            "写"
+          ],
+          [
+            "按照",
+            "公司的安排",
+            "去北京"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_4_g_shenzhi",
+      "number": 5,
+      "title": {
+        "hanzi": "“甚至”",
+        "english": "甚至: \"Even\""
+      },
+      "explanation": {
+        "hanzi": "“甚至”用来提出一个更突出、更让人想不到的例子，常放在最后一个部分的前面。",
+        "english": "甚至 \"even, so far as to\" introduces the most surprising or extreme example in a list or a description. It sits before the final, strongest item: 很多公司要有经验的人，甚至要三年以上的经验 \"many companies want experience — some even want three years or more\". It often goes together with 都 or 也."
+      },
+      "examples": [
+        {
+          "hanzi": "有的公司甚至要三年以上的经验。",
+          "pinyin": "Yǒude gōngsī shènzhì yào sān nián yǐshàng de jīngyàn.",
+          "english": "Some companies even want more than three years of experience."
+        },
+        {
+          "hanzi": "他太忙了，甚至没有时间吃饭。",
+          "pinyin": "Tā tài máng le, shènzhì méiyǒu shíjiān chī fàn.",
+          "english": "He's so busy he doesn't even have time to eat."
+        },
+        {
+          "hanzi": "这个问题很简单，甚至孩子都知道。",
+          "pinyin": "Zhège wèntí hěn jiǎndān, shènzhì háizi dōu zhīdào.",
+          "english": "This question is so easy that even a child knows the answer."
+        },
+        {
+          "hanzi": "半年以前，我甚至不会做咖啡。",
+          "pinyin": "Bàn nián yǐqián, wǒ shènzhì bú huì zuò kāfēi.",
+          "english": "Six months ago I couldn't even make coffee."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据你的情况回答问题。",
+        "english": "Answer the questions about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你觉得工资和经验，哪个更重要？",
+          "pinyin": "Nǐ juéde gōngzī hé jīngyàn, nǎge gèng zhòngyào?",
+          "english": "Which do you think matters more, salary or experience?"
+        },
+        {
+          "hanzi": "你想做生意吗？为什么？",
+          "pinyin": "Nǐ xiǎng zuò shēngyi ma? Wèi shénme?",
+          "english": "Would you like to run a business? Why?"
+        },
+        {
+          "hanzi": "你以前以为什么事很容易，后来发现并不容易？",
+          "pinyin": "Nǐ yǐqián yǐwéi shénme shì hěn róngyì, hòulái fāxiàn bìng bù róngyì?",
+          "english": "What did you once think was easy, but later found wasn't easy at all?"
+        },
+        {
+          "hanzi": "你常常加班吗？",
+          "pinyin": "Nǐ chángcháng jiā bān ma?",
+          "english": "Do you often work overtime?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用“以为、原来、并、按照、甚至、提醒”填空。",
+        "english": "Fill in the blanks with 以为, 原来, 并, 按照, 甚至 or 提醒."
+      },
+      "items": [
+        {
+          "hanzi": "我____他是中国人，原来他是日本人。",
+          "english": "I thought he was Chinese; it turns out he's Japanese.",
+          "blank": "以为"
+        },
+        {
+          "hanzi": "他太忙了，____周末也要工作。",
+          "english": "He's so busy he even has to work at weekends.",
+          "blank": "甚至"
+        },
+        {
+          "hanzi": "请____经理的要求做。",
+          "english": "Please do it according to the manager's requirements.",
+          "blank": "按照"
+        },
+        {
+          "hanzi": "这个工作____不难，你别担心。",
+          "english": "This job isn't hard at all, don't worry.",
+          "blank": "并"
+        },
+        {
+          "hanzi": "____是你！我还以为是谁呢。",
+          "english": "Oh, it's you! I was wondering who it was.",
+          "blank": "原来"
+        },
+        {
+          "hanzi": "明天考试，请你____我早点儿起床。",
+          "english": "There's an exam tomorrow — please remind me to get up early.",
+          "blank": "提醒"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "工资怎么样？ — 不太高，但是有奖金。",
+          "pinyin": "Gōngzī zěnmeyàng? — Bú tài gāo, dànshì yǒu jiǎngjīn.",
+          "english": "How's the pay? — Not very high, but there's a bonus."
+        },
+        {
+          "hanzi": "你的桌子怎么这么乱？ — 别提了，我天天加班。",
+          "pinyin": "Nǐ de zhuōzi zěnme zhème luàn? — Bié tí le, wǒ tiāntiān jiā bān.",
+          "english": "Why is your desk such a mess? — Don't ask, I work overtime every day."
+        },
+        {
+          "hanzi": "他们跟银行谈过了吗？ — 谈过了，很顺利。",
+          "pinyin": "Tāmen gēn yínháng tánguo le ma? — Tánguo le, hěn shùnlì.",
+          "english": "Have they talked to the bank? — Yes, it went smoothly."
+        },
+        {
+          "hanzi": "有没有什么好方法？ — 多问，多做，多想。",
+          "pinyin": "Yǒu méiyǒu shénme hǎo fāngfǎ? — Duō wèn, duō zuò, duō xiǎng.",
+          "english": "Is there a good way? — Ask a lot, do a lot, think a lot."
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk4_4_c_gong",
+        "hanzi": "工",
+        "pinyin": "gōng",
+        "meaning": "work, labor",
+        "etymology": "A picture of a carpenter's square or a builder's tool: two flat lines joined by an upright. From the tool came the meaning \"work\": 工作, 工资 (wages for work), 加班 is extra 工. It also gives the sound in 红 hóng and 空 kōng.",
+        "strokeCount": 3
+      },
+      {
+        "id": "hsk4_4_c_bei",
+        "hanzi": "贝",
+        "pinyin": "bèi",
+        "meaning": "shell; (as a component) money, value",
+        "etymology": "A cowrie shell, drawn with its split underside. In ancient China these shells were used as money, so 贝 appears in many characters about money and value: 赚 (to earn), 资 (funds; 工资 wages), 贵 (expensive).",
+        "strokeCount": 4
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "贝",
+        "pinyin": "bèi zì páng",
+        "english": "shell (related to money, buying and value)",
+        "examples": [
+          "赚 zhuàn (to earn)",
+          "资 zī (funds; 工资 salary)",
+          "贵 guì (expensive)",
+          "费 fèi (fee)"
+        ]
+      },
+      {
+        "hanzi": "扌",
+        "pinyin": "tí shǒu páng",
+        "english": "hand (related to actions done with the hands)",
+        "examples": [
+          "提 tí (to lift; to mention)",
+          "按 àn (to press; 按照 according to)",
+          "找 zhǎo (to look for)",
+          "把 bǎ (to hold)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，谈谈工作和钱。",
+      "english": "In pairs, talk about work and money."
+    },
+    "activities": [
+      "Job or business?: one partner wants a steady job, the other wants to start a business. Argue your case using 并不, 甚至 and 以为.",
+      "Business plan: plan a small shop with your partner — what you sell, the 调查 you'd do first, and your 计划 for the first month.",
+      "Advice from a teacher: one partner is about to graduate and worried; the other gives advice on 经验, 知识 and patience (别着急，慢慢来).",
+      "Busy week: describe your week to a partner (按照……计划, 不得不, 提前). Your partner reminds you of something with 提醒."
+    ]
+  },
+  "saying": {
+    "hanzi": "心急吃不了热豆腐",
+    "pinyin": "Xīn jí chī bu liǎo rè dòufu",
+    "english": "If you're impatient, you can't eat hot tofu.",
+    "meaning": "Hot tofu holds its heat, so if you rush you'll burn your mouth — you have to wait for it to cool. People say it to someone who wants quick results, like fast money or instant success: good things take time, so don't hurry."
+  }
+}

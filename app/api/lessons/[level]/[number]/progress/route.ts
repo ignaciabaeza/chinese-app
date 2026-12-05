@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getAuthFromRequest } from "@/lib/auth";
+import type { HSKLevel } from "@/lib/types";
 import { getLessonRow, markStepComplete, STEP_ORDER, type StepKey } from "@/lib/lessons";
 
 /**
@@ -30,7 +31,7 @@ export async function POST(
     return NextResponse.json({ error: "Unknown step" }, { status: 400 });
   }
 
-  const lesson = await getLessonRow(lvl as 1 | 2, num);
+  const lesson = await getLessonRow(lvl as HSKLevel, num);
   if (!lesson) return NextResponse.json({ error: "Lesson not found" }, { status: 404 });
 
   const stepsCompleted = await markStepComplete(auth.userId, lesson.id, body.step as StepKey);

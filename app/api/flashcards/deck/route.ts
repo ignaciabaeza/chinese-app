@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getAuthFromRequest } from "@/lib/auth";
 import { getDeckFlashcards } from "@/lib/decks";
+import { parseStudyLevel } from "@/lib/leitner-rules";
 import {
   getFlashcardDeck,
   getLessonFlashcardDeck,
@@ -13,7 +14,7 @@ import {
  *
  *   ?deck=12                 one of the signed-in user's own decks (shuffled)
  *   ?lesson=hsk1-3           lesson-scoped deck (all of that lesson's vocab)
- *   ?level=1|2|all&size=...  general deck (default level=all, size=10)
+ *   ?level=1|2|3|4|all&size=...  general deck (default level=all, size=10)
  *
  * deck > lesson > general. Only ?deck= needs auth.
  */
@@ -47,7 +48,7 @@ export async function GET(request: NextRequest) {
 
   const levelParam = url.searchParams.get("level") ?? "all";
   const sizeParam = url.searchParams.get("size") ?? "10";
-  const level: DeckLevel = levelParam === "1" ? 1 : levelParam === "2" ? 2 : "all";
+  const level: DeckLevel = parseStudyLevel(levelParam) ?? "all";
   const size: DeckSize =
     sizeParam === "all" ? "all"
     : sizeParam === "20" ? 20

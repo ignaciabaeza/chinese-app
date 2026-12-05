@@ -32,8 +32,8 @@ async function findReaderTextId(level: number, lessonNumber: number, lessonTitle
 function extrasFor(level: HSKLevel, number: number) {
   const lesson = getLesson(level, number);
   if (!lesson || lesson.stub) return null;
-  const { exercises, pinyinSection, characters, application, culture } = lesson;
-  return { exercises, pinyinSection, characters, application, culture };
+  const { exercises, pinyinSection, characters, application, saying, culture } = lesson;
+  return { exercises, pinyinSection, characters, application, saying, culture };
 }
 
 export default async function LessonPage({
@@ -45,10 +45,10 @@ export default async function LessonPage({
   const lvl = parseInt(level, 10);
   const num = parseInt(number, 10);
   if (!Number.isFinite(lvl) || !Number.isFinite(num)) notFound();
-  if (lvl !== 1 && lvl !== 2) notFound();
+  if (lvl < 1 || lvl > 4) notFound();
 
   const userId = await getUserId();
-  const detail = await getLessonDetail(lvl as 1 | 2, num, userId);
+  const detail = await getLessonDetail(lvl as HSKLevel, num, userId);
   if (!detail) notFound();
 
   const [progress, readerTextId] = await Promise.all([

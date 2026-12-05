@@ -12,7 +12,7 @@ import { useBackFace } from "@/lib/use-back-face";
 import { submitGrade, type GradeOutcome, type GradeTarget } from "@/lib/review-client";
 import YourDecks from "./YourDecks";
 
-type Level = "all" | 1 | 2;
+type Level = "all" | 1 | 2 | 3 | 4;
 type Size = 10 | 20 | "all";
 type Mode = "drill" | "browse";
 
@@ -327,7 +327,7 @@ function Setup({
           </div>
 
           <Picker label="HSK level"
-            items={[{ k: "all", l: "All" }, { k: 1, l: "HSK 1" }, { k: 2, l: "HSK 2" }]}
+            items={[{ k: "all", l: "All" }, { k: 1, l: "HSK 1" }, { k: 2, l: "HSK 2" }, { k: 3, l: "HSK 3" }, { k: 4, l: "HSK 4" }]}
             value={level} onChange={(v) => onLevelChange(v as Level)} />
 
           <Picker label="Deck size"

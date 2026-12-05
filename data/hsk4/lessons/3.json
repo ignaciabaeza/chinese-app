@@ -1,0 +1,999 @@
+{
+  "id": "hsk4-3",
+  "level": 4,
+  "number": 3,
+  "title": {
+    "hanzi": "第一次面试",
+    "pinyin": "Dì yī cì miànshì",
+    "english": "My first job interview"
+  },
+  "theme": "Job Interviews",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "找工作",
+        "pinyin": "zhǎo gōngzuò",
+        "english": "to look for a job"
+      },
+      {
+        "hanzi": "公司经理",
+        "pinyin": "gōngsī jīnglǐ",
+        "english": "company manager"
+      },
+      {
+        "hanzi": "大学毕业",
+        "pinyin": "dàxué bì yè",
+        "english": "to graduate from university"
+      },
+      {
+        "hanzi": "介绍自己",
+        "pinyin": "jièshào zìjǐ",
+        "english": "to introduce yourself"
+      },
+      {
+        "hanzi": "准备材料",
+        "pinyin": "zhǔnbèi cáiliào",
+        "english": "to prepare documents"
+      },
+      {
+        "hanzi": "有点儿紧张",
+        "pinyin": "yǒudiǎnr jǐnzhāng",
+        "english": "a bit nervous"
+      },
+      {
+        "hanzi": "对自己有信心",
+        "pinyin": "duì zìjǐ yǒu xìnxīn",
+        "english": "to be confident in yourself"
+      },
+      {
+        "hanzi": "第一印象",
+        "pinyin": "dì yī yìnxiàng",
+        "english": "first impression"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "看到招聘广告",
+        "english": "Spotting a job ad"
+      },
+      "audioRef": "3-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "小美，你看，这家公司正在招聘，我想去应聘。",
+          "pinyin": "Xiǎoměi, nǐ kàn, zhè jiā gōngsī zhèngzài zhāopìn, wǒ xiǎng qù yìngpìn.",
+          "english": "Xiaomei, look — this company is hiring. I want to apply."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "他们要什么专业的人？",
+          "pinyin": "Tāmen yào shénme zhuānyè de rén?",
+          "english": "What major are they looking for?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "要学电脑的。我的专业正好符合他们的要求。",
+          "pinyin": "Yào xué diànnǎo de. Wǒ de zhuānyè zhènghǎo fúhé tāmen de yāoqiú.",
+          "english": "Computer science. My major fits their requirements exactly."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "那你快准备材料吧，什么时候要交？",
+          "pinyin": "Nà nǐ kuài zhǔnbèi cáiliào ba, shénme shíhou yào jiāo?",
+          "english": "Then hurry up and get your documents ready. When do they need them?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "下个星期五以前。我本来想去银行工作，但是这个工作更有意思。",
+          "pinyin": "Xià ge xīngqīwǔ yǐqián. Wǒ běnlái xiǎng qù yínháng gōngzuò, dànshì zhège gōngzuò gèng yǒu yìsi.",
+          "english": "By next Friday. I was originally going to work at a bank, but this job is more interesting."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "别忘了把你的照片也放进材料里。",
+          "pinyin": "Bié wàngle bǎ nǐ de zhàopiàn yě fàngjìn cáiliào li.",
+          "english": "Don't forget to put your photo in with the documents too."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_3_zhaopin",
+          "hanzi": "招聘",
+          "pinyin": "zhāopìn",
+          "pos": "v.",
+          "english": "to recruit"
+        },
+        {
+          "id": "hsk4_3_yingpin",
+          "hanzi": "应聘",
+          "pinyin": "yìngpìn",
+          "pos": "v.",
+          "english": "to apply for a job"
+        },
+        {
+          "id": "hsk4_3_zhuanye",
+          "hanzi": "专业",
+          "pinyin": "zhuānyè",
+          "pos": "n.",
+          "english": "major, specialty"
+        },
+        {
+          "id": "hsk4_3_fuhe",
+          "hanzi": "符合",
+          "pinyin": "fúhé",
+          "pos": "v.",
+          "english": "to accord with"
+        },
+        {
+          "id": "hsk4_3_cailiao",
+          "hanzi": "材料",
+          "pinyin": "cáiliào",
+          "pos": "n.",
+          "english": "materials, documents"
+        },
+        {
+          "id": "hsk4_3_benlai",
+          "hanzi": "本来",
+          "pinyin": "běnlái",
+          "pos": "adv.",
+          "english": "originally, at first"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_3_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "面试通知",
+        "english": "The interview call"
+      },
+      "audioRef": "3-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "喂，您好，是王明先生吗？我是东方公司的。",
+          "pinyin": "Wéi, nín hǎo, shì Wáng Míng xiānsheng ma? Wǒ shì Dōngfāng Gōngsī de.",
+          "english": "Hello, is this Mr. Wang Ming? I'm calling from Dongfang Company."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "您好，我就是。",
+          "pinyin": "Nín hǎo, wǒ jiù shì.",
+          "english": "Hello, speaking."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "通知您一下，下星期一上午九点来我们公司正式面试。",
+          "pinyin": "Tōngzhī nín yíxià, xià xīngqīyī shàngwǔ jiǔ diǎn lái wǒmen gōngsī zhèngshì miànshì.",
+          "english": "We'd like to let you know: please come to our company next Monday at 9 a.m. for a formal interview."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好的，我一定准时到。请问面试需要多长时间？",
+          "pinyin": "Hǎo de, wǒ yídìng zhǔnshí dào. Qǐngwèn miànshì xūyào duō cháng shíjiān?",
+          "english": "Sure, I'll be there on time. May I ask how long the interview will take?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "一个小时左右。经理安排了两个人跟您聊一聊。",
+          "pinyin": "Yí ge xiǎoshí zuǒyòu. Jīnglǐ ānpáile liǎng ge rén gēn nín liáo yi liáo.",
+          "english": "About an hour. The manager has arranged for two people to have a chat with you."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "谢谢您！说实话，我有点儿紧张。",
+          "pinyin": "Xièxie nín! Shuō shíhuà, wǒ yǒudiǎnr jǐnzhāng.",
+          "english": "Thank you! To be honest, I'm a little nervous."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "别紧张，您的材料很不错，要对自己有信心。",
+          "pinyin": "Bié jǐnzhāng, nín de cáiliào hěn búcuò, yào duì zìjǐ yǒu xìnxīn.",
+          "english": "Don't be nervous. Your documents are very good — have confidence in yourself."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_3_tongzhi",
+          "hanzi": "通知",
+          "pinyin": "tōngzhī",
+          "pos": "v.",
+          "english": "to inform"
+        },
+        {
+          "id": "hsk4_3_zhengshi",
+          "hanzi": "正式",
+          "pinyin": "zhèngshì",
+          "pos": "adj.",
+          "english": "formal"
+        },
+        {
+          "id": "hsk4_3_zhunshi",
+          "hanzi": "准时",
+          "pinyin": "zhǔnshí",
+          "pos": "adj.",
+          "english": "punctual, on time"
+        },
+        {
+          "id": "hsk4_3_anpai",
+          "hanzi": "安排",
+          "pinyin": "ānpái",
+          "pos": "v.",
+          "english": "to arrange"
+        },
+        {
+          "id": "hsk4_3_jinzhang",
+          "hanzi": "紧张",
+          "pinyin": "jǐnzhāng",
+          "pos": "adj.",
+          "english": "nervous"
+        },
+        {
+          "id": "hsk4_3_xinxin",
+          "hanzi": "信心",
+          "pinyin": "xìnxīn",
+          "pos": "n.",
+          "english": "confidence"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_3_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "面试",
+        "english": "The interview"
+      },
+      "audioRef": "3-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "请坐。首先，请你简单介绍一下自己。",
+          "pinyin": "Qǐng zuò. Shǒuxiān, qǐng nǐ jiǎndān jièshào yíxià zìjǐ.",
+          "english": "Please have a seat. First, briefly introduce yourself."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好的。我叫王明，今年大学毕业，学的是电脑。",
+          "pinyin": "Hǎo de. Wǒ jiào Wáng Míng, jīnnián dàxué bì yè, xué de shì diànnǎo.",
+          "english": "Sure. My name is Wang Ming. I graduate from university this year, and I studied computer science."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你觉得自己有什么能力适合这个工作？",
+          "pinyin": "Nǐ juéde zìjǐ yǒu shénme nénglì shìhé zhège gōngzuò?",
+          "english": "What abilities do you have that suit this job?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "首先，我对电脑很熟悉；其次，我做事很认真，也很诚实。",
+          "pinyin": "Shǒuxiān, wǒ duì diànnǎo hěn shúxi; qícì, wǒ zuò shì hěn rènzhēn, yě hěn chéngshí.",
+          "english": "First, I know computers well; second, I'm careful in my work, and honest too."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我们需要一个人负责和顾客联系。如果顾客生气了，你怎么办？",
+          "pinyin": "Wǒmen xūyào yí ge rén fùzé hé gùkè liánxì. Rúguǒ gùkè shēngqì le, nǐ zěnme bàn?",
+          "english": "We need someone in charge of keeping in touch with customers. If a customer gets angry, what do you do?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我会先听他把话说完，再判断问题在哪儿，然后想办法解决。",
+          "pinyin": "Wǒ huì xiān tīng tā bǎ huà shuōwán, zài pànduàn wèntí zài nǎr, ránhòu xiǎng bànfǎ jiějué.",
+          "english": "I'd first let him finish talking, then work out where the problem is, and then find a way to solve it."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好，今天就到这儿。下个星期我们会给你打电话。",
+          "pinyin": "Hǎo, jīntiān jiù dào zhèr. Xià ge xīngqī wǒmen huì gěi nǐ dǎ diànhuà.",
+          "english": "Good, that's all for today. We'll call you next week."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_3_shouxian",
+          "hanzi": "首先",
+          "pinyin": "shǒuxiān",
+          "pos": "pron.",
+          "english": "first"
+        },
+        {
+          "id": "hsk4_3_qici",
+          "hanzi": "其次",
+          "pinyin": "qícì",
+          "pos": "pron.",
+          "english": "second, next"
+        },
+        {
+          "id": "hsk4_3_nengli",
+          "hanzi": "能力",
+          "pinyin": "nénglì",
+          "pos": "n.",
+          "english": "ability, competence"
+        },
+        {
+          "id": "hsk4_3_chengshi",
+          "hanzi": "诚实",
+          "pinyin": "chéngshí",
+          "pos": "adj.",
+          "english": "honest"
+        },
+        {
+          "id": "hsk4_3_fuze",
+          "hanzi": "负责",
+          "pinyin": "fùzé",
+          "pos": "v.",
+          "english": "to be in charge of"
+        },
+        {
+          "id": "hsk4_3_guke",
+          "hanzi": "顾客",
+          "pinyin": "gùkè",
+          "pos": "n.",
+          "english": "customer, client"
+        },
+        {
+          "id": "hsk4_3_panduan",
+          "hanzi": "判断",
+          "pinyin": "pànduàn",
+          "pos": "v.",
+          "english": "to judge, to decide"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "面试以后",
+        "english": "After the interview"
+      },
+      "audioRef": "3-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，面试怎么样？",
+          "pinyin": "Wáng Míng, miànshì zěnmeyàng?",
+          "english": "Wang Ming, how did the interview go?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我感觉挺好的。经理挺客气的，问的问题也不太难。",
+          "pinyin": "Wǒ gǎnjué tǐng hǎo de. Jīnglǐ tǐng kèqi de, wèn de wèntí yě bú tài nán.",
+          "english": "I have a pretty good feeling about it. The manager was quite polite, and the questions weren't too hard."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "太好了！另外两家公司呢？你还去吗？",
+          "pinyin": "Tài hǎo le! Lìngwài liǎng jiā gōngsī ne? Nǐ hái qù ma?",
+          "english": "Great! What about the other two companies? Are you still going?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "不管这家要不要我，另外那两家我也会去试试。",
+          "pinyin": "Bùguǎn zhè jiā yào bu yào wǒ, lìngwài nà liǎng jiā wǒ yě huì qù shìshi.",
+          "english": "Whether or not this one takes me, I'll still give the other two a try."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你今天晚上有约会吗？没有的话，咱们一起去吃饭吧。",
+          "pinyin": "Nǐ jīntiān wǎnshang yǒu yuēhuì ma? Méiyǒu dehuà, zánmen yìqǐ qù chī fàn ba.",
+          "english": "Do you have a date tonight? If not, let's go out to eat together."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "没有约会，我本来想在家休息。好啊，咱们走吧！",
+          "pinyin": "Méiyǒu yuēhuì, wǒ běnlái xiǎng zài jiā xiūxi. Hǎo a, zánmen zǒu ba!",
+          "english": "No date. I was going to stay home and rest, but sure — let's go!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_3_ganjue",
+          "hanzi": "感觉",
+          "pinyin": "gǎnjué",
+          "pos": "n.",
+          "english": "feeling; to feel"
+        },
+        {
+          "id": "hsk4_3_ting",
+          "hanzi": "挺",
+          "pinyin": "tǐng",
+          "pos": "adv.",
+          "english": "quite, rather"
+        },
+        {
+          "id": "hsk4_3_lingwai",
+          "hanzi": "另外",
+          "pinyin": "lìngwài",
+          "pos": "conj.",
+          "english": "besides, in addition; other"
+        },
+        {
+          "id": "hsk4_3_buguan",
+          "hanzi": "不管",
+          "pinyin": "bùguǎn",
+          "pos": "conj.",
+          "english": "no matter (what, how, etc.)"
+        },
+        {
+          "id": "hsk4_3_yuehui",
+          "hanzi": "约会",
+          "pinyin": "yuēhuì",
+          "pos": "v.",
+          "english": "date, appointment; to have a date"
+        },
+        {
+          "id": "hsk4_3_zanmen",
+          "hanzi": "咱们",
+          "pinyin": "zánmen",
+          "pos": "pron.",
+          "english": "we, us"
+        }
+      ]
+    },
+    {
+      "situationNumber": 5,
+      "title": {
+        "hanzi": "我改变了想法",
+        "english": "How I changed my mind"
+      },
+      "audioRef": "3-5",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "我本来想当一名律师。律师的收入很高，很多人觉得这是一个很好的工作。",
+          "pinyin": "Wǒ běnlái xiǎng dāng yì míng lǜshī. Lǜshī de shōurù hěn gāo, hěn duō rén juéde zhè shì yí ge hěn hǎo de gōngzuò.",
+          "english": "I originally wanted to be a lawyer. Lawyers earn a lot, and many people think it's a great job."
+        },
+        {
+          "speaker": "",
+          "hanzi": "去年夏天，我在一个律师那儿工作了两个月，他为我提供了很多学习的机会。",
+          "pinyin": "Qùnián xiàtiān, wǒ zài yí ge lǜshī nàr gōngzuòle liǎng ge yuè, tā wèi wǒ tígōngle hěn duō xuéxí de jīhuì.",
+          "english": "Last summer I worked for a lawyer for two months, and he gave me lots of chances to learn."
+        },
+        {
+          "speaker": "",
+          "hanzi": "我发现，这个工作每天都要与不同的人见面，还要看很多很多材料。",
+          "pinyin": "Wǒ fāxiàn, zhège gōngzuò měi tiān dōu yào yǔ bùtóng de rén jiàn miàn, hái yào kàn hěn duō hěn duō cáiliào.",
+          "english": "I found that every day you have to meet with different people and read piles and piles of documents."
+        },
+        {
+          "speaker": "",
+          "hanzi": "我慢慢地发现，我更喜欢跟孩子在一起。这两个月改变了我的想法。",
+          "pinyin": "Wǒ mànmàn de fāxiàn, wǒ gèng xǐhuan gēn háizi zài yìqǐ. Zhè liǎng ge yuè gǎibiànle wǒ de xiǎngfǎ.",
+          "english": "Little by little I realized that I'd rather be with children. Those two months changed my mind."
+        },
+        {
+          "speaker": "",
+          "hanzi": "离开的时候，律师给我留了一句话：“做你喜欢的事，就是最好的工作。”",
+          "pinyin": "Líkāi de shíhou, lǜshī gěi wǒ liúle yí jù huà: “Zuò nǐ xǐhuan de shì, jiù shì zuì hǎo de gōngzuò.”",
+          "english": "When I left, the lawyer left me with one sentence: \"Doing what you love is the best job there is.\""
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_3_lushi",
+          "hanzi": "律师",
+          "pinyin": "lǜshī",
+          "pos": "n.",
+          "english": "lawyer"
+        },
+        {
+          "id": "hsk4_3_shouru",
+          "hanzi": "收入",
+          "pinyin": "shōurù",
+          "pos": "n.",
+          "english": "income"
+        },
+        {
+          "id": "hsk4_3_tigong",
+          "hanzi": "提供",
+          "pinyin": "tígōng",
+          "pos": "v.",
+          "english": "to provide"
+        },
+        {
+          "id": "hsk4_3_yu",
+          "hanzi": "与",
+          "pinyin": "yǔ",
+          "pos": "prep.",
+          "english": "with"
+        },
+        {
+          "id": "hsk4_3_gaibian",
+          "hanzi": "改变",
+          "pinyin": "gǎibiàn",
+          "pos": "v.",
+          "english": "to change"
+        },
+        {
+          "id": "hsk4_3_liu",
+          "hanzi": "留",
+          "pinyin": "liú",
+          "pos": "v.",
+          "english": "to leave (behind), to leave (a message)"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk4_3_g_ting",
+      "number": 1,
+      "title": {
+        "hanzi": "副词“挺”",
+        "english": "挺: \"Pretty\", \"Quite\""
+      },
+      "explanation": {
+        "hanzi": "“挺”是副词，意思跟“很”差不多，但是更口语化，常用在形容词或者表示心理的动词前面，后面常常加“的”。",
+        "english": "挺 means much the same as 很 (\"quite, pretty\"), but it is more casual and mostly heard in speech. It goes before adjectives and verbs of feeling (喜欢, 想), and the sentence often ends with 的: 这个工作挺有意思的 \"this job is pretty interesting\". The negative is 挺不……的 or, more often, 不太: 他不太高兴."
+      },
+      "examples": [
+        {
+          "hanzi": "我感觉挺好的。",
+          "pinyin": "Wǒ gǎnjué tǐng hǎo de.",
+          "english": "I have a pretty good feeling about it."
+        },
+        {
+          "hanzi": "经理挺客气的。",
+          "pinyin": "Jīnglǐ tǐng kèqi de.",
+          "english": "The manager was quite polite."
+        },
+        {
+          "hanzi": "我挺喜欢这个城市的。",
+          "pinyin": "Wǒ tǐng xǐhuan zhège chéngshì de.",
+          "english": "I quite like this city."
+        },
+        {
+          "hanzi": "这家饭店的菜挺不错的，就是有点儿贵。",
+          "pinyin": "Zhè jiā fàndiàn de cài tǐng búcuò de, jiù shì yǒudiǎnr guì.",
+          "english": "The food at this restaurant is pretty good — it's just a bit expensive."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "挺",
+          "形容词 / 动词",
+          "的"
+        ],
+        "rows": [
+          [
+            "经理",
+            "挺",
+            "客气",
+            "的"
+          ],
+          [
+            "我",
+            "挺",
+            "喜欢这儿",
+            "的"
+          ],
+          [
+            "这个工作",
+            "挺",
+            "有意思",
+            "的"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_3_g_benlai",
+      "number": 2,
+      "title": {
+        "hanzi": "副词“本来”",
+        "english": "本来: \"Originally\", \"At First\""
+      },
+      "explanation": {
+        "hanzi": "“本来”表示原先的情况或者打算，后面常说后来有了变化。还可以表示“按道理应该这样”。",
+        "english": "本来 means \"originally, at first\". It usually sets up a change: the plan or situation was one thing, then something else happened — 我本来想去银行工作，但是…… \"I originally meant to work at a bank, but…\". It can also mean \"of course, as it should be\": 学生本来就应该好好学习 \"students are naturally supposed to study\". It comes after the subject or at the start of the sentence."
+      },
+      "examples": [
+        {
+          "hanzi": "我本来想在家休息。",
+          "pinyin": "Wǒ běnlái xiǎng zài jiā xiūxi.",
+          "english": "I was originally going to rest at home."
+        },
+        {
+          "hanzi": "他本来是老师，后来当了律师。",
+          "pinyin": "Tā běnlái shì lǎoshī, hòulái dāngle lǜshī.",
+          "english": "He was a teacher at first; later he became a lawyer."
+        },
+        {
+          "hanzi": "本来我们打算星期六去，后来改到了星期天。",
+          "pinyin": "Běnlái wǒmen dǎsuàn xīngqīliù qù, hòulái gǎidàole xīngqītiān.",
+          "english": "We were originally planning to go on Saturday, but later changed it to Sunday."
+        },
+        {
+          "hanzi": "你本来就应该准时来。",
+          "pinyin": "Nǐ běnlái jiù yīnggāi zhǔnshí lái.",
+          "english": "You were supposed to come on time in the first place."
+        }
+      ]
+    },
+    {
+      "id": "hsk4_3_g_lingwai",
+      "number": 3,
+      "title": {
+        "hanzi": "“另外”",
+        "english": "另外: \"Other\" and \"In Addition\""
+      },
+      "explanation": {
+        "hanzi": "“另外”可以用在名词前，意思是“别的”，常说“另外＋数量词＋名词”；也可以用在句子开头，意思是“除了上面说的以外”。",
+        "english": "另外 has two common uses. Before a noun phrase it means \"the other / another\": 另外两家公司 \"the other two companies\" (usually 另外 + number + measure word + noun). At the start of a sentence it means \"in addition, besides\", adding one more point: 另外，别忘了带照片 \"Also, don't forget your photo\". As an adverb before a verb it means \"separately, additionally\": 我另外给你打电话."
+      },
+      "examples": [
+        {
+          "hanzi": "另外两家公司我也会去试试。",
+          "pinyin": "Lìngwài liǎng jiā gōngsī wǒ yě huì qù shìshi.",
+          "english": "I'll also try the other two companies."
+        },
+        {
+          "hanzi": "这个房间太小了，我们看看另外一个吧。",
+          "pinyin": "Zhège fángjiān tài xiǎo le, wǒmen kànkan lìngwài yí ge ba.",
+          "english": "This room is too small — let's look at the other one."
+        },
+        {
+          "hanzi": "明天九点面试。另外，请带上你的照片。",
+          "pinyin": "Míngtiān jiǔ diǎn miànshì. Lìngwài, qǐng dàishang nǐ de zhàopiàn.",
+          "english": "The interview is at nine tomorrow. Also, please bring your photo."
+        },
+        {
+          "hanzi": "这个问题我们另外再找时间聊。",
+          "pinyin": "Zhège wèntí wǒmen lìngwài zài zhǎo shíjiān liáo.",
+          "english": "Let's find another time to talk about this problem."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "用法 Use",
+          "例子 Example"
+        ],
+        "rows": [
+          [
+            "另外 + 几个 + 名词",
+            "另外两家公司"
+          ],
+          [
+            "另外，+ 句子",
+            "另外，请带上照片。"
+          ],
+          [
+            "另外 + 动词",
+            "我另外给你打电话。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_3_g_shouxian_qici",
+      "number": 4,
+      "title": {
+        "hanzi": "“首先……其次……”",
+        "english": "首先……其次……: \"First…, Second…\""
+      },
+      "explanation": {
+        "hanzi": "“首先……其次……”用来列举，表示先后顺序或者重要的顺序。后面还可以用“最后”。",
+        "english": "首先 \"first\" and 其次 \"second, next\" list points in order — of time or of importance. They are a little more formal than 第一……第二……, and are great in interviews, speeches and writing. You can go on with 然后 or finish with 最后 \"finally\". Each word starts its own clause, often followed by a comma."
+      },
+      "examples": [
+        {
+          "hanzi": "首先，我对电脑很熟悉；其次，我做事很认真。",
+          "pinyin": "Shǒuxiān, wǒ duì diànnǎo hěn shúxi; qícì, wǒ zuò shì hěn rènzhēn.",
+          "english": "First, I know computers well; second, I'm careful in my work."
+        },
+        {
+          "hanzi": "首先请大家介绍一下自己，其次我们再看看工作安排。",
+          "pinyin": "Shǒuxiān qǐng dàjiā jièshào yíxià zìjǐ, qícì wǒmen zài kànkan gōngzuò ānpái.",
+          "english": "First, please introduce yourselves; then we'll look at the work schedule."
+        },
+        {
+          "hanzi": "找工作，首先要了解自己，其次要了解公司。",
+          "pinyin": "Zhǎo gōngzuò, shǒuxiān yào liǎojiě zìjǐ, qícì yào liǎojiě gōngsī.",
+          "english": "When looking for a job, first get to know yourself, then get to know the company."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "首先",
+          "其次",
+          "最后"
+        ],
+        "rows": [
+          [
+            "首先，了解自己",
+            "其次，了解公司",
+            "最后，准备材料"
+          ],
+          [
+            "首先，介绍自己",
+            "其次，说说能力",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_3_g_buguan",
+      "number": 5,
+      "title": {
+        "hanzi": "连词“不管”",
+        "english": "不管…都/也…: \"No Matter…\""
+      },
+      "explanation": {
+        "hanzi": "“不管”表示在任何条件下结果都不变，后面常有“都”或“也”。“不管”后面要用疑问词、“A不A”或者“A还是B”。",
+        "english": "不管 means \"no matter (what/whether)\": whatever the condition, the result stays the same. The second clause usually has 都 or 也. After 不管 you need an open question: a question word (什么, 谁, 怎么), an A-not-A form (要不要) or A还是B. So say 不管天气好不好, not ✗不管天气很好."
+      },
+      "examples": [
+        {
+          "hanzi": "不管这家要不要我，另外那两家我也会去试试。",
+          "pinyin": "Bùguǎn zhè jiā yào bu yào wǒ, lìngwài nà liǎng jiā wǒ yě huì qù shìshi.",
+          "english": "Whether or not this one takes me, I'll try the other two."
+        },
+        {
+          "hanzi": "不管工作多忙，他每天都去跑步。",
+          "pinyin": "Bùguǎn gōngzuò duō máng, tā měi tiān dōu qù pǎo bù.",
+          "english": "No matter how busy work is, he goes running every day."
+        },
+        {
+          "hanzi": "不管谁来，你都要先通知我。",
+          "pinyin": "Bùguǎn shéi lái, nǐ dōu yào xiān tōngzhī wǒ.",
+          "english": "No matter who comes, let me know first."
+        },
+        {
+          "hanzi": "不管下雨还是下雪，他都准时到。",
+          "pinyin": "Bùguǎn xià yǔ háishi xià xuě, tā dōu zhǔnshí dào.",
+          "english": "Rain or snow, he always arrives on time."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "不管",
+          "疑问形式 Open question",
+          "都 / 也",
+          "结果 Result"
+        ],
+        "rows": [
+          [
+            "不管",
+            "要不要我",
+            "也",
+            "去试试"
+          ],
+          [
+            "不管",
+            "谁来",
+            "都",
+            "先通知我"
+          ],
+          [
+            "不管",
+            "下雨还是下雪",
+            "都",
+            "准时到"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据你的情况回答问题。",
+        "english": "Answer the questions about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你的专业是什么？",
+          "pinyin": "Nǐ de zhuānyè shì shénme?",
+          "english": "What's your major (or field)?"
+        },
+        {
+          "hanzi": "面试以前你会紧张吗？",
+          "pinyin": "Miànshì yǐqián nǐ huì jǐnzhāng ma?",
+          "english": "Do you get nervous before an interview?"
+        },
+        {
+          "hanzi": "你觉得自己有什么能力？",
+          "pinyin": "Nǐ juéde zìjǐ yǒu shénme nénglì?",
+          "english": "What abilities do you think you have?"
+        },
+        {
+          "hanzi": "你本来想做什么工作？现在呢？",
+          "pinyin": "Nǐ běnlái xiǎng zuò shénme gōngzuò? Xiànzài ne?",
+          "english": "What job did you originally want to do? And now?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用“挺、本来、另外、不管、准时、信心”填空。",
+        "english": "Fill in the blanks with 挺, 本来, 另外, 不管, 准时 or 信心."
+      },
+      "items": [
+        {
+          "hanzi": "这个工作____有意思的。",
+          "english": "This job is pretty interesting.",
+          "blank": "挺"
+        },
+        {
+          "hanzi": "我____想去银行工作，后来改变了想法。",
+          "english": "I originally wanted to work at a bank, but later changed my mind.",
+          "blank": "本来"
+        },
+        {
+          "hanzi": "____多忙，他都会给妈妈打电话。",
+          "english": "No matter how busy he is, he always calls his mom.",
+          "blank": "不管"
+        },
+        {
+          "hanzi": "面试的时候一定要____到。",
+          "english": "You must arrive on time for an interview.",
+          "blank": "准时"
+        },
+        {
+          "hanzi": "别紧张，要对自己有____。",
+          "english": "Don't be nervous — be confident in yourself.",
+          "blank": "信心"
+        },
+        {
+          "hanzi": "这个太小了，我们看看____一个吧。",
+          "english": "This one is too small; let's look at the other one.",
+          "blank": "另外"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "面试怎么样？ — 挺好的，经理很客气。",
+          "pinyin": "Miànshì zěnmeyàng? — Tǐng hǎo de, jīnglǐ hěn kèqi.",
+          "english": "How was the interview? — Pretty good, the manager was polite."
+        },
+        {
+          "hanzi": "他们要什么专业的人？ — 要学电脑的。",
+          "pinyin": "Tāmen yào shénme zhuānyè de rén? — Yào xué diànnǎo de.",
+          "english": "What major do they want? — Computer science."
+        },
+        {
+          "hanzi": "材料什么时候要交？ — 下个星期五以前。",
+          "pinyin": "Cáiliào shénme shíhou yào jiāo? — Xià ge xīngqīwǔ yǐqián.",
+          "english": "When are the documents due? — Before next Friday."
+        },
+        {
+          "hanzi": "你今天晚上有约会吗？ — 没有，咱们一起吃饭吧。",
+          "pinyin": "Nǐ jīntiān wǎnshang yǒu yuēhuì ma? — Méiyǒu, zánmen yìqǐ chī fàn ba.",
+          "english": "Do you have a date tonight? — No, let's eat together."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "用“首先……其次……”回答问题。",
+        "english": "Answer using 首先…… and 其次……"
+      },
+      "items": [
+        {
+          "hanzi": "找工作的时候，什么最重要？",
+          "pinyin": "Zhǎo gōngzuò de shíhou, shénme zuì zhòngyào?",
+          "english": "What matters most when looking for a job?"
+        },
+        {
+          "hanzi": "面试以前要准备什么？",
+          "pinyin": "Miànshì yǐqián yào zhǔnbèi shénme?",
+          "english": "What should you prepare before an interview?"
+        },
+        {
+          "hanzi": "你为什么学习汉语？",
+          "pinyin": "Nǐ wèi shénme xuéxí Hànyǔ?",
+          "english": "Why are you learning Chinese?"
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk4_3_c_li",
+        "hanzi": "力",
+        "pinyin": "lì",
+        "meaning": "strength, power",
+        "etymology": "Early forms show a plough or a strong arm — the effort it takes to work the land. Strength became the general meaning. It appears in 能力 (ability), 努力 (to work hard) and at the bottom of 男 (man: strength in the field 田).",
+        "strokeCount": 2
+      },
+      {
+        "id": "hsk4_3_c_xin",
+        "hanzi": "心",
+        "pinyin": "xīn",
+        "meaning": "heart, mind",
+        "etymology": "A picture of the heart, with the dots as its chambers. Ancient Chinese thought the heart did the thinking, so 心 covers feelings and ideas: 信心 (confidence), 小心 (careful). On the left of a character it becomes 忄, as in 情 and 慢.",
+        "strokeCount": 4
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "讠",
+        "pinyin": "yán zì páng",
+        "english": "speech (simplified form of 言; related to speaking and words)",
+        "examples": [
+          "诚 chéng (honest; 诚实)",
+          "说 shuō (to speak)",
+          "请 qǐng (please; to invite)",
+          "话 huà (words, speech)"
+        ]
+      },
+      {
+        "hanzi": "彳",
+        "pinyin": "shuāng rén páng",
+        "english": "step (\"double person\"; related to walking and conduct)",
+        "examples": [
+          "律 lǜ (law; 律师 lawyer)",
+          "很 hěn (very)",
+          "得 de / dé (to get)",
+          "往 wǎng (towards)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，模拟一次面试。",
+      "english": "In pairs, act out a job interview."
+    },
+    "activities": [
+      "Job ad: write a short 招聘 ad (company, job, which 专业, what 能力 you need) and swap with a partner.",
+      "Mock interview: one partner is the 经理, the other applies. Introduce yourself with 首先……其次……, and answer at least one 不管 question.",
+      "The call: phone your partner to 通知 them about an interview — time, place and what to bring (另外，请带上……).",
+      "After the interview: tell a friend how it went using 挺, 本来 and 感觉."
+    ]
+  },
+  "saying": {
+    "hanzi": "万事开头难",
+    "pinyin": "Wàn shì kāitóu nán",
+    "english": "All things are hard at the beginning.",
+    "meaning": "The first step of anything — a new job, a new language, a new city — is the hardest part. People say it to encourage someone who is just starting out and feels nervous: keep going, it will get easier."
+  }
+}

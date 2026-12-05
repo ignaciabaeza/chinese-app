@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getAuthFromRequest } from "@/lib/auth";
+import type { HSKLevel } from "@/lib/types";
 import { getLessonRow, seedLessonWordsForUser } from "@/lib/lessons";
 
 /**
@@ -21,7 +22,7 @@ export async function POST(
     return NextResponse.json({ error: "Invalid lesson" }, { status: 400 });
   }
 
-  const lesson = await getLessonRow(lvl as 1 | 2, num);
+  const lesson = await getLessonRow(lvl as HSKLevel, num);
   if (!lesson) return NextResponse.json({ error: "Lesson not found" }, { status: 404 });
 
   const added = await seedLessonWordsForUser(auth.userId, lesson.id);

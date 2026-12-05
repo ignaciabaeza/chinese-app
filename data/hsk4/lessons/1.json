@@ -1,0 +1,977 @@
+{
+  "id": "hsk4-1",
+  "level": 4,
+  "number": 1,
+  "title": {
+    "hanzi": "性格不同的两个人",
+    "pinyin": "Xìnggé bù tóng de liǎng ge rén",
+    "english": "Two different personalities"
+  },
+  "theme": "Love & Personality",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "性格很好",
+        "pinyin": "xìnggé hěn hǎo",
+        "english": "to have a good personality"
+      },
+      {
+        "hanzi": "非常幽默",
+        "pinyin": "fēicháng yōumò",
+        "english": "very humorous"
+      },
+      {
+        "hanzi": "开玩笑",
+        "pinyin": "kāi wánxiào",
+        "english": "to joke"
+      },
+      {
+        "hanzi": "脾气不好",
+        "pinyin": "píqi bù hǎo",
+        "english": "to be bad-tempered"
+      },
+      {
+        "hanzi": "幸福的生活",
+        "pinyin": "xìngfú de shēnghuó",
+        "english": "a happy life"
+      },
+      {
+        "hanzi": "浪漫的爱情",
+        "pinyin": "làngmàn de àiqíng",
+        "english": "romantic love"
+      },
+      {
+        "hanzi": "第一印象",
+        "pinyin": "dì-yī yìnxiàng",
+        "english": "first impression"
+      },
+      {
+        "hanzi": "互相关心",
+        "pinyin": "hùxiāng guānxīn",
+        "english": "to care about each other"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "新男朋友",
+        "english": "A new boyfriend"
+      },
+      "audioRef": "1-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "小美，听说你有男朋友了？是谁啊？",
+          "pinyin": "Xiǎoměi, tīngshuō nǐ yǒu nán péngyou le? Shì shéi a?",
+          "english": "Xiaomei, I hear you've got a boyfriend? Who is it?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是王明。我们刚在一起一个月。",
+          "pinyin": "Shì Wáng Míng. Wǒmen gāng zài yìqǐ yí ge yuè.",
+          "english": "It's Wang Ming. We've only been together a month."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "王明？你对他的第一印象怎么样？",
+          "pinyin": "Wáng Míng? Nǐ duì tā de dì-yī yìnxiàng zěnmeyàng?",
+          "english": "Wang Ming? What was your first impression of him?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我觉得他的性格很好，而且特别幽默。",
+          "pinyin": "Wǒ juéde tā de xìnggé hěn hǎo, érqiě tèbié yōumò.",
+          "english": "I thought he had a great personality, and he's really funny."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "所以是他的幽默吸引了你？",
+          "pinyin": "Suǒyǐ shì tā de yōumò xīyǐnle nǐ?",
+          "english": "So it was his sense of humor that attracted you?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "对。不过他太爱开玩笑了，有时候我不知道他说的是不是真的。",
+          "pinyin": "Duì. Búguò tā tài ài kāi wánxiào le, yǒu shíhou wǒ bù zhīdào tā shuō de shì bu shì zhēn de.",
+          "english": "Yes. But he loves joking so much that sometimes I can't tell whether he's serious."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这样的男朋友很不错啊，你会天天很开心。",
+          "pinyin": "Zhèyàng de nán péngyou hěn búcuò a, nǐ huì tiāntiān hěn kāixīn.",
+          "english": "A boyfriend like that is great — you'll be happy every day."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_1_gang",
+          "hanzi": "刚",
+          "pinyin": "gāng",
+          "pos": "adv.",
+          "english": "just, only a short time ago"
+        },
+        {
+          "id": "hsk4_1_yinxiang",
+          "hanzi": "印象",
+          "pinyin": "yìnxiàng",
+          "pos": "n.",
+          "english": "impression"
+        },
+        {
+          "id": "hsk4_1_xingge",
+          "hanzi": "性格",
+          "pinyin": "xìnggé",
+          "pos": "n.",
+          "english": "character, personality"
+        },
+        {
+          "id": "hsk4_1_youmo",
+          "hanzi": "幽默",
+          "pinyin": "yōumò",
+          "pos": "adj.",
+          "english": "humorous"
+        },
+        {
+          "id": "hsk4_1_xiyin",
+          "hanzi": "吸引",
+          "pinyin": "xīyǐn",
+          "pos": "v.",
+          "english": "to attract"
+        },
+        {
+          "id": "hsk4_1_kai_wanxiao",
+          "hanzi": "开玩笑",
+          "pinyin": "kāi wánxiào",
+          "pos": "phrase",
+          "english": "to joke, to be kidding"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_1_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        },
+        {
+          "id": "hsk4_1_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "他总是加班",
+        "english": "He's always working overtime"
+      },
+      "audioRef": "1-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，你最近怎么总是不高兴？",
+          "pinyin": "Wáng Míng, nǐ zuìjìn zěnme zǒngshì bù gāoxìng?",
+          "english": "Wang Ming, why have you been so unhappy lately?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "小美说我脾气不好。我最近常常加班，回家以后就不想说话。",
+          "pinyin": "Xiǎoměi shuō wǒ píqi bù hǎo. Wǒ zuìjìn chángcháng jiā bān, huí jiā yǐhòu jiù bù xiǎng shuō huà.",
+          "english": "Xiaomei says I'm bad-tempered. I've been working overtime a lot, and when I get home I don't feel like talking."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "每个人都有缺点。你应该让她知道你工作很忙。",
+          "pinyin": "Měi ge rén dōu yǒu quēdiǎn. Nǐ yīnggāi ràng tā zhīdào nǐ gōngzuò hěn máng.",
+          "english": "Everyone has faults. You should let her know how busy work is."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "你说得对。即使工作再忙，我也应该给她打个电话。",
+          "pinyin": "Nǐ shuō de duì. Jíshǐ gōngzuò zài máng, wǒ yě yīnggāi gěi tā dǎ ge diànhuà.",
+          "english": "You're right. Even if work is really busy, I should still give her a call."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "两个人在一起，要互相关心，也要接受对方的缺点。",
+          "pinyin": "Liǎng ge rén zài yìqǐ, yào hùxiāng guānxīn, yě yào jiēshòu duìfāng de quēdiǎn.",
+          "english": "When two people are together, they have to care about each other and accept each other's faults."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好，今天晚上我不加班了，请她吃饭！",
+          "pinyin": "Hǎo, jīntiān wǎnshang wǒ bù jiā bān le, qǐng tā chī fàn!",
+          "english": "OK — no overtime tonight. I'll take her out to dinner!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_1_piqi",
+          "hanzi": "脾气",
+          "pinyin": "píqi",
+          "pos": "n.",
+          "english": "temper, disposition"
+        },
+        {
+          "id": "hsk4_1_jia_ban",
+          "hanzi": "加班",
+          "pinyin": "jiā bān",
+          "pos": "v.",
+          "english": "to work overtime"
+        },
+        {
+          "id": "hsk4_1_quedian",
+          "hanzi": "缺点",
+          "pinyin": "quēdiǎn",
+          "pos": "n.",
+          "english": "shortcoming, fault"
+        },
+        {
+          "id": "hsk4_1_jishi",
+          "hanzi": "即使",
+          "pinyin": "jíshǐ",
+          "pos": "conj.",
+          "english": "even if"
+        },
+        {
+          "id": "hsk4_1_huxiang",
+          "hanzi": "互相",
+          "pinyin": "hùxiāng",
+          "pos": "adv.",
+          "english": "mutually, each other"
+        },
+        {
+          "id": "hsk4_1_jieshou",
+          "hanzi": "接受",
+          "pinyin": "jiēshòu",
+          "pos": "v.",
+          "english": "to accept"
+        }
+      ],
+      "properNouns": []
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "老师的爱情故事",
+        "english": "The teacher's love story"
+      },
+      "audioRef": "1-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "刘老师，您和您丈夫是怎么认识的？",
+          "pinyin": "Liú lǎoshī, nín hé nín zhàngfu shì zěnme rènshi de?",
+          "english": "Teacher Liu, how did you and your husband meet?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我们是大学同学。他是学法律的，我是学中文的。",
+          "pinyin": "Wǒmen shì dàxué tóngxué. Tā shì xué fǎlǜ de, wǒ shì xué Zhōngwén de.",
+          "english": "We were classmates at university. He studied law and I studied Chinese."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你们学的东西不一样，有共同的爱好吗？",
+          "pinyin": "Nǐmen xué de dōngxi bù yíyàng, yǒu gòngtóng de àihào ma?",
+          "english": "You studied different things. Did you have any hobbies in common?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "刚开始我们不太熟悉，后来发现我们都喜欢看书、爬山。",
+          "pinyin": "Gāng kāishǐ wǒmen bú tài shúxi, hòulái fāxiàn wǒmen dōu xǐhuan kàn shū, pá shān.",
+          "english": "At first we didn't know each other well; later we found we both loved reading and hiking."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "他浪漫吗？会给您送花吗？",
+          "pinyin": "Tā làngmàn ma? Huì gěi nín sòng huā ma?",
+          "english": "Is he romantic? Does he give you flowers?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "他从来不送花。可是有一次我生病了，他每天给我做饭，我特别感动。",
+          "pinyin": "Tā cónglái bú sòng huā. Kěshì yǒu yí cì wǒ shēng bìng le, tā měi tiān gěi wǒ zuò fàn, wǒ tèbié gǎndòng.",
+          "english": "He has never given me flowers. But once when I was ill he cooked for me every day, and I was really moved."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_1_falv",
+          "hanzi": "法律",
+          "pinyin": "fǎlǜ",
+          "pos": "n.",
+          "english": "law"
+        },
+        {
+          "id": "hsk4_1_gongtong",
+          "hanzi": "共同",
+          "pinyin": "gòngtóng",
+          "pos": "adj.",
+          "english": "common, shared"
+        },
+        {
+          "id": "hsk4_1_shuxi",
+          "hanzi": "熟悉",
+          "pinyin": "shúxi",
+          "pos": "v.",
+          "english": "to be familiar with, to know well"
+        },
+        {
+          "id": "hsk4_1_langman",
+          "hanzi": "浪漫",
+          "pinyin": "làngmàn",
+          "pos": "adj.",
+          "english": "romantic"
+        },
+        {
+          "id": "hsk4_1_conglai",
+          "hanzi": "从来",
+          "pinyin": "cónglái",
+          "pos": "adv.",
+          "english": "always, all along (with 不/没: never)"
+        },
+        {
+          "id": "hsk4_1_gandong",
+          "hanzi": "感动",
+          "pinyin": "gǎndòng",
+          "pos": "v.",
+          "english": "to touch, to move (emotionally)"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_1_pn_liulaoshi",
+          "hanzi": "刘老师",
+          "pinyin": "Liú lǎoshī",
+          "english": "Teacher Liu"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "父母的爱情",
+        "english": "My parents' love"
+      },
+      "audioRef": "1-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，这张照片上的人是你爸爸妈妈吗？",
+          "pinyin": "Ānnà, zhè zhāng zhàopiàn shang de rén shì nǐ bàba māma ma?",
+          "english": "Anna, are the people in this photo your mom and dad?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是啊。他们俩结婚已经三十年了。",
+          "pinyin": "Shì a. Tāmen liǎ jié hūn yǐjīng sānshí nián le.",
+          "english": "Yes. The two of them have been married for thirty years."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "他们看起来真幸福，我真羡慕你。",
+          "pinyin": "Tāmen kàn qilai zhēn xìngfú, wǒ zhēn xiànmù nǐ.",
+          "english": "They look so happy. I really envy you."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "他们的生活很简单，但是他们的爱很深。",
+          "pinyin": "Tāmen de shēnghuó hěn jiǎndān, dànshì tāmen de ài hěn shēn.",
+          "english": "Their life is very simple, but their love is deep."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你觉得他们这么幸福的原因是什么？",
+          "pinyin": "Nǐ juéde tāmen zhème xìngfú de yuányīn shì shénme?",
+          "english": "What do you think is the reason they're so happy?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我妈妈说，原因很简单：多听，少生气。",
+          "pinyin": "Wǒ māma shuō, yuányīn hěn jiǎndān: duō tīng, shǎo shēng qì.",
+          "english": "My mom says the reason is simple: listen more, get angry less."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_1_lia",
+          "hanzi": "俩",
+          "pinyin": "liǎ",
+          "pos": "num.-m.",
+          "english": "two, both (= 两个)"
+        },
+        {
+          "id": "hsk4_1_xingfu",
+          "hanzi": "幸福",
+          "pinyin": "xìngfú",
+          "pos": "adj.",
+          "english": "happy"
+        },
+        {
+          "id": "hsk4_1_xianmu",
+          "hanzi": "羡慕",
+          "pinyin": "xiànmù",
+          "pos": "v.",
+          "english": "to envy, to admire"
+        },
+        {
+          "id": "hsk4_1_shenghuo",
+          "hanzi": "生活",
+          "pinyin": "shēnghuó",
+          "pos": "n./v.",
+          "english": "life; to live"
+        },
+        {
+          "id": "hsk4_1_shen",
+          "hanzi": "深",
+          "pinyin": "shēn",
+          "pos": "adj.",
+          "english": "deep"
+        },
+        {
+          "id": "hsk4_1_yuanyin",
+          "hanzi": "原因",
+          "pinyin": "yuányīn",
+          "pos": "n.",
+          "english": "reason, cause"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_1_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        }
+      ]
+    },
+    {
+      "situationNumber": 5,
+      "title": {
+        "hanzi": "小美的日记",
+        "english": "Xiaomei's diary"
+      },
+      "audioRef": "1-5",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "今天我想了很多关于爱情的问题。",
+          "pinyin": "Jīntiān wǒ xiǎngle hěn duō guānyú àiqíng de wèntí.",
+          "english": "Today I thought a lot about love."
+        },
+        {
+          "speaker": "",
+          "hanzi": "我觉得爱情不仅需要浪漫，而且需要两个人互相关心。",
+          "pinyin": "Wǒ juéde àiqíng bùjǐn xūyào làngmàn, érqiě xūyào liǎng ge rén hùxiāng guānxīn.",
+          "english": "I think love needs not only romance but also two people who care about each other."
+        },
+        {
+          "speaker": "",
+          "hanzi": "只是喜欢是不够的，两个人还要适合在一起。",
+          "pinyin": "Zhǐshì xǐhuan shì bú gòu de, liǎng ge rén hái yào shìhé zài yìqǐ.",
+          "english": "Just liking each other isn't enough; two people also have to be right for each other."
+        },
+        {
+          "speaker": "",
+          "hanzi": "我和王明在一起的时候很自然，不用想太多。",
+          "pinyin": "Wǒ hé Wáng Míng zài yìqǐ de shíhou hěn zìrán, búyòng xiǎng tài duō.",
+          "english": "When I'm with Wang Ming everything feels natural; I don't have to overthink."
+        },
+        {
+          "speaker": "",
+          "hanzi": "妈妈说，最好不要着急，慢慢地了解对方。我觉得她说得对。",
+          "pinyin": "Māma shuō, zuìhǎo bú yào zháojí, mànmàn de liǎojiě duìfāng. Wǒ juéde tā shuō de duì.",
+          "english": "Mom says it's best not to rush and to get to know each other slowly. I think she's right."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_1_aiqing",
+          "hanzi": "爱情",
+          "pinyin": "àiqíng",
+          "pos": "n.",
+          "english": "love (romantic)"
+        },
+        {
+          "id": "hsk4_1_bujin",
+          "hanzi": "不仅",
+          "pinyin": "bùjǐn",
+          "pos": "conj.",
+          "english": "not only"
+        },
+        {
+          "id": "hsk4_1_gou",
+          "hanzi": "够",
+          "pinyin": "gòu",
+          "pos": "v./adj.",
+          "english": "to be enough"
+        },
+        {
+          "id": "hsk4_1_shihe",
+          "hanzi": "适合",
+          "pinyin": "shìhé",
+          "pos": "v.",
+          "english": "to suit, to fit"
+        },
+        {
+          "id": "hsk4_1_ziran",
+          "hanzi": "自然",
+          "pinyin": "zìrán",
+          "pos": "adj./adv.",
+          "english": "natural; naturally"
+        },
+        {
+          "id": "hsk4_1_zuihao",
+          "hanzi": "最好",
+          "pinyin": "zuìhǎo",
+          "pos": "adv.",
+          "english": "had better, it's best to"
+        }
+      ],
+      "properNouns": []
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk4_1_g_bujin",
+      "number": 1,
+      "title": {
+        "hanzi": "不仅……也/还/而且……",
+        "english": "不仅……也/还/而且……: Not Only … But Also …"
+      },
+      "explanation": {
+        "hanzi": "“不仅”用在第一个句子里，后面用“也、还、而且”说出更多的情况。两个句子的主语一样时，“不仅”放在主语后面；主语不一样时，放在主语前面。",
+        "english": "不仅 \"not only\" opens the first clause, and 也, 还 or 而且 in the second clause adds something more: 他不仅幽默，而且很热情 \"he's not only funny but also warm\". With one subject, 不仅 goes after it (他不仅……); with two different subjects, it goes before the first one (不仅我喜欢，我妈妈也喜欢)."
+      },
+      "examples": [
+        {
+          "hanzi": "爱情不仅需要浪漫，而且需要互相关心。",
+          "pinyin": "Àiqíng bùjǐn xūyào làngmàn, érqiě xūyào hùxiāng guānxīn.",
+          "english": "Love needs not only romance but also mutual care."
+        },
+        {
+          "hanzi": "王明不仅爱开玩笑，还很会做饭。",
+          "pinyin": "Wáng Míng bùjǐn ài kāi wánxiào, hái hěn huì zuò fàn.",
+          "english": "Wang Ming not only loves joking, he's also a good cook."
+        },
+        {
+          "hanzi": "不仅我喜欢这个电影，我妈妈也喜欢。",
+          "pinyin": "Bùjǐn wǒ xǐhuan zhège diànyǐng, wǒ māma yě xǐhuan.",
+          "english": "Not only do I like this film — my mom likes it too."
+        },
+        {
+          "hanzi": "她不仅会说汉语，而且说得非常好。",
+          "pinyin": "Tā bùjǐn huì shuō Hànyǔ, érqiě shuō de fēicháng hǎo.",
+          "english": "She not only speaks Chinese, she speaks it very well."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "不仅 + A",
+          "也 / 还 / 而且 + B"
+        ],
+        "rows": [
+          [
+            "他",
+            "不仅幽默",
+            "而且很热情"
+          ],
+          [
+            "小美",
+            "不仅漂亮",
+            "还很聪明"
+          ],
+          [
+            "不仅我",
+            "喜欢",
+            "我朋友也喜欢"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_1_g_conglai",
+      "number": 2,
+      "title": {
+        "hanzi": "从来",
+        "english": "从来: Always, (with a negative) Never"
+      },
+      "explanation": {
+        "hanzi": "“从来”表示从过去到现在一直这样，多用在否定句中：“从来不……”、“从来没（有）……过”。",
+        "english": "从来 means \"from the past until now, always\". It is mostly used with a negative: 从来不 + verb for a habit (他从来不喝酒 \"he never drinks\"), and 从来没(有) + verb + 过 for experience (我从来没去过上海 \"I've never been to Shanghai\")."
+      },
+      "examples": [
+        {
+          "hanzi": "他从来不送花。",
+          "pinyin": "Tā cónglái bú sòng huā.",
+          "english": "He never gives flowers."
+        },
+        {
+          "hanzi": "我从来没见过这么幽默的人。",
+          "pinyin": "Wǒ cónglái méi jiànguo zhème yōumò de rén.",
+          "english": "I've never met anyone so funny."
+        },
+        {
+          "hanzi": "刘老师从来不迟到。",
+          "pinyin": "Liú lǎoshī cónglái bù chídào.",
+          "english": "Teacher Liu is never late."
+        },
+        {
+          "hanzi": "这件事我从来没听说过。",
+          "pinyin": "Zhè jiàn shì wǒ cónglái méi tīngshuōguo.",
+          "english": "I've never heard of this."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语",
+          "从来",
+          "不 / 没 + 动词 (+过)"
+        ],
+        "rows": [
+          [
+            "他",
+            "从来",
+            "不喝咖啡"
+          ],
+          [
+            "我",
+            "从来",
+            "没去过那儿"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_1_g_gang",
+      "number": 3,
+      "title": {
+        "hanzi": "刚",
+        "english": "刚: Just, Only a Moment Ago"
+      },
+      "explanation": {
+        "hanzi": "副词“刚”放在动词前，表示动作或情况发生在不久以前。“刚”后面常有表示时间的词语，比如“刚来一个月”。",
+        "english": "The adverb 刚 goes before the verb and means something happened only a short time ago: 我刚到 \"I've just arrived\". A time phrase after the verb says how short: 我们刚在一起一个月 \"we've been together for only a month\". 刚 is an adverb, so it can't stand before the subject; 刚才 \"a moment ago\" is a time noun and can."
+      },
+      "examples": [
+        {
+          "hanzi": "我们刚在一起一个月。",
+          "pinyin": "Wǒmen gāng zài yìqǐ yí ge yuè.",
+          "english": "We've only been together for a month."
+        },
+        {
+          "hanzi": "我刚下班，还没吃饭。",
+          "pinyin": "Wǒ gāng xià bān, hái méi chī fàn.",
+          "english": "I've just finished work and haven't eaten yet."
+        },
+        {
+          "hanzi": "他刚来中国的时候，一句汉语也不会说。",
+          "pinyin": "Tā gāng lái Zhōngguó de shíhou, yí jù Hànyǔ yě bú huì shuō.",
+          "english": "When he had just come to China, he couldn't speak a word of Chinese."
+        },
+        {
+          "hanzi": "电影刚开始，快进来吧！",
+          "pinyin": "Diànyǐng gāng kāishǐ, kuài jìnlai ba!",
+          "english": "The film has just started — come in quickly!"
+        }
+      ]
+    },
+    {
+      "id": "hsk4_1_g_jishi",
+      "number": 4,
+      "title": {
+        "hanzi": "即使……也……",
+        "english": "即使……也……: Even If …, Still …"
+      },
+      "explanation": {
+        "hanzi": "“即使”说出一个假设的情况，后面用“也”说出结果不会改变。",
+        "english": "即使 introduces a supposed (often extreme) situation, and 也 in the second clause says the result stays the same: 即使下雨，我也去 \"even if it rains, I'll still go\". The situation after 即使 may not be real — it's an \"even if\"."
+      },
+      "examples": [
+        {
+          "hanzi": "即使工作再忙，我也应该给她打个电话。",
+          "pinyin": "Jíshǐ gōngzuò zài máng, wǒ yě yīnggāi gěi tā dǎ ge diànhuà.",
+          "english": "Even if work is really busy, I should still call her."
+        },
+        {
+          "hanzi": "即使明天下雨，我们也去爬山。",
+          "pinyin": "Jíshǐ míngtiān xià yǔ, wǒmen yě qù pá shān.",
+          "english": "Even if it rains tomorrow, we'll still go hiking."
+        },
+        {
+          "hanzi": "即使他有很多缺点，我也喜欢他。",
+          "pinyin": "Jíshǐ tā yǒu hěn duō quēdiǎn, wǒ yě xǐhuan tā.",
+          "english": "Even if he has lots of faults, I still like him."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "即使 + 情况",
+          "(主语) 也 + 结果"
+        ],
+        "rows": [
+          [
+            "即使很忙",
+            "他也去上课"
+          ],
+          [
+            "即使你不说",
+            "我也知道"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_1_g_zai_shang",
+      "number": 5,
+      "title": {
+        "hanzi": "（在）……上",
+        "english": "（在）……上: In Terms Of …"
+      },
+      "explanation": {
+        "hanzi": "“（在）……上”放在名词前后，表示“在……方面”，比如“在生活上、在学习上、在工作上、在性格上”。",
+        "english": "（在）+ noun + 上 means \"in terms of, as far as … is concerned\": 在学习上 \"in studies\", 在生活上 \"in daily life\", 在性格上 \"in personality\". It usually comes at the start of the sentence or before the verb."
+      },
+      "examples": [
+        {
+          "hanzi": "在生活上，他们俩互相关心。",
+          "pinyin": "Zài shēnghuó shang, tāmen liǎ hùxiāng guānxīn.",
+          "english": "In daily life, the two of them look after each other."
+        },
+        {
+          "hanzi": "在性格上，我和我妹妹很不一样。",
+          "pinyin": "Zài xìnggé shang, wǒ hé wǒ mèimei hěn bù yíyàng.",
+          "english": "In personality, my younger sister and I are very different."
+        },
+        {
+          "hanzi": "刘老师在学习上给了我很多帮助。",
+          "pinyin": "Liú lǎoshī zài xuéxí shang gěile wǒ hěn duō bāngzhù.",
+          "english": "Teacher Liu has helped me a lot with my studies."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "（在）+ 名词 + 上",
+          "句子"
+        ],
+        "rows": [
+          [
+            "在学习上",
+            "他很努力"
+          ],
+          [
+            "在工作上",
+            "她帮了我很多"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据你的情况回答问题。",
+        "english": "Answer the questions about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你觉得你的性格怎么样？有什么缺点？",
+          "pinyin": "Nǐ juéde nǐ de xìnggé zěnmeyàng? Yǒu shénme quēdiǎn?",
+          "english": "How would you describe your personality? What are your faults?"
+        },
+        {
+          "hanzi": "你喜欢爱开玩笑的人吗？为什么？",
+          "pinyin": "Nǐ xǐhuan ài kāi wánxiào de rén ma? Wèi shénme?",
+          "english": "Do you like people who love to joke? Why?"
+        },
+        {
+          "hanzi": "你常常加班或者很晚才回家吗？",
+          "pinyin": "Nǐ chángcháng jiā bān huòzhě hěn wǎn cái huí jiā ma?",
+          "english": "Do you often work overtime or get home late?"
+        },
+        {
+          "hanzi": "你觉得两个人幸福的原因是什么？",
+          "pinyin": "Nǐ juéde liǎng ge rén xìngfú de yuányīn shì shénme?",
+          "english": "What do you think makes two people happy together?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用“从来、刚、即使、印象、羡慕、适合”填空。",
+        "english": "Fill in the blanks with 从来, 刚, 即使, 印象, 羡慕 or 适合."
+      },
+      "items": [
+        {
+          "hanzi": "我____到家，还没吃饭。",
+          "english": "I've just got home and haven't eaten yet.",
+          "blank": "刚"
+        },
+        {
+          "hanzi": "他____不喝咖啡。",
+          "english": "He never drinks coffee.",
+          "blank": "从来"
+        },
+        {
+          "hanzi": "你对新老师的____怎么样？",
+          "english": "What's your impression of the new teacher?",
+          "blank": "印象"
+        },
+        {
+          "hanzi": "____明天很冷，我也要去跑步。",
+          "english": "Even if it's cold tomorrow, I'll still go running.",
+          "blank": "即使"
+        },
+        {
+          "hanzi": "这件衣服很____你。",
+          "english": "This piece of clothing really suits you.",
+          "blank": "适合"
+        },
+        {
+          "hanzi": "他们俩那么幸福，大家都很____他们。",
+          "english": "The two of them are so happy that everyone envies them.",
+          "blank": "羡慕"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用“不仅……也/还/而且……”完成句子。",
+        "english": "Complete the sentences with 不仅……也/还/而且……."
+      },
+      "items": [
+        {
+          "hanzi": "王明不仅幽默，____很热情。",
+          "english": "Wang Ming is not only funny but also warm.",
+          "blank": "而且"
+        },
+        {
+          "hanzi": "不仅我喜欢小美，我妈妈____喜欢她。",
+          "english": "Not only do I like Xiaomei — my mom likes her too.",
+          "blank": "也"
+        },
+        {
+          "hanzi": "他不仅会做饭，____会画画儿。",
+          "english": "He can not only cook but also paint.",
+          "blank": "还"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "你们是什么时候认识的？ — 我们刚认识一个月。",
+          "pinyin": "Nǐmen shì shénme shíhou rènshi de? — Wǒmen gāng rènshi yí ge yuè.",
+          "english": "When did you meet? — We met only a month ago."
+        },
+        {
+          "hanzi": "他浪漫吗？ — 不太浪漫，他从来不送花。",
+          "pinyin": "Tā làngmàn ma? — Bú tài làngmàn, tā cónglái bú sòng huā.",
+          "english": "Is he romantic? — Not really. He never gives flowers."
+        },
+        {
+          "hanzi": "你为什么喜欢他？ — 因为他很幽默。",
+          "pinyin": "Nǐ wèi shénme xǐhuan tā? — Yīnwèi tā hěn yōumò.",
+          "english": "Why do you like him? — Because he's funny."
+        },
+        {
+          "hanzi": "你今天还加班吗？ — 不加班了，我要早点儿回家。",
+          "pinyin": "Nǐ jīntiān hái jiā bān ma? — Bù jiā bān le, wǒ yào zǎo diǎnr huí jiā.",
+          "english": "Are you working overtime again today? — No, I want to get home early."
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk4_1_c_xin",
+        "hanzi": "心",
+        "pinyin": "xīn",
+        "meaning": "heart; mind, feelings",
+        "etymology": "A drawing of the heart, once shown with its chambers; it was simplified into one curved stroke and three dots. The ancient Chinese saw the heart as the seat of thinking as well as feeling, so 心 appears in many words for emotions and thoughts: 关心 (to care about), 开心 (happy).",
+        "strokeCount": 4
+      },
+      {
+        "id": "hsk4_1_c_sheng",
+        "hanzi": "生",
+        "pinyin": "shēng",
+        "meaning": "to grow, to be born; life",
+        "etymology": "A young plant pushing up out of the ground (the bottom line). From \"to grow\" it came to mean \"to be born, to live\": 生活 (life), 生日 (birthday). Put the heart radical 忄 beside it and you get 性 (nature, character) — the 性 of 性格.",
+        "strokeCount": 5
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "忄",
+        "pinyin": "shùxīnpáng",
+        "english": "standing heart (the form of 心 on the left side; related to feelings and character)",
+        "examples": [
+          "性 xìng (nature; 性格 personality)",
+          "情 qíng (feeling; 爱情 love)",
+          "忙 máng (busy)",
+          "快 kuài (fast; 快乐 happy)"
+        ]
+      },
+      {
+        "hanzi": "女",
+        "pinyin": "nǚzìpáng",
+        "english": "woman (related to women, family and relationships)",
+        "examples": [
+          "好 hǎo (good)",
+          "妈 mā (mom)",
+          "她 tā (she)",
+          "姐 jiě (older sister)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，说说性格和爱情。",
+      "english": "In pairs, talk about personality and love."
+    },
+    "activities": [
+      "Describe a person: describe someone you know (性格、优点、缺点) and let your partner guess who it is. Use 不仅……而且…… at least twice.",
+      "Never ever: take turns saying things you have never done with 从来没……过 or habits with 从来不……; your partner reacts (真的吗？我也是！).",
+      "Advice column: one partner explains a relationship problem (他总是加班 / 她脾气不好). The other gives advice with 即使……也…… and 最好…….",
+      "A happy couple: tell your partner about a couple you admire. Why are they happy? Use 原因、互相、在生活上."
+    ]
+  },
+  "saying": {
+    "hanzi": "情人眼里出西施",
+    "pinyin": "Qíngrén yǎn li chū Xīshī",
+    "english": "In a lover's eyes appears Xishi.",
+    "meaning": "Xishi was one of the legendary beauties of ancient China. The saying means that when you love someone, they look perfect to you — the Chinese version of \"beauty is in the eye of the beholder\". People say it, often teasingly, when a friend can't see any faults in the person they love."
+  }
+}

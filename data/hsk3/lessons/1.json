@@ -1,0 +1,724 @@
+{
+  "id": "hsk3-1",
+  "level": 3,
+  "number": 1,
+  "title": {
+    "hanzi": "周末的打算",
+    "pinyin": "Zhōumò de dǎsuàn",
+    "english": "Plans for the weekend"
+  },
+  "theme": "Plans & Free Time",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "周末",
+        "pinyin": "zhōumò",
+        "english": "weekend"
+      },
+      {
+        "hanzi": "有什么打算",
+        "pinyin": "yǒu shénme dǎsuàn",
+        "english": "what are (your) plans"
+      },
+      {
+        "hanzi": "玩儿游戏",
+        "pinyin": "wánr yóuxì",
+        "english": "to play games"
+      },
+      {
+        "hanzi": "做作业",
+        "pinyin": "zuò zuòyè",
+        "english": "to do homework"
+      },
+      {
+        "hanzi": "复习汉语",
+        "pinyin": "fùxí Hànyǔ",
+        "english": "to review Chinese"
+      },
+      {
+        "hanzi": "南方和北方",
+        "pinyin": "nánfāng hé běifāng",
+        "english": "the south and the north"
+      },
+      {
+        "hanzi": "手机地图",
+        "pinyin": "shǒujī dìtú",
+        "english": "map on a phone"
+      },
+      {
+        "hanzi": "搬东西",
+        "pinyin": "bān dōngxi",
+        "english": "to move things"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "在学校",
+        "english": "At school"
+      },
+      "audioRef": "1-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，周末你打算做什么？",
+          "pinyin": "Ānnà, zhōumò nǐ dǎsuàn zuò shénme?",
+          "english": "Anna, what are you planning to do this weekend?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我想跟小美一起去看电影。你呢？",
+          "pinyin": "Wǒ xiǎng gēn Xiǎoměi yìqǐ qù kàn diànyǐng. Nǐ ne?",
+          "english": "I want to go to the cinema with Xiaomei. What about you?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我还没想好。你们看什么电影？",
+          "pinyin": "Wǒ hái méi xiǎnghǎo. Nǐmen kàn shénme diànyǐng?",
+          "english": "I haven't decided yet. What film are you seeing?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "一个中国电影，听说很有意思。你跟我们一起去吧！",
+          "pinyin": "Yí ge Zhōngguó diànyǐng, tīngshuō hěn yǒu yìsi. Nǐ gēn wǒmen yìqǐ qù ba!",
+          "english": "A Chinese film. People say it's really good. Come with us!"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好啊！几点去？",
+          "pinyin": "Hǎo a! Jǐ diǎn qù?",
+          "english": "Sure! What time?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "星期六下午两点，我们在学校门口见。",
+          "pinyin": "Xīngqīliù xiàwǔ liǎng diǎn, wǒmen zài xuéxiào ménkǒu jiàn.",
+          "english": "Saturday at two in the afternoon. We'll meet at the school gate."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_1_zhoumo",
+          "hanzi": "周末",
+          "pinyin": "zhōumò",
+          "pos": "n.",
+          "english": "weekend"
+        },
+        {
+          "id": "hsk3_1_dasuan",
+          "hanzi": "打算",
+          "pinyin": "dǎsuàn",
+          "pos": "n./v.",
+          "english": "plan; to intend"
+        },
+        {
+          "id": "hsk3_1_gen",
+          "hanzi": "跟",
+          "pinyin": "gēn",
+          "pos": "prep.",
+          "english": "with"
+        },
+        {
+          "id": "hsk3_1_a",
+          "hanzi": "啊",
+          "pinyin": "a",
+          "pos": "part.",
+          "english": "used at the end of a sentence to show confirmation or emphasis"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_1_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        },
+        {
+          "id": "hsk3_1_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "在宿舍",
+        "english": "In the dorm room"
+      },
+      "audioRef": "1-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "马克，你从早上到现在一直在玩儿游戏，作业做好了吗？",
+          "pinyin": "Mǎkè, nǐ cóng zǎoshang dào xiànzài yìzhí zài wánr yóuxì, zuòyè zuòhǎo le ma?",
+          "english": "Mark, you've been playing games all day since this morning. Have you finished your homework?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "还没有，一个字也没写。",
+          "pinyin": "Hái méiyǒu, yí ge zì yě méi xiě.",
+          "english": "Not yet. I haven't written a single character."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "明天上午就要给老师了，你不着急吗？",
+          "pinyin": "Míngtiān shàngwǔ jiù yào gěi lǎoshī le, nǐ bù zháojí ma?",
+          "english": "You have to hand it in to the teacher tomorrow morning. Aren't you worried?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "着急啊，可是这个游戏太有意思了。",
+          "pinyin": "Zháojí a, kěshì zhège yóuxì tài yǒu yìsi le.",
+          "english": "Of course I am, but this game is so much fun."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那你做完作业再玩儿吧。",
+          "pinyin": "Nà nǐ zuòwán zuòyè zài wánr ba.",
+          "english": "Then finish your homework first and play afterwards."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好吧，我听你的。",
+          "pinyin": "Hǎo ba, wǒ tīng nǐ de.",
+          "english": "All right, I'll do as you say."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_1_yizhi",
+          "hanzi": "一直",
+          "pinyin": "yìzhí",
+          "pos": "adv.",
+          "english": "all along, continuously"
+        },
+        {
+          "id": "hsk3_1_youxi",
+          "hanzi": "游戏",
+          "pinyin": "yóuxì",
+          "pos": "n.",
+          "english": "game"
+        },
+        {
+          "id": "hsk3_1_zuoye",
+          "hanzi": "作业",
+          "pinyin": "zuòyè",
+          "pos": "n.",
+          "english": "homework"
+        },
+        {
+          "id": "hsk3_1_zhaoji",
+          "hanzi": "着急",
+          "pinyin": "zháojí",
+          "pos": "adj.",
+          "english": "anxious, worried"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_1_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "在教室",
+        "english": "In the classroom"
+      },
+      "audioRef": "1-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，你在复习吗？",
+          "pinyin": "Wáng Míng, nǐ zài fùxí ma?",
+          "english": "Wang Ming, are you reviewing?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是啊，下个星期就要考试了。",
+          "pinyin": "Shì a, xià ge xīngqī jiù yào kǎoshì le.",
+          "english": "Yes, we have an exam next week."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我有一个问题：中国的北方和南方，天气一样吗？",
+          "pinyin": "Wǒ yǒu yí ge wèntí: Zhōngguó de běifāng hé nánfāng, tiānqì yíyàng ma?",
+          "english": "I have a question: is the weather the same in the north and the south of China?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "不一样。北方很冷，南方很热，常常下雨。",
+          "pinyin": "Bù yíyàng. Běifāng hěn lěng, nánfāng hěn rè, chángcháng xià yǔ.",
+          "english": "No. The north is cold; the south is hot and it often rains."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "吃的呢？",
+          "pinyin": "Chī de ne?",
+          "english": "And the food?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "北方人喜欢吃面条，南方人喜欢吃米饭。我是北京人，我最喜欢吃面条！",
+          "pinyin": "Běifāng rén xǐhuan chī miàntiáo, nánfāng rén xǐhuan chī mǐfàn. Wǒ shì Běijīng rén, wǒ zuì xǐhuan chī miàntiáo!",
+          "english": "Northerners like noodles and southerners like rice. I'm from Beijing, and noodles are my favorite!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_1_fuxi",
+          "hanzi": "复习",
+          "pinyin": "fùxí",
+          "pos": "v.",
+          "english": "to review"
+        },
+        {
+          "id": "hsk3_1_beifang",
+          "hanzi": "北方",
+          "pinyin": "běifāng",
+          "pos": "n.",
+          "english": "north, northern part"
+        },
+        {
+          "id": "hsk3_1_nan",
+          "hanzi": "南",
+          "pinyin": "nán",
+          "pos": "n.",
+          "english": "south, southern part (also 南方)"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_1_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "打电话",
+        "english": "On the phone"
+      },
+      "audioRef": "1-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，明天我要搬到学校旁边，你能来帮帮我吗？",
+          "pinyin": "Ānnà, míngtiān wǒ yào bān dào xuéxiào pángbiān, nǐ néng lái bāngbang wǒ ma?",
+          "english": "Anna, tomorrow I'm moving to a place next to the school. Could you come and give me a hand?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "没问题。我要带什么东西吗？",
+          "pinyin": "Méi wèntí. Wǒ yào dài shénme dōngxi ma?",
+          "english": "No problem. Do I need to bring anything?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "什么都不要带，我的东西不多。你手机上有地图吗？那儿的路我还不认识。",
+          "pinyin": "Shénme dōu búyào dài, wǒ de dōngxi bù duō. Nǐ shǒujī shang yǒu dìtú ma? Nàr de lù wǒ hái bú rènshi.",
+          "english": "You don't need to bring anything, I don't have much stuff. Do you have a map on your phone? I don't know the roads there yet."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "有。那我们早上吃什么？",
+          "pinyin": "Yǒu. Nà wǒmen zǎoshang chī shénme?",
+          "english": "I do. So what are we having for breakfast?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我买面包和牛奶。搬完了，我们再去饭店吃饭。",
+          "pinyin": "Wǒ mǎi miànbāo hé niúnǎi. Bānwán le, wǒmen zài qù fàndiàn chī fàn.",
+          "english": "I'll buy bread and milk. When we've finished moving, we'll go out to a restaurant."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "太好了！明天见！",
+          "pinyin": "Tài hǎo le! Míngtiān jiàn!",
+          "english": "Great! See you tomorrow!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_1_ban",
+          "hanzi": "搬",
+          "pinyin": "bān",
+          "pos": "v.",
+          "english": "to move, to carry"
+        },
+        {
+          "id": "hsk3_1_dai",
+          "hanzi": "带",
+          "pinyin": "dài",
+          "pos": "v.",
+          "english": "to take along, to bring"
+        },
+        {
+          "id": "hsk3_1_ditu",
+          "hanzi": "地图",
+          "pinyin": "dìtú",
+          "pos": "n.",
+          "english": "map"
+        },
+        {
+          "id": "hsk3_1_mianbao",
+          "hanzi": "面包",
+          "pinyin": "miànbāo",
+          "pos": "n.",
+          "english": "bread"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk3_1_g_hao_result",
+      "number": 1,
+      "title": {
+        "hanzi": "结果补语\"好\"",
+        "english": "Verb + 好: Done and Ready"
+      },
+      "explanation": {
+        "hanzi": "\"好\"放在动词后面，表示动作已经完成，而且完成得让人满意，可以进行下一步了。否定用\"没（有）＋动词＋好\"。",
+        "english": "好 after a verb says the action is finished and the result is ready to use: 做好 \"done\", 想好 \"made up my mind\", 准备好 \"all set\". It is more than just \"finished\" (完): it means finished properly. To say it isn't done yet, use 没(有) + verb + 好: 我还没想好 \"I haven't decided yet\". Ask with 了吗? or 了没有?"
+      },
+      "examples": [
+        {
+          "hanzi": "晚饭做好了，快来吃吧！",
+          "pinyin": "Wǎnfàn zuòhǎo le, kuài lái chī ba!",
+          "english": "Dinner's ready, come and eat!"
+        },
+        {
+          "hanzi": "周末去哪儿，你想好了吗？",
+          "pinyin": "Zhōumò qù nǎr, nǐ xiǎnghǎo le ma?",
+          "english": "Have you decided where to go this weekend?"
+        },
+        {
+          "hanzi": "明天的考试，我还没准备好。",
+          "pinyin": "Míngtiān de kǎoshì, wǒ hái méi zhǔnbèi hǎo.",
+          "english": "I'm not ready for tomorrow's exam yet."
+        },
+        {
+          "hanzi": "你的作业写好了没有？",
+          "pinyin": "Nǐ de zuòyè xiěhǎo le méiyǒu?",
+          "english": "Have you finished writing your homework?"
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "(没)",
+          "动词 Verb + 好",
+          "宾语 / 了"
+        ],
+        "rows": [
+          [
+            "晚饭",
+            "",
+            "做好",
+            "了"
+          ],
+          [
+            "我",
+            "",
+            "想好",
+            "了"
+          ],
+          [
+            "我",
+            "没",
+            "准备好",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_1_g_yi_ye_bu",
+      "number": 2,
+      "title": {
+        "hanzi": "\"一……也/都＋不/没……\"表示否定",
+        "english": "Not Even One: 一…也/都 + 不/没"
+      },
+      "explanation": {
+        "hanzi": "\"一＋量词＋名词＋也/都＋不/没＋动词\"表示完全否定，语气很强。\"一点儿也不＋形容词\"表示\"完全不……\"。",
+        "english": "To say \"not a single one\" or \"not at all\", put 一 + measure word (+ noun) before the verb, then 也 or 都, then 不 or 没: 一个人也没有 \"there wasn't a single person\". It is a strong, complete negation. With adjectives use 一点儿也不 / 一点儿都不: 我一点儿也不冷 \"I'm not cold at all\". Use 没 for things that didn't happen, 不 for habits, wishes and adjectives."
+      },
+      "examples": [
+        {
+          "hanzi": "我一个字也没写。",
+          "pinyin": "Wǒ yí ge zì yě méi xiě.",
+          "english": "I haven't written a single character."
+        },
+        {
+          "hanzi": "教室里一个人都没有。",
+          "pinyin": "Jiàoshì li yí ge rén dōu méiyǒu.",
+          "english": "There isn't a single person in the classroom."
+        },
+        {
+          "hanzi": "这个菜一点儿也不好吃。",
+          "pinyin": "Zhège cài yìdiǎnr yě bù hǎochī.",
+          "english": "This dish isn't tasty at all."
+        },
+        {
+          "hanzi": "这个周末我一天都没休息。",
+          "pinyin": "Zhège zhōumò wǒ yì tiān dōu méi xiūxi.",
+          "english": "I didn't get a single day off this weekend."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "一 + 量词 (+ 名词)",
+          "也 / 都",
+          "不 / 没",
+          "动词 / 形容词"
+        ],
+        "rows": [
+          [
+            "一个字",
+            "也",
+            "没",
+            "写"
+          ],
+          [
+            "一个人",
+            "都",
+            "没",
+            "有"
+          ],
+          [
+            "一点儿",
+            "也",
+            "不",
+            "冷"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_1_g_na_conj",
+      "number": 3,
+      "title": {
+        "hanzi": "连词\"那\"",
+        "english": "The Conjunction 那: \"Well then…\""
+      },
+      "explanation": {
+        "hanzi": "\"那\"用在句子开头，表示根据对方说的话或者前面的情况，说出自己的想法或者决定，意思是\"那么\"。",
+        "english": "那 at the start of a sentence means \"well then / in that case\". You use it to react to what the other person just said, drawing a conclusion or making a suggestion: A 我不喜欢喝咖啡。B 那喝茶吧。 It often goes with 吧. Don't confuse it with 那 \"that\" (那个人): here it links two sentences."
+      },
+      "examples": [
+        {
+          "hanzi": "A：我不喜欢喝咖啡。B：那我们喝茶吧。",
+          "pinyin": "Wǒ bù xǐhuan hē kāfēi. Nà wǒmen hē chá ba.",
+          "english": "A: I don't like coffee. B: Then let's have tea."
+        },
+        {
+          "hanzi": "A：今天下雨了。B：那明天再去吧。",
+          "pinyin": "Jīntiān xià yǔ le. Nà míngtiān zài qù ba.",
+          "english": "A: It's raining today. B: In that case, let's go tomorrow."
+        },
+        {
+          "hanzi": "A：我还没准备好。B：那你快点儿！",
+          "pinyin": "Wǒ hái méi zhǔnbèi hǎo. Nà nǐ kuài diǎnr!",
+          "english": "A: I'm not ready yet. B: Then hurry up!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据你的情况回答问题。",
+        "english": "Answer the questions about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "这个周末你有什么打算？",
+          "pinyin": "Zhège zhōumò nǐ yǒu shénme dǎsuàn?",
+          "english": "What are your plans for this weekend?"
+        },
+        {
+          "hanzi": "你喜欢玩儿游戏吗？",
+          "pinyin": "Nǐ xǐhuan wánr yóuxì ma?",
+          "english": "Do you like playing games?"
+        },
+        {
+          "hanzi": "你每天什么时候做作业？",
+          "pinyin": "Nǐ měi tiān shénme shíhou zuò zuòyè?",
+          "english": "What time do you do your homework every day?"
+        },
+        {
+          "hanzi": "你是南方人还是北方人？",
+          "pinyin": "Nǐ shì nánfāng rén háishi běifāng rén?",
+          "english": "Are you from the south or the north?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"跟、一直、着急、带、搬、复习\"填空。",
+        "english": "Fill in the blanks with 跟, 一直, 着急, 带, 搬 or 复习."
+      },
+      "items": [
+        {
+          "hanzi": "明天考试，今天晚上我要____。",
+          "english": "We have an exam tomorrow, so tonight I need to review.",
+          "blank": "复习"
+        },
+        {
+          "hanzi": "我想____朋友一起去旅游。",
+          "english": "I'd like to go traveling with my friends.",
+          "blank": "跟"
+        },
+        {
+          "hanzi": "别____，我们还有时间。",
+          "english": "Don't worry, we still have time.",
+          "blank": "着急"
+        },
+        {
+          "hanzi": "去朋友家，你可以____一些水果。",
+          "english": "When you visit a friend, you can bring some fruit.",
+          "blank": "带"
+        },
+        {
+          "hanzi": "他从早上到现在____在工作。",
+          "english": "He's been working nonstop since this morning.",
+          "blank": "一直"
+        },
+        {
+          "hanzi": "下个月我要____到北京去。",
+          "english": "Next month I'm moving to Beijing.",
+          "blank": "搬"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "你的作业做好了吗？ — 还没有，一个字也没写。",
+          "pinyin": "Nǐ de zuòyè zuòhǎo le ma? — Hái méiyǒu, yí ge zì yě méi xiě.",
+          "english": "Have you done your homework? — Not yet, I haven't written a single character."
+        },
+        {
+          "hanzi": "周末你有什么打算？ — 我想去看电影。",
+          "pinyin": "Zhōumò nǐ yǒu shénme dǎsuàn? — Wǒ xiǎng qù kàn diànyǐng.",
+          "english": "What are your plans for the weekend? — I want to go to the cinema."
+        },
+        {
+          "hanzi": "我不想吃米饭。 — 那吃面条吧。",
+          "pinyin": "Wǒ bù xiǎng chī mǐfàn. — Nà chī miàntiáo ba.",
+          "english": "I don't feel like rice. — Then have noodles."
+        },
+        {
+          "hanzi": "我要带什么东西吗？ — 不要，我们什么都有。",
+          "pinyin": "Wǒ yào dài shénme dōngxi ma? — Búyào, wǒmen shénme dōu yǒu.",
+          "english": "Do I need to bring anything? — No need, we've got everything."
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk3_1_c_shang",
+        "hanzi": "上",
+        "pinyin": "shàng",
+        "meaning": "up, above, on",
+        "etymology": "A self-explanatory character (指事字): some characters show an idea with a simple sign rather than a picture. Here a short mark sits above a long base line, meaning \"above\".",
+        "strokeCount": 3
+      },
+      {
+        "id": "hsk3_1_c_xia",
+        "hanzi": "下",
+        "pinyin": "xià",
+        "meaning": "down, below, under",
+        "etymology": "The mirror image of 上: a mark hangs below a line, meaning \"below\". Together 上 and 下 show how 指事字 point at an idea.",
+        "strokeCount": 3
+      },
+      {
+        "id": "hsk3_1_c_ben",
+        "hanzi": "本",
+        "pinyin": "běn",
+        "meaning": "root, origin; measure word for books",
+        "etymology": "A tree 木 with a short stroke marking its roots — a sign added to a picture to point at one part of it. From \"root\" came \"basic, original\", and later the measure word for books.",
+        "strokeCount": 5
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "辶",
+        "pinyin": "zǒu zhī páng",
+        "english": "walking (related to movement and roads)",
+        "examples": [
+          "这 zhè (this)",
+          "还 hái (still)",
+          "远 yuǎn (far)",
+          "近 jìn (near)",
+          "送 sòng (to give, to see off)"
+        ]
+      },
+      {
+        "hanzi": "扌",
+        "pinyin": "tí shǒu páng",
+        "english": "hand (related to actions done with the hands)",
+        "examples": [
+          "打 dǎ (to hit, to play)",
+          "找 zhǎo (to look for)",
+          "搬 bān (to move)",
+          "拿 ná (to take)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，说说你的周末打算。",
+      "english": "In pairs, talk about your plans for the weekend."
+    },
+    "activities": [
+      "Weekend survey: ask three classmates 周末你有什么打算？ and note who they will do it with (跟……一起). Report back to the class.",
+      "Ready or not: your partner is going on a trip. Ask about each thing with 好了吗？ (东西准备好了吗？想好去哪儿了吗？) and answer with 好了 or 还没……好.",
+      "Not even one: describe an empty or lazy day with 一……也/都不/没 (我一个电话也没打，一本书也没看…).",
+      "North or south: tell your partner about two places in your country and compare their weather and food, reacting with 那……吧 to their suggestions of where to go."
+    ]
+  },
+  "saying": {
+    "hanzi": "一日之计在于晨",
+    "pinyin": "Yí rì zhī jì zài yú chén",
+    "english": "The plan for the whole day lies in the morning.",
+    "meaning": "Morning is the best time to make plans and get things done, so start early. People say it to encourage someone to get up and use the morning well. A longer version adds 一年之计在于春 — \"the plan for the year lies in spring\"."
+  }
+}

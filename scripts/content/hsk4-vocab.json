@@ -1,0 +1,1843 @@
+{
+ "1": [
+  {
+   "hanzi": "爱情",
+   "pinyin": "àiqíng",
+   "pos": "n.",
+   "english": "love (between a man and a woman)"
+  },
+  {
+   "hanzi": "不仅",
+   "pinyin": "bùjǐn",
+   "pos": "conj.",
+   "english": "not only"
+  },
+  {
+   "hanzi": "从来",
+   "pinyin": "cónglái",
+   "pos": "adv.",
+   "english": "always, all along"
+  },
+  {
+   "hanzi": "法律",
+   "pinyin": "fǎlǜ",
+   "pos": "n.",
+   "english": "law"
+  },
+  {
+   "hanzi": "感动",
+   "pinyin": "gǎndòng",
+   "pos": "v.",
+   "english": "to touch, to move"
+  },
+  {
+   "hanzi": "刚",
+   "pinyin": "gāng",
+   "pos": "adv.",
+   "english": "just, not long"
+  },
+  {
+   "hanzi": "共同",
+   "pinyin": "gòngtóng",
+   "pos": "adj.",
+   "english": "common, shared"
+  },
+  {
+   "hanzi": "够",
+   "pinyin": "gòu",
+   "pos": "v.",
+   "english": "to be enough"
+  },
+  {
+   "hanzi": "互相",
+   "pinyin": "hùxiāng",
+   "pos": "adv.",
+   "english": "mutually"
+  },
+  {
+   "hanzi": "即使",
+   "pinyin": "jíshǐ",
+   "pos": "conj.",
+   "english": "even if"
+  },
+  {
+   "hanzi": "加班",
+   "pinyin": "jiā bān",
+   "pos": "v.",
+   "english": "to work overtime"
+  },
+  {
+   "hanzi": "接受",
+   "pinyin": "jiēshòu",
+   "pos": "v.",
+   "english": "to accept"
+  },
+  {
+   "hanzi": "开玩笑",
+   "pinyin": "kāi wánxiào",
+   "pos": "phrase",
+   "english": "to be kidding"
+  },
+  {
+   "hanzi": "浪漫",
+   "pinyin": "làngmàn",
+   "pos": "adj.",
+   "english": "romantic"
+  },
+  {
+   "hanzi": "俩",
+   "pinyin": "liǎ",
+   "pos": "num.-m.",
+   "english": "two, both"
+  },
+  {
+   "hanzi": "脾气",
+   "pinyin": "píqi",
+   "pos": "n.",
+   "english": "temper, disposition"
+  },
+  {
+   "hanzi": "缺点",
+   "pinyin": "quēdiǎn",
+   "pos": "n.",
+   "english": "shortcoming"
+  },
+  {
+   "hanzi": "深",
+   "pinyin": "shēn",
+   "pos": "adj.",
+   "english": "deep"
+  },
+  {
+   "hanzi": "生活",
+   "pinyin": "shēnghuó",
+   "pos": "n./v.",
+   "english": "life; to live"
+  },
+  {
+   "hanzi": "适合",
+   "pinyin": "shìhé",
+   "pos": "v.",
+   "english": "to suit, to fit"
+  },
+  {
+   "hanzi": "熟悉",
+   "pinyin": "shúxi",
+   "pos": "v.",
+   "english": "to be familiar with"
+  },
+  {
+   "hanzi": "吸引",
+   "pinyin": "xīyǐn",
+   "pos": "v.",
+   "english": "to attract"
+  },
+  {
+   "hanzi": "羡慕",
+   "pinyin": "xiànmù",
+   "pos": "v.",
+   "english": "to envy, to admire"
+  },
+  {
+   "hanzi": "幸福",
+   "pinyin": "xìngfú",
+   "pos": "adj.",
+   "english": "happy"
+  },
+  {
+   "hanzi": "性格",
+   "pinyin": "xìnggé",
+   "pos": "n.",
+   "english": "character, personality"
+  },
+  {
+   "hanzi": "印象",
+   "pinyin": "yìnxiàng",
+   "pos": "n.",
+   "english": "impression"
+  },
+  {
+   "hanzi": "幽默",
+   "pinyin": "yōumò",
+   "pos": "adj.",
+   "english": "humorous"
+  },
+  {
+   "hanzi": "原因",
+   "pinyin": "yuányīn",
+   "pos": "n.",
+   "english": "reason"
+  },
+  {
+   "hanzi": "自然",
+   "pinyin": "zìrán",
+   "pos": "adv.",
+   "english": "naturally, certainly"
+  },
+  {
+   "hanzi": "最好",
+   "pinyin": "zuìhǎo",
+   "pos": "adv.",
+   "english": "had better"
+  }
+ ],
+ "2": [
+  {
+   "hanzi": "毕业",
+   "pinyin": "bì yè",
+   "pos": "v.",
+   "english": "to graduate"
+  },
+  {
+   "hanzi": "差不多",
+   "pinyin": "chàbuduō",
+   "pos": "adv.",
+   "english": "almost"
+  },
+  {
+   "hanzi": "重新",
+   "pinyin": "chóngxīn",
+   "pos": "adv.",
+   "english": "again, once more"
+  },
+  {
+   "hanzi": "当",
+   "pinyin": "dāng",
+   "pos": "prep.",
+   "english": "when, just at (a time or place)"
+  },
+  {
+   "hanzi": "短信",
+   "pinyin": "duǎnxìn",
+   "pos": "n.",
+   "english": "text message"
+  },
+  {
+   "hanzi": "而",
+   "pinyin": "ér",
+   "pos": "conj.",
+   "english": "(showing a contrast) while, yet"
+  },
+  {
+   "hanzi": "丰富",
+   "pinyin": "fēngfù",
+   "pos": "v.",
+   "english": "to enrich"
+  },
+  {
+   "hanzi": "逛",
+   "pinyin": "guàng",
+   "pos": "v.",
+   "english": "to stroll, to roam"
+  },
+  {
+   "hanzi": "好像",
+   "pinyin": "hǎoxiàng",
+   "pos": "adv.",
+   "english": "as if"
+  },
+  {
+   "hanzi": "及时",
+   "pinyin": "jíshí",
+   "pos": "adv.",
+   "english": "in time"
+  },
+  {
+   "hanzi": "交",
+   "pinyin": "jiāo",
+   "pos": "v.",
+   "english": "to make (friends)"
+  },
+  {
+   "hanzi": "交流",
+   "pinyin": "jiāoliú",
+   "pos": "v.",
+   "english": "to exchange, to communicate"
+  },
+  {
+   "hanzi": "尽管",
+   "pinyin": "jǐnguǎn",
+   "pos": "conj.",
+   "english": "although"
+  },
+  {
+   "hanzi": "镜子",
+   "pinyin": "jìngzi",
+   "pos": "n.",
+   "english": "mirror"
+  },
+  {
+   "hanzi": "聚会",
+   "pinyin": "jùhuì",
+   "pos": "v./n.",
+   "english": "to have a party; party, get-together"
+  },
+  {
+   "hanzi": "困难",
+   "pinyin": "kùnnan",
+   "pos": "n.",
+   "english": "difficulty"
+  },
+  {
+   "hanzi": "理解",
+   "pinyin": "lǐjiě",
+   "pos": "v.",
+   "english": "to understand"
+  },
+  {
+   "hanzi": "联系",
+   "pinyin": "liánxì",
+   "pos": "v.",
+   "english": "to contact"
+  },
+  {
+   "hanzi": "麻烦",
+   "pinyin": "máfan",
+   "pos": "v.",
+   "english": "to bother"
+  },
+  {
+   "hanzi": "陪",
+   "pinyin": "péi",
+   "pos": "v.",
+   "english": "to accompany"
+  },
+  {
+   "hanzi": "平时",
+   "pinyin": "píngshí",
+   "pos": "n.",
+   "english": "normal times"
+  },
+  {
+   "hanzi": "却",
+   "pinyin": "què",
+   "pos": "adv.",
+   "english": "but, yet"
+  },
+  {
+   "hanzi": "适应",
+   "pinyin": "shìyìng",
+   "pos": "v.",
+   "english": "to get used to"
+  },
+  {
+   "hanzi": "讨厌",
+   "pinyin": "tǎoyàn",
+   "pos": "v.",
+   "english": "to dislike"
+  },
+  {
+   "hanzi": "无聊",
+   "pinyin": "wúliáo",
+   "pos": "adj.",
+   "english": "boring"
+  },
+  {
+   "hanzi": "友谊",
+   "pinyin": "yǒuyì",
+   "pos": "n.",
+   "english": "friendship"
+  },
+  {
+   "hanzi": "真正",
+   "pinyin": "zhēnzhèng",
+   "pos": "adj.",
+   "english": "true, real"
+  },
+  {
+   "hanzi": "正好",
+   "pinyin": "zhènghǎo",
+   "pos": "adv.",
+   "english": "just in time, just right"
+  },
+  {
+   "hanzi": "周围",
+   "pinyin": "zhōuwéi",
+   "pos": "n.",
+   "english": "surrounding"
+  },
+  {
+   "hanzi": "专门",
+   "pinyin": "zhuānmén",
+   "pos": "adv.",
+   "english": "specially"
+  }
+ ],
+ "3": [
+  {
+   "hanzi": "安排",
+   "pinyin": "ānpái",
+   "pos": "v.",
+   "english": "to arrange"
+  },
+  {
+   "hanzi": "本来",
+   "pinyin": "běnlái",
+   "pos": "adv.",
+   "english": "originally, at first"
+  },
+  {
+   "hanzi": "不管",
+   "pinyin": "bùguǎn",
+   "pos": "conj.",
+   "english": "no matter (what, how, etc.)"
+  },
+  {
+   "hanzi": "材料",
+   "pinyin": "cáiliào",
+   "pos": "n.",
+   "english": "data, material"
+  },
+  {
+   "hanzi": "诚实",
+   "pinyin": "chéngshí",
+   "pos": "adj.",
+   "english": "honest"
+  },
+  {
+   "hanzi": "符合",
+   "pinyin": "fúhé",
+   "pos": "v.",
+   "english": "to accord with"
+  },
+  {
+   "hanzi": "负责",
+   "pinyin": "fùzé",
+   "pos": "v.",
+   "english": "to be in charge of"
+  },
+  {
+   "hanzi": "改变",
+   "pinyin": "gǎibiàn",
+   "pos": "v.",
+   "english": "to change"
+  },
+  {
+   "hanzi": "感觉",
+   "pinyin": "gǎnjué",
+   "pos": "n.",
+   "english": "feeling"
+  },
+  {
+   "hanzi": "顾客",
+   "pinyin": "gùkè",
+   "pos": "n.",
+   "english": "customer, client"
+  },
+  {
+   "hanzi": "紧张",
+   "pinyin": "jǐnzhāng",
+   "pos": "adj.",
+   "english": "nervous"
+  },
+  {
+   "hanzi": "另外",
+   "pinyin": "lìngwài",
+   "pos": "conj.",
+   "english": "besides, in addition"
+  },
+  {
+   "hanzi": "留",
+   "pinyin": "liú",
+   "pos": "v.",
+   "english": "to leave"
+  },
+  {
+   "hanzi": "律师",
+   "pinyin": "lǜshī",
+   "pos": "n.",
+   "english": "lawyer"
+  },
+  {
+   "hanzi": "能力",
+   "pinyin": "nénglì",
+   "pos": "n.",
+   "english": "ability, competence"
+  },
+  {
+   "hanzi": "判断",
+   "pinyin": "pànduàn",
+   "pos": "v.",
+   "english": "to judge, to decide"
+  },
+  {
+   "hanzi": "其次",
+   "pinyin": "qícì",
+   "pos": "pron.",
+   "english": "second, next"
+  },
+  {
+   "hanzi": "收入",
+   "pinyin": "shōurù",
+   "pos": "n.",
+   "english": "income"
+  },
+  {
+   "hanzi": "首先",
+   "pinyin": "shǒuxiān",
+   "pos": "pron.",
+   "english": "first"
+  },
+  {
+   "hanzi": "提供",
+   "pinyin": "tígōng",
+   "pos": "v.",
+   "english": "to provide"
+  },
+  {
+   "hanzi": "挺",
+   "pinyin": "tǐng",
+   "pos": "adv.",
+   "english": "quite, rather"
+  },
+  {
+   "hanzi": "通知",
+   "pinyin": "tōngzhī",
+   "pos": "v.",
+   "english": "to inform"
+  },
+  {
+   "hanzi": "信心",
+   "pinyin": "xìnxīn",
+   "pos": "n.",
+   "english": "confidence"
+  },
+  {
+   "hanzi": "应聘",
+   "pinyin": "yìngpìn",
+   "pos": "v.",
+   "english": "to apply for a job"
+  },
+  {
+   "hanzi": "与",
+   "pinyin": "yǔ",
+   "pos": "prep.",
+   "english": "with"
+  },
+  {
+   "hanzi": "约会",
+   "pinyin": "yuēhuì",
+   "pos": "v.",
+   "english": "to date, to go to an appointment"
+  },
+  {
+   "hanzi": "咱们",
+   "pinyin": "zánmen",
+   "pos": "pron.",
+   "english": "we, us"
+  },
+  {
+   "hanzi": "招聘",
+   "pinyin": "zhāopìn",
+   "pos": "v.",
+   "english": "to recruit"
+  },
+  {
+   "hanzi": "正式",
+   "pinyin": "zhèngshì",
+   "pos": "adj.",
+   "english": "formal"
+  },
+  {
+   "hanzi": "专业",
+   "pinyin": "zhuānyè",
+   "pos": "n.",
+   "english": "major, specialty"
+  },
+  {
+   "hanzi": "准时",
+   "pinyin": "zhǔnshí",
+   "pos": "adj.",
+   "english": "punctual, on time"
+  }
+ ],
+ "4": [
+  {
+   "hanzi": "按时",
+   "pinyin": "ànshí",
+   "pos": "adv.",
+   "english": "on time, on schedule"
+  },
+  {
+   "hanzi": "按照",
+   "pinyin": "ànzhào",
+   "pos": "prep.",
+   "english": "according to"
+  },
+  {
+   "hanzi": "保证",
+   "pinyin": "bǎozhèng",
+   "pos": "v.",
+   "english": "to guarantee"
+  },
+  {
+   "hanzi": "不得不",
+   "pinyin": "bù dé bù",
+   "pos": "phrase",
+   "english": "to have to, to have no choice but"
+  },
+  {
+   "hanzi": "成功",
+   "pinyin": "chénggōng",
+   "pos": "adj.",
+   "english": "successful"
+  },
+  {
+   "hanzi": "调查",
+   "pinyin": "diàochá",
+   "pos": "v.",
+   "english": "to survey, to investigate"
+  },
+  {
+   "hanzi": "方法",
+   "pinyin": "fāngfǎ",
+   "pos": "n.",
+   "english": "method, way"
+  },
+  {
+   "hanzi": "份",
+   "pinyin": "fèn",
+   "pos": "m.",
+   "english": "used for jobs among other things"
+  },
+  {
+   "hanzi": "感谢",
+   "pinyin": "gǎnxiè",
+   "pos": "v.",
+   "english": "to thank"
+  },
+  {
+   "hanzi": "工资",
+   "pinyin": "gōngzī",
+   "pos": "n.",
+   "english": "pay, salary"
+  },
+  {
+   "hanzi": "积累",
+   "pinyin": "jīlěi",
+   "pos": "v.",
+   "english": "to accumulate"
+  },
+  {
+   "hanzi": "计划",
+   "pinyin": "jìhuà",
+   "pos": "n./v.",
+   "english": "plan; to intend to"
+  },
+  {
+   "hanzi": "奖金",
+   "pinyin": "jiǎngjīn",
+   "pos": "n.",
+   "english": "money award, bonus"
+  },
+  {
+   "hanzi": "经验",
+   "pinyin": "jīngyàn",
+   "pos": "n.",
+   "english": "experience"
+  },
+  {
+   "hanzi": "乱",
+   "pinyin": "luàn",
+   "pos": "adj.",
+   "english": "messy, confused"
+  },
+  {
+   "hanzi": "甚至",
+   "pinyin": "shènzhì",
+   "pos": "conj.",
+   "english": "even, so far as to"
+  },
+  {
+   "hanzi": "生意",
+   "pinyin": "shēngyi",
+   "pos": "n.",
+   "english": "business, trade"
+  },
+  {
+   "hanzi": "顺利",
+   "pinyin": "shùnlì",
+   "pos": "adj.",
+   "english": "smooth"
+  },
+  {
+   "hanzi": "谈",
+   "pinyin": "tán",
+   "pos": "v.",
+   "english": "to talk, to discuss"
+  },
+  {
+   "hanzi": "提",
+   "pinyin": "tí",
+   "pos": "v.",
+   "english": "to mention"
+  },
+  {
+   "hanzi": "提前",
+   "pinyin": "tíqián",
+   "pos": "v.",
+   "english": "to do (sth.) in advance or ahead of time"
+  },
+  {
+   "hanzi": "提醒",
+   "pinyin": "tí xǐng",
+   "pos": "v.",
+   "english": "to remind"
+  },
+  {
+   "hanzi": "完全",
+   "pinyin": "wánquán",
+   "pos": "adv.",
+   "english": "completely"
+  },
+  {
+   "hanzi": "消息",
+   "pinyin": "xiāoxi",
+   "pos": "n.",
+   "english": "news"
+  },
+  {
+   "hanzi": "一切",
+   "pinyin": "yíqiè",
+   "pos": "pron.",
+   "english": "all, every"
+  },
+  {
+   "hanzi": "以为",
+   "pinyin": "yǐwéi",
+   "pos": "v.",
+   "english": "to think (mistakenly), to believe"
+  },
+  {
+   "hanzi": "原来",
+   "pinyin": "yuánlái",
+   "pos": "adj.",
+   "english": "original"
+  },
+  {
+   "hanzi": "责任",
+   "pinyin": "zérèn",
+   "pos": "n.",
+   "english": "responsibility, duty"
+  },
+  {
+   "hanzi": "知识",
+   "pinyin": "zhīshi",
+   "pos": "n.",
+   "english": "knowledge"
+  },
+  {
+   "hanzi": "赚",
+   "pinyin": "zhuàn",
+   "pos": "v.",
+   "english": "to earn"
+  },
+  {
+   "hanzi": "并",
+   "pinyin": "bìng",
+   "pos": "adv.",
+   "english": "(before a negative) not at all, actually not",
+   "optional": true
+  }
+ ],
+ "5": [
+  {
+   "hanzi": "标准",
+   "pinyin": "biāozhǔn",
+   "pos": "n.",
+   "english": "standard"
+  },
+  {
+   "hanzi": "打折",
+   "pinyin": "dǎ zhé",
+   "pos": "v.",
+   "english": "to give a discount"
+  },
+  {
+   "hanzi": "购物",
+   "pinyin": "gòu wù",
+   "pos": "phrase",
+   "english": "to shop, to buy things"
+  },
+  {
+   "hanzi": "光",
+   "pinyin": "guāng",
+   "pos": "adv.",
+   "english": "only, merely"
+  },
+  {
+   "hanzi": "广告",
+   "pinyin": "guǎnggào",
+   "pos": "n.",
+   "english": "advertisement"
+  },
+  {
+   "hanzi": "寄",
+   "pinyin": "jì",
+   "pos": "v.",
+   "english": "to mail, to send"
+  },
+  {
+   "hanzi": "家具",
+   "pinyin": "jiājù",
+   "pos": "n.",
+   "english": "furniture"
+  },
+  {
+   "hanzi": "价格",
+   "pinyin": "jiàgé",
+   "pos": "n.",
+   "english": "price"
+  },
+  {
+   "hanzi": "考虑",
+   "pinyin": "kǎolǜ",
+   "pos": "v.",
+   "english": "to consider"
+  },
+  {
+   "hanzi": "肯定",
+   "pinyin": "kěndìng",
+   "pos": "adv.",
+   "english": "surely, certainly"
+  },
+  {
+   "hanzi": "浪费",
+   "pinyin": "làngfèi",
+   "pos": "v.",
+   "english": "to waste"
+  },
+  {
+   "hanzi": "流行",
+   "pinyin": "liúxíng",
+   "pos": "v.",
+   "english": "to be popular"
+  },
+  {
+   "hanzi": "年龄",
+   "pinyin": "niánlíng",
+   "pos": "n.",
+   "english": "age"
+  },
+  {
+   "hanzi": "葡萄",
+   "pinyin": "pútao",
+   "pos": "n.",
+   "english": "grape"
+  },
+  {
+   "hanzi": "任何",
+   "pinyin": "rènhé",
+   "pos": "pron.",
+   "english": "any, whatever"
+  },
+  {
+   "hanzi": "沙发",
+   "pinyin": "shāfā",
+   "pos": "n.",
+   "english": "sofa"
+  },
+  {
+   "hanzi": "实际",
+   "pinyin": "shíjì",
+   "pos": "n.",
+   "english": "reality"
+  },
+  {
+   "hanzi": "实在",
+   "pinyin": "shízài",
+   "pos": "adv.",
+   "english": "really"
+  },
+  {
+   "hanzi": "受到",
+   "pinyin": "shòudào",
+   "pos": "v.",
+   "english": "to receive"
+  },
+  {
+   "hanzi": "顺便",
+   "pinyin": "shùnbiàn",
+   "pos": "adv.",
+   "english": "in passing"
+  },
+  {
+   "hanzi": "台",
+   "pinyin": "tái",
+   "pos": "m.",
+   "english": "used for machines"
+  },
+  {
+   "hanzi": "味道",
+   "pinyin": "wèidào",
+   "pos": "n.",
+   "english": "taste"
+  },
+  {
+   "hanzi": "现金",
+   "pinyin": "xiànjīn",
+   "pos": "n.",
+   "english": "cash"
+  },
+  {
+   "hanzi": "效果",
+   "pinyin": "xiàoguǒ",
+   "pos": "n.",
+   "english": "effect"
+  },
+  {
+   "hanzi": "样子",
+   "pinyin": "yàngzi",
+   "pos": "n.",
+   "english": "look, appearance"
+  },
+  {
+   "hanzi": "邀请",
+   "pinyin": "yāoqǐng",
+   "pos": "v.",
+   "english": "to invite"
+  },
+  {
+   "hanzi": "艺术",
+   "pinyin": "yìshù",
+   "pos": "n.",
+   "english": "art"
+  },
+  {
+   "hanzi": "优点",
+   "pinyin": "yōudiǎn",
+   "pos": "n.",
+   "english": "merit"
+  },
+  {
+   "hanzi": "尤其",
+   "pinyin": "yóuqí",
+   "pos": "adv.",
+   "english": "especially"
+  },
+  {
+   "hanzi": "质量",
+   "pinyin": "zhìliàng",
+   "pos": "n.",
+   "english": "quality"
+  },
+  {
+   "hanzi": "再说",
+   "pinyin": "zàishuō",
+   "pos": "conj.",
+   "english": "besides, what's more",
+   "optional": true
+  }
+ ],
+ "6": [
+  {
+   "hanzi": "百分之",
+   "pinyin": "bǎi fēn zhī",
+   "pos": "phrase",
+   "english": "percent"
+  },
+  {
+   "hanzi": "倍",
+   "pinyin": "bèi",
+   "pos": "m.",
+   "english": "times, -fold"
+  },
+  {
+   "hanzi": "尝",
+   "pinyin": "cháng",
+   "pos": "v.",
+   "english": "to taste"
+  },
+  {
+   "hanzi": "打扰",
+   "pinyin": "dǎrǎo",
+   "pos": "v.",
+   "english": "to disturb, to bother"
+  },
+  {
+   "hanzi": "方面",
+   "pinyin": "fāngmiàn",
+   "pos": "n.",
+   "english": "aspect"
+  },
+  {
+   "hanzi": "各",
+   "pinyin": "gè",
+   "pos": "pron.",
+   "english": "various, different"
+  },
+  {
+   "hanzi": "果汁",
+   "pinyin": "guǒzhī",
+   "pos": "n.",
+   "english": "fruit juice"
+  },
+  {
+   "hanzi": "好处",
+   "pinyin": "hǎochù",
+   "pos": "n.",
+   "english": "benefit, advantage"
+  },
+  {
+   "hanzi": "活动",
+   "pinyin": "huódòng",
+   "pos": "n.",
+   "english": "activity, event"
+  },
+  {
+   "hanzi": "获得",
+   "pinyin": "huòdé",
+   "pos": "v.",
+   "english": "to get, to obtain"
+  },
+  {
+   "hanzi": "降低",
+   "pinyin": "jiàngdī",
+   "pos": "v.",
+   "english": "to lower, to reduce"
+  },
+  {
+   "hanzi": "竟然",
+   "pinyin": "jìngrán",
+   "pos": "adv.",
+   "english": "indicating unexpectedness"
+  },
+  {
+   "hanzi": "举办",
+   "pinyin": "jǔbàn",
+   "pos": "v.",
+   "english": "to hold, to conduct"
+  },
+  {
+   "hanzi": "举行",
+   "pinyin": "jǔxíng",
+   "pos": "v.",
+   "english": "to hold (a meeting, event, etc.)"
+  },
+  {
+   "hanzi": "例如",
+   "pinyin": "lìrú",
+   "pos": "v.",
+   "english": "for example"
+  },
+  {
+   "hanzi": "满",
+   "pinyin": "mǎn",
+   "pos": "v.",
+   "english": "to reach a quota or limit"
+  },
+  {
+   "hanzi": "免费",
+   "pinyin": "miǎn fèi",
+   "pos": "v.",
+   "english": "to be free of charge"
+  },
+  {
+   "hanzi": "内",
+   "pinyin": "nèi",
+   "pos": "n.",
+   "english": "in, within"
+  },
+  {
+   "hanzi": "皮肤",
+   "pinyin": "pífū",
+   "pos": "n.",
+   "english": "skin"
+  },
+  {
+   "hanzi": "其中",
+   "pinyin": "qízhōng",
+   "pos": "n.",
+   "english": "among (which, them, etc.)"
+  },
+  {
+   "hanzi": "轻",
+   "pinyin": "qīng",
+   "pos": "adj.",
+   "english": "light, of little weight"
+  },
+  {
+   "hanzi": "情况",
+   "pinyin": "qíngkuàng",
+   "pos": "n.",
+   "english": "situation, circumstances"
+  },
+  {
+   "hanzi": "售货员",
+   "pinyin": "shòuhuòyuán",
+   "pos": "n.",
+   "english": "salesperson"
+  },
+  {
+   "hanzi": "所有",
+   "pinyin": "suǒyǒu",
+   "pos": "adj.",
+   "english": "all"
+  },
+  {
+   "hanzi": "袜子",
+   "pinyin": "wàzi",
+   "pos": "n.",
+   "english": "socks"
+  },
+  {
+   "hanzi": "西红柿",
+   "pinyin": "xīhóngshì",
+   "pos": "n.",
+   "english": "tomato"
+  },
+  {
+   "hanzi": "小说",
+   "pinyin": "xiǎoshuō",
+   "pos": "n.",
+   "english": "novel, fiction"
+  },
+  {
+   "hanzi": "修理",
+   "pinyin": "xiūlǐ",
+   "pos": "v.",
+   "english": "to repair, to mend"
+  },
+  {
+   "hanzi": "支持",
+   "pinyin": "zhīchí",
+   "pos": "v.",
+   "english": "to support"
+  },
+  {
+   "hanzi": "值得",
+   "pinyin": "zhídé",
+   "pos": "v.",
+   "english": "to be worth"
+  }
+ ],
+ "7": [
+  {
+   "hanzi": "擦",
+   "pinyin": "cā",
+   "pos": "v.",
+   "english": "to wipe"
+  },
+  {
+   "hanzi": "超过",
+   "pinyin": "chāoguò",
+   "pos": "v.",
+   "english": "to exceed, to surpass"
+  },
+  {
+   "hanzi": "抽烟",
+   "pinyin": "chōu yān",
+   "pos": "phrase",
+   "english": "to smoke"
+  },
+  {
+   "hanzi": "出现",
+   "pinyin": "chūxiàn",
+   "pos": "v.",
+   "english": "to appear, to emerge"
+  },
+  {
+   "hanzi": "窗户",
+   "pinyin": "chuānghu",
+   "pos": "n.",
+   "english": "window"
+  },
+  {
+   "hanzi": "大夫",
+   "pinyin": "dàifu",
+   "pos": "n.",
+   "english": "doctor"
+  },
+  {
+   "hanzi": "掉",
+   "pinyin": "diào",
+   "pos": "v.",
+   "english": "used after certain verbs, indicating the result of an action"
+  },
+  {
+   "hanzi": "动作",
+   "pinyin": "dòngzuò",
+   "pos": "n.",
+   "english": "action, movement"
+  },
+  {
+   "hanzi": "肚子",
+   "pinyin": "dùzi",
+   "pos": "n.",
+   "english": "belly, stomach"
+  },
+  {
+   "hanzi": "烦恼",
+   "pinyin": "fánnǎo",
+   "pos": "adj.",
+   "english": "worried, vexed"
+  },
+  {
+   "hanzi": "反对",
+   "pinyin": "fǎnduì",
+   "pos": "v.",
+   "english": "to oppose, to object to"
+  },
+  {
+   "hanzi": "感情",
+   "pinyin": "gǎnqíng",
+   "pos": "n.",
+   "english": "affection, love"
+  },
+  {
+   "hanzi": "估计",
+   "pinyin": "gūjì",
+   "pos": "v.",
+   "english": "to estimate, to reckon"
+  },
+  {
+   "hanzi": "后悔",
+   "pinyin": "hòuhuǐ",
+   "pos": "v.",
+   "english": "to regret"
+  },
+  {
+   "hanzi": "减肥",
+   "pinyin": "jiǎn féi",
+   "pos": "v.",
+   "english": "to lose weight"
+  },
+  {
+   "hanzi": "教授",
+   "pinyin": "jiàoshòu",
+   "pos": "n.",
+   "english": "professor"
+  },
+  {
+   "hanzi": "咳嗽",
+   "pinyin": "késou",
+   "pos": "v.",
+   "english": "to cough"
+  },
+  {
+   "hanzi": "空气",
+   "pinyin": "kōngqì",
+   "pos": "n.",
+   "english": "air"
+  },
+  {
+   "hanzi": "来不及",
+   "pinyin": "láibují",
+   "pos": "v.",
+   "english": "to have not enough time to, to be too late to"
+  },
+  {
+   "hanzi": "气候",
+   "pinyin": "qìhòu",
+   "pos": "n.",
+   "english": "climate"
+  },
+  {
+   "hanzi": "散步",
+   "pinyin": "sàn bù",
+   "pos": "v.",
+   "english": "to take a walk"
+  },
+  {
+   "hanzi": "数字",
+   "pinyin": "shùzì",
+   "pos": "n.",
+   "english": "number"
+  },
+  {
+   "hanzi": "帅",
+   "pinyin": "shuài",
+   "pos": "adj.",
+   "english": "handsome"
+  },
+  {
+   "hanzi": "说明",
+   "pinyin": "shuōmíng",
+   "pos": "v.",
+   "english": "to explain, to show"
+  },
+  {
+   "hanzi": "辛苦",
+   "pinyin": "xīnkǔ",
+   "pos": "adj.",
+   "english": "hard, toilsome"
+  },
+  {
+   "hanzi": "严重",
+   "pinyin": "yánzhòng",
+   "pos": "adj.",
+   "english": "serious, grave"
+  },
+  {
+   "hanzi": "研究",
+   "pinyin": "yánjiū",
+   "pos": "v.",
+   "english": "to study, to do research"
+  },
+  {
+   "hanzi": "要是",
+   "pinyin": "yàoshi",
+   "pos": "conj.",
+   "english": "if, supposing"
+  },
+  {
+   "hanzi": "植物",
+   "pinyin": "zhíwù",
+   "pos": "n.",
+   "english": "plant"
+  },
+  {
+   "hanzi": "指",
+   "pinyin": "zhǐ",
+   "pos": "v.",
+   "english": "to refer to"
+  },
+  {
+   "hanzi": "既",
+   "pinyin": "jì",
+   "pos": "conj.",
+   "english": "both… and…, as well as (既……又……)",
+   "optional": true
+  }
+ ],
+ "8": [
+  {
+   "hanzi": "成为",
+   "pinyin": "chéngwéi",
+   "pos": "v.",
+   "english": "to become"
+  },
+  {
+   "hanzi": "大使馆",
+   "pinyin": "dàshǐguǎn",
+   "pos": "n.",
+   "english": "embassy"
+  },
+  {
+   "hanzi": "到处",
+   "pinyin": "dàochù",
+   "pos": "adv.",
+   "english": "everywhere"
+  },
+  {
+   "hanzi": "堵车",
+   "pinyin": "dǔ chē",
+   "pos": "v.",
+   "english": "traffic jam"
+  },
+  {
+   "hanzi": "发生",
+   "pinyin": "fāshēng",
+   "pos": "v.",
+   "english": "to happen, to take place"
+  },
+  {
+   "hanzi": "放松",
+   "pinyin": "fàngsōng",
+   "pos": "v.",
+   "english": "to relax"
+  },
+  {
+   "hanzi": "回忆",
+   "pinyin": "huíyì",
+   "pos": "v.",
+   "english": "to call to mind, to recall"
+  },
+  {
+   "hanzi": "积极",
+   "pinyin": "jījí",
+   "pos": "adj.",
+   "english": "positive"
+  },
+  {
+   "hanzi": "景色",
+   "pinyin": "jǐngsè",
+   "pos": "n.",
+   "english": "scene, view"
+  },
+  {
+   "hanzi": "距离",
+   "pinyin": "jùlí",
+   "pos": "n.",
+   "english": "distance"
+  },
+  {
+   "hanzi": "科学",
+   "pinyin": "kēxué",
+   "pos": "n.",
+   "english": "science"
+  },
+  {
+   "hanzi": "耐心",
+   "pinyin": "nàixīn",
+   "pos": "n.",
+   "english": "patience"
+  },
+  {
+   "hanzi": "巧克力",
+   "pinyin": "qiǎokèlì",
+   "pos": "n.",
+   "english": "chocolate"
+  },
+  {
+   "hanzi": "亲戚",
+   "pinyin": "qīnqi",
+   "pos": "n.",
+   "english": "relative, kinsfolk"
+  },
+  {
+   "hanzi": "缺少",
+   "pinyin": "quēshǎo",
+   "pos": "v.",
+   "english": "to lack"
+  },
+  {
+   "hanzi": "伤心",
+   "pinyin": "shāng xīn",
+   "pos": "adj.",
+   "english": "sad, sorrowful"
+  },
+  {
+   "hanzi": "生命",
+   "pinyin": "shēngmìng",
+   "pos": "n.",
+   "english": "life"
+  },
+  {
+   "hanzi": "师傅",
+   "pinyin": "shīfu",
+   "pos": "n.",
+   "english": "master (polite title for a skilled worker)"
+  },
+  {
+   "hanzi": "使",
+   "pinyin": "shǐ",
+   "pos": "v.",
+   "english": "to make, to cause"
+  },
+  {
+   "hanzi": "态度",
+   "pinyin": "tàidù",
+   "pos": "n.",
+   "english": "attitude"
+  },
+  {
+   "hanzi": "特点",
+   "pinyin": "tèdiǎn",
+   "pos": "n.",
+   "english": "characteristic"
+  },
+  {
+   "hanzi": "往往",
+   "pinyin": "wǎngwǎng",
+   "pos": "adv.",
+   "english": "often, usually"
+  },
+  {
+   "hanzi": "心情",
+   "pinyin": "xīnqíng",
+   "pos": "n.",
+   "english": "mood, state of mind"
+  },
+  {
+   "hanzi": "压力",
+   "pinyin": "yālì",
+   "pos": "n.",
+   "english": "pressure, stress"
+  },
+  {
+   "hanzi": "阳光",
+   "pinyin": "yángguāng",
+   "pos": "adj.",
+   "english": "optimistic, cheerful"
+  },
+  {
+   "hanzi": "因此",
+   "pinyin": "yīncǐ",
+   "pos": "conj.",
+   "english": "therefore, so"
+  },
+  {
+   "hanzi": "愉快",
+   "pinyin": "yúkuài",
+   "pos": "adj.",
+   "english": "glad, cheerful"
+  },
+  {
+   "hanzi": "证明",
+   "pinyin": "zhèngmíng",
+   "pos": "v.",
+   "english": "to prove"
+  },
+  {
+   "hanzi": "只要",
+   "pinyin": "zhǐyào",
+   "pos": "conj.",
+   "english": "as long as, provided"
+  }
+ ],
+ "9": [
+  {
+   "hanzi": "饼干",
+   "pinyin": "bǐnggān",
+   "pos": "n.",
+   "english": "biscuit"
+  },
+  {
+   "hanzi": "当时",
+   "pinyin": "dāngshí",
+   "pos": "n.",
+   "english": "then, at that time"
+  },
+  {
+   "hanzi": "得",
+   "pinyin": "děi",
+   "pos": "mod.",
+   "english": "must, have to"
+  },
+  {
+   "hanzi": "放弃",
+   "pinyin": "fàngqì",
+   "pos": "v.",
+   "english": "to give up"
+  },
+  {
+   "hanzi": "国际",
+   "pinyin": "guójì",
+   "pos": "n.",
+   "english": "international"
+  },
+  {
+   "hanzi": "过程",
+   "pinyin": "guòchéng",
+   "pos": "n.",
+   "english": "course, process"
+  },
+  {
+   "hanzi": "汗",
+   "pinyin": "hàn",
+   "pos": "n.",
+   "english": "sweat, perspiration"
+  },
+  {
+   "hanzi": "坚持",
+   "pinyin": "jiānchí",
+   "pos": "v.",
+   "english": "to insist, to persist"
+  },
+  {
+   "hanzi": "结果",
+   "pinyin": "jiéguǒ",
+   "pos": "n.",
+   "english": "result"
+  },
+  {
+   "hanzi": "经历",
+   "pinyin": "jīnglì",
+   "pos": "v.",
+   "english": "to go through, to experience"
+  },
+  {
+   "hanzi": "可是",
+   "pinyin": "kěshì",
+   "pos": "conj.",
+   "english": "but, however"
+  },
+  {
+   "hanzi": "理想",
+   "pinyin": "lǐxiǎng",
+   "pos": "n.",
+   "english": "ideal"
+  },
+  {
+   "hanzi": "难道",
+   "pinyin": "nándào",
+   "pos": "adv.",
+   "english": "used in a rhetorical question for emphasis"
+  },
+  {
+   "hanzi": "篇",
+   "pinyin": "piān",
+   "pos": "m.",
+   "english": "used for writings, papers or articles"
+  },
+  {
+   "hanzi": "轻松",
+   "pinyin": "qīngsōng",
+   "pos": "adj.",
+   "english": "relaxed, effortless"
+  },
+  {
+   "hanzi": "区别",
+   "pinyin": "qūbié",
+   "pos": "n.",
+   "english": "difference, distinction"
+  },
+  {
+   "hanzi": "取",
+   "pinyin": "qǔ",
+   "pos": "v.",
+   "english": "to gain, to seek"
+  },
+  {
+   "hanzi": "失败",
+   "pinyin": "shībài",
+   "pos": "v.",
+   "english": "to fail"
+  },
+  {
+   "hanzi": "随便",
+   "pinyin": "suíbiàn",
+   "pos": "adj.",
+   "english": "casual, at random"
+  },
+  {
+   "hanzi": "通过",
+   "pinyin": "tōngguò",
+   "pos": "prep.",
+   "english": "through, by means of"
+  },
+  {
+   "hanzi": "网球",
+   "pinyin": "wǎngqiú",
+   "pos": "n.",
+   "english": "tennis"
+  },
+  {
+   "hanzi": "许多",
+   "pinyin": "xǔduō",
+   "pos": "num.",
+   "english": "many, plenty of"
+  },
+  {
+   "hanzi": "赢",
+   "pinyin": "yíng",
+   "pos": "v.",
+   "english": "to win"
+  },
+  {
+   "hanzi": "勇敢",
+   "pinyin": "yǒnggǎn",
+   "pos": "adj.",
+   "english": "brave, courageous"
+  },
+  {
+   "hanzi": "暂时",
+   "pinyin": "zànshí",
+   "pos": "n.",
+   "english": "temporary, for the time being"
+  },
+  {
+   "hanzi": "正确",
+   "pinyin": "zhèngquè",
+   "pos": "adj.",
+   "english": "right, correct"
+  },
+  {
+   "hanzi": "至少",
+   "pinyin": "zhìshǎo",
+   "pos": "adv.",
+   "english": "at least"
+  },
+  {
+   "hanzi": "主意",
+   "pinyin": "zhǔyi",
+   "pos": "n.",
+   "english": "idea, plan"
+  },
+  {
+   "hanzi": "总结",
+   "pinyin": "zǒngjié",
+   "pos": "v.",
+   "english": "to sum up"
+  },
+  {
+   "hanzi": "作家",
+   "pinyin": "zuòjiā",
+   "pos": "n.",
+   "english": "writer"
+  }
+ ],
+ "10": [
+  {
+   "hanzi": "比如",
+   "pinyin": "bǐrú",
+   "pos": "v.",
+   "english": "for example, such as"
+  },
+  {
+   "hanzi": "不过",
+   "pinyin": "búguò",
+   "pos": "conj.",
+   "english": "but, yet"
+  },
+  {
+   "hanzi": "答案",
+   "pinyin": "dá'àn",
+   "pos": "n.",
+   "english": "answer, key"
+  },
+  {
+   "hanzi": "等",
+   "pinyin": "děng",
+   "pos": "part.",
+   "english": "etc., and so on"
+  },
+  {
+   "hanzi": "低",
+   "pinyin": "dī",
+   "pos": "adj.",
+   "english": "low"
+  },
+  {
+   "hanzi": "发展",
+   "pinyin": "fāzhǎn",
+   "pos": "v.",
+   "english": "to develop, to promote"
+  },
+  {
+   "hanzi": "翻译",
+   "pinyin": "fānyì",
+   "pos": "n.",
+   "english": "translator, interpreter"
+  },
+  {
+   "hanzi": "方向",
+   "pinyin": "fāngxiàng",
+   "pos": "n.",
+   "english": "direction, orientation"
+  },
+  {
+   "hanzi": "富",
+   "pinyin": "fù",
+   "pos": "adj.",
+   "english": "rich, wealthy"
+  },
+  {
+   "hanzi": "关键",
+   "pinyin": "guānjiàn",
+   "pos": "n.",
+   "english": "hinge, crux"
+  },
+  {
+   "hanzi": "建议",
+   "pinyin": "jiànyì",
+   "pos": "n.",
+   "english": "suggestion, advice"
+  },
+  {
+   "hanzi": "将来",
+   "pinyin": "jiānglái",
+   "pos": "n.",
+   "english": "future"
+  },
+  {
+   "hanzi": "经济",
+   "pinyin": "jīngjì",
+   "pos": "n.",
+   "english": "economy"
+  },
+  {
+   "hanzi": "空儿",
+   "pinyin": "kòngr",
+   "pos": "n.",
+   "english": "free time, spare time"
+  },
+  {
+   "hanzi": "困",
+   "pinyin": "kùn",
+   "pos": "adj.",
+   "english": "sleepy"
+  },
+  {
+   "hanzi": "拉",
+   "pinyin": "lā",
+   "pos": "v.",
+   "english": "to pull, to drag"
+  },
+  {
+   "hanzi": "礼拜天",
+   "pinyin": "lǐbàitiān",
+   "pos": "n.",
+   "english": "Sunday"
+  },
+  {
+   "hanzi": "母亲",
+   "pinyin": "mǔqīn",
+   "pos": "n.",
+   "english": "mother"
+  },
+  {
+   "hanzi": "穷",
+   "pinyin": "qióng",
+   "pos": "adj.",
+   "english": "poor, impoverished"
+  },
+  {
+   "hanzi": "确实",
+   "pinyin": "quèshí",
+   "pos": "adv.",
+   "english": "truly, indeed"
+  },
+  {
+   "hanzi": "硕士",
+   "pinyin": "shuòshì",
+   "pos": "n.",
+   "english": "Master, person who has a master's degree"
+  },
+  {
+   "hanzi": "糖",
+   "pinyin": "táng",
+   "pos": "n.",
+   "english": "sugar, candy"
+  },
+  {
+   "hanzi": "躺",
+   "pinyin": "tǎng",
+   "pos": "v.",
+   "english": "to lie (on one's back)"
+  },
+  {
+   "hanzi": "条件",
+   "pinyin": "tiáojiàn",
+   "pos": "n.",
+   "english": "condition"
+  },
+  {
+   "hanzi": "橡皮",
+   "pinyin": "xiàngpí",
+   "pos": "n.",
+   "english": "eraser, rubber"
+  },
+  {
+   "hanzi": "兴奋",
+   "pinyin": "xīngfèn",
+   "pos": "adj.",
+   "english": "excited"
+  },
+  {
+   "hanzi": "永远",
+   "pinyin": "yǒngyuǎn",
+   "pos": "adv.",
+   "english": "forever"
+  },
+  {
+   "hanzi": "优秀",
+   "pinyin": "yōuxiù",
+   "pos": "adj.",
+   "english": "excellent, outstanding"
+  },
+  {
+   "hanzi": "由于",
+   "pinyin": "yóuyú",
+   "pos": "conj.",
+   "english": "because, since"
+  },
+  {
+   "hanzi": "职业",
+   "pinyin": "zhíyè",
+   "pos": "n.",
+   "english": "occupation, profession"
+  }
+ ]
+}

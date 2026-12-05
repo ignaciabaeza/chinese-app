@@ -1,14 +1,16 @@
-// Single entry point for all lesson content. Add HSK 2/3/4 here later.
+// Single entry point for all lesson content. Add HSK 5+ here later.
 
 import type { HSKLevel, Lesson, LessonSummary, Word, CharacterTaught, GrammarPoint } from "@/lib/types";
 import { hsk1Lessons, hsk1Summaries } from "@/data/hsk1";
 import { hsk2Lessons, hsk2Summaries } from "@/data/hsk2";
+import { hsk3Lessons, hsk3Summaries } from "@/data/hsk3";
+import { hsk4Lessons, hsk4Summaries } from "@/data/hsk4";
 
 const LESSONS_BY_LEVEL: Record<HSKLevel, Lesson[]> = {
   1: hsk1Lessons,
   2: hsk2Lessons,
-  3: [],
-  4: [],
+  3: hsk3Lessons,
+  4: hsk4Lessons,
   5: [],
   6: [],
 };
@@ -16,8 +18,8 @@ const LESSONS_BY_LEVEL: Record<HSKLevel, Lesson[]> = {
 const SUMMARIES_BY_LEVEL: Record<HSKLevel, () => LessonSummary[]> = {
   1: hsk1Summaries,
   2: hsk2Summaries,
-  3: () => [],
-  4: () => [],
+  3: hsk3Summaries,
+  4: hsk4Summaries,
   5: () => [],
   6: () => [],
 };

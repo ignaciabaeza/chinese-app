@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getAuthFromRequest } from "@/lib/auth";
 import { getDeck } from "@/lib/decks";
+import { parseStudyLevel } from "@/lib/leitner-rules";
 import {
   CARD_TYPES,
   ensureSeededAll,
@@ -13,7 +14,7 @@ import {
  * GET /api/review/queue?type=recognition&limit=30&level=1&deck=12
  *
  * Up to `limit` cards to study now for one card type, optionally limited to an
- * HSK 2.0 level or to one of the user's decks (deck wins). Every call re-seeds
+ * HSK level (1–4) or to one of the user's decks (deck wins). Every call re-seeds
  * all card types idempotently, so new words, audio and deck entries get cards.
  */
 export async function GET(request: NextRequest) {
@@ -34,7 +35,7 @@ export async function GET(request: NextRequest) {
     if (!found) return NextResponse.json({ error: "Deck not found" }, { status: 404 });
     deck = { id: found.id, name: found.name };
   }
-  const hskLevel: 1 | 2 | null = deck ? null : levelParam === "1" ? 1 : levelParam === "2" ? 2 : null;
+  const hskLevel = deck ? null : parseStudyLevel(levelParam);
   const scope = { cardType, hskLevel, deckId: deck?.id ?? null };
 
   const seededByType = await ensureSeededAll(auth.userId);

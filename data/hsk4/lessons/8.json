@@ -1,0 +1,1017 @@
+{
+  "id": "hsk4-8",
+  "level": 4,
+  "number": 8,
+  "title": {
+    "hanzi": "美就在身边",
+    "pinyin": "Měi jiù zài shēnbiān",
+    "english": "Beauty is right beside you"
+  },
+  "theme": "Attitude & Everyday Beauty",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "压力很大",
+        "pinyin": "yālì hěn dà",
+        "english": "to be under a lot of pressure"
+      },
+      {
+        "hanzi": "放松一下",
+        "pinyin": "fàngsōng yíxià",
+        "english": "to relax a bit"
+      },
+      {
+        "hanzi": "心情愉快",
+        "pinyin": "xīnqíng yúkuài",
+        "english": "in a good mood"
+      },
+      {
+        "hanzi": "到处堵车",
+        "pinyin": "dàochù dǔ chē",
+        "english": "traffic jams everywhere"
+      },
+      {
+        "hanzi": "很美的景色",
+        "pinyin": "hěn měi de jǐngsè",
+        "english": "beautiful scenery"
+      },
+      {
+        "hanzi": "积极的态度",
+        "pinyin": "jījí de tàidù",
+        "english": "a positive attitude"
+      },
+      {
+        "hanzi": "有耐心",
+        "pinyin": "yǒu nàixīn",
+        "english": "to be patient"
+      },
+      {
+        "hanzi": "看亲戚",
+        "pinyin": "kàn qīnqi",
+        "english": "to visit relatives"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "在出租车上",
+        "english": "In a taxi"
+      },
+      "audioRef": "8-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "师傅，去大使馆，要多长时间？",
+          "pinyin": "Shīfu, qù dàshǐguǎn, yào duō cháng shíjiān?",
+          "english": "Driver, how long will it take to get to the embassy?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "平时二十分钟，可是现在是下班时间，到处都堵车。",
+          "pinyin": "Píngshí èrshí fēnzhōng, kěshì xiànzài shì xià bān shíjiān, dàochù dōu dǔ chē.",
+          "english": "Usually twenty minutes, but it's rush hour now — there are traffic jams everywhere."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "距离不远啊，怎么要这么久？",
+          "pinyin": "Jùlí bù yuǎn a, zěnme yào zhème jiǔ?",
+          "english": "It's not far, though. Why will it take so long?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "这条路车太多了。别着急，您要有点儿耐心。",
+          "pinyin": "Zhè tiáo lù chē tài duō le. Bié zháojí, nín yào yǒu diǎnr nàixīn.",
+          "english": "There are too many cars on this road. Don't worry — you'll need a little patience."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我四点要到那儿，来得及吗？",
+          "pinyin": "Wǒ sì diǎn yào dào nàr, láidejí ma?",
+          "english": "I need to be there at four. Will we make it?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "只要不再出别的事，应该来得及。",
+          "pinyin": "Zhǐyào bú zài chū bié de shì, yīnggāi láidejí.",
+          "english": "As long as nothing else goes wrong, we should make it."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "师傅，您每天都堵在路上，不烦吗？",
+          "pinyin": "Shīfu, nín měi tiān dōu dǔ zài lù shang, bù fán ma?",
+          "english": "Don't you get fed up being stuck in traffic every day?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我开了二十年车了。堵车的时候我就听听歌，心情好，时间也过得快。",
+          "pinyin": "Wǒ kāile èrshí nián chē le. Dǔ chē de shíhou wǒ jiù tīngting gē, xīnqíng hǎo, shíjiān yě guò de kuài.",
+          "english": "I've been driving for twenty years. When I'm stuck in traffic I listen to some songs — I stay in a good mood and time goes faster."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_8_shifu",
+          "hanzi": "师傅",
+          "pinyin": "shīfu",
+          "pos": "n.",
+          "english": "master; polite way to address a driver, cook or skilled worker"
+        },
+        {
+          "id": "hsk4_8_dashiguan",
+          "hanzi": "大使馆",
+          "pinyin": "dàshǐguǎn",
+          "pos": "n.",
+          "english": "embassy"
+        },
+        {
+          "id": "hsk4_8_daochu",
+          "hanzi": "到处",
+          "pinyin": "dàochù",
+          "pos": "adv.",
+          "english": "everywhere"
+        },
+        {
+          "id": "hsk4_8_duche",
+          "hanzi": "堵车",
+          "pinyin": "dǔ chē",
+          "pos": "v.",
+          "english": "traffic jam"
+        },
+        {
+          "id": "hsk4_8_juli",
+          "hanzi": "距离",
+          "pinyin": "jùlí",
+          "pos": "n.",
+          "english": "distance"
+        },
+        {
+          "id": "hsk4_8_naixin",
+          "hanzi": "耐心",
+          "pinyin": "nàixīn",
+          "pos": "n.",
+          "english": "patience; patient"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "考试以前",
+        "english": "Before the exam"
+      },
+      "audioRef": "8-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，你怎么了？好像不太高兴。",
+          "pinyin": "Wáng Míng, nǐ zěnme le? Hǎoxiàng bú tài gāoxìng.",
+          "english": "Wang Ming, what's up? You don't look very happy."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "下个星期就考试了，我压力特别大。",
+          "pinyin": "Xià ge xīngqī jiù kǎoshì le, wǒ yālì tèbié dà.",
+          "english": "The exam is next week, and I'm under a lot of pressure."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "来，吃块儿巧克力吧。听说巧克力能使人放松。",
+          "pinyin": "Lái, chī kuàir qiǎokèlì ba. Tīngshuō qiǎokèlì néng shǐ rén fàngsōng.",
+          "english": "Here, have a piece of chocolate. They say chocolate helps you relax."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "谢谢。可是我吃完更伤心了——我在减肥呢！",
+          "pinyin": "Xièxie. Kěshì wǒ chīwán gèng shāng xīn le — wǒ zài jiǎn féi ne!",
+          "english": "Thanks. But now I've eaten it I feel even worse — I'm on a diet!"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "压力大的时候，人往往会吃得更多。",
+          "pinyin": "Yālì dà de shíhou, rén wǎngwǎng huì chī de gèng duō.",
+          "english": "When people are stressed, they tend to eat more."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "可不是！那我们去跑跑步吧，运动也能使人放松。",
+          "pinyin": "Kě bú shì! Nà wǒmen qù pǎopao bù ba, yùndòng yě néng shǐ rén fàngsōng.",
+          "english": "Too true! Then let's go for a run — exercise helps you relax too."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好啊，走！跑完了再回来复习。",
+          "pinyin": "Hǎo a, zǒu! Pǎowánle zài huílai fùxí.",
+          "english": "Sure, let's go! We'll come back and revise after the run."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_8_yali",
+          "hanzi": "压力",
+          "pinyin": "yālì",
+          "pos": "n.",
+          "english": "pressure, stress"
+        },
+        {
+          "id": "hsk4_8_qiaokeli",
+          "hanzi": "巧克力",
+          "pinyin": "qiǎokèlì",
+          "pos": "n.",
+          "english": "chocolate"
+        },
+        {
+          "id": "hsk4_8_shi",
+          "hanzi": "使",
+          "pinyin": "shǐ",
+          "pos": "v.",
+          "english": "to make, to cause"
+        },
+        {
+          "id": "hsk4_8_fangsong",
+          "hanzi": "放松",
+          "pinyin": "fàngsōng",
+          "pos": "v.",
+          "english": "to relax"
+        },
+        {
+          "id": "hsk4_8_shangxin",
+          "hanzi": "伤心",
+          "pinyin": "shāng xīn",
+          "pos": "adj.",
+          "english": "sad, sorrowful"
+        },
+        {
+          "id": "hsk4_8_wangwang",
+          "hanzi": "往往",
+          "pinyin": "wǎngwǎng",
+          "pos": "adv.",
+          "english": "often, usually"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_8_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "看亲戚",
+        "english": "Visiting relatives"
+      },
+      "audioRef": "8-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "小美，你上个周末去哪儿了？",
+          "pinyin": "Xiǎoměi, nǐ shàng ge zhōumò qù nǎr le?",
+          "english": "Xiaomei, where did you go last weekend?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我去南方看亲戚了。那儿的景色特别美，到处都是花。",
+          "pinyin": "Wǒ qù nánfāng kàn qīnqi le. Nàr de jǐngsè tèbié měi, dàochù dōu shì huā.",
+          "english": "I went south to visit relatives. The scenery there is gorgeous — flowers everywhere."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "真羡慕你！这几天一直没有阳光。",
+          "pinyin": "Zhēn xiànmù nǐ! Zhè jǐ tiān yìzhí méiyǒu yángguāng.",
+          "english": "I'm so jealous! We haven't had any sunshine for days."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "那儿阳光很好，我们每天在河边散步，过得很愉快。",
+          "pinyin": "Nàr yángguāng hěn hǎo, wǒmen měi tiān zài hé biān sàn bù, guò de hěn yúkuài.",
+          "english": "It was really sunny there. We walked by the river every day and had a lovely time."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "发生了什么有意思的事吗？",
+          "pinyin": "Fāshēngle shénme yǒu yìsi de shì ma?",
+          "english": "Did anything fun happen?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "有一件事，现在回忆起来我还觉得很好笑：我们在河边吃饭，一只小狗跑过来，把我的蛋糕吃了！",
+          "pinyin": "Yǒu yí jiàn shì, xiànzài huíyì qilai wǒ hái juéde hěn hǎoxiào: wǒmen zài hé biān chī fàn, yì zhī xiǎo gǒu pǎo guolai, bǎ wǒ de dàngāo chī le!",
+          "english": "There's one thing I still find funny when I think back: we were eating by the river, and a little dog ran over and ate my cake!"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这一定是一个很好的回忆。",
+          "pinyin": "Zhè yídìng shì yí ge hěn hǎo de huíyì.",
+          "english": "That must be a lovely memory."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_8_qinqi",
+          "hanzi": "亲戚",
+          "pinyin": "qīnqi",
+          "pos": "n.",
+          "english": "relative, kinsfolk"
+        },
+        {
+          "id": "hsk4_8_jingse",
+          "hanzi": "景色",
+          "pinyin": "jǐngsè",
+          "pos": "n.",
+          "english": "scene, view"
+        },
+        {
+          "id": "hsk4_8_yangguang",
+          "hanzi": "阳光",
+          "pinyin": "yángguāng",
+          "pos": "adj.",
+          "english": "sunshine; sunny, cheerful"
+        },
+        {
+          "id": "hsk4_8_yukuai",
+          "hanzi": "愉快",
+          "pinyin": "yúkuài",
+          "pos": "adj.",
+          "english": "glad, cheerful"
+        },
+        {
+          "id": "hsk4_8_fasheng",
+          "hanzi": "发生",
+          "pinyin": "fāshēng",
+          "pos": "v.",
+          "english": "to happen, to take place"
+        },
+        {
+          "id": "hsk4_8_huiyi",
+          "hanzi": "回忆",
+          "pinyin": "huíyì",
+          "pos": "v.",
+          "english": "to recall; memory"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_8_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "什么样的人活得更长",
+        "english": "Who lives longer?"
+      },
+      "audioRef": "8-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "今天我们说一个问题：什么样的人活得更长？",
+          "pinyin": "Jīntiān wǒmen shuō yí ge wèntí: shénme yàng de rén huó de gèng cháng?",
+          "english": "Today let's talk about a question: what kind of people live longer?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我觉得是常常运动的人。",
+          "pinyin": "Wǒ juéde shì chángcháng yùndòng de rén.",
+          "english": "I think it's people who exercise a lot."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "运动很重要。但是科学研究证明，态度也很重要。",
+          "pinyin": "Yùndòng hěn zhòngyào. Dànshì kēxué yánjiū zhèngmíng, tàidù yě hěn zhòngyào.",
+          "english": "Exercise matters. But scientific research has shown that attitude matters too."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "您是说，积极的人活得更长？",
+          "pinyin": "Nín shì shuō, jījí de rén huó de gèng cháng?",
+          "english": "You mean positive people live longer?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "对。积极的人有一个特点：他们往往更容易看到生活中好的地方。",
+          "pinyin": "Duì. Jījí de rén yǒu yí ge tèdiǎn: tāmen wǎngwǎng gèng róngyì kàndào shēnghuó zhōng hǎo de dìfang.",
+          "english": "Yes. Positive people have one thing in common: they tend to notice the good side of life more easily."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "看来生命的长短不只是身体的问题。",
+          "pinyin": "Kànlái shēngmìng de chángduǎn bù zhǐ shì shēntǐ de wèntí.",
+          "english": "So how long we live isn't only about the body."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "没错。所以每天都要找一件让你高兴的事。",
+          "pinyin": "Méi cuò. Suǒyǐ měi tiān dōu yào zhǎo yí jiàn ràng nǐ gāoxìng de shì.",
+          "english": "Exactly. So find one thing every day that makes you happy."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_8_kexue",
+          "hanzi": "科学",
+          "pinyin": "kēxué",
+          "pos": "n.",
+          "english": "science"
+        },
+        {
+          "id": "hsk4_8_zhengming",
+          "hanzi": "证明",
+          "pinyin": "zhèngmíng",
+          "pos": "v.",
+          "english": "to prove"
+        },
+        {
+          "id": "hsk4_8_taidu",
+          "hanzi": "态度",
+          "pinyin": "tàidù",
+          "pos": "n.",
+          "english": "attitude"
+        },
+        {
+          "id": "hsk4_8_jiji",
+          "hanzi": "积极",
+          "pinyin": "jījí",
+          "pos": "adj.",
+          "english": "positive"
+        },
+        {
+          "id": "hsk4_8_tedian",
+          "hanzi": "特点",
+          "pinyin": "tèdiǎn",
+          "pos": "n.",
+          "english": "characteristic"
+        },
+        {
+          "id": "hsk4_8_shengming",
+          "hanzi": "生命",
+          "pinyin": "shēngmìng",
+          "pos": "n.",
+          "english": "life"
+        }
+      ]
+    },
+    {
+      "situationNumber": 5,
+      "title": {
+        "hanzi": "安娜的博客：每天一张照片",
+        "english": "Anna's blog: a photo a day"
+      },
+      "audioRef": "8-5",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "我以前觉得自己的生活没什么特别的：每天上课、做作业，一天跟一天差不多。",
+          "pinyin": "Wǒ yǐqián juéde zìjǐ de shēnghuó méi shénme tèbié de: měi tiān shàng kè, zuò zuòyè, yì tiān gēn yì tiān chàbuduō.",
+          "english": "I used to think there was nothing special about my life: classes and homework every day, one day much like the next."
+        },
+        {
+          "speaker": "",
+          "hanzi": "后来我发现，美就在我们身边，只是我们常常看不到。",
+          "pinyin": "Hòulái wǒ fāxiàn, měi jiù zài wǒmen shēnbiān, zhǐshì wǒmen chángcháng kàn bu dào.",
+          "english": "Later I realised that beauty is right next to us — we just often don't see it."
+        },
+        {
+          "speaker": "",
+          "hanzi": "从那天开始，我每天都照一张照片：可能是早上的阳光，也可能是路边的一朵小花。",
+          "pinyin": "Cóng nà tiān kāishǐ, wǒ měi tiān dōu zhào yì zhāng zhàopiàn: kěnéng shì zǎoshang de yángguāng, yě kěnéng shì lù biān de yì duǒ xiǎo huā.",
+          "english": "Since that day I've taken one photo every day: maybe the morning sunlight, maybe a little flower by the road."
+        },
+        {
+          "speaker": "",
+          "hanzi": "我的生活并不缺少美，只是我以前没有注意。只要用心看，美的东西到处都是。",
+          "pinyin": "Wǒ de shēnghuó bìng bù quēshǎo měi, zhǐshì wǒ yǐqián méiyǒu zhùyì. Zhǐyào yòng xīn kàn, měi de dōngxi dàochù dōu shì.",
+          "english": "My life doesn't lack beauty at all — I just didn't notice it before. As long as you really look, beautiful things are everywhere."
+        },
+        {
+          "speaker": "",
+          "hanzi": "因此，我的心情也越来越好了。现在，照照片已经成为我每天都要做的事。",
+          "pinyin": "Yīncǐ, wǒ de xīnqíng yě yuè lái yuè hǎo le. Xiànzài, zhào zhàopiàn yǐjīng chéngwéi wǒ měi tiān dōu yào zuò de shì.",
+          "english": "Because of this, my mood keeps getting better. Taking a photo has now become something I do every day."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_8_queshao",
+          "hanzi": "缺少",
+          "pinyin": "quēshǎo",
+          "pos": "v.",
+          "english": "to lack"
+        },
+        {
+          "id": "hsk4_8_zhiyao",
+          "hanzi": "只要",
+          "pinyin": "zhǐyào",
+          "pos": "conj.",
+          "english": "as long as, provided"
+        },
+        {
+          "id": "hsk4_8_yinci",
+          "hanzi": "因此",
+          "pinyin": "yīncǐ",
+          "pos": "conj.",
+          "english": "therefore, so"
+        },
+        {
+          "id": "hsk4_8_xinqing",
+          "hanzi": "心情",
+          "pinyin": "xīnqíng",
+          "pos": "n.",
+          "english": "mood, state of mind"
+        },
+        {
+          "id": "hsk4_8_chengwei",
+          "hanzi": "成为",
+          "pinyin": "chéngwéi",
+          "pos": "v.",
+          "english": "to become"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk4_8_g_shi",
+      "number": 1,
+      "title": {
+        "hanzi": "使",
+        "english": "使: To Make Someone Feel or Do"
+      },
+      "explanation": {
+        "hanzi": "“使”是动词，意思是“让、叫”，表示某个原因带来某种结果。格式是“A使B + 动词/形容词”。“使”比“让”正式，多用在书面语里。",
+        "english": "使 means \"to make, to cause\": A 使 B + verb/adjective — A makes B feel or do something. 运动能使人放松 \"Exercise makes people relax\". It works like 让 but sounds more formal and written; in casual speech people usually say 让. The thing after 使 is usually a feeling or state (高兴, 伤心, 放松, 紧张), not an order."
+      },
+      "examples": [
+        {
+          "hanzi": "这个消息使大家都很高兴。",
+          "pinyin": "Zhège xiāoxi shǐ dàjiā dōu hěn gāoxìng.",
+          "english": "This news made everyone very happy."
+        },
+        {
+          "hanzi": "运动能使人放松。",
+          "pinyin": "Yùndòng néng shǐ rén fàngsōng.",
+          "english": "Exercise helps people relax."
+        },
+        {
+          "hanzi": "他说的话使我很伤心。",
+          "pinyin": "Tā shuō de huà shǐ wǒ hěn shāng xīn.",
+          "english": "What he said made me very sad."
+        },
+        {
+          "hanzi": "阳光使房间里很舒服。",
+          "pinyin": "Yángguāng shǐ fángjiān li hěn shūfu.",
+          "english": "The sunshine made the room very pleasant."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "A（原因 Cause）",
+          "使",
+          "B",
+          "动词 / 形容词 Result"
+        ],
+        "rows": [
+          [
+            "这个消息",
+            "使",
+            "大家",
+            "很高兴"
+          ],
+          [
+            "运动",
+            "使",
+            "人",
+            "放松"
+          ],
+          [
+            "他的话",
+            "使",
+            "我",
+            "很伤心"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_8_g_zhiyao",
+      "number": 2,
+      "title": {
+        "hanzi": "只要……就……",
+        "english": "只要……就……: As Long As…"
+      },
+      "explanation": {
+        "hanzi": "“只要”是连词，表示有了这个条件就够了，就会有后面的结果。后面常常用“就”。",
+        "english": "只要……就…… means \"as long as…, then…\": the first part is a condition that is enough on its own to bring the result. 只要你有耐心，就能学好汉语 \"As long as you're patient, you can learn Chinese well\". Compare 只有……才…… (HSK 3), which says the condition is the ONLY way: 只要 is easy and enough, 只有 is necessary."
+      },
+      "examples": [
+        {
+          "hanzi": "只要你有耐心，就一定能学好汉语。",
+          "pinyin": "Zhǐyào nǐ yǒu nàixīn, jiù yídìng néng xuéhǎo Hànyǔ.",
+          "english": "As long as you're patient, you'll definitely learn Chinese well."
+        },
+        {
+          "hanzi": "只要不堵车，二十分钟就能到。",
+          "pinyin": "Zhǐyào bù dǔ chē, èrshí fēnzhōng jiù néng dào.",
+          "english": "As long as there's no traffic, we can get there in twenty minutes."
+        },
+        {
+          "hanzi": "只要明天天气好，我们就去爬山。",
+          "pinyin": "Zhǐyào míngtiān tiānqì hǎo, wǒmen jiù qù pá shān.",
+          "english": "As long as the weather's good tomorrow, we'll go hiking."
+        },
+        {
+          "hanzi": "只要用心看，美的东西到处都是。",
+          "pinyin": "Zhǐyào yòng xīn kàn, měi de dōngxi dàochù dōu shì.",
+          "english": "As long as you really look, beautiful things are everywhere."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "只要 + 条件 Condition",
+          "（主语）就 + 结果 Result"
+        ],
+        "rows": [
+          [
+            "只要你有耐心",
+            "就能学好汉语"
+          ],
+          [
+            "只要不堵车",
+            "二十分钟就能到"
+          ],
+          [
+            "只要天气好",
+            "我们就去爬山"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_8_g_kebushi",
+      "number": 3,
+      "title": {
+        "hanzi": "可不是",
+        "english": "可不是: Too True!"
+      },
+      "explanation": {
+        "hanzi": "“可不是”用在对话里，表示非常同意对方的话，意思是“就是这样”。后面常常再说一句，补充自己的看法。",
+        "english": "可不是 (also 可不是嘛) is a spoken reply meaning \"Exactly! / You can say that again!\" It looks negative but it means strong agreement with what the other person just said. Speakers often add a sentence of their own after it: A: 今天真热！B: 可不是，我出了一身汗。 It only works as a reply, never at the start of a conversation."
+      },
+      "examples": [
+        {
+          "hanzi": "A：今天真热啊！B：可不是，我都不想出门了。",
+          "pinyin": "Jīntiān zhēn rè a! Kě bú shì, wǒ dōu bù xiǎng chū mén le.",
+          "english": "A: It's really hot today! B: Tell me about it — I don't even want to go out."
+        },
+        {
+          "hanzi": "A：这条路堵车太严重了。B：可不是，我每天在路上要一个小时。",
+          "pinyin": "Zhè tiáo lù dǔ chē tài yánzhòng le. Kě bú shì, wǒ měi tiān zài lù shang yào yí ge xiǎoshí.",
+          "english": "A: The traffic on this road is terrible. B: You said it — I spend an hour on the road every day."
+        },
+        {
+          "hanzi": "A：压力大的时候，人往往吃得更多。B：可不是！",
+          "pinyin": "Yālì dà de shíhou, rén wǎngwǎng chī de gèng duō. Kě bú shì!",
+          "english": "A: When people are stressed, they tend to eat more. B: Too true!"
+        }
+      ]
+    },
+    {
+      "id": "hsk4_8_g_yinci",
+      "number": 4,
+      "title": {
+        "hanzi": "因此",
+        "english": "因此: Therefore"
+      },
+      "explanation": {
+        "hanzi": "“因此”是连词，用在后一个句子的开头，表示结果。前面可以用“因为、由于”。“因此”比“所以”正式。",
+        "english": "因此 means \"therefore, because of this\". It starts the clause that gives the result: 这条路常常堵车，因此我每天坐地铁 \"This road is often jammed, so I take the subway every day\". It's a little more formal than 所以 and common in writing. Don't put 因此 right after 因为 in the same breath as a pair like 因为……所以……; use it after a full sentence or clause."
+      },
+      "examples": [
+        {
+          "hanzi": "他每天都运动，因此身体很好。",
+          "pinyin": "Tā měi tiān dōu yùndòng, yīncǐ shēntǐ hěn hǎo.",
+          "english": "He exercises every day, so he's very healthy."
+        },
+        {
+          "hanzi": "这条路常常堵车，因此我每天坐地铁上班。",
+          "pinyin": "Zhè tiáo lù chángcháng dǔ chē, yīncǐ wǒ měi tiān zuò dìtiě shàng bān.",
+          "english": "This road is often jammed, so I take the subway to work every day."
+        },
+        {
+          "hanzi": "她很有耐心，因此孩子们都喜欢她。",
+          "pinyin": "Tā hěn yǒu nàixīn, yīncǐ háizimen dōu xǐhuan tā.",
+          "english": "She's very patient, so the children all like her."
+        },
+        {
+          "hanzi": "我开始注意身边的美，因此心情也好多了。",
+          "pinyin": "Wǒ kāishǐ zhùyì shēnbiān de měi, yīncǐ xīnqíng yě hǎo duō le.",
+          "english": "I started noticing the beauty around me, and so my mood got much better."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "原因 Cause",
+          "因此",
+          "结果 Result"
+        ],
+        "rows": [
+          [
+            "他每天都运动",
+            "因此",
+            "身体很好"
+          ],
+          [
+            "这条路常常堵车",
+            "因此",
+            "我坐地铁上班"
+          ],
+          [
+            "她很有耐心",
+            "因此",
+            "孩子们都喜欢她"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_8_g_wangwang",
+      "number": 5,
+      "title": {
+        "hanzi": "往往",
+        "english": "往往: Tends To"
+      },
+      "explanation": {
+        "hanzi": "“往往”是副词，表示根据以前的经验，在某种情况下常常出现某种结果。句子里一般要说出是什么情况，也不能用来说将来的事。",
+        "english": "往往 means \"tends to, usually (in this kind of situation)\". It sums up a pattern from experience, so the sentence normally names the situation: 压力大的时候，人往往吃得更多 \"When people are stressed, they tend to eat more\". Unlike 常常, it can't describe a plan or the future (✗我以后往往来) and doesn't fit a bare personal habit with no condition."
+      },
+      "examples": [
+        {
+          "hanzi": "周末的时候，这儿往往人很多。",
+          "pinyin": "Zhōumò de shíhou, zhèr wǎngwǎng rén hěn duō.",
+          "english": "At weekends it's usually crowded here."
+        },
+        {
+          "hanzi": "压力大的时候，人往往睡不好。",
+          "pinyin": "Yālì dà de shíhou, rén wǎngwǎng shuì bu hǎo.",
+          "english": "When people are under pressure, they often sleep badly."
+        },
+        {
+          "hanzi": "第一次见面，人往往有点儿紧张。",
+          "pinyin": "Dì yī cì jiàn miàn, rén wǎngwǎng yǒudiǎnr jǐnzhāng.",
+          "english": "The first time people meet, they tend to be a little nervous."
+        },
+        {
+          "hanzi": "积极的人往往更容易看到好的地方。",
+          "pinyin": "Jījí de rén wǎngwǎng gèng róngyì kàndào hǎo de dìfang.",
+          "english": "Positive people tend to see the good side more easily."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "情况 Situation",
+          "往往",
+          "结果 Usual result"
+        ],
+        "rows": [
+          [
+            "周末的时候",
+            "往往",
+            "人很多"
+          ],
+          [
+            "压力大的时候，人",
+            "往往",
+            "睡不好"
+          ],
+          [
+            "第一次见面，人",
+            "往往",
+            "有点儿紧张"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文1—4。",
+        "english": "In pairs, read Texts 1–4 aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据课文回答问题。",
+        "english": "Answer the questions about the texts."
+      },
+      "items": [
+        {
+          "hanzi": "师傅堵车的时候做什么？",
+          "pinyin": "Shīfu dǔ chē de shíhou zuò shénme?",
+          "english": "What does the driver do when he's stuck in traffic?"
+        },
+        {
+          "hanzi": "王明为什么压力很大？他们最后做什么了？",
+          "pinyin": "Wáng Míng wèi shénme yālì hěn dà? Tāmen zuìhòu zuò shénme le?",
+          "english": "Why is Wang Ming stressed? What do they do in the end?"
+        },
+        {
+          "hanzi": "小美在南方发生了什么好笑的事？",
+          "pinyin": "Xiǎoměi zài nánfāng fāshēngle shénme hǎoxiào de shì?",
+          "english": "What funny thing happened to Xiaomei in the south?"
+        },
+        {
+          "hanzi": "积极的人有什么特点？",
+          "pinyin": "Jījí de rén yǒu shénme tèdiǎn?",
+          "english": "What do positive people have in common?"
+        },
+        {
+          "hanzi": "安娜每天做什么？为什么她的心情越来越好？",
+          "pinyin": "Ānnà měi tiān zuò shénme? Wèi shénme tā de xīnqíng yuè lái yuè hǎo?",
+          "english": "What does Anna do every day? Why is her mood getting better?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用“使、只要、因此、往往、耐心、压力”填空。",
+        "english": "Fill in the blanks with 使, 只要, 因此, 往往, 耐心 or 压力."
+      },
+      "items": [
+        {
+          "hanzi": "听音乐能____人放松。",
+          "english": "Listening to music helps people relax.",
+          "blank": "使"
+        },
+        {
+          "hanzi": "____你每天练习，就一定会进步。",
+          "english": "As long as you practise every day, you'll definitely improve.",
+          "blank": "只要"
+        },
+        {
+          "hanzi": "他找到了一个好工作，____心情特别好。",
+          "english": "He found a good job, so he's in a great mood.",
+          "blank": "因此"
+        },
+        {
+          "hanzi": "刚到一个新城市的时候，人____会觉得很不习惯。",
+          "english": "When people first arrive in a new city, they tend to feel out of place.",
+          "blank": "往往"
+        },
+        {
+          "hanzi": "教孩子要有____，别着急。",
+          "english": "Teaching children takes patience — don't rush.",
+          "blank": "耐心"
+        },
+        {
+          "hanzi": "快考试了，大家的____都很大。",
+          "english": "The exams are coming, and everyone is under a lot of pressure.",
+          "blank": "压力"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question or comment with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "现在去大使馆来得及吗？ — 只要不堵车，就来得及。",
+          "pinyin": "Xiànzài qù dàshǐguǎn láidejí ma? — Zhǐyào bù dǔ chē, jiù láidejí.",
+          "english": "Can we still make it to the embassy? — As long as there's no traffic, yes."
+        },
+        {
+          "hanzi": "最近工作太多了，我累得不想说话了。 — 可不是，周末我们去放松一下吧。",
+          "pinyin": "Zuìjìn gōngzuò tài duō le, wǒ lèi de bù xiǎng shuō huà le. — Kě bú shì, zhōumò wǒmen qù fàngsōng yíxià ba.",
+          "english": "There's been so much work lately — I'm too tired to talk. — Tell me about it. Let's go and relax this weekend."
+        },
+        {
+          "hanzi": "你上个周末去哪儿了？ — 我去看亲戚了。",
+          "pinyin": "Nǐ shàng ge zhōumò qù nǎr le? — Wǒ qù kàn qīnqi le.",
+          "english": "Where did you go last weekend? — I went to visit relatives."
+        },
+        {
+          "hanzi": "你为什么每天照一张照片？ — 因为这样能使我发现生活中的美。",
+          "pinyin": "Nǐ wèi shénme měi tiān zhào yì zhāng zhàopiàn? — Yīnwèi zhèyàng néng shǐ wǒ fāxiàn shēnghuó zhōng de měi.",
+          "english": "Why do you take a photo every day? — Because it makes me notice the beauty in life."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "说一说你自己。",
+        "english": "Talk about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你压力大的时候往往做什么？",
+          "pinyin": "Nǐ yālì dà de shíhou wǎngwǎng zuò shénme?",
+          "english": "What do you tend to do when you're stressed?"
+        },
+        {
+          "hanzi": "什么事能使你的心情变好？",
+          "pinyin": "Shénme shì néng shǐ nǐ de xīnqíng biàn hǎo?",
+          "english": "What puts you in a better mood?"
+        },
+        {
+          "hanzi": "你身边有什么美的东西？",
+          "pinyin": "Nǐ shēnbiān yǒu shénme měi de dōngxi?",
+          "english": "What beautiful things are there around you?"
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk4_8_c_xin",
+        "hanzi": "心",
+        "pinyin": "xīn",
+        "meaning": "heart, mind",
+        "etymology": "A picture of the heart, with its chambers drawn as dots and curves. The ancient Chinese thought we feel and think with the heart, so 心 appears in words for feelings: 心情 (mood), 伤心 (sad), 耐心 (patience). On the left of a character it stands upright as 忄.",
+        "strokeCount": 4
+      },
+      {
+        "id": "hsk4_8_c_che",
+        "hanzi": "车",
+        "pinyin": "chē",
+        "meaning": "vehicle, cart",
+        "etymology": "The old form was a cart seen from above: a box on an axle with two wheels. The simplified form keeps the axle running through the middle. It appears in 堵车 (traffic jam) and gives the meaning to 转 (to turn) and 辆 (measure word for vehicles).",
+        "strokeCount": 4
+      },
+      {
+        "id": "hsk4_8_c_sheng",
+        "hanzi": "生",
+        "pinyin": "shēng",
+        "meaning": "to grow, to be born, life",
+        "etymology": "A young plant pushing up out of the ground: the bottom line is the earth. From \"to grow\" came \"to be born\" and \"life\", as in 生命 (life), 生活 (daily life) and 发生 (to happen — \"to come into being\").",
+        "strokeCount": 5
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "忄",
+        "pinyin": "shù xīn páng",
+        "english": "heart, standing (related to feelings)",
+        "examples": [
+          "情 qíng (feeling; 心情 mood)",
+          "快 kuài (happy; 愉快 cheerful)",
+          "忙 máng (busy)",
+          "慢 màn (slow)"
+        ]
+      },
+      {
+        "hanzi": "土",
+        "pinyin": "tí tǔ páng",
+        "english": "earth (related to soil, ground and places)",
+        "examples": [
+          "堵 dǔ (to block; 堵车 traffic jam)",
+          "地 dì (ground)",
+          "城 chéng (city)",
+          "场 chǎng (open space; 机场 airport)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，谈谈压力、态度和生活中的美。",
+      "english": "In pairs, talk about stress, attitude and the beauty in everyday life."
+    },
+    "activities": [
+      "Stress tips: list three things that make you stressed and three things that help (……能使我放松). Share the best tip with the class.",
+      "Too true!: one partner complains about traffic, weather or homework; the other agrees with 可不是 and adds a sentence.",
+      "Photo a day: show (or describe) a photo of something beautiful near your home or school and explain why you chose it, using 只要 and 因此.",
+      "Good memory: tell your partner about a happy trip or visit to relatives, using 发生, 回忆 and 愉快."
+    ]
+  },
+  "saying": {
+    "hanzi": "笑一笑，十年少",
+    "pinyin": "Xiào yi xiào, shí nián shào",
+    "english": "Laugh a little and you'll be ten years younger.",
+    "meaning": "A cheerful rhyme saying that a good laugh keeps you young. People use it to cheer up a friend who looks worried or to say that a positive attitude is the best medicine. Its gloomy twin is 愁一愁，白了头 — \"worry a little and your hair turns white\"."
+  }
+}

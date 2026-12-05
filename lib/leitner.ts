@@ -5,7 +5,25 @@
 import "server-only";
 import { pool } from "@/lib/db";
 import { getUserDay } from "@/lib/user-time";
-import { nextBox, TOP_BOX } from "@/lib/leitner-rules";
+import { nextBox, TOP_BOX, STUDY_LEVELS, type StudyLevel } from "@/lib/leitner-rules";
+
+/**
+ * SQL condition on `words` alias `w`: the word is on the study list — an
+ * HSK 1–4 word (HSK 2.0 level) or a word taught in a course lesson.
+ */
+export const STUDY_WORD_SQL = `(w.hsk2_level IN (${STUDY_LEVELS.join(", ")})
+  OR w.id IN (SELECT word_id FROM lesson_words))`;
+
+/**
+ * SQL condition on `words` alias `w` for one level whose number is parameter
+ * `$n`: the level's HSK 2.0 list plus the words of that level's lessons.
+ */
+export function studyLevelSql(n: number): string {
+  return `(w.hsk2_level = $${n}::int
+    OR w.id IN (SELECT lw.word_id FROM lesson_words lw
+                JOIN lessons l ON l.id = lw.lesson_id
+                WHERE l.book = 'hsk' || $${n}::int))`;
+}
 
 export type CardType = "recognition" | "listening" | "writing";
 export const CARD_TYPES: CardType[] = ["recognition", "listening", "writing"];
@@ -34,8 +52,8 @@ export interface ReviewCard {
 /** Which cards a queue or stats call covers. */
 export interface Scope {
   cardType: CardType;
-  /** Only words at this HSK 2.0 level. */
-  hskLevel?: 1 | 2 | null;
+  /** Only words of this HSK level (its HSK 2.0 list + its course lessons). */
+  hskLevel?: StudyLevel | null;
   /** Only the words of this user deck (ownership is checked by the caller). */
   deckId?: number | null;
 }
@@ -43,8 +61,8 @@ export interface Scope {
 // ─── Seeding ─────────────────────────────────────────────────────────────────
 
 /**
- * Create the cards of one type for every HSK 1–2 word and every word in the
- * user's decks. Idempotent (ON CONFLICT), so it runs on every queue fetch and
+ * Create the cards of one type for every study-list word (STUDY_WORD_SQL:
+ * HSK 1–4 + course lesson words) and every word in the user's decks. Idempotent (ON CONFLICT), so it runs on every queue fetch and
  * picks up new words, new audio and new deck entries. Listening cards need
  * audio, so custom deck words get none; writing cards need a Chinese character.
  */
@@ -52,9 +70,9 @@ export async function ensureSeeded(userId: string, cardType: CardType): Promise<
   const listening = cardType === "listening";
   const hsk = await pool.query(
     `INSERT INTO cards (user_id, word_id, card_type, due)
-     SELECT $1, id, $2, NOW()
-     FROM words
-     WHERE hsk2_level IN (1, 2) ${listening ? "AND audio_path IS NOT NULL" : ""}
+     SELECT $1, w.id, $2, NOW()
+     FROM words w
+     WHERE ${STUDY_WORD_SQL} ${listening ? "AND w.audio_path IS NOT NULL" : ""}
      ON CONFLICT DO NOTHING`,
     [userId, cardType],
   );
@@ -99,7 +117,7 @@ const SCOPED_CARDS = `
   LEFT JOIN user_deck_cards dc ON dc.id = c.deck_card_id
   WHERE c.user_id = $1 AND c.card_type = $2
     AND ($2 <> 'listening' OR w.audio_path IS NOT NULL)
-    AND ($3::int IS NULL OR w.hsk2_level = $3)
+    AND ($3::int IS NULL OR ${studyLevelSql(3)})
     AND ($4::int IS NULL
          OR c.word_id IN (SELECT word_id FROM user_deck_cards WHERE deck_id = $4)
          OR c.deck_card_id IN (SELECT id FROM user_deck_cards WHERE deck_id = $4))`;

@@ -9,7 +9,7 @@ import { useState } from "react";
 import HanziAnimation from "@/components/HanziAnimation";
 import type { Lesson, Exercise } from "@/lib/types";
 
-export type LessonExtras = Pick<Lesson, "exercises" | "pinyinSection" | "characters" | "application" | "culture">;
+export type LessonExtras = Pick<Lesson, "exercises" | "pinyinSection" | "characters" | "application" | "saying" | "culture">;
 
 const INK = "var(--text-parchment)";
 const SOFT = "#7A6855";
@@ -19,7 +19,7 @@ export default function PracticeStep({ extras }: { extras: LessonExtras | null }
   if (!extras) {
     return <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>No extra practice for this lesson yet.</p>;
   }
-  const { exercises, pinyinSection, characters, application, culture } = extras;
+  const { exercises, pinyinSection, characters, application, saying, culture } = extras;
   const hasChars = Boolean(characters?.strokes?.length || characters?.singleComponentChars?.length || characters?.radicals?.length);
 
   return (
@@ -132,6 +132,17 @@ export default function PracticeStep({ extras }: { extras: LessonExtras | null }
                 {application.activities.map((a, i) => <li key={i}>{a}</li>)}
               </ul>
             )}
+          </Card>
+        </Section>
+      )}
+
+      {saying && (
+        <Section title="Saying" hanzi="俗语">
+          <Card>
+            <div className="font-display text-xl" style={{ color: INK }}>{saying.hanzi}</div>
+            <div className="font-pinyin text-base" style={{ color: SOFT }}>{saying.pinyin}</div>
+            <div className="text-xs mt-1" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>“{saying.english}”</div>
+            <p className="text-sm mt-2" style={{ color: SOFT, fontFamily: "Spectral, serif" }}>{saying.meaning}</p>
           </Card>
         </Section>
       )}

@@ -1,0 +1,740 @@
+{
+  "id": "hsk3-3",
+  "level": 3,
+  "number": 3,
+  "title": {
+    "hanzi": "桌子上放着花",
+    "pinyin": "Zhuōzi shang fàngzhe huā",
+    "english": "There are flowers on the table"
+  },
+  "theme": "Shopping & Choices",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "一件衬衫",
+        "pinyin": "yí jiàn chènshān",
+        "english": "a shirt"
+      },
+      {
+        "hanzi": "一条裤子",
+        "pinyin": "yì tiáo kùzi",
+        "english": "a pair of trousers"
+      },
+      {
+        "hanzi": "绿色",
+        "pinyin": "lǜsè",
+        "english": "green"
+      },
+      {
+        "hanzi": "一百元",
+        "pinyin": "yìbǎi yuán",
+        "english": "one hundred yuan"
+      },
+      {
+        "hanzi": "去爬山",
+        "pinyin": "qù pá shān",
+        "english": "to go hiking in the mountains"
+      },
+      {
+        "hanzi": "很甜",
+        "pinyin": "hěn tián",
+        "english": "very sweet"
+      },
+      {
+        "hanzi": "新鲜的水果",
+        "pinyin": "xīnxiān de shuǐguǒ",
+        "english": "fresh fruit"
+      },
+      {
+        "hanzi": "红色的花",
+        "pinyin": "hóngsè de huā",
+        "english": "red flowers"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "在商店",
+        "english": "At a clothes shop"
+      },
+      "audioRef": "3-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你好，这件绿色的衬衫多少钱？",
+          "pinyin": "Nǐ hǎo, zhè jiàn lǜsè de chènshān duōshao qián?",
+          "english": "Hello, how much is this green shirt?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "一百五十元。您可以穿一下。",
+          "pinyin": "Yìbǎi wǔshí yuán. Nín kěyǐ chuān yíxià.",
+          "english": "One hundred and fifty yuan. You're welcome to try it on."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "很舒服，颜色也很漂亮。这条裤子呢？",
+          "pinyin": "Hěn shūfu, yánsè yě hěn piàoliang. Zhè tiáo kùzi ne?",
+          "english": "It's very comfortable, and the color is lovely. What about these trousers?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "这条两百元。衬衫和裤子一起买，三百元。",
+          "pinyin": "Zhè tiáo liǎngbǎi yuán. Chènshān hé kùzi yìqǐ mǎi, sānbǎi yuán.",
+          "english": "Those are two hundred. If you buy the shirt and trousers together, it's three hundred."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "真便宜！我都要了。",
+          "pinyin": "Zhēn piányi! Wǒ dōu yào le.",
+          "english": "What a bargain! I'll take both."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_3_lu",
+          "hanzi": "绿",
+          "pinyin": "lǜ",
+          "pos": "adj.",
+          "english": "green"
+        },
+        {
+          "id": "hsk3_3_chenshan",
+          "hanzi": "衬衫",
+          "pinyin": "chènshān",
+          "pos": "n.",
+          "english": "shirt"
+        },
+        {
+          "id": "hsk3_3_yuan",
+          "hanzi": "元",
+          "pinyin": "yuán",
+          "pos": "m.",
+          "english": "yuan (unit of money)"
+        },
+        {
+          "id": "hsk3_3_shufu",
+          "hanzi": "舒服",
+          "pinyin": "shūfu",
+          "pos": "adj.",
+          "english": "comfortable"
+        },
+        {
+          "id": "hsk3_3_tiao",
+          "hanzi": "条",
+          "pinyin": "tiáo",
+          "pos": "m.",
+          "english": "used for trousers, skirts, fish, roads, etc."
+        },
+        {
+          "id": "hsk3_3_kuzi",
+          "hanzi": "裤子",
+          "pinyin": "kùzi",
+          "pos": "n.",
+          "english": "trousers, pants"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "周末去哪儿",
+        "english": "Where to go at the weekend"
+      },
+      "audioRef": "3-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "小美，星期六我们去爬山还是去游泳？",
+          "pinyin": "Xiǎoměi, xīngqīliù wǒmen qù pá shān háishi qù yóuyǒng?",
+          "english": "Xiaomei, shall we go hiking or swimming on Saturday?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "去爬山吧。明天天气会很好。",
+          "pinyin": "Qù pá shān ba. Míngtiān tiānqì huì hěn hǎo.",
+          "english": "Let's go hiking. The weather should be good tomorrow."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我们早上去还是下午去？",
+          "pinyin": "Wǒmen zǎoshang qù háishi xiàwǔ qù?",
+          "english": "Shall we go in the morning or the afternoon?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "早上吧，八点或者九点都可以。",
+          "pinyin": "Zǎoshang ba, bā diǎn huòzhě jiǔ diǎn dōu kěyǐ.",
+          "english": "The morning. Eight or nine o'clock, either is fine."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好。山上的路不好走，你要小心。",
+          "pinyin": "Hǎo. Shān shang de lù bù hǎo zǒu, nǐ yào xiǎoxīn.",
+          "english": "OK. The paths on the mountain are rough, so be careful."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "放心吧，我爬过很多次山了。",
+          "pinyin": "Fàngxīn ba, wǒ páguo hěn duō cì shān le.",
+          "english": "Don't worry, I've been hiking lots of times."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_3_pashan",
+          "hanzi": "爬山",
+          "pinyin": "pá shān",
+          "pos": "v.",
+          "english": "to climb a mountain"
+        },
+        {
+          "id": "hsk3_3_haishi",
+          "hanzi": "还是",
+          "pinyin": "háishi",
+          "pos": "conj.",
+          "english": "or (in questions)"
+        },
+        {
+          "id": "hsk3_3_huozhe",
+          "hanzi": "或者",
+          "pinyin": "huòzhě",
+          "pos": "conj.",
+          "english": "or"
+        },
+        {
+          "id": "hsk3_3_xiaoxin",
+          "hanzi": "小心",
+          "pinyin": "xiǎoxīn",
+          "pos": "adj.",
+          "english": "careful"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_3_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "在朋友家",
+        "english": "At a friend's home"
+      },
+      "audioRef": "3-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，快进来！桌子上放着很多饮料，你想喝什么？",
+          "pinyin": "Ānnà, kuài jìnlai! Zhuōzi shang fàngzhe hěn duō yǐnliào, nǐ xiǎng hē shénme?",
+          "english": "Anna, come on in! There are lots of drinks on the table. What would you like?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "有没有不太甜的？",
+          "pinyin": "Yǒu méiyǒu bú tài tián de?",
+          "english": "Is there anything not too sweet?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "有茶，也有牛奶。",
+          "pinyin": "Yǒu chá, yě yǒu niúnǎi.",
+          "english": "There's tea, and there's milk too."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我喝茶吧。这些水果真新鲜！",
+          "pinyin": "Wǒ hē chá ba. Zhèxiē shuǐguǒ zhēn xīnxiān!",
+          "english": "I'll have tea. This fruit is really fresh!"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "是今天早上买的。我只买了一点儿，你多吃一些。",
+          "pinyin": "Shì jīntiān zǎoshang mǎi de. Wǒ zhǐ mǎile yìdiǎnr, nǐ duō chī yìxiē.",
+          "english": "I bought it this morning. I only got a little, so have plenty."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_3_fang",
+          "hanzi": "放",
+          "pinyin": "fàng",
+          "pos": "v.",
+          "english": "to put, to place"
+        },
+        {
+          "id": "hsk3_3_yinliao",
+          "hanzi": "饮料",
+          "pinyin": "yǐnliào",
+          "pos": "n.",
+          "english": "drink, beverage"
+        },
+        {
+          "id": "hsk3_3_tian",
+          "hanzi": "甜",
+          "pinyin": "tián",
+          "pos": "adj.",
+          "english": "sweet"
+        },
+        {
+          "id": "hsk3_3_xinxian",
+          "hanzi": "新鲜",
+          "pinyin": "xīnxiān",
+          "pos": "adj.",
+          "english": "fresh"
+        },
+        {
+          "id": "hsk3_3_zhi",
+          "hanzi": "只",
+          "pinyin": "zhǐ",
+          "pos": "adv.",
+          "english": "only"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_3_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "老师的生日",
+        "english": "The teacher's birthday"
+      },
+      "audioRef": "3-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "明天是刘老师的生日，我们送她什么？",
+          "pinyin": "Míngtiān shì Liú lǎoshī de shēngrì, wǒmen sòng tā shénme?",
+          "english": "Tomorrow is Teacher Liu's birthday. What shall we give her?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "送花吧。我记得她的房间里放着很多花。",
+          "pinyin": "Sòng huā ba. Wǒ jìde tā de fángjiān li fàngzhe hěn duō huā.",
+          "english": "Let's give her flowers. I remember there are lots of flowers in her room."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好！买红色的还是粉色的？",
+          "pinyin": "Hǎo! Mǎi hóngsè de háishi fěnsè de?",
+          "english": "Good idea! Red ones or pink ones?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "红色的吧，她会喜欢的。",
+          "pinyin": "Hóngsè de ba, tā huì xǐhuan de.",
+          "english": "Red, I think. She'll love them."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那下了课我们就去买。",
+          "pinyin": "Nà xiàle kè wǒmen jiù qù mǎi.",
+          "english": "Then let's go and buy them right after class."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_3_jide",
+          "hanzi": "记得",
+          "pinyin": "jìde",
+          "pos": "v.",
+          "english": "to remember"
+        },
+        {
+          "id": "hsk3_3_hua",
+          "hanzi": "花",
+          "pinyin": "huā",
+          "pos": "n.",
+          "english": "flower"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_3_pn_liulaoshi",
+          "hanzi": "刘老师",
+          "pinyin": "Liú lǎoshī",
+          "english": "Teacher Liu"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk3_3_g_haishi_huozhe",
+      "number": 1,
+      "title": {
+        "hanzi": "\"还是\"和\"或者\"",
+        "english": "Two Words for \"Or\": 还是 vs 或者"
+      },
+      "explanation": {
+        "hanzi": "\"还是\"和\"或者\"都表示选择。\"还是\"用在疑问句里，问对方选哪个；\"或者\"用在陈述句里，表示哪个都可以。",
+        "english": "Chinese has two words for \"or\". Use 还是 in questions, when you want the other person to choose: 你喝茶还是喝咖啡？ \"Tea or coffee?\" — the question needs no 吗. Use 或者 in statements, when either option is fine: 八点或者九点都可以 \"eight or nine, either is fine\". After 不知道 / 想一想 the clause is a hidden question, so 还是 is used there too: 我不知道他是中国人还是美国人."
+      },
+      "examples": [
+        {
+          "hanzi": "你喝茶还是喝咖啡？",
+          "pinyin": "Nǐ hē chá háishi hē kāfēi?",
+          "english": "Would you like tea or coffee?"
+        },
+        {
+          "hanzi": "我们星期六或者星期天去吧。",
+          "pinyin": "Wǒmen xīngqīliù huòzhě xīngqītiān qù ba.",
+          "english": "Let's go on Saturday or Sunday."
+        },
+        {
+          "hanzi": "你是坐公共汽车来的，还是坐出租车来的？",
+          "pinyin": "Nǐ shì zuò gōnggòng qìchē lái de, háishi zuò chūzūchē lái de?",
+          "english": "Did you come by bus or by taxi?"
+        },
+        {
+          "hanzi": "我不知道他是老师还是学生。",
+          "pinyin": "Wǒ bù zhīdào tā shì lǎoshī háishi xuésheng.",
+          "english": "I don't know whether he's a teacher or a student."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "",
+          "A",
+          "还是 / 或者",
+          "B"
+        ],
+        "rows": [
+          [
+            "Question",
+            "喝茶",
+            "还是",
+            "喝咖啡？"
+          ],
+          [
+            "Statement",
+            "八点",
+            "或者",
+            "九点都可以。"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_3_g_existence_zhe",
+      "number": 2,
+      "title": {
+        "hanzi": "存在的表达：地方＋动词＋着＋数量＋名词",
+        "english": "Saying What Is Somewhere: Place + Verb 着 + Number + Noun"
+      },
+      "explanation": {
+        "hanzi": "\"地方＋动词＋着＋数量词＋名词\"表示某个地方存在什么东西或者人，以及它们存在的样子。常用的动词有\"放、坐、站、写\"等。",
+        "english": "To describe a scene — what is where, and in what position — start with the place, then a verb + 着, then the thing: 桌子上放着很多饮料 \"on the table there are lots of drinks (placed)\". Compared with plain 有, the verb tells you how the thing is there: 放着 placed, 坐着 sitting, 写着 written. The place comes first and has no 在 in front. The thing is usually new information, so it often has a number or 很多 / 一些."
+      },
+      "examples": [
+        {
+          "hanzi": "桌子上放着很多饮料。",
+          "pinyin": "Zhuōzi shang fàngzhe hěn duō yǐnliào.",
+          "english": "There are lots of drinks on the table."
+        },
+        {
+          "hanzi": "她的房间里放着很多花。",
+          "pinyin": "Tā de fángjiān li fàngzhe hěn duō huā.",
+          "english": "There are lots of flowers in her room."
+        },
+        {
+          "hanzi": "教室里坐着二十个学生。",
+          "pinyin": "Jiàoshì li zuòzhe èrshí ge xuésheng.",
+          "english": "Twenty students are sitting in the classroom."
+        },
+        {
+          "hanzi": "门上写着\"欢迎\"两个字。",
+          "pinyin": "Mén shang xiězhe \"huānyíng\" liǎng ge zì.",
+          "english": "The word \"welcome\" is written on the door."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "地方 Place",
+          "动词 Verb + 着",
+          "数量 Number",
+          "名词 Noun"
+        ],
+        "rows": [
+          [
+            "桌子上",
+            "放着",
+            "很多",
+            "饮料"
+          ],
+          [
+            "教室里",
+            "坐着",
+            "二十个",
+            "学生"
+          ],
+          [
+            "椅子上",
+            "放着",
+            "一件",
+            "衬衫"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_3_g_hui_possibility",
+      "number": 3,
+      "title": {
+        "hanzi": "\"会\"表示可能",
+        "english": "会 for Likelihood: \"Will Probably\""
+      },
+      "explanation": {
+        "hanzi": "\"会＋动词\"可以表示将来有可能发生，是说话人的估计。句子后面常常加\"的\"，表示很肯定。否定是\"不会\"。",
+        "english": "You already know 会 as \"can (a learned skill)\": 我会说汉语. 会 also predicts what is likely to happen: 明天会下雨 \"it'll probably rain tomorrow\". It is the speaker's guess, not a plan. Adding 的 at the end makes the guess sound sure: 她会喜欢的 \"she's sure to like it\". The negative is 不会: 他不会来了 \"he won't come now\". Ask with 会……吗？"
+      },
+      "examples": [
+        {
+          "hanzi": "明天会下雨吗？",
+          "pinyin": "Míngtiān huì xià yǔ ma?",
+          "english": "Will it rain tomorrow?"
+        },
+        {
+          "hanzi": "红色的花，她会喜欢的。",
+          "pinyin": "Hóngsè de huā, tā huì xǐhuan de.",
+          "english": "She's sure to like red flowers."
+        },
+        {
+          "hanzi": "这么晚了，他不会来了。",
+          "pinyin": "Zhème wǎn le, tā bú huì lái le.",
+          "english": "It's so late, he won't come now."
+        },
+        {
+          "hanzi": "别着急，你会找到的。",
+          "pinyin": "Bié zháojí, nǐ huì zhǎodào de.",
+          "english": "Don't worry, you'll find it."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "(不) 会",
+          "动词 Verb",
+          "(的)"
+        ],
+        "rows": [
+          [
+            "明天",
+            "会",
+            "下雨",
+            ""
+          ],
+          [
+            "她",
+            "会",
+            "喜欢",
+            "的"
+          ],
+          [
+            "他",
+            "不会",
+            "来",
+            "了"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据你的情况回答问题。",
+        "english": "Answer the questions about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你喜欢绿色还是红色？",
+          "pinyin": "Nǐ xǐhuan lǜsè háishi hóngsè?",
+          "english": "Do you prefer green or red?"
+        },
+        {
+          "hanzi": "你喜欢喝甜的饮料吗？",
+          "pinyin": "Nǐ xǐhuan hē tián de yǐnliào ma?",
+          "english": "Do you like sweet drinks?"
+        },
+        {
+          "hanzi": "你的桌子上放着什么？",
+          "pinyin": "Nǐ de zhuōzi shang fàngzhe shénme?",
+          "english": "What's on your desk?"
+        },
+        {
+          "hanzi": "明天会下雨吗？",
+          "pinyin": "Míngtiān huì xià yǔ ma?",
+          "english": "Do you think it will rain tomorrow?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"还是、或者、条、只、记得、小心\"填空。",
+        "english": "Fill in the blanks with 还是, 或者, 条, 只, 记得 or 小心."
+      },
+      "items": [
+        {
+          "hanzi": "你想去爬山____去游泳？",
+          "english": "Do you want to go hiking or swimming?",
+          "blank": "还是"
+        },
+        {
+          "hanzi": "我们坐公共汽车____坐出租车去都可以。",
+          "english": "We can take the bus or a taxi, either is fine.",
+          "blank": "或者"
+        },
+        {
+          "hanzi": "这____裤子太长了。",
+          "english": "These trousers are too long.",
+          "blank": "条"
+        },
+        {
+          "hanzi": "我____有一百元，不能买这件衬衫。",
+          "english": "I only have a hundred yuan, so I can't buy this shirt.",
+          "blank": "只"
+        },
+        {
+          "hanzi": "你____我的名字吗？",
+          "english": "Do you remember my name?",
+          "blank": "记得"
+        },
+        {
+          "hanzi": "下雨了，路上开车要____！",
+          "english": "It's raining — drive carefully!",
+          "blank": "小心"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "你喝咖啡还是喝茶？ — 喝茶吧。",
+          "pinyin": "Nǐ hē kāfēi háishi hē chá? — Hē chá ba.",
+          "english": "Coffee or tea? — Tea, please."
+        },
+        {
+          "hanzi": "桌子上放着什么？ — 放着一些水果。",
+          "pinyin": "Zhuōzi shang fàngzhe shénme? — Fàngzhe yìxiē shuǐguǒ.",
+          "english": "What's on the table? — Some fruit."
+        },
+        {
+          "hanzi": "这件衬衫多少钱？ — 一百二十元。",
+          "pinyin": "Zhè jiàn chènshān duōshao qián? — Yìbǎi èrshí yuán.",
+          "english": "How much is this shirt? — 120 yuan."
+        },
+        {
+          "hanzi": "你说他明天会来吗？ — 会的，他说过。",
+          "pinyin": "Nǐ shuō tā míngtiān huì lái ma? — Huì de, tā shuōguo.",
+          "english": "Do you think he'll come tomorrow? — He will, he said so."
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk3_3_c_shan",
+        "hanzi": "山",
+        "pinyin": "shān",
+        "meaning": "mountain, hill",
+        "etymology": "A picture of three peaks side by side, the middle one tallest. It is one of the easiest pictographs to recognize.",
+        "strokeCount": 3
+      },
+      {
+        "id": "hsk3_3_c_yi",
+        "hanzi": "衣",
+        "pinyin": "yī",
+        "meaning": "clothing",
+        "etymology": "An old-style robe seen from the front: the top is the collar, and the two sides cross over the chest. On the left side of a character it shrinks to 衤.",
+        "strokeCount": 6
+      },
+      {
+        "id": "hsk3_3_c_gan",
+        "hanzi": "甘",
+        "pinyin": "gān",
+        "meaning": "sweet, pleasant",
+        "etymology": "A mouth 口 with a short line inside — something tasty held on the tongue. It is the right-hand part of 甜 (sweet), next to 舌 (tongue).",
+        "strokeCount": 5
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "衤",
+        "pinyin": "yī zì páng",
+        "english": "clothing (related to clothes and cloth)",
+        "examples": [
+          "衬 chèn (lining)",
+          "衫 shān (shirt)",
+          "裤 kù (trousers)",
+          "裙 qún (skirt)"
+        ]
+      },
+      {
+        "hanzi": "艹",
+        "pinyin": "cǎo zì tóu",
+        "english": "grass (related to plants)",
+        "examples": [
+          "花 huā (flower)",
+          "茶 chá (tea)",
+          "菜 cài (vegetable, dish)",
+          "药 yào (medicine)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，买东西、做选择。",
+      "english": "In pairs, go shopping and make choices."
+    },
+    "activities": [
+      "Clothes shop: one partner is the shop assistant. Ask about colors and prices (这件衬衫多少钱？有绿色的吗？) and bargain your way to a deal in 元.",
+      "This or that?: ask your partner five 还是 questions (茶还是咖啡？爬山还是游泳？). Then tell the class about one choice where either option is fine, using 或者.",
+      "Describe a room: without showing it, describe your bedroom or desk with Place + V着 + thing (桌子上放着……). Your partner draws it.",
+      "Weather guess: say what you think tomorrow will be like and what you'll do, using 会 (明天会很热，我会去游泳)."
+    ]
+  },
+  "saying": {
+    "hanzi": "人靠衣装，马靠鞍",
+    "pinyin": "Rén kào yī zhuāng, mǎ kào ān",
+    "english": "People depend on clothes, horses on saddles.",
+    "meaning": "Good clothes make a person look their best, just as a fine saddle shows off a horse — much like \"clothes make the man\". People say it with a smile when a friend dresses up, or to persuade someone to buy a nicer outfit for an important day."
+  }
+}

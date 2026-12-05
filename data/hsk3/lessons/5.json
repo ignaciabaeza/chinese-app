@@ -1,0 +1,665 @@
+{
+  "id": "hsk3-5",
+  "level": 3,
+  "number": 5,
+  "title": {
+    "hanzi": "天气越来越热了",
+    "pinyin": "Tiānqì yuè lái yuè rè le",
+    "english": "It's getting hotter and hotter"
+  },
+  "theme": "Seasons & Health",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "感冒了",
+        "pinyin": "gǎnmào le",
+        "english": "to have caught a cold"
+      },
+      {
+        "hanzi": "发烧",
+        "pinyin": "fā shāo",
+        "english": "to have a fever"
+      },
+      {
+        "hanzi": "照顾朋友",
+        "pinyin": "zhàogù péngyou",
+        "english": "to look after a friend"
+      },
+      {
+        "hanzi": "四个季节",
+        "pinyin": "sì ge jìjié",
+        "english": "the four seasons"
+      },
+      {
+        "hanzi": "春天",
+        "pinyin": "chūntiān",
+        "english": "spring"
+      },
+      {
+        "hanzi": "夏天",
+        "pinyin": "xiàtiān",
+        "english": "summer"
+      },
+      {
+        "hanzi": "一条裙子",
+        "pinyin": "yì tiáo qúnzi",
+        "english": "a skirt / a dress"
+      },
+      {
+        "hanzi": "越来越好",
+        "pinyin": "yuè lái yuè hǎo",
+        "english": "better and better"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "打电话",
+        "english": "A phone call"
+      },
+      "audioRef": "5-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，你今天怎么没来上课？",
+          "pinyin": "Ānnà, nǐ jīntiān zěnme méi lái shàng kè?",
+          "english": "Anna, why weren't you in class today?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我感冒了，还有点儿发烧。",
+          "pinyin": "Wǒ gǎnmào le, hái yǒudiǎnr fā shāo.",
+          "english": "I've caught a cold, and I've got a bit of a fever."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "吃药了吗？我去你那儿照顾你吧。",
+          "pinyin": "Chī yào le ma? Wǒ qù nǐ nàr zhàogù nǐ ba.",
+          "english": "Have you taken any medicine? Let me come over and look after you."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "不用了，谢谢你。王明已经为我买了药。",
+          "pinyin": "Búyòng le, xièxie nǐ. Wáng Míng yǐjīng wèi wǒ mǎile yào.",
+          "english": "No need, thank you. Wang Ming has already bought me some medicine."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那你多喝水，多休息。",
+          "pinyin": "Nà nǐ duō hē shuǐ, duō xiūxi.",
+          "english": "Then drink lots of water and get plenty of rest."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好的。我已经好一点儿了，明天会去上课的。",
+          "pinyin": "Hǎo de. Wǒ yǐjīng hǎo yìdiǎnr le, míngtiān huì qù shàng kè de.",
+          "english": "OK. I'm already a bit better. I'll be in class tomorrow."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_5_ganmao",
+          "hanzi": "感冒",
+          "pinyin": "gǎnmào",
+          "pos": "v.",
+          "english": "to catch a cold"
+        },
+        {
+          "id": "hsk3_5_fashao",
+          "hanzi": "发烧",
+          "pinyin": "fā shāo",
+          "pos": "v.",
+          "english": "to have a fever"
+        },
+        {
+          "id": "hsk3_5_zhaogu",
+          "hanzi": "照顾",
+          "pinyin": "zhàogù",
+          "pos": "v.",
+          "english": "to take care of"
+        },
+        {
+          "id": "hsk3_5_yong",
+          "hanzi": "用",
+          "pinyin": "yòng",
+          "pos": "v.",
+          "english": "to need (usually negative: 不用)"
+        },
+        {
+          "id": "hsk3_5_wei",
+          "hanzi": "为",
+          "pinyin": "wèi",
+          "pos": "prep.",
+          "english": "for"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_5_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "最喜欢的季节",
+        "english": "Favorite season"
+      },
+      "audioRef": "5-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，你最喜欢哪个季节？",
+          "pinyin": "Wáng Míng, nǐ zuì xǐhuan nǎge jìjié?",
+          "english": "Wang Ming, which season do you like best?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "春天。春天不冷也不热，草绿了，花也开了。",
+          "pinyin": "Chūntiān. Chūntiān bù lěng yě bú rè, cǎo lǜ le, huā yě kāi le.",
+          "english": "Spring. It's not cold and not hot, the grass turns green and the flowers come out."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我最喜欢夏天，可以去游泳。",
+          "pinyin": "Wǒ zuì xǐhuan xiàtiān, kěyǐ qù yóuyǒng.",
+          "english": "I like summer best — you can go swimming."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "最近天气很好，我们周末去外面走走吧。",
+          "pinyin": "Zuìjìn tiānqì hěn hǎo, wǒmen zhōumò qù wàimian zǒuzou ba.",
+          "english": "The weather's been lovely lately. Let's go out for a walk this weekend."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好啊！",
+          "pinyin": "Hǎo a!",
+          "english": "Sure!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_5_jijie",
+          "hanzi": "季节",
+          "pinyin": "jìjié",
+          "pos": "n.",
+          "english": "season"
+        },
+        {
+          "id": "hsk3_5_chun",
+          "hanzi": "春",
+          "pinyin": "chūn",
+          "pos": "n.",
+          "english": "spring (also 春天)"
+        },
+        {
+          "id": "hsk3_5_cao",
+          "hanzi": "草",
+          "pinyin": "cǎo",
+          "pos": "n.",
+          "english": "grass"
+        },
+        {
+          "id": "hsk3_5_zuijin",
+          "hanzi": "最近",
+          "pinyin": "zuìjìn",
+          "pos": "n.",
+          "english": "recently, lately"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_5_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "买裙子",
+        "english": "Buying a dress"
+      },
+      "audioRef": "5-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "夏天快到了，我想买一条新裙子。",
+          "pinyin": "Xiàtiān kuài dào le, wǒ xiǎng mǎi yì tiáo xīn qúnzi.",
+          "english": "Summer's nearly here. I want to buy a new dress."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "这条红色的怎么样？",
+          "pinyin": "Zhè tiáo hóngsè de zěnmeyàng?",
+          "english": "How about this red one?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "很漂亮，可是有点儿长。",
+          "pinyin": "Hěn piàoliang, kěshì yǒudiǎnr cháng.",
+          "english": "It's pretty, but a bit long."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "那你穿一下这条白色的。",
+          "pinyin": "Nà nǐ chuān yíxià zhè tiáo báisè de.",
+          "english": "Then try on this white one."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这条好！你说我穿着好看吗？",
+          "pinyin": "Zhè tiáo hǎo! Nǐ shuō wǒ chuānzhe hǎokàn ma?",
+          "english": "This one's great! Do you think it looks good on me?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "当然好看！就买这条吧。",
+          "pinyin": "Dāngrán hǎokàn! Jiù mǎi zhè tiáo ba.",
+          "english": "Of course it does! Get this one."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_5_xia",
+          "hanzi": "夏",
+          "pinyin": "xià",
+          "pos": "n.",
+          "english": "summer (also 夏天)"
+        },
+        {
+          "id": "hsk3_5_qunzi",
+          "hanzi": "裙子",
+          "pinyin": "qúnzi",
+          "pos": "n.",
+          "english": "skirt, dress"
+        },
+        {
+          "id": "hsk3_5_dangran",
+          "hanzi": "当然",
+          "pinyin": "dāngrán",
+          "pos": "adv.",
+          "english": "of course"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "下课以后",
+        "english": "After class"
+      },
+      "audioRef": "5-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "马克，你的汉语越来越好了！",
+          "pinyin": "Mǎkè, nǐ de Hànyǔ yuè lái yuè hǎo le!",
+          "english": "Mark, your Chinese is getting better and better!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "谢谢老师！我现在每天都跟中国朋友说汉语。",
+          "pinyin": "Xièxie lǎoshī! Wǒ xiànzài měi tiān dōu gēn Zhōngguó péngyou shuō Hànyǔ.",
+          "english": "Thank you! I speak Chinese with Chinese friends every day now."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "中国电影你能看懂了吗？",
+          "pinyin": "Zhōngguó diànyǐng nǐ néng kàndǒng le ma?",
+          "english": "Can you understand Chinese films now?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "能看懂一点儿了。以前我一点儿也不懂。",
+          "pinyin": "Néng kàndǒng yìdiǎnr le. Yǐqián wǒ yìdiǎnr yě bù dǒng.",
+          "english": "I can understand a little now. Before, I couldn't understand a thing."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "很好！多看多说，你会越来越喜欢汉语的。",
+          "pinyin": "Hěn hǎo! Duō kàn duō shuō, nǐ huì yuè lái yuè xǐhuan Hànyǔ de.",
+          "english": "Great! Keep watching and speaking, and you'll like Chinese more and more."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_5_yue",
+          "hanzi": "越",
+          "pinyin": "yuè",
+          "pos": "adv.",
+          "english": "the more (越……越……)"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_5_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk3_5_g_le_change",
+      "number": 1,
+      "title": {
+        "hanzi": "\"了\"表示变化",
+        "english": "了 at the End: Something Has Changed"
+      },
+      "explanation": {
+        "hanzi": "\"了\"放在句子最后，可以表示情况发生了变化，出现了新的情况。前面可以是形容词、动词或者名词。",
+        "english": "了 at the end of a sentence can mean \"now it's different\": a new situation has started. 天气热了 \"it's got hot (it wasn't before)\", 草绿了 \"the grass has turned green\", 她是大学生了 \"she's a university student now\". It works after adjectives, verbs and nouns. With a negative it means a plan or habit has stopped: 我不想去了 \"I don't want to go any more\". 快……了 means a change is coming soon: 夏天快到了."
+      },
+      "examples": [
+        {
+          "hanzi": "天气热了，草也绿了。",
+          "pinyin": "Tiānqì rè le, cǎo yě lǜ le.",
+          "english": "It's got warm, and the grass has turned green."
+        },
+        {
+          "hanzi": "我已经好一点儿了。",
+          "pinyin": "Wǒ yǐjīng hǎo yìdiǎnr le.",
+          "english": "I'm already a bit better."
+        },
+        {
+          "hanzi": "我感冒了，今天不去游泳了。",
+          "pinyin": "Wǒ gǎnmào le, jīntiān bú qù yóuyǒng le.",
+          "english": "I've caught a cold, so I'm not going swimming today after all."
+        },
+        {
+          "hanzi": "她今年十八岁，是大学生了。",
+          "pinyin": "Tā jīnnián shíbā suì, shì dàxuéshēng le.",
+          "english": "She's eighteen this year — a university student now."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "形容词 / 动词 / 名词",
+          "了"
+        ],
+        "rows": [
+          [
+            "天气",
+            "热",
+            "了"
+          ],
+          [
+            "我",
+            "不去",
+            "了"
+          ],
+          [
+            "她",
+            "是大学生",
+            "了"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_5_g_yuelaiyue",
+      "number": 2,
+      "title": {
+        "hanzi": "越来越＋形容词/心理动词",
+        "english": "More and More: 越来越 + Adjective / Feeling Verb"
+      },
+      "explanation": {
+        "hanzi": "\"越来越＋形容词/心理动词\"表示程度随着时间不断变化。句子后面常常有\"了\"。\"越来越\"后面不能再用\"很、非常\"。",
+        "english": "越来越 + adjective means something keeps changing over time: 越来越热 \"hotter and hotter\", 越来越好 \"better and better\". It also works with verbs of feeling like 喜欢, 想, 爱: 越来越喜欢 \"like more and more\". Sentence-final 了 is common, since a change has happened. Don't add 很 or 非常 after it — 越来越 already shows degree."
+      },
+      "examples": [
+        {
+          "hanzi": "天气越来越热了。",
+          "pinyin": "Tiānqì yuè lái yuè rè le.",
+          "english": "It's getting hotter and hotter."
+        },
+        {
+          "hanzi": "你的汉语越来越好了！",
+          "pinyin": "Nǐ de Hànyǔ yuè lái yuè hǎo le!",
+          "english": "Your Chinese is getting better and better!"
+        },
+        {
+          "hanzi": "我越来越喜欢北京了。",
+          "pinyin": "Wǒ yuè lái yuè xǐhuan Běijīng le.",
+          "english": "I like Beijing more and more."
+        },
+        {
+          "hanzi": "来这儿吃饭的人越来越多。",
+          "pinyin": "Lái zhèr chī fàn de rén yuè lái yuè duō.",
+          "english": "More and more people come here to eat."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "越来越",
+          "形容词 / 心理动词",
+          "(了)"
+        ],
+        "rows": [
+          [
+            "天气",
+            "越来越",
+            "热",
+            "了"
+          ],
+          [
+            "你的汉语",
+            "越来越",
+            "好",
+            "了"
+          ],
+          [
+            "我",
+            "越来越",
+            "喜欢北京",
+            "了"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据你的情况回答问题。",
+        "english": "Answer the questions about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你最喜欢哪个季节？为什么？",
+          "pinyin": "Nǐ zuì xǐhuan nǎge jìjié? Wèi shénme?",
+          "english": "Which season do you like best? Why?"
+        },
+        {
+          "hanzi": "你感冒的时候做什么？",
+          "pinyin": "Nǐ gǎnmào de shíhou zuò shénme?",
+          "english": "What do you do when you have a cold?"
+        },
+        {
+          "hanzi": "最近天气怎么样？",
+          "pinyin": "Zuìjìn tiānqì zěnmeyàng?",
+          "english": "What's the weather been like lately?"
+        },
+        {
+          "hanzi": "你的汉语是不是越来越好了？",
+          "pinyin": "Nǐ de Hànyǔ shì bu shì yuè lái yuè hǎo le?",
+          "english": "Is your Chinese getting better and better?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"照顾、为、当然、最近、发烧、越来越\"填空。",
+        "english": "Fill in the blanks with 照顾, 为, 当然, 最近, 发烧 or 越来越."
+      },
+      "items": [
+        {
+          "hanzi": "妈妈生病了，我在医院____她。",
+          "english": "Mom is ill, so I'm looking after her in the hospital.",
+          "blank": "照顾"
+        },
+        {
+          "hanzi": "这是我____你买的生日蛋糕。",
+          "english": "This is the birthday cake I bought for you.",
+          "blank": "为"
+        },
+        {
+          "hanzi": "他____很忙，没有时间休息。",
+          "english": "He's been very busy lately and has had no time to rest.",
+          "blank": "最近"
+        },
+        {
+          "hanzi": "A：你明天来吗？B：____来！",
+          "english": "A: Are you coming tomorrow? B: Of course!",
+          "blank": "当然"
+        },
+        {
+          "hanzi": "孩子____了，三十九度。",
+          "english": "The child has a fever — 39 degrees.",
+          "blank": "发烧"
+        },
+        {
+          "hanzi": "来北京旅游的人____多。",
+          "english": "More and more people travel to Beijing.",
+          "blank": "越来越"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "你怎么了？ — 我感冒了。",
+          "pinyin": "Nǐ zěnme le? — Wǒ gǎnmào le.",
+          "english": "What's wrong? — I've caught a cold."
+        },
+        {
+          "hanzi": "你还去游泳吗？ — 不去了，太冷了。",
+          "pinyin": "Nǐ hái qù yóuyǒng ma? — Bú qù le, tài lěng le.",
+          "english": "Are you still going swimming? — Not any more, it's too cold."
+        },
+        {
+          "hanzi": "你喜欢夏天吗？ — 当然喜欢！",
+          "pinyin": "Nǐ xǐhuan xiàtiān ma? — Dāngrán xǐhuan!",
+          "english": "Do you like summer? — Of course!"
+        },
+        {
+          "hanzi": "你最近怎么样？ — 越来越忙了。",
+          "pinyin": "Nǐ zuìjìn zěnmeyàng? — Yuè lái yuè máng le.",
+          "english": "How have you been lately? — Busier and busier."
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk3_5_c_ri",
+        "hanzi": "日",
+        "pinyin": "rì",
+        "meaning": "sun, day",
+        "etymology": "Originally a circle with a dot in the middle — the sun. It was squared off when written with a brush. It appears at the bottom of 春 (spring), the season when the sun grows strong.",
+        "strokeCount": 4
+      },
+      {
+        "id": "hsk3_5_c_huo",
+        "hanzi": "火",
+        "pinyin": "huǒ",
+        "meaning": "fire",
+        "etymology": "Flames rising from a fire, with sparks on each side. On the left of a character it is narrowed to 火, as in 烧 (to burn — 发烧 \"to have a fever\").",
+        "strokeCount": 4
+      },
+      {
+        "id": "hsk3_5_c_zao",
+        "hanzi": "早",
+        "pinyin": "zǎo",
+        "meaning": "early, morning",
+        "etymology": "The sun 日 just above a line (the horizon or a plant): sunrise, so \"early\". Add the grass radical 艹 on top and you get 草 (grass), where 早 gives the sound.",
+        "strokeCount": 6
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "灬",
+        "pinyin": "sì diǎn dǐ",
+        "english": "fire (four dots at the bottom; related to heat)",
+        "examples": [
+          "热 rè (hot)",
+          "点 diǎn (dot; o'clock)",
+          "照 zhào (to shine; 照顾 to look after)",
+          "然 rán (so; 当然 of course)"
+        ]
+      },
+      {
+        "hanzi": "日",
+        "pinyin": "rì zì páng",
+        "english": "sun (related to light, time and weather)",
+        "examples": [
+          "明 míng (bright)",
+          "晚 wǎn (evening)",
+          "晴 qíng (sunny)",
+          "昨 zuó (yesterday)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，说说季节、天气和身体。",
+      "english": "In pairs, talk about seasons, weather and health."
+    },
+    "activities": [
+      "Seasons survey: ask classmates 你最喜欢哪个季节？为什么？ and report which season is most popular.",
+      "What's changed?: compare your life now with five years ago using sentence-final 了 and 越来越 (我会说汉语了；我越来越忙了).",
+      "Sick day: one partner calls to say they're ill (感冒了、发烧了). The other asks questions, gives advice and offers to help (我去照顾你吧).",
+      "Shopping for summer: buy clothes for the new season. Discuss colors and length, and use 当然 to answer your partner's questions."
+    ]
+  },
+  "saying": {
+    "hanzi": "春雨贵如油",
+    "pinyin": "Chūn yǔ guì rú yóu",
+    "english": "Spring rain is as precious as oil.",
+    "meaning": "In northern China spring is dry, and farmers need rain just when the crops start to grow, so a spring shower is worth as much as cooking oil once was. Today people quote it when it finally rains in spring, or more broadly to say that help arriving at the right moment is very valuable."
+  },
+  "culture": {
+    "title": {
+      "hanzi": "多喝热水",
+      "english": "\"Drink More Hot Water\""
+    },
+    "body": "If you catch a cold in China, the first piece of advice you hear — from friends, teachers, even doctors — will almost certainly be 多喝热水 (duō hē rè shuǐ, \"drink more hot water\"). It is said so often that it has become a friendly joke: whatever the problem, the answer is hot water.\n\nThe habit is real, though. Many Chinese people drink warm or hot water all year round, even in summer, and avoid iced drinks, especially when they feel unwell. Offices, trains, hotels and university dorms usually have a hot-water dispenser, and people carry a thermos flask or a tea mug to refill through the day. Older relatives may tell you that cold drinks are bad for the stomach, or that warm water helps the body \"keep its balance\".\n\nThere is a practical history behind it as well. For much of the twentieth century tap water was not safe to drink, and boiling it was the easiest way to make it clean, so drinking it warm became normal. Today the habit is part of everyday care: offering someone a cup of hot water is a small way of saying \"I'm looking after you\".\n\nSo when a Chinese friend tells you 多喝热水, it isn't a brush-off — it's a sign they care. You can answer with a smile: 好的，谢谢！"
+  }
+}

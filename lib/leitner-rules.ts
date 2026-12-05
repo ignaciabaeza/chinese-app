@@ -48,3 +48,17 @@ export function knowledgeFromBox(box: number): KnowledgeState {
   if (box < TOP_BOX) return "review";
   return "mature";
 }
+
+/**
+ * HSK levels the study pages (review, writing, listening, flashcards,
+ * dashboard) cover. A level's words are its HSK 2.0 list (`words.hsk2_level`)
+ * plus every word taught in that level's course lessons.
+ */
+export const STUDY_LEVELS = [1, 2, 3, 4] as const;
+export type StudyLevel = (typeof STUDY_LEVELS)[number];
+
+/** "3" → 3; anything that isn't a study level → null. */
+export function parseStudyLevel(v: string | null | undefined): StudyLevel | null {
+  const n = Number(v);
+  return (STUDY_LEVELS as readonly number[]).includes(n) ? (n as StudyLevel) : null;
+}

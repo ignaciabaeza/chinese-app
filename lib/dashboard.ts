@@ -4,7 +4,7 @@
 import "server-only";
 import { pool } from "@/lib/db";
 import { getUserDay, type UserDay } from "@/lib/user-time";
-import { TOP_BOX } from "@/lib/leitner-rules";
+import { TOP_BOX, STUDY_LEVELS } from "@/lib/leitner-rules";
 
 export interface TypeStats {
   due_now: number;
@@ -39,6 +39,8 @@ export interface DashboardData {
   coverage: {
     hsk1: CoverageBlock;
     hsk2: CoverageBlock;
+    hsk3: CoverageBlock;
+    hsk4: CoverageBlock;
   };
   weakest: WeakestWord[];
 }
@@ -118,12 +120,12 @@ async function getCoverage(userId: string): Promise<DashboardData["coverage"]> {
        ON c.word_id = w.id
       AND c.user_id = $1
       AND c.card_type = 'recognition'
-     WHERE w.hsk2_level IN (1, 2)
+     WHERE w.hsk2_level IN (${STUDY_LEVELS.join(", ")})
      GROUP BY w.hsk2_level`,
     [userId],
   );
   const blank: CoverageBlock = { mature: 0, studied: 0, total: 0, pct: 0 };
-  const out = { hsk1: { ...blank }, hsk2: { ...blank } };
+  const out = { hsk1: { ...blank }, hsk2: { ...blank }, hsk3: { ...blank }, hsk4: { ...blank } };
   for (const r of rows) {
     const block: CoverageBlock = {
       mature: r.mature,
@@ -133,6 +135,8 @@ async function getCoverage(userId: string): Promise<DashboardData["coverage"]> {
     };
     if (r.hsk2_level === 1) out.hsk1 = block;
     else if (r.hsk2_level === 2) out.hsk2 = block;
+    else if (r.hsk2_level === 3) out.hsk3 = block;
+    else if (r.hsk2_level === 4) out.hsk4 = block;
   }
   return out;
 }

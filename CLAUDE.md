@@ -109,7 +109,7 @@ chinese_app/
 │   ├── grammar/                  # Grammar points + sentence scramble
 │   └── api/                      # auth/*, review/*, dashboard, cards, lessons/*, flashcards, …
 ├── components/                   # Navigation (4 tabs), AuthProvider, HubPage, drills, …
-├── data/hsk{1,2}/                # Authored lesson JSON + registries
+├── data/hsk{1,2,3,4}/            # Authored lesson JSON + registries
 ├── lib/
 │   ├── leitner.ts                # Leitner seeding, queue, grading (row-locked), stats
 │   ├── leitner-rules.ts          # Box intervals + nextBox() (isomorphic)
@@ -150,6 +150,7 @@ interface CharacterTaught { id: string; hanzi: string; pinyin: string; meaning: 
 interface CharacterSection { strokes?: Stroke[]; singleComponentChars?: CharacterTaught[]; radicals?: { hanzi; pinyin; english; examples: string[] }[]; }
 interface ClassroomExpression { hanzi: string; pinyin: string; english: string; }
 interface CultureNote { title: Bilingual; body: string; }
+interface Saying { hanzi: string; pinyin: string; english: string; meaning: string; }
 
 interface Lesson {
   id: string;              // e.g. "hsk1-3", "hsk2-5"
@@ -164,6 +165,7 @@ interface Lesson {
   pinyinSection?: { drills: PinyinDrill[] };
   characters?: CharacterSection;
   application?: { prompt: Bilingual; activities?: string[] };
+  saying?: Saying;        // HSK 3+: one 俗语 per lesson
   culture?: CultureNote;
   classroomExpressions?: ClassroomExpression[];  // HSK 1 lessons 1–2 only
   stub?: boolean;          // true for lessons that only have title + theme + word hints
@@ -173,7 +175,10 @@ interface Lesson {
 **Content state (current):**
 - HSK 1 and HSK 2: all 15 + 15 lessons authored and **all original** (2026-10-21) — same official word lists and grammar topics per lesson as the HSK Standard Course books (grammar ids unchanged), new dialogues with a recurring cast (安娜, 马克, 王明, 刘老师, 小美), culture notes in HSK 1 L5/L10/L15 and HSK 2 L5/L10/L15. Official per-lesson word lists: `scripts/content/hsk{1,2}-vocab.json`.
 - **Still textbook-derived:** the `/workbook` page (`data/quizData.js` questions + `public/hsk2/images/` illustrations from the HSK 2 workbook).
-- HSK 3, HSK 4, HSK 5, HSK 6: not started.
+- HSK 3: lessons 1–5 authored (original, same cast); 6–20 are stubs. Official per-lesson list `scripts/content/hsk3-vocab.json` (transcribed from the textbook glossary, cross-checked against the 300-word HSK 3 list; the book's 13 starred extra words are `optional`, textbook character names are left out). HSK 3 lessons also have a `saying` (俗语) shown in the Practice step. From lesson 11 the book's 4th situation is a short prose text.
+- HSK 4: lessons 1–8 authored (original, same cast); 9–20 are stubs with the book's titles. Official per-lesson list `scripts/content/hsk4-vocab.json` (4上 glossary, lessons 1–10, 30 words each; textbook character names left out; grammar-point words not in the glossary — 并 L4, 再说 L5, 既 L7 — are `optional`). Each HSK 4 lesson has **5** situations: 4 dialogues + a short prose text (lines with speaker `""`). Culture note in L5. Proper nouns are listed once per lesson (first text that uses them).
+- HSK 5, HSK 6: not started.
+- **Study system covers HSK 1–4:** `STUDY_LEVELS` in `lib/leitner-rules.ts`. The study list is `STUDY_WORD_SQL` in `lib/leitner.ts` (HSK 2.0 level 1–4 **or** any course `lesson_words` word); a level filter (`studyLevelSql`) is that level's HSK 2.0 list plus its lessons' words. Used by Leitner seeding/queue, flashcards, the listening tone drill and dashboard coverage. Word audio (`04-generate-audio.py`) covers the same words.
 
 **Content lookups** via `lib/content.ts`:
 - `getLessonsByLevel(level)` — full Lesson[] for a level
@@ -277,7 +282,7 @@ npm run dev
 
 ## Adding a New Lesson
 
-**Content must be original** (the app will be sold): keep the official HSK word list and grammar topics, but write new dialogues, explanations, examples and exercises — never copy the textbook. Validate HSK 1 lessons with `python3 scripts/content/validate_lesson.py data/hsk1/lessons/N.json` (official words all present and used in their situation, characters limited to vocabulary learned up to that lesson, pinyin matches the hanzi; "tones differ" warnings are usually legit sandhi/neutral tones). After deploying, on the server run `npm run db:import-lessons`, then `npm run db:generate-audio`, then restart the app so the new MP3s are served.
+**Content must be original** (the app will be sold): keep the official HSK word list and grammar topics, but write new dialogues, explanations, examples and exercises — never copy the textbook. Validate lessons with `python3 scripts/content/validate_lesson.py data/hsk{1,2,3,4}/lessons/N.json` (official words all present and used in their situation, characters limited to vocabulary learned up to that lesson, pinyin matches the hanzi; "tones differ" warnings are usually legit sandhi/neutral tones). After deploying, on the server run `npm run db:import-lessons`, then `npm run db:generate-audio`, then restart the app so the new MP3s are served.
 
 The lesson page is a stepper: Listen → Read → Vocab → Grammar → **Practice** (exercises, pronunciation, characters, application, culture from the JSON; `PracticeStep.tsx`) → Done. Exercise conventions: `fill_blanks` items put the answer in `blank`; `match` items are "question — answer" in hanzi/pinyin/english.
 
@@ -290,7 +295,7 @@ The lesson page is a stepper: Listen → Read → Vocab → Grammar → **Practi
 **Tips when authoring:**
 - Stable IDs matter for SRS. Use `hsk{N}_{lessonNumber}_{slug}` for words, `hsk{N}_{lessonNumber}_g_{slug}` for grammar points, `hsk{N}_{lessonNumber}_c_{slug}` for characters.
 - The renderer skips absent sections — partial JSON is OK during authoring.
-- For HSK 2+, each lesson has **4** dialogue situations, not 3 (HSK 1 has 3).
+- For HSK 2+, each lesson has **4** dialogue situations, not 3 (HSK 1 has 3). HSK 3 and 4 have 20 lessons; HSK 4 has 5 situations per lesson. Earlier levels count as learned vocabulary for the validator.
 - HSK 1 Lessons 1–2 use `classroomExpressions` (a special section) and have no `notes`/grammar.
 - Culture notes appear in lessons 5, 10, and 15 of each level.
 

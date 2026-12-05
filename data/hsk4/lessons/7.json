@@ -1,0 +1,1089 @@
+{
+  "id": "hsk4-7",
+  "level": 4,
+  "number": 7,
+  "title": {
+    "hanzi": "好习惯是最好的药",
+    "pinyin": "Hǎo xíguàn shì zuì hǎo de yào",
+    "english": "Good habits are the best medicine"
+  },
+  "theme": "Health Habits",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "一直咳嗽",
+        "pinyin": "yìzhí késou",
+        "english": "to keep coughing"
+      },
+      {
+        "hanzi": "少抽烟",
+        "pinyin": "shǎo chōu yān",
+        "english": "to smoke less"
+      },
+      {
+        "hanzi": "减肥",
+        "pinyin": "jiǎn féi",
+        "english": "to lose weight"
+      },
+      {
+        "hanzi": "散散步",
+        "pinyin": "sànsan bù",
+        "english": "to take a little walk"
+      },
+      {
+        "hanzi": "新鲜空气",
+        "pinyin": "xīnxiān kōngqì",
+        "english": "fresh air"
+      },
+      {
+        "hanzi": "擦窗户",
+        "pinyin": "cā chuānghu",
+        "english": "to clean the windows"
+      },
+      {
+        "hanzi": "来不及吃早饭",
+        "pinyin": "láibují chī zǎofàn",
+        "english": "to have no time for breakfast"
+      },
+      {
+        "hanzi": "看大夫",
+        "pinyin": "kàn dàifu",
+        "english": "to see a doctor"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "一直咳嗽",
+        "english": "A cough that won't go away"
+      },
+      "audioRef": "7-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，你这几天怎么一直咳嗽？",
+          "pinyin": "Wáng Míng, nǐ zhè jǐ tiān zěnme yìzhí késou?",
+          "english": "Wang Ming, why have you been coughing these last few days?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我也不知道。晚上咳嗽得更多，睡不好觉。",
+          "pinyin": "Wǒ yě bù zhīdào. Wǎnshang késou de gèng duō, shuì bu hǎo jiào.",
+          "english": "I don't know either. I cough even more at night and can't sleep well."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你是不是抽烟抽得太多了？",
+          "pinyin": "Nǐ shì bu shì chōu yān chōu de tài duō le?",
+          "english": "Are you smoking too much?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "可能吧。最近工作太忙，一天要抽一包。",
+          "pinyin": "Kěnéng ba. Zuìjìn gōngzuò tài máng, yì tiān yào chōu yì bāo.",
+          "english": "Maybe. Work's been so busy lately that I smoke a pack a day."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你还是快去医院，让大夫看看吧。",
+          "pinyin": "Nǐ háishi kuài qù yīyuàn, ràng dàifu kànkan ba.",
+          "english": "You'd better go to the hospital soon and let a doctor have a look."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我昨天去了。大夫说现在问题还不严重，但是一定要少抽烟。",
+          "pinyin": "Wǒ zuótiān qù le. Dàifu shuō xiànzài wèntí hái bù yánzhòng, dànshì yídìng yào shǎo chōu yān.",
+          "english": "I went yesterday. The doctor said it isn't serious yet, but I really must smoke less."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "少抽？我估计你一个星期以后就又开始抽了。",
+          "pinyin": "Shǎo chōu? Wǒ gūjì nǐ yí ge xīngqī yǐhòu jiù yòu kāishǐ chōu le.",
+          "english": "Smoke less? I reckon you'll be back to it in a week."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "你别笑我。我现在真后悔，年轻的时候不应该开始抽烟。",
+          "pinyin": "Nǐ bié xiào wǒ. Wǒ xiànzài zhēn hòuhuǐ, niánqīng de shíhou bù yīnggāi kāishǐ chōu yān.",
+          "english": "Don't laugh at me. I really regret it now — I shouldn't have started smoking when I was young."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_7_kesou",
+          "hanzi": "咳嗽",
+          "pinyin": "késou",
+          "pos": "v.",
+          "english": "to cough"
+        },
+        {
+          "id": "hsk4_7_chouyan",
+          "hanzi": "抽烟",
+          "pinyin": "chōu yān",
+          "pos": "phrase",
+          "english": "to smoke"
+        },
+        {
+          "id": "hsk4_7_daifu",
+          "hanzi": "大夫",
+          "pinyin": "dàifu",
+          "pos": "n.",
+          "english": "doctor (colloquial)"
+        },
+        {
+          "id": "hsk4_7_yanzhong",
+          "hanzi": "严重",
+          "pinyin": "yánzhòng",
+          "pos": "adj.",
+          "english": "serious, grave"
+        },
+        {
+          "id": "hsk4_7_guji",
+          "hanzi": "估计",
+          "pinyin": "gūjì",
+          "pos": "v.",
+          "english": "to estimate, to reckon"
+        },
+        {
+          "id": "hsk4_7_houhui",
+          "hanzi": "后悔",
+          "pinyin": "hòuhuǐ",
+          "pos": "v.",
+          "english": "to regret"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_7_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "我在减肥呢",
+        "english": "I'm on a diet"
+      },
+      "audioRef": "7-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "马克，你最近怎么不吃晚饭了？",
+          "pinyin": "Mǎkè, nǐ zuìjìn zěnme bù chī wǎnfàn le?",
+          "english": "Mark, why have you stopped eating dinner lately?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我在减肥呢。你看我的肚子，越来越大了。",
+          "pinyin": "Wǒ zài jiǎn féi ne. Nǐ kàn wǒ de dùzi, yuè lái yuè dà le.",
+          "english": "I'm trying to lose weight. Look at my belly — it keeps getting bigger."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你已经很帅了，不用减肥。",
+          "pinyin": "Nǐ yǐjīng hěn shuài le, búyòng jiǎn féi.",
+          "english": "You're already very handsome. You don't need to lose weight."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "谢谢！可是去年买的裤子，我现在已经穿不上了。",
+          "pinyin": "Xièxie! Kěshì qùnián mǎi de kùzi, wǒ xiànzài yǐjīng chuān bu shàng le.",
+          "english": "Thanks! But I can't get into the trousers I bought last year any more."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "不吃饭对身体不好。每天吃完晚饭，出去散散步就行了。",
+          "pinyin": "Bù chī fàn duì shēntǐ bù hǎo. Měi tiān chīwán wǎnfàn, chūqu sànsan bù jiù xíng le.",
+          "english": "Skipping meals is bad for you. Just go out for a little walk after dinner every day."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我本来想每天早上跑步，可是早上总是来不及。",
+          "pinyin": "Wǒ běnlái xiǎng měi tiān zǎoshang pǎo bù, kěshì zǎoshang zǒngshì láibují.",
+          "english": "I meant to go running every morning, but in the mornings I never have time."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那就晚上做做运动。你看这个动作，很简单，每天做二十次。",
+          "pinyin": "Nà jiù wǎnshang zuòzuo yùndòng. Nǐ kàn zhège dòngzuò, hěn jiǎndān, měi tiān zuò èrshí cì.",
+          "english": "Then do some exercise in the evening. Look at this movement — it's easy. Do it twenty times a day."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好，我试试。从明天开始！",
+          "pinyin": "Hǎo, wǒ shìshi. Cóng míngtiān kāishǐ!",
+          "english": "OK, I'll give it a try. Starting tomorrow!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_7_jianfei",
+          "hanzi": "减肥",
+          "pinyin": "jiǎn féi",
+          "pos": "v.",
+          "english": "to lose weight"
+        },
+        {
+          "id": "hsk4_7_duzi",
+          "hanzi": "肚子",
+          "pinyin": "dùzi",
+          "pos": "n.",
+          "english": "belly, stomach"
+        },
+        {
+          "id": "hsk4_7_shuai",
+          "hanzi": "帅",
+          "pinyin": "shuài",
+          "pos": "adj.",
+          "english": "handsome"
+        },
+        {
+          "id": "hsk4_7_sanbu",
+          "hanzi": "散步",
+          "pinyin": "sàn bù",
+          "pos": "v.",
+          "english": "to take a walk"
+        },
+        {
+          "id": "hsk4_7_laibuji",
+          "hanzi": "来不及",
+          "pinyin": "láibují",
+          "pos": "v.",
+          "english": "to have not enough time to, to be too late to"
+        },
+        {
+          "id": "hsk4_7_dongzuo",
+          "hanzi": "动作",
+          "pinyin": "dòngzuò",
+          "pos": "n.",
+          "english": "action, movement"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_7_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "打开窗户",
+        "english": "Open the window"
+      },
+      "audioRef": "7-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "小美，今天天气这么好，我们把窗户打开吧。",
+          "pinyin": "Xiǎoměi, jīntiān tiānqì zhème hǎo, wǒmen bǎ chuānghu dǎkāi ba.",
+          "english": "Xiaomei, the weather's so nice today — let's open the window."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好啊，房间里的空气不太好。",
+          "pinyin": "Hǎo a, fángjiān li de kōngqì bú tài hǎo.",
+          "english": "Sure, the air in the room isn't great."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "窗户好久没擦了，都看不清外面了。我们一起擦一擦吧。",
+          "pinyin": "Chuānghu hǎojiǔ méi cā le, dōu kàn bu qīng wàimian le. Wǒmen yìqǐ cā yi cā ba.",
+          "english": "The window hasn't been cleaned for ages — you can hardly see outside. Let's wipe it together."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好。对了，我买的那些植物，怎么都不绿了？",
+          "pinyin": "Hǎo. Duì le, wǒ mǎi de nàxiē zhíwù, zěnme dōu bú lǜ le?",
+          "english": "OK. By the way, why aren't the plants I bought green any more?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "植物也需要新鲜空气。你一直关着窗户，它们当然不舒服。",
+          "pinyin": "Zhíwù yě xūyào xīnxiān kōngqì. Nǐ yìzhí guānzhe chuānghu, tāmen dāngrán bù shūfu.",
+          "english": "Plants need fresh air too. You keep the window shut all the time, so of course they're unhappy."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "而且这儿的气候跟我家那儿不一样，冬天又冷又干。",
+          "pinyin": "Érqiě zhèr de qìhòu gēn wǒ jiā nàr bù yíyàng, dōngtiān yòu lěng yòu gān.",
+          "english": "Also, the climate here is different from where I'm from — winter is cold and dry."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那些坏了的地方，我帮你去掉吧。多给它们一点儿水和空气，会好起来的。",
+          "pinyin": "Nàxiē huàile de dìfang, wǒ bāng nǐ qùdiào ba. Duō gěi tāmen yìdiǎnr shuǐ hé kōngqì, huì hǎo qilai de.",
+          "english": "Let me cut off the bad bits for you. Give them a bit more water and air and they'll recover."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_7_chuanghu",
+          "hanzi": "窗户",
+          "pinyin": "chuānghu",
+          "pos": "n.",
+          "english": "window"
+        },
+        {
+          "id": "hsk4_7_kongqi",
+          "hanzi": "空气",
+          "pinyin": "kōngqì",
+          "pos": "n.",
+          "english": "air"
+        },
+        {
+          "id": "hsk4_7_ca",
+          "hanzi": "擦",
+          "pinyin": "cā",
+          "pos": "v.",
+          "english": "to wipe"
+        },
+        {
+          "id": "hsk4_7_zhiwu",
+          "hanzi": "植物",
+          "pinyin": "zhíwù",
+          "pos": "n.",
+          "english": "plant"
+        },
+        {
+          "id": "hsk4_7_qihou",
+          "hanzi": "气候",
+          "pinyin": "qìhòu",
+          "pos": "n.",
+          "english": "climate"
+        },
+        {
+          "id": "hsk4_7_diao",
+          "hanzi": "掉",
+          "pinyin": "diào",
+          "pos": "v.",
+          "english": "used after a verb: away, off (result of an action)"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_7_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "一个研究",
+        "english": "A piece of research"
+      },
+      "audioRef": "7-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "刘老师，您在看什么呢？",
+          "pinyin": "Liú lǎoshī, nín zài kàn shénme ne?",
+          "english": "Teacher Liu, what are you reading?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "一个教授写的书。他研究了一千个人的生活习惯。",
+          "pinyin": "Yí ge jiàoshòu xiě de shū. Tā yánjiūle yìqiān ge rén de shēnghuó xíguàn.",
+          "english": "A book by a professor. He studied the daily habits of a thousand people."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这个研究说明了什么？",
+          "pinyin": "Zhège yánjiū shuōmíngle shénme?",
+          "english": "What does the research show?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "你看这些数字：每天走路超过一万步的人，生病的比别人少一半。",
+          "pinyin": "Nǐ kàn zhèxiē shùzì: měi tiān zǒu lù chāoguò yíwàn bù de rén, shēng bìng de bǐ biérén shǎo yíbàn.",
+          "english": "Look at these figures: people who walk more than ten thousand steps a day get ill half as often as everyone else."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "书里说的“运动”，指的是什么？",
+          "pinyin": "Shū li shuō de “yùndòng”, zhǐ de shì shénme?",
+          "english": "When the book says \"exercise\", what does it mean?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "指的是走路、跑步、骑自行车这些，不一定要去体育馆。",
+          "pinyin": "Zhǐ de shì zǒu lù, pǎo bù, qí zìxíngchē zhèxiē, bù yídìng yào qù tǐyùguǎn.",
+          "english": "It means walking, running, cycling and so on — you don't have to go to a gym."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "看来最好的大夫是我们自己啊！",
+          "pinyin": "Kànlái zuì hǎo de dàifu shì wǒmen zìjǐ a!",
+          "english": "So the best doctor is ourselves!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "没错。从明天开始，我们都走路来学校吧。",
+          "pinyin": "Méi cuò. Cóng míngtiān kāishǐ, wǒmen dōu zǒu lù lái xuéxiào ba.",
+          "english": "Exactly. From tomorrow, let's all walk to school."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_7_jiaoshou",
+          "hanzi": "教授",
+          "pinyin": "jiàoshòu",
+          "pos": "n.",
+          "english": "professor"
+        },
+        {
+          "id": "hsk4_7_yanjiu",
+          "hanzi": "研究",
+          "pinyin": "yánjiū",
+          "pos": "v.",
+          "english": "to study, to do research"
+        },
+        {
+          "id": "hsk4_7_shuoming",
+          "hanzi": "说明",
+          "pinyin": "shuōmíng",
+          "pos": "v.",
+          "english": "to explain, to show"
+        },
+        {
+          "id": "hsk4_7_shuzi",
+          "hanzi": "数字",
+          "pinyin": "shùzì",
+          "pos": "n.",
+          "english": "number"
+        },
+        {
+          "id": "hsk4_7_chaoguo",
+          "hanzi": "超过",
+          "pinyin": "chāoguò",
+          "pos": "v.",
+          "english": "to exceed, to surpass"
+        },
+        {
+          "id": "hsk4_7_zhi",
+          "hanzi": "指",
+          "pinyin": "zhǐ",
+          "pos": "v.",
+          "english": "to refer to, to mean"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_7_pn_liulaoshi",
+          "hanzi": "刘老师",
+          "pinyin": "Liú lǎoshī",
+          "english": "Teacher Liu"
+        }
+      ]
+    },
+    {
+      "situationNumber": 5,
+      "title": {
+        "hanzi": "小美的日记",
+        "english": "Xiaomei's diary"
+      },
+      "audioRef": "7-5",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "最近我有很多烦恼。工作很辛苦，每天晚上都很晚才回家。",
+          "pinyin": "Zuìjìn wǒ yǒu hěn duō fánnǎo. Gōngzuò hěn xīnkǔ, měi tiān wǎnshang dōu hěn wǎn cái huí jiā.",
+          "english": "Lately I've had a lot on my mind. Work is hard, and I don't get home until late every night."
+        },
+        {
+          "speaker": "",
+          "hanzi": "我想换一个工作，可是爸爸妈妈反对。他们说现在的工作既有好的工资，又离家近。",
+          "pinyin": "Wǒ xiǎng huàn yí ge gōngzuò, kěshì bàba māma fǎnduì. Tāmen shuō xiànzài de gōngzuò jì yǒu hǎo de gōngzī, yòu lí jiā jìn.",
+          "english": "I want to change jobs, but Mum and Dad are against it. They say my job pays well and is close to home, too."
+        },
+        {
+          "speaker": "",
+          "hanzi": "前几天，我的身体出现了一些问题：头疼，晚上也睡不着觉。",
+          "pinyin": "Qián jǐ tiān, wǒ de shēntǐ chūxiànle yìxiē wèntí: tóu téng, wǎnshang yě shuì bu zháo jiào.",
+          "english": "A few days ago my body started to show some problems: headaches, and I couldn't sleep at night."
+        },
+        {
+          "speaker": "",
+          "hanzi": "刘老师告诉我：要是总是不高兴，身体也会生病。",
+          "pinyin": "Liú lǎoshī gàosu wǒ: yàoshi zǒngshì bù gāoxìng, shēntǐ yě huì shēng bìng.",
+          "english": "Teacher Liu told me: if you're always unhappy, your body will get ill too."
+        },
+        {
+          "speaker": "",
+          "hanzi": "所以我决定以后每天跑跑步，周末跟朋友聊聊天。朋友之间的感情也需要时间。",
+          "pinyin": "Suǒyǐ wǒ juédìng yǐhòu měi tiān pǎopao bù, zhōumò gēn péngyou liáoliao tiān. Péngyou zhī jiān de gǎnqíng yě xūyào shíjiān.",
+          "english": "So I've decided to go for a run every day and chat with friends at the weekend. Friendships need time too."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_7_fannao",
+          "hanzi": "烦恼",
+          "pinyin": "fánnǎo",
+          "pos": "adj.",
+          "english": "worried, troubled; worries"
+        },
+        {
+          "id": "hsk4_7_xinku",
+          "hanzi": "辛苦",
+          "pinyin": "xīnkǔ",
+          "pos": "adj.",
+          "english": "hard, toilsome"
+        },
+        {
+          "id": "hsk4_7_fandui",
+          "hanzi": "反对",
+          "pinyin": "fǎnduì",
+          "pos": "v.",
+          "english": "to oppose, to object to"
+        },
+        {
+          "id": "hsk4_7_ji",
+          "hanzi": "既",
+          "pinyin": "jì",
+          "pos": "conj.",
+          "english": "both… and…, as well as (既……又……)"
+        },
+        {
+          "id": "hsk4_7_chuxian",
+          "hanzi": "出现",
+          "pinyin": "chūxiàn",
+          "pos": "v.",
+          "english": "to appear, to emerge"
+        },
+        {
+          "id": "hsk4_7_yaoshi",
+          "hanzi": "要是",
+          "pinyin": "yàoshi",
+          "pos": "conj.",
+          "english": "if, supposing"
+        },
+        {
+          "id": "hsk4_7_ganqing",
+          "hanzi": "感情",
+          "pinyin": "gǎnqíng",
+          "pos": "n.",
+          "english": "affection, love"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk4_7_g_guji",
+      "number": 1,
+      "title": {
+        "hanzi": "估计",
+        "english": "估计: I reckon…"
+      },
+      "explanation": {
+        "hanzi": "“估计”是动词，表示根据情况作出大概的判断。后面常常跟一个句子。也可以用“你估计……？”问别人的看法。",
+        "english": "估计 means \"to estimate, to reckon\": you make a rough guess from what you know. It usually takes a whole clause after it: 我估计他不来了 \"I reckon he isn't coming\". Ask for someone's guess with 你估计……？. It can also stand at the start of a sentence with no subject: 估计明天会下雨 \"It'll probably rain tomorrow\"."
+      },
+      "examples": [
+        {
+          "hanzi": "我估计他今天不会来了。",
+          "pinyin": "Wǒ gūjì tā jīntiān bú huì lái le.",
+          "english": "I reckon he won't come today."
+        },
+        {
+          "hanzi": "你估计这件事要多长时间？",
+          "pinyin": "Nǐ gūjì zhè jiàn shì yào duō cháng shíjiān?",
+          "english": "How long do you think this will take?"
+        },
+        {
+          "hanzi": "估计明天会下雨，你带上雨伞吧。",
+          "pinyin": "Gūjì míngtiān huì xià yǔ, nǐ dàishang yǔsǎn ba.",
+          "english": "It'll probably rain tomorrow — take an umbrella."
+        },
+        {
+          "hanzi": "他咳嗽得这么严重，我估计是抽烟抽的。",
+          "pinyin": "Tā késou de zhème yánzhòng, wǒ gūjì shì chōu yān chōu de.",
+          "english": "His cough is so bad — I reckon it's from smoking."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "估计",
+          "句子 Clause"
+        ],
+        "rows": [
+          [
+            "我",
+            "估计",
+            "他今天不会来了"
+          ],
+          [
+            "你",
+            "估计",
+            "要多长时间？"
+          ],
+          [
+            "（我）",
+            "估计",
+            "明天会下雨"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_7_g_laibuji",
+      "number": 2,
+      "title": {
+        "hanzi": "来不及 / 来得及",
+        "english": "来不及: Not Enough Time"
+      },
+      "explanation": {
+        "hanzi": "“来不及”表示时间不够，没办法做某件事；肯定形式是“来得及”。后面可以跟动词短语，也可以单独用。",
+        "english": "来不及 means there isn't enough time to do something; 来得及 means there is still time. Put the action after it (来不及吃早饭 \"no time to eat breakfast\") or use it alone at the end (现在去，来不及了 \"if we go now, we won't make it\"). To ask, say 来得及吗？ or 来得及来不及？"
+      },
+      "examples": [
+        {
+          "hanzi": "我早上起晚了，来不及吃早饭。",
+          "pinyin": "Wǒ zǎoshang qǐ wǎn le, láibují chī zǎofàn.",
+          "english": "I got up late this morning and had no time for breakfast."
+        },
+        {
+          "hanzi": "还有二十分钟，来得及吗？——来得及，别着急。",
+          "pinyin": "Hái yǒu èrshí fēnzhōng, láidejí ma? — Láidejí, bié zháojí.",
+          "english": "We've got twenty minutes left — will we make it? — We will, don't worry."
+        },
+        {
+          "hanzi": "飞机八点起飞，现在去机场已经来不及了。",
+          "pinyin": "Fēijī bā diǎn qǐfēi, xiànzài qù jīchǎng yǐjīng láibují le.",
+          "english": "The plane takes off at eight; it's already too late to go to the airport now."
+        },
+        {
+          "hanzi": "要是来不及，你就先走吧。",
+          "pinyin": "Yàoshi láibují, nǐ jiù xiān zǒu ba.",
+          "english": "If there isn't time, you go on ahead."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "来不及 / 来得及",
+          "动词短语 Verb phrase"
+        ],
+        "rows": [
+          [
+            "我",
+            "来不及",
+            "吃早饭"
+          ],
+          [
+            "现在去",
+            "来得及",
+            "（吗？）"
+          ],
+          [
+            "他",
+            "来不及",
+            "说再见"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_7_g_lihe_chongdie",
+      "number": 3,
+      "title": {
+        "hanzi": "离合词重叠",
+        "english": "Reduplicating Separable Verbs: 散散步"
+      },
+      "explanation": {
+        "hanzi": "“散步、聊天、跑步、游泳、洗澡”这样的词是离合词：前面是动词，后面是名词。重叠的时候只重叠前面的动词，说成AAB：散散步、聊聊天。表示动作时间短、比较轻松。",
+        "english": "Words like 散步, 聊天, 跑步, 游泳 and 洗澡 are \"separable verbs\": a verb plus its object. To make them sound short and relaxed (\"do a bit of…\"), double only the verb part — AAB: 散散步 \"take a little walk\", 聊聊天 \"have a chat\". Don't double the whole word (✗散步散步). The second syllable is light: sànsan bù."
+      },
+      "examples": [
+        {
+          "hanzi": "吃完晚饭，我们去公园散散步吧。",
+          "pinyin": "Chīwán wǎnfàn, wǒmen qù gōngyuán sànsan bù ba.",
+          "english": "After dinner let's go for a little walk in the park."
+        },
+        {
+          "hanzi": "累了就跟朋友聊聊天，心里会舒服一点儿。",
+          "pinyin": "Lèi le jiù gēn péngyou liáoliao tiān, xīn li huì shūfu yìdiǎnr.",
+          "english": "When you're tired, have a chat with a friend — you'll feel a bit better."
+        },
+        {
+          "hanzi": "周末我常常去游游泳、跑跑步。",
+          "pinyin": "Zhōumò wǒ chángcháng qù yóuyou yǒng, pǎopao bù.",
+          "english": "At weekends I often go for a swim or a run."
+        },
+        {
+          "hanzi": "你先洗洗澡，我去做饭。",
+          "pinyin": "Nǐ xiān xǐxi zǎo, wǒ qù zuò fàn.",
+          "english": "You have a quick shower first; I'll go and cook."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "离合词 Separable verb",
+          "重叠 AAB",
+          "✗"
+        ],
+        "rows": [
+          [
+            "散步",
+            "散散步",
+            "散步散步"
+          ],
+          [
+            "聊天",
+            "聊聊天",
+            "聊天聊天"
+          ],
+          [
+            "跑步",
+            "跑跑步",
+            "跑步跑步"
+          ],
+          [
+            "游泳",
+            "游游泳",
+            "游泳游泳"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_7_g_yaoshi",
+      "number": 4,
+      "title": {
+        "hanzi": "要是……（就）……",
+        "english": "要是: If (Spoken)"
+      },
+      "explanation": {
+        "hanzi": "“要是”是连词，意思跟“如果”一样，多用在口语里。后面常常用“就”。",
+        "english": "要是 means \"if\", just like 如果, but it sounds more spoken and casual. The result clause often has 就: 要是下雨，我们就不去了 \"If it rains, we won't go\". 要是……就好了 expresses a wish or regret: 要是我早点儿知道就好了 \"If only I'd known sooner\"."
+      },
+      "examples": [
+        {
+          "hanzi": "要是明天下雨，我们就不去爬山了。",
+          "pinyin": "Yàoshi míngtiān xià yǔ, wǒmen jiù bú qù pá shān le.",
+          "english": "If it rains tomorrow, we won't go hiking."
+        },
+        {
+          "hanzi": "要是你不舒服，就早点儿回家休息。",
+          "pinyin": "Yàoshi nǐ bù shūfu, jiù zǎo diǎnr huí jiā xiūxi.",
+          "english": "If you don't feel well, go home early and rest."
+        },
+        {
+          "hanzi": "要是我年轻的时候不抽烟就好了。",
+          "pinyin": "Yàoshi wǒ niánqīng de shíhou bù chōu yān jiù hǎo le.",
+          "english": "If only I hadn't smoked when I was young."
+        },
+        {
+          "hanzi": "要是来不及，你就给我打电话。",
+          "pinyin": "Yàoshi láibují, nǐ jiù gěi wǒ dǎ diànhuà.",
+          "english": "If you can't make it in time, give me a call."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "要是 + 条件 Condition",
+          "（主语）就 + 结果 Result"
+        ],
+        "rows": [
+          [
+            "要是明天下雨",
+            "我们就不去了"
+          ],
+          [
+            "要是你不舒服",
+            "就早点儿回家"
+          ],
+          [
+            "要是我早点儿知道",
+            "就好了"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_7_g_ji_you",
+      "number": 5,
+      "title": {
+        "hanzi": "既……又/也/还……",
+        "english": "既……又……: Both… and…"
+      },
+      "explanation": {
+        "hanzi": "“既……又/也/还……”连接两个形容词或者动词短语，表示两个方面的情况都有。前后两部分的主语一般相同。",
+        "english": "既……又…… links two qualities or actions that are both true: 既便宜又好吃 \"both cheap and tasty\". It's a little more formal than 又……又……, and the second part can also use 也 or 还: 她既会说汉语，也会写汉字. Both halves share one subject, and the two parts usually point the same way (both good or both bad)."
+      },
+      "examples": [
+        {
+          "hanzi": "这个饭馆的菜既便宜又好吃。",
+          "pinyin": "Zhège fànguǎn de cài jì piányi yòu hǎochī.",
+          "english": "The food at this restaurant is both cheap and tasty."
+        },
+        {
+          "hanzi": "散步既简单，又对身体好。",
+          "pinyin": "Sàn bù jì jiǎndān, yòu duì shēntǐ hǎo.",
+          "english": "Walking is both easy and good for you."
+        },
+        {
+          "hanzi": "她既会说汉语，也会写汉字。",
+          "pinyin": "Tā jì huì shuō Hànyǔ, yě huì xiě Hànzì.",
+          "english": "She can speak Chinese and write characters, too."
+        },
+        {
+          "hanzi": "这个工作既辛苦，工资还不高。",
+          "pinyin": "Zhège gōngzuò jì xīnkǔ, gōngzī hái bù gāo.",
+          "english": "This job is hard work, and the pay isn't high either."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "既 + A",
+          "又 / 也 / 还 + B"
+        ],
+        "rows": [
+          [
+            "这个菜",
+            "既便宜",
+            "又好吃"
+          ],
+          [
+            "散步",
+            "既简单",
+            "又对身体好"
+          ],
+          [
+            "她",
+            "既会说汉语",
+            "也会写汉字"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文1—4。",
+        "english": "In pairs, read Texts 1–4 aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据课文回答问题。",
+        "english": "Answer the questions about the texts."
+      },
+      "items": [
+        {
+          "hanzi": "王明为什么一直咳嗽？大夫怎么说？",
+          "pinyin": "Wáng Míng wèi shénme yìzhí késou? Dàifu zěnme shuō?",
+          "english": "Why does Wang Ming keep coughing? What did the doctor say?"
+        },
+        {
+          "hanzi": "马克为什么不吃晚饭？他的朋友让他做什么？",
+          "pinyin": "Mǎkè wèi shénme bù chī wǎnfàn? Tā de péngyou ràng tā zuò shénme?",
+          "english": "Why has Mark stopped eating dinner? What does his friend tell him to do?"
+        },
+        {
+          "hanzi": "小美的植物为什么不绿了？",
+          "pinyin": "Xiǎoměi de zhíwù wèi shénme bú lǜ le?",
+          "english": "Why aren't Xiaomei's plants green any more?"
+        },
+        {
+          "hanzi": "那个教授的研究说明了什么？",
+          "pinyin": "Nàge jiàoshòu de yánjiū shuōmíngle shénme?",
+          "english": "What did the professor's research show?"
+        },
+        {
+          "hanzi": "你有什么好的生活习惯？",
+          "pinyin": "Nǐ yǒu shénme hǎo de shēnghuó xíguàn?",
+          "english": "What healthy habits do you have?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用“估计、来不及、要是、严重、既、后悔”填空。",
+        "english": "Fill in the blanks with 估计, 来不及, 要是, 严重, 既 or 后悔."
+      },
+      "items": [
+        {
+          "hanzi": "快走吧，再不走就____了！",
+          "english": "Let's go — if we don't leave now we'll be too late!",
+          "blank": "来不及"
+        },
+        {
+          "hanzi": "他到现在还没来，我____他不来了。",
+          "english": "He still isn't here. I reckon he's not coming.",
+          "blank": "估计"
+        },
+        {
+          "hanzi": "____你周末有空，我们一起去散散步吧。",
+          "english": "If you're free at the weekend, let's go for a walk together.",
+          "blank": "要是"
+        },
+        {
+          "hanzi": "大夫说他的病不太____，休息几天就好了。",
+          "english": "The doctor says his illness isn't very serious; a few days' rest and he'll be fine.",
+          "blank": "严重"
+        },
+        {
+          "hanzi": "这件衣服____便宜又好看。",
+          "english": "This piece of clothing is both cheap and good-looking.",
+          "blank": "既"
+        },
+        {
+          "hanzi": "我真____没早点儿来看大夫。",
+          "english": "I really regret not coming to see the doctor sooner.",
+          "blank": "后悔"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "你怎么一直咳嗽？ — 可能是抽烟抽得太多了。",
+          "pinyin": "Nǐ zěnme yìzhí késou? — Kěnéng shì chōu yān chōu de tài duō le.",
+          "english": "Why do you keep coughing? — Probably because I smoke too much."
+        },
+        {
+          "hanzi": "现在去火车站来得及吗？ — 估计来不及了，坐出租车吧。",
+          "pinyin": "Xiànzài qù huǒchēzhàn láidejí ma? — Gūjì láibují le, zuò chūzūchē ba.",
+          "english": "Can we still make it to the station? — Probably not, let's take a taxi."
+        },
+        {
+          "hanzi": "吃完饭我们做什么？ — 去外面散散步吧。",
+          "pinyin": "Chīwán fàn wǒmen zuò shénme? — Qù wàimian sànsan bù ba.",
+          "english": "What shall we do after dinner? — Let's go out for a little walk."
+        },
+        {
+          "hanzi": "这里说的“运动”指的是什么？ — 指的是走路、跑步这些。",
+          "pinyin": "Zhèlǐ shuō de “yùndòng” zhǐ de shì shénme? — Zhǐ de shì zǒu lù, pǎo bù zhèxiē.",
+          "english": "What does \"exercise\" mean here? — Walking, running and so on."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "用“既……又……”说一说。",
+        "english": "Describe each thing with 既……又……."
+      },
+      "items": [
+        {
+          "hanzi": "你最喜欢的运动是什么？",
+          "pinyin": "Nǐ zuì xǐhuan de yùndòng shì shénme?",
+          "english": "What's your favourite sport or exercise?"
+        },
+        {
+          "hanzi": "你觉得你们学校附近的饭馆怎么样？",
+          "pinyin": "Nǐ juéde nǐmen xuéxiào fùjìn de fànguǎn zěnmeyàng?",
+          "english": "What do you think of the restaurants near your school?"
+        },
+        {
+          "hanzi": "你的好朋友是一个什么样的人？",
+          "pinyin": "Nǐ de hǎo péngyou shì yí ge shénme yàng de rén?",
+          "english": "What kind of person is your best friend?"
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk4_7_c_qi",
+        "hanzi": "气",
+        "pinyin": "qì",
+        "meaning": "air, breath, gas",
+        "etymology": "Early forms were three wavy lines drifting across the sky — rising vapour or clouds. It became the general word for air and breath, as in 空气 (air) and 气候 (climate), and for moods and energy, as in 生气 (to get angry).",
+        "strokeCount": 4
+      },
+      {
+        "id": "hsk4_7_c_mu",
+        "hanzi": "木",
+        "pinyin": "mù",
+        "meaning": "tree, wood",
+        "etymology": "A picture of a tree: a trunk, branches reaching up and roots spreading down. On the left of a character it means something made of wood or related to plants, as in 植 (to plant; 植物 plant) and 椅 (chair).",
+        "strokeCount": 4
+      },
+      {
+        "id": "hsk4_7_c_yue",
+        "hanzi": "月",
+        "pinyin": "yuè",
+        "meaning": "moon, month",
+        "etymology": "A picture of a crescent moon. Many characters with 月 on the left, though, come from a different old picture — a piece of meat (肉) — and are about the body: 肚 (belly), 肥 (fat), 脸 (face).",
+        "strokeCount": 4
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "月",
+        "pinyin": "ròu yuè páng",
+        "english": "flesh (the \"meat\" moon; related to body parts)",
+        "examples": [
+          "肚 dù (belly; 肚子)",
+          "肥 féi (fat; 减肥 to lose weight)",
+          "脸 liǎn (face)",
+          "腿 tuǐ (leg)"
+        ]
+      },
+      {
+        "hanzi": "口",
+        "pinyin": "kǒu zì páng",
+        "english": "mouth (related to eating, speaking and sounds)",
+        "examples": [
+          "咳 ké (咳嗽 to cough)",
+          "嗽 sòu (咳嗽 to cough)",
+          "吃 chī (to eat)",
+          "喝 hē (to drink)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，谈谈健康的生活习惯。",
+      "english": "In pairs, talk about healthy habits."
+    },
+    "activities": [
+      "Doctor and patient: one partner coughs, can't sleep or wants to lose weight; the other plays the 大夫, asks questions and gives advice with 要是……就…….",
+      "Habit survey: ask classmates how many steps they walk, how much water they drink and how late they sleep. Report the numbers with 超过 and 估计.",
+      "Too late!: take turns describing a busy morning and what you had no time to do (我来不及吃早饭……), then suggest fixes.",
+      "Relax plan: plan a healthy weekend together using AAB verbs — 散散步、聊聊天、游游泳 — and say why each one is 既……又…… good for you."
+    ]
+  },
+  "saying": {
+    "hanzi": "饭后百步走，活到九十九",
+    "pinyin": "Fàn hòu bǎi bù zǒu, huó dào jiǔshíjiǔ",
+    "english": "Walk a hundred steps after a meal and you'll live to ninety-nine.",
+    "meaning": "A rhyming piece of everyday health advice: a gentle walk after eating helps digestion and keeps you fit. Grandparents and parents say it to get the family off the sofa after dinner, and you'll see older people strolling in parks and courtyards every evening because of it."
+  }
+}

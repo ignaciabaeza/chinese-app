@@ -4,6 +4,8 @@
 
 import "server-only";
 import { pool } from "@/lib/db";
+import { STUDY_WORD_SQL, studyLevelSql } from "@/lib/leitner";
+import type { StudyLevel } from "@/lib/leitner-rules";
 
 export interface FlashcardSentence {
   id: number;
@@ -24,7 +26,7 @@ export interface Flashcard {
   example: FlashcardSentence | null;
 }
 
-export type DeckLevel = "all" | 1 | 2;
+export type DeckLevel = "all" | StudyLevel;
 /** size "all" returns every matching word (cap 500 for safety) */
 export type DeckSize = number | "all";
 
@@ -95,9 +97,8 @@ export async function attachExamples(wordRows: Array<{
 }
 
 export async function getFlashcardDeck(level: DeckLevel, size: DeckSize): Promise<Flashcard[]> {
-  const levelClause = level === 1 || level === 2 ? "hsk2_level = $1" : "hsk2_level IN (1, 2)";
-  const params: unknown[] = [];
-  if (level === 1 || level === 2) params.push(level);
+  const levelClause = level === "all" ? STUDY_WORD_SQL : studyLevelSql(1);
+  const params: unknown[] = level === "all" ? [] : [level];
 
   // Pick the words. Size cap of 500 even when "all" so we don't ship a 5MB JSON.
   const hardCap = 500;
@@ -107,8 +108,8 @@ export async function getFlashcardDeck(level: DeckLevel, size: DeckSize): Promis
     id: number; simplified: string; pinyin: string;
     meanings: string[]; hsk2_level: number | null; audio_path: string | null;
   }>(
-    `SELECT id, simplified, pinyin, meanings, hsk2_level, audio_path
-     FROM words
+    `SELECT w.id, w.simplified, w.pinyin, w.meanings, w.hsk2_level, w.audio_path
+     FROM words w
      WHERE ${levelClause}
      ORDER BY random()
      LIMIT ${limit}`,

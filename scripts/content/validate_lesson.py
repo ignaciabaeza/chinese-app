@@ -1,4 +1,4 @@
-"""Validate an authored lesson JSON (data/hsk{1,2}/lessons/{N}.json).
+"""Validate an authored lesson JSON (data/hsk{1,2,3,4}/lessons/{N}.json).
 
 Usage (needs `pip install pypinyin`, see scripts/requirements.txt):
     python3 scripts/content/validate_lesson.py data/hsk1/lessons/6.json [...]
@@ -29,9 +29,10 @@ from pypinyin import lazy_pinyin, pinyin as all_readings, Style
 HERE = Path(__file__).parent
 VOCAB_BY_LEVEL = {
     level: {int(k): v for k, v in json.load(open(HERE / f"hsk{level}-vocab.json")).items()}
-    for level in (1, 2)
+    for level in (1, 2, 3, 4)
 }
-TEXTS_PER_LESSON = {1: 3, 2: 4}
+TEXTS_PER_LESSON = {1: 3, 2: 4, 3: 4, 4: 5}
+LESSONS_PER_LEVEL = {1: 15, 2: 15, 3: 20, 4: 20}
 HAN = re.compile(r"[㐀-鿿]")
 TONE_DIGITS = str.maketrans("", "", "012345")
 
@@ -41,7 +42,8 @@ def toneless(s: str) -> str:
     s = "".join(c for c in s if unicodedata.category(c) != "Mn")
     s = re.sub(r"[^a-z]", "", s).replace("v", "u")
     # Accepted colloquial readings pypinyin doesn't pick by default.
-    return s.replace("shei", "shui")
+    # 大夫 "doctor" is dàifu; pypinyin only knows dàfu.
+    return s.replace("shei", "shui").replace("daifu", "dafu")
 
 
 def expected_pinyin(hanzi: str, tones: bool) -> str:
@@ -153,7 +155,8 @@ def main(paths):
 
         # ── character coverage
         allowed = set()
-        cumulative = [(1, m) for m in range(1, 16)] if level == 2 else []
+        # Earlier levels count as learned in full.
+        cumulative = [(lv, m) for lv in range(1, level) for m in range(1, LESSONS_PER_LEVEL[lv] + 1)]
         cumulative += [(level, m) for m in range(1, n + 1)]
         for lv, m in cumulative:
             for w in VOCAB_BY_LEVEL[lv][m]:

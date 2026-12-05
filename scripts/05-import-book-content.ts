@@ -78,7 +78,7 @@ function segmentBody(seg: Jieba, body: string, wordMap: Map<string, number>): Se
 
 // ─── Lesson loader ───────────────────────────────────────────────────────────
 
-function loadLessons(level: 1 | 2): Lesson[] {
+function loadLessons(level: 1 | 2 | 3 | 4): Lesson[] {
   const dir = join(REPO, "data", `hsk${level}`, "lessons");
   if (!existsSync(dir)) return [];
   const out: Lesson[] = [];
@@ -103,7 +103,7 @@ function lessonReaderBody(lesson: Lesson): string {
   const blocks: string[] = [];
   for (const t of lesson.texts ?? []) {
     const header = t.title?.hanzi ?? `情景 ${t.situationNumber}`;
-    const lines = t.dialogue.map((d) => `${d.speaker}: ${d.hanzi}`);
+    const lines = t.dialogue.map((d) => (d.speaker ? `${d.speaker}: ${d.hanzi}` : d.hanzi));
     blocks.push([header, ...lines].join("\n"));
   }
   return blocks.join("\n\n");
@@ -117,7 +117,7 @@ function lessonReaderBody(lesson: Lesson): string {
  */
 async function upsertCourseLesson(
   client: PoolClient,
-  level: 1 | 2,
+  level: 1 | 2 | 3 | 4,
   lesson: Lesson,
   wordMap: Map<string, number>,
 ): Promise<{ lessonId: number; words: number; lines: number }> {
@@ -219,7 +219,7 @@ async function main() {
   console.log("Initializing jieba…");
   const seg = makeSegmenter();
 
-  for (const level of [1, 2] as const) {
+  for (const level of [1, 2, 3, 4] as const) {
     const lessons = loadLessons(level);
     if (lessons.length === 0) {
       console.log(`HSK ${level}: no authored lessons found`);

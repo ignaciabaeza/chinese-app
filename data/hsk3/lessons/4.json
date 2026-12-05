@@ -1,0 +1,701 @@
+{
+  "id": "hsk3-4",
+  "level": 3,
+  "number": 4,
+  "title": {
+    "hanzi": "又聪明又热情",
+    "pinyin": "Yòu cōngming yòu rèqíng",
+    "english": "Smart and warm-hearted"
+  },
+  "theme": "Describing People",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "看照片",
+        "pinyin": "kàn zhàopiàn",
+        "english": "to look at photos"
+      },
+      {
+        "hanzi": "篮球比赛",
+        "pinyin": "lánqiú bǐsài",
+        "english": "basketball game"
+      },
+      {
+        "hanzi": "大学二年级",
+        "pinyin": "dàxué èr niánjí",
+        "english": "second year of university"
+      },
+      {
+        "hanzi": "很聪明",
+        "pinyin": "hěn cōngming",
+        "english": "very clever"
+      },
+      {
+        "hanzi": "去超市",
+        "pinyin": "qù chāoshì",
+        "english": "to go to the supermarket"
+      },
+      {
+        "hanzi": "生日蛋糕",
+        "pinyin": "shēngrì dàngāo",
+        "english": "birthday cake"
+      },
+      {
+        "hanzi": "年轻人",
+        "pinyin": "niánqīng rén",
+        "english": "young people"
+      },
+      {
+        "hanzi": "回答问题",
+        "pinyin": "huídá wèntí",
+        "english": "to answer a question"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "看照片",
+        "english": "Looking at an old photo"
+      },
+      "audioRef": "4-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，这是你什么时候的照片？",
+          "pinyin": "Wáng Míng, zhè shì nǐ shénme shíhou de zhàopiàn?",
+          "english": "Wang Ming, when was this photo taken?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "大学二年级的时候。那天我们班有篮球比赛。",
+          "pinyin": "Dàxué èr niánjí de shíhou. Nà tiān wǒmen bān yǒu lánqiú bǐsài.",
+          "english": "In my second year of university. Our class had a basketball game that day."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你旁边这个男孩子是谁？",
+          "pinyin": "Nǐ pángbiān zhège nán háizi shì shéi?",
+          "english": "Who's the boy next to you?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "他是我的同学，又高又聪明，我们都叫他\"小电脑\"。",
+          "pinyin": "Tā shì wǒ de tóngxué, yòu gāo yòu cōngming, wǒmen dōu jiào tā \"Xiǎo Diànnǎo\".",
+          "english": "He was my classmate — tall and smart. We all called him \"Little Computer\"."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那天的比赛怎么样？",
+          "pinyin": "Nà tiān de bǐsài zěnmeyàng?",
+          "english": "How did the game go that day?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我们班是第一！他一个人就打了三十分。",
+          "pinyin": "Wǒmen bān shì dì-yī! Tā yí ge rén jiù dǎle sānshí fēn.",
+          "english": "Our class came first! He scored thirty points all by himself."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_4_zhaopian",
+          "hanzi": "照片",
+          "pinyin": "zhàopiàn",
+          "pos": "n.",
+          "english": "photo"
+        },
+        {
+          "id": "hsk3_4_nianji",
+          "hanzi": "年级",
+          "pinyin": "niánjí",
+          "pos": "n.",
+          "english": "grade, year (in school)"
+        },
+        {
+          "id": "hsk3_4_bisai",
+          "hanzi": "比赛",
+          "pinyin": "bǐsài",
+          "pos": "n.",
+          "english": "match, competition"
+        },
+        {
+          "id": "hsk3_4_you",
+          "hanzi": "又",
+          "pinyin": "yòu",
+          "pos": "adv.",
+          "english": "and also (又……又……)"
+        },
+        {
+          "id": "hsk3_4_congming",
+          "hanzi": "聪明",
+          "pinyin": "cōngming",
+          "pos": "adj.",
+          "english": "clever, smart"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_4_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "在超市",
+        "english": "At the supermarket"
+      },
+      "audioRef": "4-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "我饿了，我们去超市买点儿吃的吧。",
+          "pinyin": "Wǒ è le, wǒmen qù chāoshì mǎi diǎnr chī de ba.",
+          "english": "I'm hungry. Let's go to the supermarket and get something to eat."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好啊。你看，这个蛋糕又好吃又便宜。",
+          "pinyin": "Hǎo a. Nǐ kàn, zhège dàngāo yòu hǎochī yòu piányi.",
+          "english": "Sure. Look, this cake is tasty and cheap."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "多少钱一个？",
+          "pinyin": "Duōshao qián yí ge?",
+          "english": "How much is one?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "八块五角五分。",
+          "pinyin": "Bā kuài wǔ jiǎo wǔ fēn.",
+          "english": "Eight yuan fifty-five."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "买两个吧！我太饿了，我们站着吃吧。",
+          "pinyin": "Mǎi liǎng ge ba! Wǒ tài è le, wǒmen zhànzhe chī ba.",
+          "english": "Let's get two! I'm starving — let's eat them standing up."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "别站着吃，我们回家坐着吃。",
+          "pinyin": "Bié zhànzhe chī, wǒmen huí jiā zuòzhe chī.",
+          "english": "Let's not eat standing. We'll go home and eat sitting down."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_4_e",
+          "hanzi": "饿",
+          "pinyin": "è",
+          "pos": "adj.",
+          "english": "hungry"
+        },
+        {
+          "id": "hsk3_4_chaoshi",
+          "hanzi": "超市",
+          "pinyin": "chāoshì",
+          "pos": "n.",
+          "english": "supermarket"
+        },
+        {
+          "id": "hsk3_4_dangao",
+          "hanzi": "蛋糕",
+          "pinyin": "dàngāo",
+          "pos": "n.",
+          "english": "cake"
+        },
+        {
+          "id": "hsk3_4_jiao",
+          "hanzi": "角",
+          "pinyin": "jiǎo",
+          "pos": "m.",
+          "english": "jiao (1/10 of a yuan)"
+        },
+        {
+          "id": "hsk3_4_fen",
+          "hanzi": "分",
+          "pinyin": "fēn",
+          "pos": "m.",
+          "english": "fen (1/10 of a jiao)"
+        },
+        {
+          "id": "hsk3_4_zhan",
+          "hanzi": "站",
+          "pinyin": "zhàn",
+          "pos": "v.",
+          "english": "to stand"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "在饭店",
+        "english": "At a restaurant"
+      },
+      "audioRef": "4-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "这个饭店的服务员都很热情。",
+          "pinyin": "Zhège fàndiàn de fúwùyuán dōu hěn rèqíng.",
+          "english": "The staff in this restaurant are all so friendly."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是啊，你看那个年轻的服务员，她总是笑着欢迎客人。",
+          "pinyin": "Shì a, nǐ kàn nàge niánqīng de fúwùyuán, tā zǒngshì xiàozhe huānyíng kèrén.",
+          "english": "Yes. Look at that young waitress — she always greets the guests with a smile."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "客人都很喜欢她吧？",
+          "pinyin": "Kèrén dōu hěn xǐhuan tā ba?",
+          "english": "The customers must all like her."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "对，很多客人来这儿吃饭，就是因为她。",
+          "pinyin": "Duì, hěn duō kèrén lái zhèr chī fàn, jiù shì yīnwèi tā.",
+          "english": "Right. Lots of people come to eat here just because of her."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_4_reqing",
+          "hanzi": "热情",
+          "pinyin": "rèqíng",
+          "pos": "adj.",
+          "english": "warm, enthusiastic"
+        },
+        {
+          "id": "hsk3_4_nianqing",
+          "hanzi": "年轻",
+          "pinyin": "niánqīng",
+          "pos": "adj.",
+          "english": "young"
+        },
+        {
+          "id": "hsk3_4_zongshi",
+          "hanzi": "总是",
+          "pinyin": "zǒngshì",
+          "pos": "adv.",
+          "english": "always"
+        },
+        {
+          "id": "hsk3_4_keren",
+          "hanzi": "客人",
+          "pinyin": "kèrén",
+          "pos": "n.",
+          "english": "guest, customer"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "上课",
+        "english": "In class"
+      },
+      "audioRef": "4-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "这个问题，谁能回答？",
+          "pinyin": "Zhège wèntí, shéi néng huídá?",
+          "english": "Who can answer this question?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "老师，我来回答。",
+          "pinyin": "Lǎoshī, wǒ lái huídá.",
+          "english": "Teacher, I'll answer it."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好，安娜，你说吧。",
+          "pinyin": "Hǎo, Ānnà, nǐ shuō ba.",
+          "english": "Go ahead, Anna."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "\"又……又……\"可以说两个人，也可以说两个东西。",
+          "pinyin": "\"Yòu……yòu……\" kěyǐ shuō liǎng ge rén, yě kěyǐ shuō liǎng ge dōngxi.",
+          "english": "\"又……又……\" can describe two people, or two things."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "不对，你再想一想。",
+          "pinyin": "Bú duì, nǐ zài xiǎng yi xiǎng.",
+          "english": "Not quite. Think again."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "啊，我知道了！是说一个人或者一个东西有两个样子。",
+          "pinyin": "À, wǒ zhīdào le! Shì shuō yí ge rén huòzhě yí ge dōngxi yǒu liǎng ge yàngzi.",
+          "english": "Ah, I've got it! It says one person or thing has two qualities."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "对了！安娜学习又认真又努力。",
+          "pinyin": "Duì le! Ānnà xuéxí yòu rènzhēn yòu nǔlì.",
+          "english": "That's right! Anna is careful and hard-working in her studies."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_4_huida",
+          "hanzi": "回答",
+          "pinyin": "huídá",
+          "pos": "v.",
+          "english": "to answer"
+        },
+        {
+          "id": "hsk3_4_renzhen",
+          "hanzi": "认真",
+          "pinyin": "rènzhēn",
+          "pos": "adj.",
+          "english": "serious, conscientious"
+        },
+        {
+          "id": "hsk3_4_nuli",
+          "hanzi": "努力",
+          "pinyin": "nǔlì",
+          "pos": "adj.",
+          "english": "hard-working"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_4_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        },
+        {
+          "id": "hsk3_4_pn_liulaoshi",
+          "hanzi": "刘老师",
+          "pinyin": "Liú lǎoshī",
+          "english": "Teacher Liu"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk3_4_g_you_you",
+      "number": 1,
+      "title": {
+        "hanzi": "又……又……",
+        "english": "Both … and …: 又 A 又 B"
+      },
+      "explanation": {
+        "hanzi": "\"又＋形容词/动词＋又＋形容词/动词\"表示一个人或者一个东西同时有两个特点，或者同时做两件事。两个部分的意思一般都是好的，或者都是不好的。",
+        "english": "又 A 又 B says one person or thing has two qualities at the same time: 又高又聪明 \"tall and clever\", 又好吃又便宜 \"tasty and cheap\". A and B are usually adjectives (sometimes verbs) and point the same way — both good or both bad: 又贵又不好吃 \"expensive and not even tasty\". Don't put 很 inside: say 又高又瘦, not 又很高又很瘦."
+      },
+      "examples": [
+        {
+          "hanzi": "他又高又聪明。",
+          "pinyin": "Tā yòu gāo yòu cōngming.",
+          "english": "He's tall and clever."
+        },
+        {
+          "hanzi": "这个蛋糕又好吃又便宜。",
+          "pinyin": "Zhège dàngāo yòu hǎochī yòu piányi.",
+          "english": "This cake is tasty and cheap."
+        },
+        {
+          "hanzi": "今天又冷又下雨，我们别出去了。",
+          "pinyin": "Jīntiān yòu lěng yòu xià yǔ, wǒmen bié chūqu le.",
+          "english": "It's cold and rainy today, let's not go out."
+        },
+        {
+          "hanzi": "那个饭店的菜又贵又不好吃。",
+          "pinyin": "Nàge fàndiàn de cài yòu guì yòu bù hǎochī.",
+          "english": "That restaurant's food is pricey and not even good."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "又",
+          "A",
+          "又",
+          "B"
+        ],
+        "rows": [
+          [
+            "他",
+            "又",
+            "高",
+            "又",
+            "聪明"
+          ],
+          [
+            "蛋糕",
+            "又",
+            "好吃",
+            "又",
+            "便宜"
+          ],
+          [
+            "今天",
+            "又",
+            "冷",
+            "又",
+            "下雨"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_4_g_v_zhe_v",
+      "number": 2,
+      "title": {
+        "hanzi": "动作的伴随：动词1＋着（＋宾语1）＋动词2（＋宾语2）",
+        "english": "Doing Two Things at Once: V₁ 着 + V₂"
+      },
+      "explanation": {
+        "hanzi": "\"动词1＋着＋动词2\"表示两个动作同时进行，第一个动作是第二个动作进行时的方式或者状态。",
+        "english": "In V₁着 V₂, the first verb with 着 describes the manner or state in which the second action happens: 站着吃 \"eat standing up\", 笑着说 \"say with a smile\", 坐着工作 \"work sitting down\". V₂ is the main action; V₁着 is the \"how\". Each verb can have its own object: 听着歌做饭 \"cook while listening to music\". In the negative, 别 / 不 goes before V₁: 别站着吃."
+      },
+      "examples": [
+        {
+          "hanzi": "我们站着吃吧。",
+          "pinyin": "Wǒmen zhànzhe chī ba.",
+          "english": "Let's eat standing up."
+        },
+        {
+          "hanzi": "她总是笑着欢迎客人。",
+          "pinyin": "Tā zǒngshì xiàozhe huānyíng kèrén.",
+          "english": "She always greets the guests with a smile."
+        },
+        {
+          "hanzi": "妈妈喜欢听着歌做饭。",
+          "pinyin": "Māma xǐhuan tīngzhe gē zuò fàn.",
+          "english": "Mom likes to cook while listening to music."
+        },
+        {
+          "hanzi": "他每天坐着工作八个小时。",
+          "pinyin": "Tā měi tiān zuòzhe gōngzuò bā ge xiǎoshí.",
+          "english": "He works sitting down for eight hours a day."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "动词1 V₁ + 着 (+ 宾语1)",
+          "动词2 V₂ (+ 宾语2)"
+        ],
+        "rows": [
+          [
+            "我们",
+            "站着",
+            "吃"
+          ],
+          [
+            "她",
+            "笑着",
+            "说"
+          ],
+          [
+            "妈妈",
+            "听着歌",
+            "做饭"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据你的情况回答问题。",
+        "english": "Answer the questions about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你是几年级的学生？",
+          "pinyin": "Nǐ shì jǐ niánjí de xuésheng?",
+          "english": "What year are you in?"
+        },
+        {
+          "hanzi": "你喜欢看什么比赛？",
+          "pinyin": "Nǐ xǐhuan kàn shénme bǐsài?",
+          "english": "What sports do you like to watch?"
+        },
+        {
+          "hanzi": "你的好朋友是一个什么样的人？",
+          "pinyin": "Nǐ de hǎo péngyou shì yí ge shénme yàng de rén?",
+          "english": "What kind of person is your best friend?"
+        },
+        {
+          "hanzi": "你喜欢坐着学习还是站着学习？",
+          "pinyin": "Nǐ xǐhuan zuòzhe xuéxí háishi zhànzhe xuéxí?",
+          "english": "Do you prefer studying sitting down or standing up?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"又、总是、站、饿、回答、年轻\"填空。",
+        "english": "Fill in the blanks with 又, 总是, 站, 饿, 回答 or 年轻."
+      },
+      "items": [
+        {
+          "hanzi": "这个西瓜又大____甜。",
+          "english": "This watermelon is big and sweet.",
+          "blank": "又"
+        },
+        {
+          "hanzi": "我早上没吃饭，现在很____。",
+          "english": "I didn't eat breakfast, so I'm very hungry now.",
+          "blank": "饿"
+        },
+        {
+          "hanzi": "他____很早来公司。",
+          "english": "He always gets to the office early.",
+          "blank": "总是"
+        },
+        {
+          "hanzi": "老师问的问题，你能____吗？",
+          "english": "Can you answer the teacher's question?",
+          "blank": "回答"
+        },
+        {
+          "hanzi": "公共汽车上人很多，我是____着来的。",
+          "english": "The bus was packed, so I had to stand the whole way.",
+          "blank": "站"
+        },
+        {
+          "hanzi": "她的妈妈看起来很____。",
+          "english": "Her mother looks very young.",
+          "blank": "年轻"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "你的新同学怎么样？ — 又聪明又热情。",
+          "pinyin": "Nǐ de xīn tóngxué zěnmeyàng? — Yòu cōngming yòu rèqíng.",
+          "english": "What's your new classmate like? — Clever and friendly."
+        },
+        {
+          "hanzi": "这个蛋糕多少钱？ — 九块五角。",
+          "pinyin": "Zhège dàngāo duōshao qián? — Jiǔ kuài wǔ jiǎo.",
+          "english": "How much is this cake? — Nine yuan fifty."
+        },
+        {
+          "hanzi": "你饿了吗？ — 饿了，我们去吃饭吧。",
+          "pinyin": "Nǐ è le ma? — È le, wǒmen qù chī fàn ba.",
+          "english": "Are you hungry? — Yes, let's go and eat."
+        },
+        {
+          "hanzi": "他怎么说的？ — 他笑着说：\"没关系。\"",
+          "pinyin": "Tā zěnme shuō de? — Tā xiàozhe shuō: \"Méi guānxi.\"",
+          "english": "How did he say it? — He smiled and said, \"No problem.\""
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk3_4_c_li",
+        "hanzi": "立",
+        "pinyin": "lì",
+        "meaning": "to stand",
+        "etymology": "A person (大) standing on the ground — the bottom line. It is the left-hand part of 站 (to stand), where it gives the meaning while 占 gives the sound.",
+        "strokeCount": 5
+      },
+      {
+        "id": "hsk3_4_c_li_strength",
+        "hanzi": "力",
+        "pinyin": "lì",
+        "meaning": "strength, power",
+        "etymology": "Originally a picture of an old wooden plough: pushing it took strength, so it came to mean \"strength\". It is the bottom of 努 and the whole second half of 努力 (to make an effort).",
+        "strokeCount": 2
+      },
+      {
+        "id": "hsk3_4_c_you",
+        "hanzi": "又",
+        "pinyin": "yòu",
+        "meaning": "again; also",
+        "etymology": "A right hand seen from the side, with three fingers. The hand that does the work again and again gave the meaning \"again\". As a component it still often means \"hand\", as in 友 (friend: two hands together).",
+        "strokeCount": 2
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "饣",
+        "pinyin": "shí zì páng",
+        "english": "food (related to eating)",
+        "examples": [
+          "饭 fàn (meal)",
+          "饿 è (hungry)",
+          "馆 guǎn (restaurant, hall)",
+          "饮 yǐn (to drink)"
+        ]
+      },
+      {
+        "hanzi": "讠",
+        "pinyin": "yán zì páng",
+        "english": "speech (related to talking and language)",
+        "examples": [
+          "说 shuō (to speak)",
+          "认 rèn (to recognize)",
+          "课 kè (lesson)",
+          "谢 xiè (to thank)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，说说你身边的人。",
+      "english": "In pairs, describe people around you."
+    },
+    "activities": [
+      "Photo talk: show your partner a photo (or describe one) of friends or family. Say when it was taken and describe each person with 又……又…….",
+      "Guess who: describe a famous person or a classmate with 又……又…… and 总是…… — your partner guesses who it is.",
+      "Supermarket: one partner is hungry and wants to buy food; the other is the cashier. Use prices with 块、角、分.",
+      "Act it out: take turns miming V₁着V₂ actions (笑着说、站着吃、听着歌做饭) while your partner describes what you're doing."
+    ]
+  },
+  "saying": {
+    "hanzi": "笑一笑，十年少",
+    "pinyin": "Xiào yi xiào, shí nián shào",
+    "english": "Smile once, and you're ten years younger.",
+    "meaning": "Being cheerful keeps you young and healthy. People say it to cheer up someone who is worried or grumpy, or as general advice to stay positive. The opposite saying is 愁一愁，白了头 — \"worry, and your hair turns white\"."
+  }
+}

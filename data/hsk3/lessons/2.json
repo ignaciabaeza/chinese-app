@@ -1,0 +1,763 @@
+{
+  "id": "hsk3-2",
+  "level": 3,
+  "number": 2,
+  "title": {
+    "hanzi": "他开完会就回来",
+    "pinyin": "Tā kāiwán huì jiù huílai",
+    "english": "He'll be back after the meeting"
+  },
+  "theme": "Work & the Body",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "经理的办公室",
+        "pinyin": "jīnglǐ de bàngōngshì",
+        "english": "the manager's office"
+      },
+      {
+        "hanzi": "五楼",
+        "pinyin": "wǔ lóu",
+        "english": "the fifth floor"
+      },
+      {
+        "hanzi": "一辆车",
+        "pinyin": "yí liàng chē",
+        "english": "a car"
+      },
+      {
+        "hanzi": "一把伞",
+        "pinyin": "yì bǎ sǎn",
+        "english": "an umbrella"
+      },
+      {
+        "hanzi": "腿疼",
+        "pinyin": "tuǐ téng",
+        "english": "(one's) leg hurts"
+      },
+      {
+        "hanzi": "很容易",
+        "pinyin": "hěn róngyì",
+        "english": "very easy"
+      },
+      {
+        "hanzi": "很难",
+        "pinyin": "hěn nán",
+        "english": "very difficult"
+      },
+      {
+        "hanzi": "胖和瘦",
+        "pinyin": "pàng hé shòu",
+        "english": "fat and thin"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "在公司",
+        "english": "At the company"
+      },
+      "audioRef": "2-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你好，请问王经理在吗？",
+          "pinyin": "Nǐ hǎo, qǐngwèn Wáng jīnglǐ zài ma?",
+          "english": "Hello, is Manager Wang in?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "他出去开会了。我是他的秘书，您有什么事情？",
+          "pinyin": "Tā chūqu kāi huì le. Wǒ shì tā de mìshū, nín yǒu shénme shìqing?",
+          "english": "He's gone out to a meeting. I'm his secretary — can I help you?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我叫马克，是他的朋友。他什么时候回来？",
+          "pinyin": "Wǒ jiào Mǎkè, shì tā de péngyou. Tā shénme shíhou huílai?",
+          "english": "My name is Mark, I'm a friend of his. When will he be back?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "他开完会就回来，可能要一个小时。",
+          "pinyin": "Tā kāiwán huì jiù huílai, kěnéng yào yí ge xiǎoshí.",
+          "english": "He'll come straight back after the meeting — probably in about an hour."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那我等他吧。他的办公室在几楼？",
+          "pinyin": "Nà wǒ děng tā ba. Tā de bàngōngshì zài jǐ lóu?",
+          "english": "Then I'll wait for him. Which floor is his office on?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "在五楼。您上去吧，我给您开门。",
+          "pinyin": "Zài wǔ lóu. Nín shàngqu ba, wǒ gěi nín kāi mén.",
+          "english": "On the fifth floor. Go on up — I'll open the door for you."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_2_jingli",
+          "hanzi": "经理",
+          "pinyin": "jīnglǐ",
+          "pos": "n.",
+          "english": "manager"
+        },
+        {
+          "id": "hsk3_2_mishu",
+          "hanzi": "秘书",
+          "pinyin": "mìshū",
+          "pos": "n.",
+          "english": "secretary"
+        },
+        {
+          "id": "hsk3_2_bangongshi",
+          "hanzi": "办公室",
+          "pinyin": "bàngōngshì",
+          "pos": "n.",
+          "english": "office"
+        },
+        {
+          "id": "hsk3_2_lou",
+          "hanzi": "楼",
+          "pinyin": "lóu",
+          "pos": "n.",
+          "english": "building, floor"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_2_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "下雨了",
+        "english": "It's raining"
+      },
+      "audioRef": "2-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，外面下雨了，你带伞了吗？",
+          "pinyin": "Wáng Míng, wàimian xià yǔ le, nǐ dài sǎn le ma?",
+          "english": "Wang Ming, it's raining outside. Did you bring an umbrella?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "没带。没关系，我的车就在楼下。",
+          "pinyin": "Méi dài. Méi guānxi, wǒ de chē jiù zài lóu xià.",
+          "english": "No. It doesn't matter, my car is right downstairs."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "楼下有两辆白色的车，哪辆是你的？",
+          "pinyin": "Lóu xià yǒu liǎng liàng báisè de chē, nǎ liàng shì nǐ de?",
+          "english": "There are two white cars downstairs. Which one is yours?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "左边那辆。",
+          "pinyin": "Zuǒbian nà liàng.",
+          "english": "The one on the left."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "雨太大了，你拿这把伞下去吧。",
+          "pinyin": "Yǔ tài dà le, nǐ ná zhè bǎ sǎn xiàqu ba.",
+          "english": "The rain is really heavy. Take this umbrella down with you."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "谢谢！明天上了班我就给你拿回来。",
+          "pinyin": "Xièxie! Míngtiān shàngle bān wǒ jiù gěi nǐ ná huílai.",
+          "english": "Thanks! I'll bring it back to you as soon as I get to work tomorrow."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_2_san",
+          "hanzi": "伞",
+          "pinyin": "sǎn",
+          "pos": "n.",
+          "english": "umbrella"
+        },
+        {
+          "id": "hsk3_2_liang",
+          "hanzi": "辆",
+          "pinyin": "liàng",
+          "pos": "m.",
+          "english": "used for vehicles"
+        },
+        {
+          "id": "hsk3_2_na",
+          "hanzi": "拿",
+          "pinyin": "ná",
+          "pos": "v.",
+          "english": "to take, to fetch"
+        },
+        {
+          "id": "hsk3_2_ba",
+          "hanzi": "把",
+          "pinyin": "bǎ",
+          "pos": "m.",
+          "english": "used for things with a handle"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_2_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "踢完足球以后",
+        "english": "After the football game"
+      },
+      "audioRef": "2-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "小美，你怎么了？",
+          "pinyin": "Xiǎoměi, nǐ zěnme le?",
+          "english": "Xiaomei, what's wrong?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "昨天踢足球，我的腿和脚都很疼。",
+          "pinyin": "Zuótiān tī zúqiú, wǒ de tuǐ hé jiǎo dōu hěn téng.",
+          "english": "I played football yesterday, and now my legs and feet hurt."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你去医院了吗？",
+          "pinyin": "Nǐ qù yīyuàn le ma?",
+          "english": "Did you go to the hospital?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "去了。医生说休息几天就好了。",
+          "pinyin": "Qù le. Yīshēng shuō xiūxi jǐ tiān jiù hǎo le.",
+          "english": "Yes. The doctor said I'll be fine after a few days' rest."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "踢足球难不难？我也想学。",
+          "pinyin": "Tī zúqiú nán bu nán? Wǒ yě xiǎng xué.",
+          "english": "Is football hard? I want to learn too."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "不难，很容易学。可是你别跟我一样，第一天就踢得太多！",
+          "pinyin": "Bù nán, hěn róngyì xué. Kěshì nǐ bié gēn wǒ yíyàng, dì-yī tiān jiù tī de tài duō!",
+          "english": "It's not hard, it's easy to learn. But don't be like me and play too much on day one!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_2_tui",
+          "hanzi": "腿",
+          "pinyin": "tuǐ",
+          "pos": "n.",
+          "english": "leg"
+        },
+        {
+          "id": "hsk3_2_jiao",
+          "hanzi": "脚",
+          "pinyin": "jiǎo",
+          "pos": "n.",
+          "english": "foot"
+        },
+        {
+          "id": "hsk3_2_teng",
+          "hanzi": "疼",
+          "pinyin": "téng",
+          "pos": "adj.",
+          "english": "painful, sore"
+        },
+        {
+          "id": "hsk3_2_nan",
+          "hanzi": "难",
+          "pinyin": "nán",
+          "pos": "adj.",
+          "english": "difficult"
+        },
+        {
+          "id": "hsk3_2_rongyi",
+          "hanzi": "容易",
+          "pinyin": "róngyì",
+          "pos": "adj.",
+          "english": "easy"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_2_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "看照片",
+        "english": "Looking at photos"
+      },
+      "audioRef": "2-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "这是你家旁边吗？树真多！",
+          "pinyin": "Zhè shì nǐ jiā pángbiān ma? Shù zhēn duō!",
+          "english": "Is this near your home? So many trees!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是啊，我每天下了班就去那儿跑步。",
+          "pinyin": "Shì a, wǒ měi tiān xiàle bān jiù qù nàr pǎobù.",
+          "english": "Yes, I go running there every day right after work."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这个很高、很瘦的人是谁？",
+          "pinyin": "Zhège hěn gāo, hěn shòu de rén shì shéi?",
+          "english": "Who's this tall, thin man?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是我们经理，他旁边是他太太。其实他以前很胖。",
+          "pinyin": "Shì wǒmen jīnglǐ, tā pángbiān shì tā tàitai. Qíshí tā yǐqián hěn pàng.",
+          "english": "That's our manager, and next to him is his wife. Actually, he used to be quite fat."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "真的吗？现在一点儿也不胖！",
+          "pinyin": "Zhēn de ma? Xiànzài yìdiǎnr yě bú pàng!",
+          "english": "Really? He's not fat at all now!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "他也跟我一起跑步，每天跑一个小时，能不瘦吗？",
+          "pinyin": "Tā yě gēn wǒ yìqǐ pǎobù, měi tiān pǎo yí ge xiǎoshí, néng bú shòu ma?",
+          "english": "He runs with me — an hour every day. How could he not lose weight?"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_2_shu",
+          "hanzi": "树",
+          "pinyin": "shù",
+          "pos": "n.",
+          "english": "tree"
+        },
+        {
+          "id": "hsk3_2_taitai",
+          "hanzi": "太太",
+          "pinyin": "tàitai",
+          "pos": "n.",
+          "english": "Mrs., wife"
+        },
+        {
+          "id": "hsk3_2_qishi",
+          "hanzi": "其实",
+          "pinyin": "qíshí",
+          "pos": "adv.",
+          "english": "actually"
+        },
+        {
+          "id": "hsk3_2_pang",
+          "hanzi": "胖",
+          "pinyin": "pàng",
+          "pos": "adj.",
+          "english": "fat, chubby"
+        },
+        {
+          "id": "hsk3_2_shou",
+          "hanzi": "瘦",
+          "pinyin": "shòu",
+          "pos": "adj.",
+          "english": "thin, slim"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk3_2_g_simple_direction",
+      "number": 1,
+      "title": {
+        "hanzi": "简单趋向补语",
+        "english": "Simple Direction Complements: Verb + 来 / 去"
+      },
+      "explanation": {
+        "hanzi": "动词后面加\"来\"或者\"去\"，表示动作的方向。向说话人的方向用\"来\"，离开说话人的方向用\"去\"。表示地方的宾语要放在动词和\"来/去\"中间。",
+        "english": "来 and 去 after a verb show which way the action moves. 来 = towards the speaker, 去 = away from the speaker. So if you are upstairs you say 上来 \"come up\", but if you are downstairs you say 上去 \"go up\". Verbs like 上, 下, 进, 出, 回, 拿, 带 often take them. A place word goes between the verb and 来/去: 回家去, 进教室来, 上楼去. A thing can go before 来/去 or after the whole verb: 拿一把伞来 / 拿来一把伞."
+      },
+      "examples": [
+        {
+          "hanzi": "他什么时候回来？",
+          "pinyin": "Tā shénme shíhou huílai?",
+          "english": "When will he come back?"
+        },
+        {
+          "hanzi": "你上去吧，经理在五楼等你。",
+          "pinyin": "Nǐ shàngqu ba, jīnglǐ zài wǔ lóu děng nǐ.",
+          "english": "Go on up, the manager is waiting for you on the fifth floor."
+        },
+        {
+          "hanzi": "外面很冷，快进来吧！",
+          "pinyin": "Wàimian hěn lěng, kuài jìnlai ba!",
+          "english": "It's cold outside — come on in!"
+        },
+        {
+          "hanzi": "她回家去了。",
+          "pinyin": "Tā huí jiā qu le.",
+          "english": "She's gone home."
+        },
+        {
+          "hanzi": "明天请你带一些水果来。",
+          "pinyin": "Míngtiān qǐng nǐ dài yìxiē shuǐguǒ lai.",
+          "english": "Please bring some fruit tomorrow."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "动词 Verb",
+          "(地方 Place)",
+          "来 / 去"
+        ],
+        "rows": [
+          [
+            "回",
+            "",
+            "来"
+          ],
+          [
+            "上",
+            "楼",
+            "去"
+          ],
+          [
+            "进",
+            "教室",
+            "来"
+          ],
+          [
+            "拿",
+            "",
+            "去"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_2_g_le_jiu",
+      "number": 2,
+      "title": {
+        "hanzi": "两个动作连续发生",
+        "english": "One Action Right After Another: V₁ 了 … 就 V₂"
+      },
+      "explanation": {
+        "hanzi": "\"动词1＋了（＋宾语1）＋就＋动词2（＋宾语2）\"表示第一个动作完成以后，马上发生第二个动作。可以说过去的事、将来的事，也可以说经常的习惯。",
+        "english": "V₁ 了 (O₁) 就 V₂ (O₂) means \"as soon as A is done, B happens\". 了 marks the first action as finished, and 就 shows the second follows straight after. It works for the past (他吃了饭就走了), the future (明天下了课我就去) and habits (我每天下了班就去跑步). Put the subject before the first verb, or before 就 if the two actions have different subjects."
+      },
+      "examples": [
+        {
+          "hanzi": "我每天下了班就去跑步。",
+          "pinyin": "Wǒ měi tiān xiàle bān jiù qù pǎobù.",
+          "english": "Every day I go running as soon as I finish work."
+        },
+        {
+          "hanzi": "他开完会就回来。",
+          "pinyin": "Tā kāiwán huì jiù huílai.",
+          "english": "He'll come back as soon as the meeting is over."
+        },
+        {
+          "hanzi": "明天上了班我就给你打电话。",
+          "pinyin": "Míngtiān shàngle bān wǒ jiù gěi nǐ dǎ diànhuà.",
+          "english": "I'll call you as soon as I get to work tomorrow."
+        },
+        {
+          "hanzi": "昨天他吃了饭就睡觉了。",
+          "pinyin": "Zuótiān tā chīle fàn jiù shuì jiào le.",
+          "english": "Yesterday he went to bed right after eating."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "动词1 V₁ + 了",
+          "宾语1 O₁",
+          "就",
+          "动词2 V₂ (+ 宾语2)"
+        ],
+        "rows": [
+          [
+            "下了",
+            "班",
+            "就",
+            "去跑步"
+          ],
+          [
+            "吃了",
+            "饭",
+            "就",
+            "睡觉"
+          ],
+          [
+            "上了",
+            "课",
+            "就",
+            "回家"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_2_g_neng_ma_rhetorical",
+      "number": 3,
+      "title": {
+        "hanzi": "反问的表达：能……吗？",
+        "english": "Rhetorical Questions with 能……吗？"
+      },
+      "explanation": {
+        "hanzi": "\"能……吗？\"有时候不是真的问问题，而是用问题的形式表示肯定的意思。\"能不……吗？\"的意思是\"一定……\"，\"能……吗？\"的意思是\"不能……\"。语气比较强。",
+        "english": "Sometimes 能……吗？ isn't a real question: it's a rhetorical one, and the answer is obvious. With a negative inside, it means \"of course it is\": 每天跑步，能不瘦吗？ \"He runs every day — how could he not get thin?\" (= he's bound to). Without the negative it means \"of course not\": 这么晚了，商店能开门吗？ \"It's so late — how could the shop be open?\" (= it won't be). It sounds strong and a bit emotional, like English \"How could…?\""
+      },
+      "examples": [
+        {
+          "hanzi": "每天跑一个小时，能不瘦吗？",
+          "pinyin": "Měi tiān pǎo yí ge xiǎoshí, néng bú shòu ma?",
+          "english": "An hour of running every day — how could he not lose weight?"
+        },
+        {
+          "hanzi": "这么晚了，商店能开门吗？",
+          "pinyin": "Zhème wǎn le, shāngdiàn néng kāi mén ma?",
+          "english": "It's this late — how could the shop still be open?"
+        },
+        {
+          "hanzi": "他在中国住了十年，汉语能说得不好吗？",
+          "pinyin": "Tā zài Zhōngguó zhùle shí nián, Hànyǔ néng shuō de bù hǎo ma?",
+          "english": "He's lived in China for ten years — how could his Chinese not be good?"
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "情况 Situation",
+          "能 (不)……吗？",
+          "意思 Meaning"
+        ],
+        "rows": [
+          [
+            "每天跑步",
+            "能不瘦吗？",
+            "会瘦"
+          ],
+          [
+            "这么晚了",
+            "商店能开门吗？",
+            "商店不开门"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据课文回答问题。",
+        "english": "Answer the questions about the dialogues."
+      },
+      "items": [
+        {
+          "hanzi": "王经理的办公室在几楼？",
+          "pinyin": "Wáng jīnglǐ de bàngōngshì zài jǐ lóu?",
+          "english": "Which floor is Manager Wang's office on?"
+        },
+        {
+          "hanzi": "王明的车在哪儿？",
+          "pinyin": "Wáng Míng de chē zài nǎr?",
+          "english": "Where is Wang Ming's car?"
+        },
+        {
+          "hanzi": "小美哪儿疼？为什么？",
+          "pinyin": "Xiǎoměi nǎr téng? Wèi shénme?",
+          "english": "Where does Xiaomei hurt? Why?"
+        },
+        {
+          "hanzi": "经理以前胖吗？现在呢？",
+          "pinyin": "Jīnglǐ yǐqián pàng ma? Xiànzài ne?",
+          "english": "Was the manager fat before? And now?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"来、去、辆、把、其实、容易\"填空。",
+        "english": "Fill in the blanks with 来, 去, 辆, 把, 其实 or 容易."
+      },
+      "items": [
+        {
+          "hanzi": "我在楼上等你，你上____吧。",
+          "english": "I'm waiting for you upstairs — come on up.",
+          "blank": "来"
+        },
+        {
+          "hanzi": "我在楼下，你的书我给你拿上____。",
+          "english": "I'm downstairs; I'll take your book up to you.",
+          "blank": "去"
+        },
+        {
+          "hanzi": "这____车是我哥哥的。",
+          "english": "This car is my older brother's.",
+          "blank": "辆"
+        },
+        {
+          "hanzi": "我能拿一下你的那____伞吗？",
+          "english": "Could I borrow that umbrella of yours for a moment?",
+          "blank": "把"
+        },
+        {
+          "hanzi": "他说他不喜欢猫，____他很喜欢。",
+          "english": "He says he doesn't like cats, but actually he likes them a lot.",
+          "blank": "其实"
+        },
+        {
+          "hanzi": "这个题很____，大家都做对了。",
+          "english": "This question was easy — everyone got it right.",
+          "blank": "容易"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "经理什么时候回来？ — 他开完会就回来。",
+          "pinyin": "Jīnglǐ shénme shíhou huílai? — Tā kāiwán huì jiù huílai.",
+          "english": "When will the manager be back? — As soon as his meeting is over."
+        },
+        {
+          "hanzi": "你怎么了？ — 我的脚很疼。",
+          "pinyin": "Nǐ zěnme le? — Wǒ de jiǎo hěn téng.",
+          "english": "What's wrong? — My foot hurts."
+        },
+        {
+          "hanzi": "汉语难吗？ — 不难，说话很容易。",
+          "pinyin": "Hànyǔ nán ma? — Bù nán, shuōhuà hěn róngyì.",
+          "english": "Is Chinese hard? — Not really, speaking is easy."
+        },
+        {
+          "hanzi": "你下了课去哪儿？ — 下了课我就回家。",
+          "pinyin": "Nǐ xiàle kè qù nǎr? — Xiàle kè wǒ jiù huí jiā.",
+          "english": "Where are you going after class? — I'm going straight home."
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk3_2_c_san",
+        "hanzi": "伞",
+        "pinyin": "sǎn",
+        "meaning": "umbrella",
+        "etymology": "A picture of an open umbrella: the roof-like top is the cover, the small strokes underneath are the ribs, and the long vertical line is the handle.",
+        "strokeCount": 6
+      },
+      {
+        "id": "hsk3_2_c_che",
+        "hanzi": "车",
+        "pinyin": "chē",
+        "meaning": "vehicle, car",
+        "etymology": "Originally a cart seen from above: two wheels joined by an axle, with the body in the middle. The modern simplified form keeps the axle as the long vertical stroke.",
+        "strokeCount": 4
+      },
+      {
+        "id": "hsk3_2_c_shu_tree",
+        "hanzi": "木",
+        "pinyin": "mù",
+        "meaning": "tree, wood",
+        "etymology": "A tree with branches reaching up and roots spreading down. It appears as the left-hand part of 树 (tree), 楼 (building) and many other words for wooden things.",
+        "strokeCount": 4
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "月",
+        "pinyin": "ròu yuè páng",
+        "english": "flesh (related to parts of the body); looks like 月 \"moon\"",
+        "examples": [
+          "腿 tuǐ (leg)",
+          "脚 jiǎo (foot)",
+          "胖 pàng (fat)",
+          "脸 liǎn (face)",
+          "脑 nǎo (brain)"
+        ]
+      },
+      {
+        "hanzi": "疒",
+        "pinyin": "bìng zì páng",
+        "english": "sickness (related to illness and pain)",
+        "examples": [
+          "病 bìng (illness)",
+          "疼 téng (to hurt)",
+          "瘦 shòu (thin)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，说说你的一天和你的身体。",
+      "english": "In pairs, talk about your day and how you feel."
+    },
+    "activities": [
+      "Directions game: one partner stands \"upstairs\" and one \"downstairs\". Give orders with 上来 / 下去 / 进来 / 出去 / 拿来 and act them out — choose 来 or 去 from where you are standing.",
+      "My routine: tell your partner five things you do one after another every day using V₁了……就V₂ (我起了床就喝咖啡，喝了咖啡就……).",
+      "At the doctor's: one partner is a doctor, the other says what hurts (腿疼、脚疼……) and why. The doctor gives advice.",
+      "Of course!: react to your partner's news with a rhetorical 能……吗？ (A: 他每天学习八个小时。B: 他的汉语能不好吗？)."
+    ]
+  },
+  "saying": {
+    "hanzi": "病从口入",
+    "pinyin": "Bìng cóng kǒu rù",
+    "english": "Illness enters through the mouth.",
+    "meaning": "Many illnesses come from what we eat and drink, so be careful about food and hygiene. Parents often say it to children who want to eat something off the floor or from a doubtful street stall. The full saying adds 祸从口出 — \"trouble comes out of the mouth\": careless words cause problems."
+  }
+}

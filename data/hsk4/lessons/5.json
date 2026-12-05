@@ -1,0 +1,943 @@
+{
+  "id": "hsk4-5",
+  "level": 4,
+  "number": 5,
+  "title": {
+    "hanzi": "买东西要聪明",
+    "pinyin": "Mǎi dōngxi yào cōngming",
+    "english": "Shop smart"
+  },
+  "theme": "Smart Shopping",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "网上购物",
+        "pinyin": "wǎngshàng gòu wù",
+        "english": "to shop online"
+      },
+      {
+        "hanzi": "打五折",
+        "pinyin": "dǎ wǔ zhé",
+        "english": "50% off"
+      },
+      {
+        "hanzi": "一台电脑",
+        "pinyin": "yì tái diànnǎo",
+        "english": "a computer"
+      },
+      {
+        "hanzi": "质量很好",
+        "pinyin": "zhìliàng hěn hǎo",
+        "english": "good quality"
+      },
+      {
+        "hanzi": "价格太高",
+        "pinyin": "jiàgé tài gāo",
+        "english": "the price is too high"
+      },
+      {
+        "hanzi": "用现金",
+        "pinyin": "yòng xiànjīn",
+        "english": "to pay in cash"
+      },
+      {
+        "hanzi": "买家具",
+        "pinyin": "mǎi jiājù",
+        "english": "to buy furniture"
+      },
+      {
+        "hanzi": "很流行",
+        "pinyin": "hěn liúxíng",
+        "english": "very popular, in fashion"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "在家具店",
+        "english": "At a furniture store"
+      },
+      "audioRef": "5-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，你看这个沙发怎么样？样子和颜色我都很喜欢。",
+          "pinyin": "Ānnà, nǐ kàn zhège shāfā zěnmeyàng? Yàngzi hé yánsè wǒ dōu hěn xǐhuan.",
+          "english": "Anna, what do you think of this sofa? I love both the look and the color."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "样子是不错，可是价格太高了，八千块！",
+          "pinyin": "Yàngzi shì búcuò, kěshì jiàgé tài gāo le, bāqiān kuài!",
+          "english": "It does look nice, but the price is far too high — eight thousand yuan!"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这家店的家具质量很好，贵一点儿也是应该的。",
+          "pinyin": "Zhè jiā diàn de jiājù zhìliàng hěn hǎo, guì yìdiǎnr yě shì yīnggāi de.",
+          "english": "The furniture in this store is good quality. It's only natural that it costs a bit more."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "质量好肯定重要，但是你的房间那么小，放得下吗？",
+          "pinyin": "Zhìliàng hǎo kěndìng zhòngyào, dànshì nǐ de fángjiān nàme xiǎo, fàng de xià ma?",
+          "english": "Quality certainly matters, but your room is so small — will it even fit?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你说得对，我还没考虑过这个问题。",
+          "pinyin": "Nǐ shuō de duì, wǒ hái méi kǎolǜguo zhège wèntí.",
+          "english": "You're right. I hadn't thought about that."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "买家具以前，先看看房间有多大，再决定买哪个。",
+          "pinyin": "Mǎi jiājù yǐqián, xiān kànkan fángjiān yǒu duō dà, zài juédìng mǎi nǎge.",
+          "english": "Before buying furniture, check how big the room is first, then decide which one to buy."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好，那我们先回家看看，过两天再来。",
+          "pinyin": "Hǎo, nà wǒmen xiān huí jiā kànkan, guò liǎng tiān zài lái.",
+          "english": "OK, let's go home and have a look first, and come back in a couple of days."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_5_shafa",
+          "hanzi": "沙发",
+          "pinyin": "shāfā",
+          "pos": "n.",
+          "english": "sofa"
+        },
+        {
+          "id": "hsk4_5_yangzi",
+          "hanzi": "样子",
+          "pinyin": "yàngzi",
+          "pos": "n.",
+          "english": "look, appearance"
+        },
+        {
+          "id": "hsk4_5_jiage",
+          "hanzi": "价格",
+          "pinyin": "jiàgé",
+          "pos": "n.",
+          "english": "price"
+        },
+        {
+          "id": "hsk4_5_jiaju",
+          "hanzi": "家具",
+          "pinyin": "jiājù",
+          "pos": "n.",
+          "english": "furniture"
+        },
+        {
+          "id": "hsk4_5_zhiliang",
+          "hanzi": "质量",
+          "pinyin": "zhìliàng",
+          "pos": "n.",
+          "english": "quality"
+        },
+        {
+          "id": "hsk4_5_kending",
+          "hanzi": "肯定",
+          "pinyin": "kěndìng",
+          "pos": "adv.",
+          "english": "surely, certainly"
+        },
+        {
+          "id": "hsk4_5_kaolv",
+          "hanzi": "考虑",
+          "pinyin": "kǎolǜ",
+          "pos": "v.",
+          "english": "to consider, to think over"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_5_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "网上购物",
+        "english": "Shopping online"
+      },
+      "audioRef": "5-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，你看这个广告，这种鞋现在特别流行，今天打五折！",
+          "pinyin": "Wáng Míng, nǐ kàn zhège guǎnggào, zhè zhǒng xié xiànzài tèbié liúxíng, jīntiān dǎ wǔ zhé!",
+          "english": "Wang Ming, look at this ad! These shoes are really popular right now, and they're half price today!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "小美，你上个星期不是刚买了一双吗？",
+          "pinyin": "Xiǎoměi, nǐ shàng ge xīngqī bú shì gāng mǎile yì shuāng ma?",
+          "english": "Xiaomei, didn't you just buy a pair last week?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那双是黑色的，这双是白色的，不一样。",
+          "pinyin": "Nà shuāng shì hēisè de, zhè shuāng shì báisè de, bù yíyàng.",
+          "english": "That pair was black, this pair is white. It's different."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "网上购物是很方便，可是买了不穿就是浪费。",
+          "pinyin": "Wǎngshàng gòu wù shì hěn fāngbiàn, kěshì mǎile bù chuān jiù shì làngfèi.",
+          "english": "Shopping online is convenient, sure, but buying things you don't wear is a waste."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "可是打折的时候买，实际上能少花很多钱啊。",
+          "pinyin": "Kěshì dǎ zhé de shíhou mǎi, shíjì shang néng shǎo huā hěn duō qián a.",
+          "english": "But if you buy when there's a discount, you actually save a lot of money."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "你的鞋已经够多了。再说，你这个月的钱也快花完了吧？",
+          "pinyin": "Nǐ de xié yǐjīng gòu duō le. Zàishuō, nǐ zhège yuè de qián yě kuài huāwán le ba?",
+          "english": "You already have enough shoes. Besides, haven't you almost spent this month's money?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好吧好吧，那我先不买了。",
+          "pinyin": "Hǎo ba hǎo ba, nà wǒ xiān bù mǎi le.",
+          "english": "OK, OK, I won't buy them for now."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_5_guanggao",
+          "hanzi": "广告",
+          "pinyin": "guǎnggào",
+          "pos": "n.",
+          "english": "advertisement"
+        },
+        {
+          "id": "hsk4_5_liuxing",
+          "hanzi": "流行",
+          "pinyin": "liúxíng",
+          "pos": "v.",
+          "english": "to be popular, to be in fashion"
+        },
+        {
+          "id": "hsk4_5_dazhe",
+          "hanzi": "打折",
+          "pinyin": "dǎ zhé",
+          "pos": "v.",
+          "english": "to give a discount"
+        },
+        {
+          "id": "hsk4_5_gouwu",
+          "hanzi": "购物",
+          "pinyin": "gòu wù",
+          "pos": "phrase",
+          "english": "to shop, to buy things"
+        },
+        {
+          "id": "hsk4_5_langfei",
+          "hanzi": "浪费",
+          "pinyin": "làngfèi",
+          "pos": "v.",
+          "english": "to waste"
+        },
+        {
+          "id": "hsk4_5_shiji",
+          "hanzi": "实际",
+          "pinyin": "shíjì",
+          "pos": "n.",
+          "english": "reality; 实际上 in fact, actually"
+        },
+        {
+          "id": "hsk4_5_zaishuo",
+          "hanzi": "再说",
+          "pinyin": "zàishuō",
+          "pos": "conj.",
+          "english": "besides, what's more"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_5_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        },
+        {
+          "id": "hsk4_5_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "买水果",
+        "english": "Buying fruit"
+      },
+      "audioRef": "5-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "你好，这葡萄多少钱一斤？",
+          "pinyin": "Nǐ hǎo, zhè pútao duōshao qián yì jīn?",
+          "english": "Hi, how much are these grapes per jin?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "十五块一斤。这是今天早上刚到的，味道特别甜。",
+          "pinyin": "Shíwǔ kuài yì jīn. Zhè shì jīntiān zǎoshang gāng dào de, wèidào tèbié tián.",
+          "english": "Fifteen yuan a jin. They only arrived this morning, and they taste really sweet."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "是有点儿贵，但是看起来实在不错。我要两斤。",
+          "pinyin": "Shì yǒudiǎnr guì, dànshì kàn qilai shízài búcuò. Wǒ yào liǎng jīn.",
+          "english": "They are a bit expensive, but they really do look good. I'll take two jin."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "对不起，今天手机给钱出了问题，只能用现金。",
+          "pinyin": "Duìbuqǐ, jīntiān shǒujī gěi qián chūle wèntí, zhǐ néng yòng xiànjīn.",
+          "english": "Sorry, phone payment isn't working today, so it's cash only."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "没关系，我带了现金。顺便再要一个西瓜吧。",
+          "pinyin": "Méi guānxi, wǒ dàile xiànjīn. Shùnbiàn zài yào yí ge xīguā ba.",
+          "english": "No problem, I brought cash. While I'm at it, I'll take a watermelon too."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好的。你光买水果吗？我们这儿还有新鲜的鸡蛋。",
+          "pinyin": "Hǎo de. Nǐ guāng mǎi shuǐguǒ ma? Wǒmen zhèr hái yǒu xīnxiān de jīdàn.",
+          "english": "Sure. Just fruit? We've also got fresh eggs."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "不用了，谢谢！家里还有很多。",
+          "pinyin": "Búyòng le, xièxie! Jiā li hái yǒu hěn duō.",
+          "english": "No thanks! There are plenty at home."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_5_putao",
+          "hanzi": "葡萄",
+          "pinyin": "pútao",
+          "pos": "n.",
+          "english": "grape"
+        },
+        {
+          "id": "hsk4_5_weidao",
+          "hanzi": "味道",
+          "pinyin": "wèidào",
+          "pos": "n.",
+          "english": "taste, flavor"
+        },
+        {
+          "id": "hsk4_5_shizai",
+          "hanzi": "实在",
+          "pinyin": "shízài",
+          "pos": "adv.",
+          "english": "really, truly"
+        },
+        {
+          "id": "hsk4_5_xianjin",
+          "hanzi": "现金",
+          "pinyin": "xiànjīn",
+          "pos": "n.",
+          "english": "cash"
+        },
+        {
+          "id": "hsk4_5_shunbian",
+          "hanzi": "顺便",
+          "pinyin": "shùnbiàn",
+          "pos": "adv.",
+          "english": "in passing, while one is at it"
+        },
+        {
+          "id": "hsk4_5_guang",
+          "hanzi": "光",
+          "pinyin": "guāng",
+          "pos": "adv.",
+          "english": "only, merely"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "买电脑",
+        "english": "Buying a computer"
+      },
+      "audioRef": "5-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "刘老师，我想买一台新电脑，您觉得买哪种好？",
+          "pinyin": "Liú lǎoshī, wǒ xiǎng mǎi yì tái xīn diànnǎo, nín juéde mǎi nǎ zhǒng hǎo?",
+          "english": "Ms. Liu, I want to buy a new computer. Which kind do you think I should get?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "先想想你用它做什么。我的标准很简单：够用就行，不一定要最贵的。",
+          "pinyin": "Xiān xiǎngxiang nǐ yòng tā zuò shénme. Wǒ de biāozhǔn hěn jiǎndān: gòu yòng jiù xíng, bù yídìng yào zuì guì de.",
+          "english": "First think about what you'll use it for. My standard is simple: if it does the job, that's enough — it doesn't have to be the most expensive."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我主要用它写作业、看电影。",
+          "pinyin": "Wǒ zhǔyào yòng tā xiě zuòyè, kàn diànyǐng.",
+          "english": "I mainly use it for homework and watching movies."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "那这台就不错。它的优点是很小，带着方便，尤其适合学生。",
+          "pinyin": "Nà zhè tái jiù búcuò. Tā de yōudiǎn shì hěn xiǎo, dàizhe fāngbiàn, yóuqí shìhé xuésheng.",
+          "english": "Then this one is good. Its strong point is that it's small and easy to carry — especially good for students."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "店里的人说，买电脑跟年龄有关系，年轻人应该买最新的。",
+          "pinyin": "Diàn li de rén shuō, mǎi diànnǎo gēn niánlíng yǒu guānxi, niánqīng rén yīnggāi mǎi zuì xīn de.",
+          "english": "The man in the shop said choosing a computer depends on your age, and young people should buy the newest one."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "任何年龄的人都应该买适合自己的，别只听他们的。",
+          "pinyin": "Rènhé niánlíng de rén dōu yīnggāi mǎi shìhé zìjǐ de, bié zhǐ tīng tāmen de.",
+          "english": "People of any age should buy what suits them. Don't just listen to the shop."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_5_tai",
+          "hanzi": "台",
+          "pinyin": "tái",
+          "pos": "m.",
+          "english": "measure word for machines"
+        },
+        {
+          "id": "hsk4_5_biaozhun",
+          "hanzi": "标准",
+          "pinyin": "biāozhǔn",
+          "pos": "n.",
+          "english": "standard"
+        },
+        {
+          "id": "hsk4_5_youdian",
+          "hanzi": "优点",
+          "pinyin": "yōudiǎn",
+          "pos": "n.",
+          "english": "merit, strong point"
+        },
+        {
+          "id": "hsk4_5_youqi",
+          "hanzi": "尤其",
+          "pinyin": "yóuqí",
+          "pos": "adv.",
+          "english": "especially"
+        },
+        {
+          "id": "hsk4_5_nianling",
+          "hanzi": "年龄",
+          "pinyin": "niánlíng",
+          "pos": "n.",
+          "english": "age"
+        },
+        {
+          "id": "hsk4_5_renhe",
+          "hanzi": "任何",
+          "pinyin": "rènhé",
+          "pos": "pron.",
+          "english": "any, whatever"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_5_pn_liulaoshi",
+          "hanzi": "刘老师",
+          "pinyin": "Liú lǎoshī",
+          "english": "Ms. Liu (teacher)"
+        }
+      ]
+    },
+    {
+      "situationNumber": 5,
+      "title": {
+        "hanzi": "安娜的日记",
+        "english": "Anna's diary"
+      },
+      "audioRef": "5-5",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "今天小美邀请我去看一个艺术节目。",
+          "pinyin": "Jīntiān Xiǎoměi yāoqǐng wǒ qù kàn yí ge yìshù jiémù.",
+          "english": "Today Xiaomei invited me to an arts show."
+        },
+        {
+          "speaker": "",
+          "hanzi": "节目的效果非常好，受到了大家的欢迎。",
+          "pinyin": "Jiémù de xiàoguǒ fēicháng hǎo, shòudàole dàjiā de huānyíng.",
+          "english": "The show came across really well, and everyone loved it."
+        },
+        {
+          "speaker": "",
+          "hanzi": "回家的路上，我们去了一家小商店，我给妈妈买了一张很漂亮的画。",
+          "pinyin": "Huí jiā de lù shang, wǒmen qùle yì jiā xiǎo shāngdiàn, wǒ gěi māma mǎile yì zhāng hěn piàoliang de huà.",
+          "english": "On the way home we went into a little shop, and I bought Mom a beautiful painting."
+        },
+        {
+          "speaker": "",
+          "hanzi": "它不贵，但是我觉得很有意思。明天我就把它寄回国。",
+          "pinyin": "Tā bú guì, dànshì wǒ juéde hěn yǒu yìsi. Míngtiān wǒ jiù bǎ tā jì huí guó.",
+          "english": "It wasn't expensive, but I think it's really interesting. Tomorrow I'll mail it home."
+        },
+        {
+          "speaker": "",
+          "hanzi": "买东西不一定要买贵的，买对的最重要。",
+          "pinyin": "Mǎi dōngxi bù yídìng yào mǎi guì de, mǎi duì de zuì zhòngyào.",
+          "english": "You don't have to buy expensive things — buying the right thing is what matters."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_5_yaoqing",
+          "hanzi": "邀请",
+          "pinyin": "yāoqǐng",
+          "pos": "v.",
+          "english": "to invite"
+        },
+        {
+          "id": "hsk4_5_yishu",
+          "hanzi": "艺术",
+          "pinyin": "yìshù",
+          "pos": "n.",
+          "english": "art"
+        },
+        {
+          "id": "hsk4_5_xiaoguo",
+          "hanzi": "效果",
+          "pinyin": "xiàoguǒ",
+          "pos": "n.",
+          "english": "effect, result"
+        },
+        {
+          "id": "hsk4_5_shoudao",
+          "hanzi": "受到",
+          "pinyin": "shòudào",
+          "pos": "v.",
+          "english": "to receive (welcome, praise, etc.)"
+        },
+        {
+          "id": "hsk4_5_ji",
+          "hanzi": "寄",
+          "pinyin": "jì",
+          "pos": "v.",
+          "english": "to mail, to send"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk4_5_g_kending",
+      "number": 1,
+      "title": {
+        "hanzi": "肯定",
+        "english": "肯定: Surely, Definitely"
+      },
+      "explanation": {
+        "hanzi": "\"肯定\"是副词，放在动词或形容词前面，表示说话人觉得事情一定是这样的，没有问题。",
+        "english": "As an adverb, 肯定 goes before a verb or adjective and means \"surely, definitely\": the speaker has no doubt. 他肯定会来 \"he'll definitely come\". The negative goes after it: 肯定不 / 肯定没 (他肯定没听见 \"he can't have heard\"). Compare 一定, which is very close; 肯定 sounds a little more sure and more spoken. On its own, 肯定 can also answer a question: A：你去吗？ B：肯定去！"
+      },
+      "examples": [
+        {
+          "hanzi": "质量好肯定重要。",
+          "pinyin": "Zhìliàng hǎo kěndìng zhòngyào.",
+          "english": "Good quality certainly matters."
+        },
+        {
+          "hanzi": "这么便宜，他肯定会买。",
+          "pinyin": "Zhème piányi, tā kěndìng huì mǎi.",
+          "english": "At this price, he's sure to buy it."
+        },
+        {
+          "hanzi": "她今天没来上课，肯定是生病了。",
+          "pinyin": "Tā jīntiān méi lái shàng kè, kěndìng shì shēng bìng le.",
+          "english": "She didn't come to class today — she must be ill."
+        },
+        {
+          "hanzi": "别担心，明天肯定不下雨。",
+          "pinyin": "Bié dānxīn, míngtiān kěndìng bú xià yǔ.",
+          "english": "Don't worry, it definitely won't rain tomorrow."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "肯定",
+          "动词 / 形容词 Verb / Adjective"
+        ],
+        "rows": [
+          [
+            "他",
+            "肯定",
+            "会来"
+          ],
+          [
+            "这个沙发",
+            "肯定",
+            "很贵"
+          ],
+          [
+            "她",
+            "肯定",
+            "没听见"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_5_g_zaishuo",
+      "number": 2,
+      "title": {
+        "hanzi": "再说",
+        "english": "再说: Besides, What's More"
+      },
+      "explanation": {
+        "hanzi": "\"再说\"是连词，用在后一句的开头，再说一个原因，常常是更重要的原因。",
+        "english": "As a conjunction, 再说 starts a new sentence or clause and adds one more reason to what you've just said — often the one that settles it: \"besides, anyway\". 今天太晚了，再说外面还下着雨，明天再去吧. It's very common in speech, usually when you're arguing for or against doing something. (As a verb phrase, 再说 also means \"talk about it later\": 这件事明天再说.)"
+      },
+      "examples": [
+        {
+          "hanzi": "你的鞋已经够多了。再说，这双也很贵。",
+          "pinyin": "Nǐ de xié yǐjīng gòu duō le. Zàishuō, zhè shuāng yě hěn guì.",
+          "english": "You've got enough shoes. Besides, this pair is expensive too."
+        },
+        {
+          "hanzi": "我不想坐出租车，太贵了，再说地铁也很快。",
+          "pinyin": "Wǒ bù xiǎng zuò chūzūchē, tài guì le, zàishuō dìtiě yě hěn kuài.",
+          "english": "I don't want to take a taxi — it's too expensive, and anyway the subway is fast."
+        },
+        {
+          "hanzi": "别买那个沙发了，房间太小，再说颜色也不好看。",
+          "pinyin": "Bié mǎi nàge shāfā le, fángjiān tài xiǎo, zàishuō yánsè yě bù hǎokàn.",
+          "english": "Don't buy that sofa. The room's too small, and the color isn't nice either."
+        }
+      ]
+    },
+    {
+      "id": "hsk4_5_g_shiji",
+      "number": 3,
+      "title": {
+        "hanzi": "实际",
+        "english": "实际 and 实际上: Reality, In Fact"
+      },
+      "explanation": {
+        "hanzi": "\"实际\"是名词，意思是真的情况。\"实际上\"常常放在句子前面或者主语后面，表示真的情况跟前面说的或者别人想的不一样。",
+        "english": "实际 is a noun meaning \"reality, the actual situation\": 这个计划不太实际 \"this plan isn't very realistic\", 实际情况 \"the real situation\". 实际上 means \"in fact, actually\" and usually introduces what's really true, often different from what it seems: 看起来很便宜，实际上一点儿也不便宜. Put it at the start of the clause or right after the subject."
+      },
+      "examples": [
+        {
+          "hanzi": "打折的时候买，实际上能少花很多钱。",
+          "pinyin": "Dǎ zhé de shíhou mǎi, shíjì shang néng shǎo huā hěn duō qián.",
+          "english": "Buying during a sale actually saves you a lot of money."
+        },
+        {
+          "hanzi": "他看起来很年轻，实际上已经五十岁了。",
+          "pinyin": "Tā kàn qilai hěn niánqīng, shíjì shang yǐjīng wǔshí suì le.",
+          "english": "He looks young, but in fact he's already fifty."
+        },
+        {
+          "hanzi": "买东西要看自己的实际需要。",
+          "pinyin": "Mǎi dōngxi yào kàn zìjǐ de shíjì xūyào.",
+          "english": "When you shop, go by what you actually need."
+        }
+      ]
+    },
+    {
+      "id": "hsk4_5_g_dui_laishuo",
+      "number": 4,
+      "title": {
+        "hanzi": "对……来说",
+        "english": "对……来说: As Far As … Is Concerned"
+      },
+      "explanation": {
+        "hanzi": "\"对……来说\"表示从某个人或者某个方面看问题。中间放一个人或者一种情况，后面说看法。",
+        "english": "对 + person (or group) + 来说 means \"for…, as far as… is concerned\": it says from whose point of view the comment that follows is true. 对学生来说，这台电脑太贵了 \"for students, this computer is too expensive\". It usually comes at the start of the sentence. Don't confuse it with 对……好 (good for…): 对……来说 only sets the point of view."
+      },
+      "examples": [
+        {
+          "hanzi": "对学生来说，这台电脑有点儿贵。",
+          "pinyin": "Duì xuésheng lái shuō, zhè tái diànnǎo yǒudiǎnr guì.",
+          "english": "For students, this computer is a bit expensive."
+        },
+        {
+          "hanzi": "对我来说，质量比样子更重要。",
+          "pinyin": "Duì wǒ lái shuō, zhìliàng bǐ yàngzi gèng zhòngyào.",
+          "english": "For me, quality matters more than looks."
+        },
+        {
+          "hanzi": "对年轻人来说，网上购物非常方便。",
+          "pinyin": "Duì niánqīng rén lái shuō, wǎngshàng gòu wù fēicháng fāngbiàn.",
+          "english": "For young people, shopping online is very convenient."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "对",
+          "人 / 情况 Person",
+          "来说",
+          "看法 Comment"
+        ],
+        "rows": [
+          [
+            "对",
+            "我",
+            "来说",
+            "质量最重要"
+          ],
+          [
+            "对",
+            "学生",
+            "来说",
+            "这台电脑太贵了"
+          ],
+          [
+            "对",
+            "老人",
+            "来说",
+            "用现金更方便"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_5_g_youqi",
+      "number": 5,
+      "title": {
+        "hanzi": "尤其",
+        "english": "尤其: Especially"
+      },
+      "explanation": {
+        "hanzi": "\"尤其\"是副词，表示在几个人或者几种东西里面，有一个更突出。常常用在后一个句子里，也可以说\"尤其是\"。",
+        "english": "尤其 means \"especially\": out of a group, one stands out even more. It usually comes in the second part of the sentence, after a general statement: 我喜欢吃水果，尤其喜欢葡萄. Before a noun, use 尤其是: 大家都很高兴，尤其是孩子们."
+      },
+      "examples": [
+        {
+          "hanzi": "这台电脑很方便，尤其适合学生。",
+          "pinyin": "Zhè tái diànnǎo hěn fāngbiàn, yóuqí shìhé xuésheng.",
+          "english": "This computer is very handy — especially good for students."
+        },
+        {
+          "hanzi": "我喜欢吃水果，尤其喜欢葡萄。",
+          "pinyin": "Wǒ xǐhuan chī shuǐguǒ, yóuqí xǐhuan pútao.",
+          "english": "I like fruit, especially grapes."
+        },
+        {
+          "hanzi": "这几天很冷，尤其是晚上。",
+          "pinyin": "Zhè jǐ tiān hěn lěng, yóuqí shì wǎnshang.",
+          "english": "It's been cold these days, especially at night."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据你的情况回答问题。",
+        "english": "Answer the questions about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你常常网上购物吗？你喜欢买什么？",
+          "pinyin": "Nǐ chángcháng wǎngshàng gòu wù ma? Nǐ xǐhuan mǎi shénme?",
+          "english": "Do you often shop online? What do you like to buy?"
+        },
+        {
+          "hanzi": "买东西的时候，你更看重价格还是质量？",
+          "pinyin": "Mǎi dōngxi de shíhou, nǐ gèng kànzhòng jiàgé háishi zhìliàng?",
+          "english": "When you shop, do you care more about price or quality?"
+        },
+        {
+          "hanzi": "你买过不需要的东西吗？为什么买？",
+          "pinyin": "Nǐ mǎiguo bù xūyào de dōngxi ma? Wèi shénme mǎi?",
+          "english": "Have you ever bought something you didn't need? Why did you buy it?"
+        },
+        {
+          "hanzi": "对你来说，什么样的广告最有效果？",
+          "pinyin": "Duì nǐ lái shuō, shénmeyàng de guǎnggào zuì yǒu xiàoguǒ?",
+          "english": "For you, what kind of advertisement works best?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"肯定、再说、实际上、尤其、顺便、浪费\"填空。",
+        "english": "Fill in the blanks with 肯定, 再说, 实际上, 尤其, 顺便 or 浪费."
+      },
+      "items": [
+        {
+          "hanzi": "这个沙发看起来很贵，____只要两千块。",
+          "english": "This sofa looks expensive, but actually it's only two thousand yuan.",
+          "blank": "实际上"
+        },
+        {
+          "hanzi": "我喜欢运动，____喜欢游泳。",
+          "english": "I like sports, especially swimming.",
+          "blank": "尤其"
+        },
+        {
+          "hanzi": "你去超市的话，____给我买一瓶水吧。",
+          "english": "If you're going to the supermarket, could you get me a bottle of water while you're there?",
+          "blank": "顺便"
+        },
+        {
+          "hanzi": "他每天都来，今天____也会来。",
+          "english": "He comes every day, so he'll definitely come today too.",
+          "blank": "肯定"
+        },
+        {
+          "hanzi": "买了不用，就是____钱。",
+          "english": "Buying something and not using it is a waste of money.",
+          "blank": "浪费"
+        },
+        {
+          "hanzi": "今天太晚了，____外面还下着雨，明天再去吧。",
+          "english": "It's too late today, and besides it's raining outside — let's go tomorrow.",
+          "blank": "再说"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "这葡萄味道怎么样？ — 特别甜，你买一斤吧。",
+          "pinyin": "Zhè pútao wèidào zěnmeyàng? — Tèbié tián, nǐ mǎi yì jīn ba.",
+          "english": "How do these grapes taste? — Really sweet, get a jin."
+        },
+        {
+          "hanzi": "可以用手机给钱吗？ — 对不起，只能用现金。",
+          "pinyin": "Kěyǐ yòng shǒujī gěi qián ma? — Duìbuqǐ, zhǐ néng yòng xiànjīn.",
+          "english": "Can I pay by phone? — Sorry, cash only."
+        },
+        {
+          "hanzi": "这个电脑有什么优点？ — 很小，带着方便。",
+          "pinyin": "Zhège diànnǎo yǒu shénme yōudiǎn? — Hěn xiǎo, dàizhe fāngbiàn.",
+          "english": "What's good about this computer? — It's small and easy to carry."
+        },
+        {
+          "hanzi": "今天打折吗？ — 打八折。",
+          "pinyin": "Jīntiān dǎ zhé ma? — Dǎ bā zhé.",
+          "english": "Is there a discount today? — 20% off."
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk4_5_c_bei",
+        "hanzi": "贝",
+        "pinyin": "bèi",
+        "meaning": "shell",
+        "etymology": "A drawing of a cowrie shell. Long ago shells were used as money, so 贝 shows up in many characters about money and value: 贵 (expensive), 货 (goods), 购 (to buy — 购物), 费 (fee — 浪费).",
+        "strokeCount": 4
+      },
+      {
+        "id": "hsk4_5_c_mu",
+        "hanzi": "木",
+        "pinyin": "mù",
+        "meaning": "tree, wood",
+        "etymology": "A tree with branches above and roots below. Many things made of wood carry it: 桌 (table), 椅 (chair), and 标 in 标准 (standard), whose first meaning was the top of a tree.",
+        "strokeCount": 4
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "贝",
+        "pinyin": "bèi zì páng",
+        "english": "shell (related to money and value)",
+        "examples": [
+          "贵 guì (expensive)",
+          "购 gòu (to buy)",
+          "费 fèi (fee)",
+          "质 zhì (quality)"
+        ]
+      },
+      {
+        "hanzi": "艹",
+        "pinyin": "cǎo zì tóu",
+        "english": "grass (related to plants)",
+        "examples": [
+          "葡 pú (grape)",
+          "萄 táo (grape)",
+          "艺 yì (art)",
+          "草 cǎo (grass)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，说说怎么买东西。",
+      "english": "In pairs, talk about how to shop wisely."
+    },
+    "activities": [
+      "Market stall: one partner sells fruit, the other buys. Ask about price and taste (味道怎么样？), pay in cash, and add something else 顺便.",
+      "Talk me out of it: one partner wants to buy something trendy (很流行、打五折). The other gives reasons not to, using 再说 and 实际上.",
+      "My standard: tell your partner what matters most to you when buying a phone, computer or sofa (价格、质量、样子). Use 对我来说 and 尤其.",
+      "Ad makers: in small groups, write a short advertisement for a product. Present it to the class, and the class says what its 优点 are."
+    ]
+  },
+  "saying": {
+    "hanzi": "货比三家",
+    "pinyin": "Huò bǐ sān jiā",
+    "english": "Compare goods at three shops.",
+    "meaning": "Before buying, look at the same thing in several shops and compare price and quality. It's the classic advice for careful shoppers, and people still say it about comparing prices online or getting several quotes before choosing a service."
+  },
+  "culture": {
+    "title": {
+      "hanzi": "双十一",
+      "english": "Singles' Day (11.11)"
+    },
+    "body": "November 11th — written 11.11, four lonely \"ones\" standing side by side — started out as a joke holiday among Chinese university students in the 1990s: 光棍节 (guānggùn jié), \"Bachelors' Day\", a day for single people to treat themselves. In 2009 an online shopping platform turned it into a sale, and within a few years 双十一 (Shuāng Shíyī, \"Double Eleven\") had become the biggest shopping day in the world.\n\nFor weeks beforehand, apps fill up with 广告 and countdowns. Shops 打折, give coupons, and run games that unlock extra discounts. At midnight millions of people press \"pay\" at the same moment, and the next morning the news reports the total sales, which are measured in hundreds of billions of yuan. Then delivery workers spend the following week carrying a mountain of parcels to every corner of the country.\n\nNot everyone loves it. The discount rules can be so complicated that people need a calculator, some shops raise prices before the sale so the \"discount\" means little, and many buyers end up with things they never needed — a 浪费 that has its own joke: 剁手 (duò shǒu), \"I should chop off my hands\" so I stop clicking \"buy\".\n\nThat is why a growing number of shoppers now follow a simple rule for 双十一: make a list in advance, buy only what you would buy anyway, and remember 货比三家. Buy what's right, not just what's cheap."
+  }
+}

@@ -1,0 +1,923 @@
+{
+  "id": "hsk4-2",
+  "level": 4,
+  "number": 2,
+  "title": {
+    "hanzi": "朋友不在多",
+    "pinyin": "Péngyou bú zài duō",
+    "english": "It's not how many friends you have"
+  },
+  "theme": "True Friendship",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "交朋友",
+        "pinyin": "jiāo péngyou",
+        "english": "to make friends"
+      },
+      {
+        "hanzi": "发短信",
+        "pinyin": "fā duǎnxìn",
+        "english": "to send a text message"
+      },
+      {
+        "hanzi": "同学聚会",
+        "pinyin": "tóngxué jùhuì",
+        "english": "a class reunion"
+      },
+      {
+        "hanzi": "大学毕业",
+        "pinyin": "dàxué bì yè",
+        "english": "to graduate from university"
+      },
+      {
+        "hanzi": "陪朋友逛街",
+        "pinyin": "péi péngyou guàng jiē",
+        "english": "to go shopping with a friend"
+      },
+      {
+        "hanzi": "用汉语交流",
+        "pinyin": "yòng Hànyǔ jiāoliú",
+        "english": "to communicate in Chinese"
+      },
+      {
+        "hanzi": "真正的友谊",
+        "pinyin": "zhēnzhèng de yǒuyì",
+        "english": "true friendship"
+      },
+      {
+        "hanzi": "遇到困难",
+        "pinyin": "yùdào kùnnan",
+        "english": "to run into difficulties"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "毕业以后",
+        "english": "After graduation"
+      },
+      "audioRef": "2-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "马克，下个月我们就要毕业了，你有什么打算？",
+          "pinyin": "Mǎkè, xià ge yuè wǒmen jiù yào bì yè le, nǐ yǒu shénme dǎsuàn?",
+          "english": "Mark, we graduate next month. What are your plans?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我还没想好。毕业以后大家去不同的城市，见面就难了。",
+          "pinyin": "Wǒ hái méi xiǎnghǎo. Bì yè yǐhòu dàjiā qù bù tóng de chéngshì, jiàn miàn jiù nán le.",
+          "english": "I haven't decided yet. After graduation everyone goes to different cities, and it'll be hard to meet."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "没关系，我们可以常常发短信联系。",
+          "pinyin": "Méi guānxi, wǒmen kěyǐ chángcháng fā duǎnxìn liánxì.",
+          "english": "Never mind — we can keep in touch by text."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我们找个时间，大家一起聚会吧。",
+          "pinyin": "Wǒmen zhǎo ge shíjiān, dàjiā yìqǐ jùhuì ba.",
+          "english": "Let's find a time for everyone to get together."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好啊！我问过了，班里的同学差不多都能来。",
+          "pinyin": "Hǎo a! Wǒ wènguo le, bān li de tóngxué chàbuduō dōu néng lái.",
+          "english": "Great! I've asked around — almost everyone in the class can come."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "那我们得重新找个地方，上次那个饭馆太小了。",
+          "pinyin": "Nà wǒmen děi chóngxīn zhǎo ge dìfang, shàng cì nàge fànguǎn tài xiǎo le.",
+          "english": "Then we'll have to find a new place. That restaurant last time was too small."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_2_bi_ye",
+          "hanzi": "毕业",
+          "pinyin": "bì yè",
+          "pos": "v.",
+          "english": "to graduate"
+        },
+        {
+          "id": "hsk4_2_duanxin",
+          "hanzi": "短信",
+          "pinyin": "duǎnxìn",
+          "pos": "n.",
+          "english": "text message"
+        },
+        {
+          "id": "hsk4_2_lianxi",
+          "hanzi": "联系",
+          "pinyin": "liánxì",
+          "pos": "v.",
+          "english": "to contact, to keep in touch"
+        },
+        {
+          "id": "hsk4_2_juhui",
+          "hanzi": "聚会",
+          "pinyin": "jùhuì",
+          "pos": "v./n.",
+          "english": "to get together; party, get-together"
+        },
+        {
+          "id": "hsk4_2_chabuduo",
+          "hanzi": "差不多",
+          "pinyin": "chàbuduō",
+          "pos": "adv./adj.",
+          "english": "almost; about the same"
+        },
+        {
+          "id": "hsk4_2_chongxin",
+          "hanzi": "重新",
+          "pinyin": "chóngxīn",
+          "pos": "adv.",
+          "english": "again, anew"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_2_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "刚来中国的时候",
+        "english": "When I first came to China"
+      },
+      "audioRef": "2-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "马克，你来中国已经两年了，还记得刚来的时候吗？",
+          "pinyin": "Mǎkè, nǐ lái Zhōngguó yǐjīng liǎng nián le, hái jìde gāng lái de shíhou ma?",
+          "english": "Mark, you've been in China for two years now. Do you remember when you first arrived?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "当然记得。当我刚到北京的时候，一句汉语也不会说。",
+          "pinyin": "Dāngrán jìde. Dāng wǒ gāng dào Běijīng de shíhou, yí jù Hànyǔ yě bú huì shuō.",
+          "english": "Of course. When I first got to Beijing, I couldn't say a word of Chinese."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那时候你很不适应这里的生活吧？",
+          "pinyin": "Nà shíhou nǐ hěn bú shìyìng zhèli de shēnghuó ba?",
+          "english": "You weren't used to life here at all back then, were you?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是啊，买东西、坐车，什么都是困难。是你陪我去买东西，还专门教我说汉语。",
+          "pinyin": "Shì a, mǎi dōngxi, zuò chē, shénme dōu shì kùnnan. Shì nǐ péi wǒ qù mǎi dōngxi, hái zhuānmén jiāo wǒ shuō Hànyǔ.",
+          "english": "Yes — shopping, taking the bus, everything was hard. You went shopping with me and even taught me Chinese specially."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "因为我理解你。我第一次去国外的时候，也是这样。",
+          "pinyin": "Yīnwèi wǒ lǐjiě nǐ. Wǒ dì-yī cì qù guówài de shíhou, yě shì zhèyàng.",
+          "english": "Because I understood you. It was the same for me the first time I went abroad."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "谢谢你，王明。这些我都不会忘记的。",
+          "pinyin": "Xièxie nǐ, Wáng Míng. Zhèxiē wǒ dōu bú huì wàngjì de.",
+          "english": "Thank you, Wang Ming. I'll never forget any of it."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_2_dang",
+          "hanzi": "当",
+          "pinyin": "dāng",
+          "pos": "prep.",
+          "english": "when, just at (a time)"
+        },
+        {
+          "id": "hsk4_2_shiying",
+          "hanzi": "适应",
+          "pinyin": "shìyìng",
+          "pos": "v.",
+          "english": "to get used to, to adapt"
+        },
+        {
+          "id": "hsk4_2_kunnan",
+          "hanzi": "困难",
+          "pinyin": "kùnnan",
+          "pos": "n./adj.",
+          "english": "difficulty; difficult"
+        },
+        {
+          "id": "hsk4_2_pei",
+          "hanzi": "陪",
+          "pinyin": "péi",
+          "pos": "v.",
+          "english": "to accompany, to keep sb. company"
+        },
+        {
+          "id": "hsk4_2_zhuanmen",
+          "hanzi": "专门",
+          "pinyin": "zhuānmén",
+          "pos": "adv.",
+          "english": "specially, especially (for a purpose)"
+        },
+        {
+          "id": "hsk4_2_lijie",
+          "hanzi": "理解",
+          "pinyin": "lǐjiě",
+          "pos": "v.",
+          "english": "to understand"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_2_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "一起逛街",
+        "english": "Going shopping together"
+      },
+      "audioRef": "2-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，今天下午你有空吗？陪我去逛街吧。",
+          "pinyin": "Ānnà, jīntiān xiàwǔ nǐ yǒu kòng ma? Péi wǒ qù guàng jiē ba.",
+          "english": "Anna, are you free this afternoon? Come shopping with me."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "正好我也想买一件衣服，走吧！",
+          "pinyin": "Zhènghǎo wǒ yě xiǎng mǎi yí jiàn yīfu, zǒu ba!",
+          "english": "I happen to want to buy something to wear too. Let's go!"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你看这条裙子怎么样？",
+          "pinyin": "Nǐ kàn zhè tiáo qúnzi zěnmeyàng?",
+          "english": "What do you think of this skirt?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "你去镜子前面看看，好像有点儿大。",
+          "pinyin": "Nǐ qù jìngzi qiánmiàn kànkan, hǎoxiàng yǒudiǎnr dà.",
+          "english": "Go and look in the mirror — it seems a bit big."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "真的。我最讨厌买衣服的时候找不到合适的。",
+          "pinyin": "Zhēn de. Wǒ zuì tǎoyàn mǎi yīfu de shíhou zhǎo bu dào héshì de.",
+          "english": "You're right. What I hate most is when I can't find anything that fits."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "别着急，我再陪你去别的店看看。",
+          "pinyin": "Bié zháojí, wǒ zài péi nǐ qù bié de diàn kànkan.",
+          "english": "Don't worry, I'll go to another shop with you."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "太好了。麻烦你帮我拿一下包。",
+          "pinyin": "Tài hǎo le. Máfan nǐ bāng wǒ ná yíxià bāo.",
+          "english": "Great. Could I trouble you to hold my bag for a moment?"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_2_guang",
+          "hanzi": "逛",
+          "pinyin": "guàng",
+          "pos": "v.",
+          "english": "to stroll, to wander (逛街 to go shopping)"
+        },
+        {
+          "id": "hsk4_2_zhenghao",
+          "hanzi": "正好",
+          "pinyin": "zhènghǎo",
+          "pos": "adv./adj.",
+          "english": "just right; it so happens that"
+        },
+        {
+          "id": "hsk4_2_jingzi",
+          "hanzi": "镜子",
+          "pinyin": "jìngzi",
+          "pos": "n.",
+          "english": "mirror"
+        },
+        {
+          "id": "hsk4_2_haoxiang",
+          "hanzi": "好像",
+          "pinyin": "hǎoxiàng",
+          "pos": "adv.",
+          "english": "to seem, as if"
+        },
+        {
+          "id": "hsk4_2_taoyan",
+          "hanzi": "讨厌",
+          "pinyin": "tǎoyàn",
+          "pos": "v.",
+          "english": "to dislike, to hate"
+        },
+        {
+          "id": "hsk4_2_mafan",
+          "hanzi": "麻烦",
+          "pinyin": "máfan",
+          "pos": "v./adj.",
+          "english": "to trouble, to bother; troublesome"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_2_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "周末别在家",
+        "english": "Don't stay home at the weekend"
+      },
+      "audioRef": "2-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "马克，你周末一般做什么？",
+          "pinyin": "Mǎkè, nǐ zhōumò yìbān zuò shénme?",
+          "english": "Mark, what do you usually do at the weekend?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "平时我在家看书，有时候觉得有点儿无聊。",
+          "pinyin": "Píngshí wǒ zài jiā kàn shū, yǒu shíhou juéde yǒudiǎnr wúliáo.",
+          "english": "Usually I stay home and read. Sometimes it's a bit boring."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你应该多出去交朋友。每个星期六，学校里有很多人用汉语和外国人交流。",
+          "pinyin": "Nǐ yīnggāi duō chūqu jiāo péngyou. Měi ge xīngqīliù, xuéxiào li yǒu hěn duō rén yòng Hànyǔ hé wàiguórén jiāoliú.",
+          "english": "You should go out and make friends. Every Saturday lots of people at school chat in Chinese with foreigners."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "真的吗？那可以让我的生活更丰富。",
+          "pinyin": "Zhēn de ma? Nà kěyǐ ràng wǒ de shēnghuó gèng fēngfù.",
+          "english": "Really? That would make my life more interesting."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "对。我去年也常常一个人在家，去了以后却交了很多好朋友。",
+          "pinyin": "Duì. Wǒ qùnián yě chángcháng yí ge rén zài jiā, qùle yǐhòu què jiāole hěn duō hǎo péngyou.",
+          "english": "Right. Last year I was often home alone too, but after I went I made lots of good friends."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "谢谢你及时告诉我，这个星期六我就去！",
+          "pinyin": "Xièxie nǐ jíshí gàosu wǒ, zhège xīngqīliù wǒ jiù qù!",
+          "english": "Thanks for telling me in time — I'll go this Saturday!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_2_pingshi",
+          "hanzi": "平时",
+          "pinyin": "píngshí",
+          "pos": "n.",
+          "english": "normally, ordinarily"
+        },
+        {
+          "id": "hsk4_2_wuliao",
+          "hanzi": "无聊",
+          "pinyin": "wúliáo",
+          "pos": "adj.",
+          "english": "boring; bored"
+        },
+        {
+          "id": "hsk4_2_jiao",
+          "hanzi": "交",
+          "pinyin": "jiāo",
+          "pos": "v.",
+          "english": "to make (friends)"
+        },
+        {
+          "id": "hsk4_2_jiaoliu",
+          "hanzi": "交流",
+          "pinyin": "jiāoliú",
+          "pos": "v.",
+          "english": "to exchange, to communicate"
+        },
+        {
+          "id": "hsk4_2_fengfu",
+          "hanzi": "丰富",
+          "pinyin": "fēngfù",
+          "pos": "v./adj.",
+          "english": "to enrich; rich, plentiful"
+        },
+        {
+          "id": "hsk4_2_que",
+          "hanzi": "却",
+          "pinyin": "què",
+          "pos": "adv.",
+          "english": "but, yet"
+        },
+        {
+          "id": "hsk4_2_jishi",
+          "hanzi": "及时",
+          "pinyin": "jíshí",
+          "pos": "adv.",
+          "english": "in time, promptly"
+        }
+      ],
+      "properNouns": []
+    },
+    {
+      "situationNumber": 5,
+      "title": {
+        "hanzi": "马克的博客：真正的朋友",
+        "english": "Mark's blog: a true friend"
+      },
+      "audioRef": "2-5",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "来中国以前，我很担心在这里交不到朋友。",
+          "pinyin": "Lái Zhōngguó yǐqián, wǒ hěn dānxīn zài zhèli jiāo bu dào péngyou.",
+          "english": "Before I came to China, I was worried I wouldn't make any friends here."
+        },
+        {
+          "speaker": "",
+          "hanzi": "尽管我的汉语不好，周围的人却都对我很热情。",
+          "pinyin": "Jǐnguǎn wǒ de Hànyǔ bù hǎo, zhōuwéi de rén què dōu duì wǒ hěn rèqíng.",
+          "english": "Although my Chinese wasn't good, the people around me were all very warm to me."
+        },
+        {
+          "speaker": "",
+          "hanzi": "王明是我在这里认识的第一个朋友，他帮了我很多。",
+          "pinyin": "Wáng Míng shì wǒ zài zhèli rènshi de dì-yī ge péngyou, tā bāngle wǒ hěn duō.",
+          "english": "Wang Ming was the first friend I made here, and he helped me a lot."
+        },
+        {
+          "speaker": "",
+          "hanzi": "有的朋友只能和你一起玩儿，而真正的朋友会在你困难的时候帮助你。",
+          "pinyin": "Yǒu de péngyou zhǐ néng hé nǐ yìqǐ wánr, ér zhēnzhèng de péngyou huì zài nǐ kùnnan de shíhou bāngzhù nǐ.",
+          "english": "Some friends can only have fun with you, while a true friend helps you when things are hard."
+        },
+        {
+          "speaker": "",
+          "hanzi": "我觉得，友谊不在多，而在真。",
+          "pinyin": "Wǒ juéde, yǒuyì bú zài duō, ér zài zhēn.",
+          "english": "I think friendship isn't about how many friends you have, but how true they are."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_2_jinguan",
+          "hanzi": "尽管",
+          "pinyin": "jǐnguǎn",
+          "pos": "conj.",
+          "english": "although, even though"
+        },
+        {
+          "id": "hsk4_2_zhouwei",
+          "hanzi": "周围",
+          "pinyin": "zhōuwéi",
+          "pos": "n.",
+          "english": "surroundings; around"
+        },
+        {
+          "id": "hsk4_2_er",
+          "hanzi": "而",
+          "pinyin": "ér",
+          "pos": "conj.",
+          "english": "while, but (showing a contrast)"
+        },
+        {
+          "id": "hsk4_2_zhenzheng",
+          "hanzi": "真正",
+          "pinyin": "zhēnzhèng",
+          "pos": "adj.",
+          "english": "true, real"
+        },
+        {
+          "id": "hsk4_2_youyi",
+          "hanzi": "友谊",
+          "pinyin": "yǒuyì",
+          "pos": "n.",
+          "english": "friendship"
+        }
+      ],
+      "properNouns": []
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk4_2_g_zhenghao",
+      "number": 1,
+      "title": {
+        "hanzi": "正好",
+        "english": "正好: Just Right / As It Happens"
+      },
+      "explanation": {
+        "hanzi": "“正好”可以是形容词，表示时间、大小、数量等不多不少，刚合适；也可以是副词，表示事情刚好碰在一起，正是时候。",
+        "english": "正好 has two uses. As an adjective it means \"just right\" — not too big, not too small, not too early, not too late: 这双鞋我穿正好 \"these shoes fit me perfectly\". As an adverb, placed before the verb or at the start of a clause, it means \"as it happens, by luck\": 你来得正好 \"you've come at just the right time\", 正好我也想去 \"it just so happens I want to go too\"."
+      },
+      "examples": [
+        {
+          "hanzi": "正好我也想买一件衣服。",
+          "pinyin": "Zhènghǎo wǒ yě xiǎng mǎi yí jiàn yīfu.",
+          "english": "As it happens, I want to buy something to wear too."
+        },
+        {
+          "hanzi": "这条裙子你穿正好。",
+          "pinyin": "Zhè tiáo qúnzi nǐ chuān zhènghǎo.",
+          "english": "This skirt fits you just right."
+        },
+        {
+          "hanzi": "你来得正好，我们正在吃饭。",
+          "pinyin": "Nǐ lái de zhènghǎo, wǒmen zhèngzài chī fàn.",
+          "english": "You've come at just the right time — we're eating."
+        },
+        {
+          "hanzi": "我去的时候，他正好不在家。",
+          "pinyin": "Wǒ qù de shíhou, tā zhènghǎo bú zài jiā.",
+          "english": "When I went, he happened not to be at home."
+        }
+      ]
+    },
+    {
+      "id": "hsk4_2_g_chabuduo",
+      "number": 2,
+      "title": {
+        "hanzi": "差不多",
+        "english": "差不多: Almost, About the Same"
+      },
+      "explanation": {
+        "hanzi": "“差不多”作副词时放在动词、形容词或数量词前，表示“几乎、接近”；作形容词时表示两个东西相差很少。",
+        "english": "As an adverb, 差不多 goes before a verb, adjective or number and means \"almost, nearly\": 同学差不多都来了 \"almost all the classmates came\", 差不多十点了 \"it's nearly ten\". As an adjective it means \"about the same\": 我们俩的汉语水平差不多 \"our Chinese is about the same level\"."
+      },
+      "examples": [
+        {
+          "hanzi": "班里的同学差不多都能来。",
+          "pinyin": "Bān li de tóngxué chàbuduō dōu néng lái.",
+          "english": "Almost everyone in the class can come."
+        },
+        {
+          "hanzi": "我来中国差不多两年了。",
+          "pinyin": "Wǒ lái Zhōngguó chàbuduō liǎng nián le.",
+          "english": "I've been in China for nearly two years."
+        },
+        {
+          "hanzi": "这两件衣服的颜色差不多。",
+          "pinyin": "Zhè liǎng jiàn yīfu de yánsè chàbuduō.",
+          "english": "These two pieces of clothing are about the same color."
+        },
+        {
+          "hanzi": "作业我差不多写完了。",
+          "pinyin": "Zuòyè wǒ chàbuduō xiěwán le.",
+          "english": "I've almost finished my homework."
+        }
+      ]
+    },
+    {
+      "id": "hsk4_2_g_jinguan",
+      "number": 3,
+      "title": {
+        "hanzi": "尽管",
+        "english": "尽管: Although"
+      },
+      "explanation": {
+        "hanzi": "连词“尽管”表示承认一个事实，后面常用“但是、可是、却、还是”说出跟前面不一样的结果。",
+        "english": "The conjunction 尽管 \"although\" admits a fact, and the next clause — often with 但是, 可是, 却 or 还是 — says that the result goes against what you'd expect: 尽管很累，他还是去上课了 \"although he was tired, he still went to class\"."
+      },
+      "examples": [
+        {
+          "hanzi": "尽管我的汉语不好，周围的人却都对我很热情。",
+          "pinyin": "Jǐnguǎn wǒ de Hànyǔ bù hǎo, zhōuwéi de rén què dōu duì wǒ hěn rèqíng.",
+          "english": "Although my Chinese wasn't good, everyone around me was very warm."
+        },
+        {
+          "hanzi": "尽管下雨了，我们还是去爬山了。",
+          "pinyin": "Jǐnguǎn xià yǔ le, wǒmen háishi qù pá shān le.",
+          "english": "Although it rained, we still went hiking."
+        },
+        {
+          "hanzi": "尽管工作很忙，他每个星期都给妈妈打电话。",
+          "pinyin": "Jǐnguǎn gōngzuò hěn máng, tā měi ge xīngqī dōu gěi māma dǎ diànhuà.",
+          "english": "Although he's busy at work, he calls his mom every week."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "尽管 + 事实",
+          "但是 / 可是 / 却 / 还是 + 结果"
+        ],
+        "rows": [
+          [
+            "尽管很贵",
+            "他还是买了"
+          ],
+          [
+            "尽管我们很少见面",
+            "但是我们还是好朋友"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_2_g_que",
+      "number": 4,
+      "title": {
+        "hanzi": "却",
+        "english": "却: But, Yet (Adverb)"
+      },
+      "explanation": {
+        "hanzi": "副词“却”表示转折，语气比“但是、可是”轻。“却”要放在主语后面、动词前面，不能放在主语前面。",
+        "english": "却 means \"but, yet\" and marks something unexpected, a little softer than 但是. Unlike 但是, 却 is an adverb: it goes after the subject and before the verb — 他去了，我却没去, never *却我没去. It can follow 但是/可是 in the same clause: 但是我却……"
+      },
+      "examples": [
+        {
+          "hanzi": "去了以后，我却交了很多好朋友。",
+          "pinyin": "Qùle yǐhòu, wǒ què jiāole hěn duō hǎo péngyou.",
+          "english": "But after I went, I made lots of good friends."
+        },
+        {
+          "hanzi": "大家都来了，他却还没到。",
+          "pinyin": "Dàjiā dōu lái le, tā què hái méi dào.",
+          "english": "Everyone has come, yet he still hasn't arrived."
+        },
+        {
+          "hanzi": "这个房间很小，却很干净。",
+          "pinyin": "Zhège fángjiān hěn xiǎo, què hěn gānjìng.",
+          "english": "This room is small but very clean."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "句子一",
+          "主语 + 却 + 动词/形容词"
+        ],
+        "rows": [
+          [
+            "我想去",
+            "他却不想去"
+          ],
+          [
+            "天气很冷",
+            "我们却很开心"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_2_g_er",
+      "number": 5,
+      "title": {
+        "hanzi": "而",
+        "english": "而: While, Whereas (Contrast)"
+      },
+      "explanation": {
+        "hanzi": "连词“而”连接两个意思相对的句子，表示对比或转折，多用于书面语。",
+        "english": "The conjunction 而 joins two clauses that contrast with each other — \"while, whereas, but\". It is more written than spoken: 有的人喜欢热闹，而有的人喜欢安静 is natural in a text; in conversation people tend to say 但是 or 可是. The fixed pattern 不在A，而在B means \"it's not about A, but about B\"."
+      },
+      "examples": [
+        {
+          "hanzi": "有的朋友只能和你一起玩儿，而真正的朋友会在你困难的时候帮助你。",
+          "pinyin": "Yǒu de péngyou zhǐ néng hé nǐ yìqǐ wánr, ér zhēnzhèng de péngyou huì zài nǐ kùnnan de shíhou bāngzhù nǐ.",
+          "english": "Some friends can only have fun with you, while a true friend helps you in hard times."
+        },
+        {
+          "hanzi": "北方的冬天很冷，而南方的冬天不太冷。",
+          "pinyin": "Běifāng de dōngtiān hěn lěng, ér nánfāng de dōngtiān bú tài lěng.",
+          "english": "Winters in the north are very cold, while in the south they're not too cold."
+        },
+        {
+          "hanzi": "友谊不在多，而在真。",
+          "pinyin": "Yǒuyì bú zài duō, ér zài zhēn.",
+          "english": "Friendship isn't about quantity but about sincerity."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据你的情况回答问题。",
+        "english": "Answer the questions about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你平时周末做什么？会觉得无聊吗？",
+          "pinyin": "Nǐ píngshí zhōumò zuò shénme? Huì juéde wúliáo ma?",
+          "english": "What do you usually do at weekends? Do you get bored?"
+        },
+        {
+          "hanzi": "你和以前的同学还常常联系吗？",
+          "pinyin": "Nǐ hé yǐqián de tóngxué hái chángcháng liánxì ma?",
+          "english": "Do you still keep in touch with your old classmates?"
+        },
+        {
+          "hanzi": "你喜欢陪朋友逛街吗？",
+          "pinyin": "Nǐ xǐhuan péi péngyou guàng jiē ma?",
+          "english": "Do you like going shopping with friends?"
+        },
+        {
+          "hanzi": "你觉得什么样的朋友是真正的朋友？",
+          "pinyin": "Nǐ juéde shénme yàng de péngyou shì zhēnzhèng de péngyou?",
+          "english": "What kind of friend do you think is a true friend?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用“正好、差不多、及时、专门、适应、联系”填空。",
+        "english": "Fill in the blanks with 正好, 差不多, 及时, 专门, 适应 or 联系."
+      },
+      "items": [
+        {
+          "hanzi": "你来得____，我们一起吃饭吧。",
+          "english": "You've come at just the right time — let's eat together.",
+          "blank": "正好"
+        },
+        {
+          "hanzi": "毕业以后我们要常常____。",
+          "english": "After graduation we must keep in touch.",
+          "blank": "联系"
+        },
+        {
+          "hanzi": "他刚来北京，还不太____这里的天气。",
+          "english": "He's just arrived in Beijing and isn't used to the weather yet.",
+          "blank": "适应"
+        },
+        {
+          "hanzi": "这是我____为你做的蛋糕。",
+          "english": "This is the cake I made specially for you.",
+          "blank": "专门"
+        },
+        {
+          "hanzi": "同学们____都到了，只有马克还没来。",
+          "english": "Almost all the classmates are here; only Mark hasn't come yet.",
+          "blank": "差不多"
+        },
+        {
+          "hanzi": "谢谢你____告诉我这件事。",
+          "english": "Thanks for telling me about this in time.",
+          "blank": "及时"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用“尽管、却、而”完成句子。",
+        "english": "Complete the sentences with 尽管, 却 or 而."
+      },
+      "items": [
+        {
+          "hanzi": "____天气不好，我们还是去爬山了。",
+          "english": "Although the weather was bad, we still went hiking.",
+          "blank": "尽管"
+        },
+        {
+          "hanzi": "我给他打了很多电话，他____一直没接。",
+          "english": "I called him many times, but he never answered.",
+          "blank": "却"
+        },
+        {
+          "hanzi": "哥哥喜欢运动，____弟弟喜欢看书。",
+          "english": "The older brother likes sport, while the younger one likes reading.",
+          "blank": "而"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "下午陪我去逛街好吗？ — 好啊，正好我也想买东西。",
+          "pinyin": "Xiàwǔ péi wǒ qù guàng jiē hǎo ma? — Hǎo a, zhènghǎo wǒ yě xiǎng mǎi dōngxi.",
+          "english": "Will you come shopping with me this afternoon? — Sure, I happen to want to buy things too."
+        },
+        {
+          "hanzi": "毕业以后我们怎么联系？ — 我们常常发短信吧。",
+          "pinyin": "Bì yè yǐhòu wǒmen zěnme liánxì? — Wǒmen chángcháng fā duǎnxìn ba.",
+          "english": "How will we keep in touch after graduation? — Let's text often."
+        },
+        {
+          "hanzi": "同学们都来了吗？ — 差不多都来了。",
+          "pinyin": "Tóngxuémen dōu lái le ma? — Chàbuduō dōu lái le.",
+          "english": "Has everyone in the class come? — Almost everyone."
+        },
+        {
+          "hanzi": "你刚来的时候适应吗？ — 不太适应，遇到了很多困难。",
+          "pinyin": "Nǐ gāng lái de shíhou shìyìng ma? — Bú tài shìyìng, yùdàole hěn duō kùnnan.",
+          "english": "Were you used to it when you first came? — Not really, I ran into lots of difficulties."
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk4_2_c_men",
+        "hanzi": "门",
+        "pinyin": "mén",
+        "meaning": "door, gate",
+        "etymology": "Originally a picture of a double door with two leaves. The simplified form keeps one dot and the frame. As a component it often gives meaning or sound: 问 (to ask — a mouth at the door), 们 (plural suffix, with 门 for the sound), and 专门 (specially) in this lesson.",
+        "strokeCount": 3
+      },
+      {
+        "id": "hsk4_2_c_zheng",
+        "hanzi": "正",
+        "pinyin": "zhèng",
+        "meaning": "straight, upright; just, exactly",
+        "etymology": "Ancient forms show a foot (止) marching toward a walled town (the top line): going straight to the target. From \"straight\" came \"correct\" and \"exactly\": 正好 (just right), 真正 (true, real).",
+        "strokeCount": 5
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "辶",
+        "pinyin": "zǒuzhīr",
+        "english": "walking (related to movement and roads)",
+        "examples": [
+          "逛 guàng (to stroll)",
+          "适 shì (to suit; 适应 to adapt)",
+          "这 zhè (this)",
+          "过 guò (to pass)"
+        ]
+      },
+      {
+        "hanzi": "讠",
+        "pinyin": "yánzìpáng",
+        "english": "speech (the side form of 言; related to speaking and words)",
+        "examples": [
+          "讨 tǎo (讨厌 to dislike)",
+          "谊 yì (友谊 friendship)",
+          "说 shuō (to speak)",
+          "认 rèn (认识 to know)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，说说朋友和友谊。",
+      "english": "In pairs, talk about friends and friendship."
+    },
+    "activities": [
+      "My best friend: tell your partner how you met your best friend and why they are a true friend (真正的朋友). Use 当……的时候 and 尽管…….",
+      "Planning a reunion: plan a class get-together (聚会) after graduation — when, where, who can come (差不多都能来) and how to keep in touch (联系、发短信).",
+      "Shopping trip: one partner asks the other to come shopping (陪我去逛街吧). Try things on and comment with 好像、正好、有点儿.",
+      "Before and after: compare your life when you first arrived somewhere new with now. Use 适应、困难、却 and 而."
+    ]
+  },
+  "saying": {
+    "hanzi": "在家靠父母，出门靠朋友",
+    "pinyin": "Zài jiā kào fùmǔ, chū mén kào péngyou",
+    "english": "At home you rely on your parents; away from home you rely on your friends.",
+    "meaning": "When you leave home — to study, work or travel — friends become the people who help you the way family once did. People say it to thank a friend for help in a strange city, or to encourage someone to make friends wherever they go."
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "id": "hsk4-6",
+  "level": 4,
+  "number": 6,
+  "title": { "hanzi": "贵有贵的道理", "pinyin": "Guì yǒu guì de dàolǐ", "english": "Expensive for a reason" },
+  "theme": "Price & Quality",
+  "warmUp": {
+    "instruction": { "hanzi": "读一读，说说这些词语是什么意思。", "english": "Read the words and phrases aloud and say what they mean." },
+    "items": [
+      { "hanzi": "一双袜子", "pinyin": "yì shuāng wàzi", "english": "a pair of socks" },
+      { "hanzi": "免费送", "pinyin": "miǎn fèi sòng", "english": "to give away for free" },
+      { "hanzi": "百分之五十", "pinyin": "bǎi fēn zhī wǔshí", "english": "fifty percent" },
+      { "hanzi": "修理电脑", "pinyin": "xiūlǐ diànnǎo", "english": "to repair a computer" },
+      { "hanzi": "西红柿果汁", "pinyin": "xīhóngshì guǒzhī", "english": "tomato juice" },
+      { "hanzi": "读小说", "pinyin": "dú xiǎoshuō", "english": "to read a novel" },
+      { "hanzi": "举办活动", "pinyin": "jǔbàn huódòng", "english": "to hold an event" }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": { "hanzi": "买袜子", "english": "Buying socks" },
+      "audioRef": "6-1",
+      "dialogue": [
+        { "speaker": "A", "hanzi": "你好，这种袜子多少钱一双？", "pinyin": "Nǐ hǎo, zhè zhǒng wàzi duōshao qián yì shuāng?", "english": "Hi, how much is a pair of these socks?" },
+        { "speaker": "B", "hanzi": "三十块一双。我们店正在举办活动，买满两百块，可以免费送一双。", "pinyin": "Sānshí kuài yì shuāng. Wǒmen diàn zhèngzài jǔbàn huódòng, mǎi mǎn liǎngbǎi kuài, kěyǐ miǎn fèi sòng yì shuāng.", "english": "Thirty yuan a pair. We're running a promotion: spend two hundred and you get a pair free." },
+        { "speaker": "A", "hanzi": "两百块？我只想买两双袜子。", "pinyin": "Liǎngbǎi kuài? Wǒ zhǐ xiǎng mǎi liǎng shuāng wàzi.", "english": "Two hundred? I only want two pairs of socks." },
+        { "speaker": "B", "hanzi": "那您看看这种，十块一双，便宜很多。", "pinyin": "Nà nín kànkan zhè zhǒng, shí kuài yì shuāng, piányi hěn duō.", "english": "Then have a look at these: ten yuan a pair, much cheaper." },
+        { "speaker": "A", "hanzi": "为什么差这么多？", "pinyin": "Wèi shénme chà zhème duō?", "english": "Why is there such a big difference?" },
+        { "speaker": "B", "hanzi": "贵的那种穿一年也不会坏。我们店百分之八十的顾客都买那种。", "pinyin": "Guì de nà zhǒng chuān yì nián yě bú huì huài. Wǒmen diàn bǎi fēn zhī bāshí de gùkè dōu mǎi nà zhǒng.", "english": "The expensive ones won't wear out even after a year. Eighty percent of our customers buy those." },
+        { "speaker": "A", "hanzi": "好，我买贵的。你真是一个很好的售货员！", "pinyin": "Hǎo, wǒ mǎi guì de. Nǐ zhēn shì yí ge hěn hǎo de shòuhuòyuán!", "english": "OK, I'll take the expensive ones. You really are a good salesperson!" }
+      ],
+      "newWords": [
+        { "id": "hsk4_6_wazi", "hanzi": "袜子", "pinyin": "wàzi", "pos": "n.", "english": "socks" },
+        { "id": "hsk4_6_juban", "hanzi": "举办", "pinyin": "jǔbàn", "pos": "v.", "english": "to hold, to run (an event)" },
+        { "id": "hsk4_6_huodong", "hanzi": "活动", "pinyin": "huódòng", "pos": "n.", "english": "activity, event, promotion" },
+        { "id": "hsk4_6_man", "hanzi": "满", "pinyin": "mǎn", "pos": "v.", "english": "to reach (a set amount or limit)" },
+        { "id": "hsk4_6_mianfei", "hanzi": "免费", "pinyin": "miǎn fèi", "pos": "v.", "english": "to be free of charge" },
+        { "id": "hsk4_6_baifenzhi", "hanzi": "百分之", "pinyin": "bǎi fēn zhī", "pos": "phrase", "english": "percent" },
+        { "id": "hsk4_6_shouhuoyuan", "hanzi": "售货员", "pinyin": "shòuhuòyuán", "pos": "n.", "english": "salesperson, shop assistant" }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": { "hanzi": "修电脑", "english": "Getting a computer fixed" },
+      "audioRef": "6-2",
+      "dialogue": [
+        { "speaker": "A", "hanzi": "王明，我的电脑坏了，昨天拿去修理了。", "pinyin": "Wáng Míng, wǒ de diànnǎo huài le, zuótiān náqù xiūlǐ le.", "english": "Wang Ming, my computer broke, so I took it in for repair yesterday." },
+        { "speaker": "B", "hanzi": "情况怎么样？能修好吗？", "pinyin": "Qíngkuàng zěnmeyàng? Néng xiūhǎo ma?", "english": "How's it looking? Can they fix it?" },
+        { "speaker": "A", "hanzi": "能修好，但是修理的钱竟然要两千块！", "pinyin": "Néng xiūhǎo, dànshì xiūlǐ de qián jìngrán yào liǎngqiān kuài!", "english": "They can, but the repair is going to cost — believe it or not — two thousand yuan!" },
+        { "speaker": "B", "hanzi": "你买这台电脑的时候才花了一千啊。修的钱是买的两倍！", "pinyin": "Nǐ mǎi zhè tái diànnǎo de shíhou cái huāle yìqiān a. Xiū de qián shì mǎi de liǎng bèi!", "english": "But you only paid a thousand when you bought it. The repair costs twice the price!" },
+        { "speaker": "A", "hanzi": "是啊，我也觉得不值得修了。", "pinyin": "Shì a, wǒ yě juéde bù zhídé xiū le.", "english": "Right — I don't think it's worth fixing either." },
+        { "speaker": "B", "hanzi": "你可以买一台质量好一点儿的，贵是贵，但是能用很多年。", "pinyin": "Nǐ kěyǐ mǎi yì tái zhìliàng hǎo yìdiǎnr de, guì shì guì, dànshì néng yòng hěn duō nián.", "english": "You could buy a better-quality one. It's expensive, sure, but it'll last for years." },
+        { "speaker": "A", "hanzi": "有道理。这次我不光看价格了。", "pinyin": "Yǒu dàolǐ. Zhè cì wǒ bù guāng kàn jiàgé le.", "english": "Makes sense. This time I won't just look at the price." }
+      ],
+      "newWords": [
+        { "id": "hsk4_6_xiuli", "hanzi": "修理", "pinyin": "xiūlǐ", "pos": "v.", "english": "to repair, to mend" },
+        { "id": "hsk4_6_qingkuang", "hanzi": "情况", "pinyin": "qíngkuàng", "pos": "n.", "english": "situation, circumstances" },
+        { "id": "hsk4_6_jingran", "hanzi": "竟然", "pinyin": "jìngrán", "pos": "adv.", "english": "unexpectedly, to one's surprise" },
+        { "id": "hsk4_6_bei", "hanzi": "倍", "pinyin": "bèi", "pos": "m.", "english": "times, -fold" },
+        { "id": "hsk4_6_zhide", "hanzi": "值得", "pinyin": "zhídé", "pos": "v.", "english": "to be worth" }
+      ],
+      "properNouns": [
+        { "id": "hsk4_6_pn_wangming", "hanzi": "王明", "pinyin": "Wáng Míng", "english": "Wang Ming" }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": { "hanzi": "在超市", "english": "At the supermarket" },
+      "audioRef": "6-3",
+      "dialogue": [
+        { "speaker": "A", "hanzi": "安娜，你尝尝这个果汁，是用西红柿做的。", "pinyin": "Ānnà, nǐ chángchang zhège guǒzhī, shì yòng xīhóngshì zuò de.", "english": "Anna, try this juice — it's made from tomatoes." },
+        { "speaker": "B", "hanzi": "西红柿果汁？味道还不错！贵吗？", "pinyin": "Xīhóngshì guǒzhī? Wèidào hái búcuò! Guì ma?", "english": "Tomato juice? It actually tastes pretty good! Is it expensive?" },
+        { "speaker": "A", "hanzi": "比一般的果汁贵一点儿，但是对身体有很多好处。", "pinyin": "Bǐ yìbān de guǒzhī guì yìdiǎnr, dànshì duì shēntǐ yǒu hěn duō hǎochù.", "english": "A little more than ordinary juice, but it's very good for you." },
+        { "speaker": "B", "hanzi": "例如呢？", "pinyin": "Lìrú ne?", "english": "Like what?" },
+        { "speaker": "A", "hanzi": "例如对皮肤好。我每天喝一杯，你看我的皮肤怎么样？", "pinyin": "Lìrú duì pífū hǎo. Wǒ měi tiān hē yì bēi, nǐ kàn wǒ de pífū zěnmeyàng?", "english": "For example, it's good for your skin. I drink a glass every day — how does my skin look?" },
+        { "speaker": "B", "hanzi": "真的很好！那我也买一瓶试试。", "pinyin": "Zhēn de hěn hǎo! Nà wǒ yě mǎi yì píng shìshi.", "english": "It really looks great! Then I'll buy a bottle and give it a try." }
+      ],
+      "newWords": [
+        { "id": "hsk4_6_chang", "hanzi": "尝", "pinyin": "cháng", "pos": "v.", "english": "to taste" },
+        { "id": "hsk4_6_guozhi", "hanzi": "果汁", "pinyin": "guǒzhī", "pos": "n.", "english": "fruit juice" },
+        { "id": "hsk4_6_xihongshi", "hanzi": "西红柿", "pinyin": "xīhóngshì", "pos": "n.", "english": "tomato" },
+        { "id": "hsk4_6_haochu", "hanzi": "好处", "pinyin": "hǎochù", "pos": "n.", "english": "benefit, advantage" },
+        { "id": "hsk4_6_liru", "hanzi": "例如", "pinyin": "lìrú", "pos": "v.", "english": "for example" },
+        { "id": "hsk4_6_pifu", "hanzi": "皮肤", "pinyin": "pífū", "pos": "n.", "english": "skin" }
+      ],
+      "properNouns": [
+        { "id": "hsk4_6_pn_anna", "hanzi": "安娜", "pinyin": "Ānnà", "english": "Anna" }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": { "hanzi": "选一本小说", "english": "Choosing a novel" },
+      "audioRef": "6-4",
+      "dialogue": [
+        { "speaker": "A", "hanzi": "刘老师，打扰一下，您现在有时间吗？", "pinyin": "Liú lǎoshī, dǎrǎo yíxià, nín xiànzài yǒu shíjiān ma?", "english": "Ms. Liu, sorry to bother you — do you have a moment?" },
+        { "speaker": "B", "hanzi": "有，进来吧。什么事？", "pinyin": "Yǒu, jìnlai ba. Shénme shì?", "english": "Yes, come in. What is it?" },
+        { "speaker": "A", "hanzi": "学校下个月举行读书比赛，我想参加。您觉得我读哪本小说好？", "pinyin": "Xuéxiào xià ge yuè jǔxíng dú shū bǐsài, wǒ xiǎng cānjiā. Nín juéde wǒ dú nǎ běn xiǎoshuō hǎo?", "english": "The school is holding a reading competition next month and I'd like to enter. Which novel do you think I should read?" },
+        { "speaker": "B", "hanzi": "我这儿有五本，各有各的好处，其中这本最有意思。", "pinyin": "Wǒ zhèr yǒu wǔ běn, gè yǒu gè de hǎochù, qízhōng zhè běn zuì yǒu yìsi.", "english": "I have five here, and each has its own strengths. Of them, this one is the most interesting." },
+        { "speaker": "A", "hanzi": "这本书很有名吗？", "pinyin": "Zhè běn shū hěn yǒumíng ma?", "english": "Is this book famous?" },
+        { "speaker": "B", "hanzi": "很有名，它获得过很多奖。", "pinyin": "Hěn yǒumíng, tā huòdéguo hěn duō jiǎng.", "english": "Very. It has won a lot of prizes." },
+        { "speaker": "A", "hanzi": "太好了，谢谢老师！我一定好好儿读。", "pinyin": "Tài hǎo le, xièxie lǎoshī! Wǒ yídìng hǎohāor dú.", "english": "Great, thank you! I'll read it carefully." }
+      ],
+      "newWords": [
+        { "id": "hsk4_6_darao", "hanzi": "打扰", "pinyin": "dǎrǎo", "pos": "v.", "english": "to disturb, to bother" },
+        { "id": "hsk4_6_juxing", "hanzi": "举行", "pinyin": "jǔxíng", "pos": "v.", "english": "to hold (a meeting, event, etc.)" },
+        { "id": "hsk4_6_xiaoshuo", "hanzi": "小说", "pinyin": "xiǎoshuō", "pos": "n.", "english": "novel, fiction" },
+        { "id": "hsk4_6_ge", "hanzi": "各", "pinyin": "gè", "pos": "pron.", "english": "each, various" },
+        { "id": "hsk4_6_qizhong", "hanzi": "其中", "pinyin": "qízhōng", "pos": "n.", "english": "among (which, them, etc.)" },
+        { "id": "hsk4_6_huode", "hanzi": "获得", "pinyin": "huòdé", "pos": "v.", "english": "to get, to obtain, to win" }
+      ],
+      "properNouns": [
+        { "id": "hsk4_6_pn_liulaoshi", "hanzi": "刘老师", "pinyin": "Liú lǎoshī", "english": "Ms. Liu (teacher)" }
+      ]
+    },
+    {
+      "situationNumber": 5,
+      "title": { "hanzi": "马克的日记", "english": "Mark's diary" },
+      "audioRef": "6-5",
+      "dialogue": [
+        { "speaker": "", "hanzi": "以前我买东西只看价格，觉得便宜就好。", "pinyin": "Yǐqián wǒ mǎi dōngxi zhǐ kàn jiàgé, juéde piányi jiù hǎo.", "english": "I used to look only at the price when I shopped. Cheap was good enough." },
+        { "speaker": "", "hanzi": "可是这个月内，我买的两个便宜的包都坏了。", "pinyin": "Kěshì zhège yuè nèi, wǒ mǎi de liǎng ge piányi de bāo dōu huài le.", "english": "But within this one month, both cheap bags I bought fell apart." },
+        { "speaker": "", "hanzi": "后来我买了一个贵的，它很轻，各方面都很好。", "pinyin": "Hòulái wǒ mǎile yí ge guì de, tā hěn qīng, gè fāngmiàn dōu hěn hǎo.", "english": "Then I bought an expensive one. It's light and good in every way." },
+        { "speaker": "", "hanzi": "有的商店为了降低价格，也降低了质量。", "pinyin": "Yǒude shāngdiàn wèile jiàngdī jiàgé, yě jiàngdīle zhìliàng.", "english": "Some shops lower the quality in order to lower the price." },
+        { "speaker": "", "hanzi": "当然，不是所有贵的东西都好。现在我支持一个新标准：少买，买好的。", "pinyin": "Dāngrán, bú shì suǒyǒu guì de dōngxi dōu hǎo. Xiànzài wǒ zhīchí yí ge xīn biāozhǔn: shǎo mǎi, mǎi hǎo de.", "english": "Of course, not everything expensive is good. These days I back a new rule: buy less, buy better." }
+      ],
+      "newWords": [
+        { "id": "hsk4_6_nei", "hanzi": "内", "pinyin": "nèi", "pos": "n.", "english": "in, within" },
+        { "id": "hsk4_6_qing", "hanzi": "轻", "pinyin": "qīng", "pos": "adj.", "english": "light (in weight)" },
+        { "id": "hsk4_6_fangmian", "hanzi": "方面", "pinyin": "fāngmiàn", "pos": "n.", "english": "aspect, respect" },
+        { "id": "hsk4_6_jiangdi", "hanzi": "降低", "pinyin": "jiàngdī", "pos": "v.", "english": "to lower, to reduce" },
+        { "id": "hsk4_6_suoyou", "hanzi": "所有", "pinyin": "suǒyǒu", "pos": "adj.", "english": "all" },
+        { "id": "hsk4_6_zhichi", "hanzi": "支持", "pinyin": "zhīchí", "pos": "v.", "english": "to support, to back" }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk4_6_g_jingran",
+      "number": 1,
+      "title": { "hanzi": "竟然", "english": "竟然: Surprisingly, To My Surprise" },
+      "explanation": {
+        "hanzi": "\"竟然\"是副词，放在动词或形容词前面，表示事情跟说话人想的不一样，让人觉得奇怪或者没想到。",
+        "english": "竟然 goes before the verb or adjective and shows that something is unexpected — the speaker didn't think it would happen, and is surprised (pleasantly or not): 修理竟然要两千块！ \"the repair costs — can you believe it — two thousand!\". It's often followed by an exclamation mark in writing. Place it after the subject: 他竟然忘了, not *竟然他忘了."
+      },
+      "examples": [
+        { "hanzi": "修理的钱竟然要两千块！", "pinyin": "Xiūlǐ de qián jìngrán yào liǎngqiān kuài!", "english": "The repair costs two thousand yuan, of all things!" },
+        { "hanzi": "西红柿果汁的味道竟然不错。", "pinyin": "Xīhóngshì guǒzhī de wèidào jìngrán búcuò.", "english": "Surprisingly, tomato juice tastes pretty good." },
+        { "hanzi": "他学了一年汉语，竟然能看懂小说了。", "pinyin": "Tā xuéle yì nián Hànyǔ, jìngrán néng kàndǒng xiǎoshuō le.", "english": "After just one year of Chinese, he can actually read novels." },
+        { "hanzi": "这么重要的事，你竟然忘了！", "pinyin": "Zhème zhòngyào de shì, nǐ jìngrán wàng le!", "english": "Something this important, and you forgot it!" }
+      ]
+    },
+    {
+      "id": "hsk4_6_g_bei",
+      "number": 2,
+      "title": { "hanzi": "倍", "english": "倍: Times, -fold" },
+      "explanation": {
+        "hanzi": "\"倍\"是量词，用在数词后面，表示一个数是另一个数的几倍。常用\"A是B的……倍\"和\"A比B多/大……倍\"。",
+        "english": "倍 is a measure word for multiples. A是B的两倍 means \"A is twice B\": 修的钱是买的两倍. With 比 the meaning is \"more than\": A比B多一倍 means A is double B (one extra B). Careful — the two patterns count differently: 是…的三倍 = 3×, 比…多两倍 = also 3×. In everyday speech the 是…的…倍 pattern is clearer."
+      },
+      "examples": [
+        { "hanzi": "修的钱是买的两倍！", "pinyin": "Xiū de qián shì mǎi de liǎng bèi!", "english": "The repair costs twice the purchase price!" },
+        { "hanzi": "这种袜子的价格是那种的三倍。", "pinyin": "Zhè zhǒng wàzi de jiàgé shì nà zhǒng de sān bèi.", "english": "These socks cost three times as much as those." },
+        { "hanzi": "今年来的学生比去年多了一倍。", "pinyin": "Jīnnián lái de xuésheng bǐ qùnián duōle yí bèi.", "english": "Twice as many students came this year as last year." }
+      ],
+      "patternTable": {
+        "columns": ["A", "是", "B 的", "数 + 倍"],
+        "rows": [["修的钱", "是", "买的", "两倍"], ["这种的价格", "是", "那种的", "三倍"], ["我的书", "是", "他的", "四倍"]]
+      }
+    },
+    {
+      "id": "hsk4_6_g_zhide",
+      "number": 3,
+      "title": { "hanzi": "值得", "english": "值得: To Be Worth" },
+      "explanation": {
+        "hanzi": "\"值得\"是动词，表示做一件事有意义、有好处，或者东西的价格跟它的质量一样。后面常常是动词，否定是\"不值得\"。",
+        "english": "值得 means \"to be worth (doing)\". Usually a verb follows: 这本书值得读 \"this book is worth reading\", 不值得修 \"not worth repairing\". It can stand alone as a judgment: 贵是贵，但是很值得 \"it's expensive, but worth it\". Negative: 不值得."
+      },
+      "examples": [
+        { "hanzi": "我觉得这台电脑不值得修了。", "pinyin": "Wǒ juéde zhè tái diànnǎo bù zhídé xiū le.", "english": "I don't think this computer is worth repairing any more." },
+        { "hanzi": "这本小说很值得一读。", "pinyin": "Zhè běn xiǎoshuō hěn zhídé yì dú.", "english": "This novel is well worth reading." },
+        { "hanzi": "这个包有点儿贵，但是质量很好，值得。", "pinyin": "Zhège bāo yǒudiǎnr guì, dànshì zhìliàng hěn hǎo, zhídé.", "english": "This bag is a bit pricey, but the quality is great — it's worth it." }
+      ]
+    },
+    {
+      "id": "hsk4_6_g_qizhong",
+      "number": 4,
+      "title": { "hanzi": "其中", "english": "其中: Among Them" },
+      "explanation": {
+        "hanzi": "\"其中\"是名词，意思是\"在这里面\"，指前面说的那些人或东西。它常常放在后一个句子的开头。",
+        "english": "其中 means \"among them / of these\". It points back to a group you've just mentioned, and picks out part of it: 我有五本小说，其中这本最好 \"I have five novels; of these, this one is the best\". It usually starts the second clause. Don't put a place word after it: say 其中, not *在其中里."
+      },
+      "examples": [
+        { "hanzi": "我这儿有五本，其中这本最有意思。", "pinyin": "Wǒ zhèr yǒu wǔ běn, qízhōng zhè běn zuì yǒu yìsi.", "english": "I have five here; of these, this one is the most interesting." },
+        { "hanzi": "我们班有二十个学生，其中八个是男生。", "pinyin": "Wǒmen bān yǒu èrshí ge xuésheng, qízhōng bā ge shì nánshēng.", "english": "There are twenty students in our class, eight of whom are boys." },
+        { "hanzi": "他去过很多国家，其中最喜欢中国。", "pinyin": "Tā qùguo hěn duō guójiā, qízhōng zuì xǐhuan Zhōngguó.", "english": "He's been to many countries, and of them he likes China best." }
+      ]
+    },
+    {
+      "id": "hsk4_6_g_zai_xia",
+      "number": 5,
+      "title": { "hanzi": "（在）……下", "english": "（在）……下: Under, With (Help, Conditions)" },
+      "explanation": {
+        "hanzi": "\"（在）……下\"表示在某种条件或者情况里。中间常常是\"……的帮助\"\"……的关心\"\"这种情况\"等，后面说结果。",
+        "english": "（在）+ X + 下 sets the condition under which something happens: 在老师的帮助下 \"with the teacher's help\", 在这种情况下 \"in this situation\". X is usually a noun phrase with 的: 在朋友的支持下, 在大家的关心下. The result follows in the main clause. 在 can be left out at the start of a sentence."
+      },
+      "examples": [
+        { "hanzi": "在刘老师的帮助下，他获得了比赛第一名。", "pinyin": "Zài Liú lǎoshī de bāngzhù xià, tā huòdéle bǐsài dì-yī míng.", "english": "With Ms. Liu's help, he won first place in the competition." },
+        { "hanzi": "在这种情况下，我们只能用现金。", "pinyin": "Zài zhè zhǒng qíngkuàng xià, wǒmen zhǐ néng yòng xiànjīn.", "english": "In this situation, we can only pay in cash." },
+        { "hanzi": "在大家的支持下，活动举办得很成功。", "pinyin": "Zài dàjiā de zhīchí xià, huódòng jǔbàn de hěn chénggōng.", "english": "With everyone's support, the event went very well." }
+      ],
+      "patternTable": {
+        "columns": ["在", "……的 + 名词 Noun", "下", "结果 Result"],
+        "rows": [["在", "老师的帮助", "下", "他的汉语进步很快"], ["在", "这种情况", "下", "我们只能等"], ["在", "朋友的支持", "下", "她找到了工作"]]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": { "hanzi": "两人一组，分角色读课文。", "english": "In pairs, read the dialogues aloud, taking one role each." }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": { "hanzi": "根据你的情况回答问题。", "english": "Answer the questions about yourself." },
+      "items": [
+        { "hanzi": "你觉得贵的东西一定好吗？为什么？", "pinyin": "Nǐ juéde guì de dōngxi yídìng hǎo ma? Wèi shénme?", "english": "Do you think expensive things are always good? Why?" },
+        { "hanzi": "你买过什么很值得的东西？", "pinyin": "Nǐ mǎiguo shénme hěn zhídé de dōngxi?", "english": "What have you bought that was really worth it?" },
+        { "hanzi": "东西坏了，你会修理还是买新的？", "pinyin": "Dōngxi huài le, nǐ huì xiūlǐ háishi mǎi xīn de?", "english": "When something breaks, do you repair it or buy a new one?" },
+        { "hanzi": "你最近读过什么小说？其中哪本最好？", "pinyin": "Nǐ zuìjìn dúguo shénme xiǎoshuō? Qízhōng nǎ běn zuì hǎo?", "english": "What novels have you read recently? Which was the best?" }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": { "hanzi": "用\"竟然、倍、值得、其中、免费、打扰\"填空。", "english": "Fill in the blanks with 竟然, 倍, 值得, 其中, 免费 or 打扰." },
+      "items": [
+        { "hanzi": "我以为他不会来，他____第一个到了。", "english": "I thought he wouldn't come, but he was actually the first to arrive.", "blank": "竟然" },
+        { "hanzi": "这个包的价格是那个的两____。", "english": "This bag costs twice as much as that one.", "blank": "倍" },
+        { "hanzi": "这个电影很好，____一看。", "english": "This movie is great — it's worth seeing.", "blank": "值得" },
+        { "hanzi": "我们班有十个人，____三个是中国人。", "english": "There are ten people in our class, three of whom are Chinese.", "blank": "其中" },
+        { "hanzi": "今天来的人都可以____喝一杯果汁。", "english": "Everyone who comes today gets a glass of juice for free.", "blank": "免费" },
+        { "hanzi": "对不起，____一下，请问洗手间在哪儿？", "english": "Sorry to bother you — where's the restroom, please?", "blank": "打扰" }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": { "hanzi": "找出合适的回答。", "english": "Match each question with a suitable answer." },
+      "items": [
+        { "hanzi": "这种果汁有什么好处？ — 对皮肤很好。", "pinyin": "Zhè zhǒng guǒzhī yǒu shénme hǎochù? — Duì pífū hěn hǎo.", "english": "What's good about this juice? — It's great for your skin." },
+        { "hanzi": "你的电脑修好了吗？ — 不值得修，我买了新的。", "pinyin": "Nǐ de diànnǎo xiūhǎo le ma? — Bù zhídé xiū, wǒ mǎile xīn de.", "english": "Did your computer get fixed? — It wasn't worth it; I bought a new one." },
+        { "hanzi": "买多少可以免费送一双？ — 买满两百块。", "pinyin": "Mǎi duōshao kěyǐ miǎn fèi sòng yì shuāng? — Mǎi mǎn liǎngbǎi kuài.", "english": "How much do I need to spend to get a free pair? — Two hundred yuan." },
+        { "hanzi": "你尝过西红柿果汁吗？ — 尝过，味道还不错。", "pinyin": "Nǐ chángguo xīhóngshì guǒzhī ma? — Chángguo, wèidào hái búcuò.", "english": "Have you tried tomato juice? — Yes, it tastes pretty good." }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk4_6_c_pi",
+        "hanzi": "皮",
+        "pinyin": "pí",
+        "meaning": "skin, leather",
+        "etymology": "An old form showed a hand pulling the hide off an animal, so \"skin\". It appears in 皮肤 (skin) and 皮鞋 (leather shoes), and gives the sound in 疲 and 被.",
+        "strokeCount": 5
+      },
+      {
+        "id": "hsk4_6_c_yi",
+        "hanzi": "衣",
+        "pinyin": "yī",
+        "meaning": "clothes",
+        "etymology": "A drawing of a robe with a collar at the top and sleeves on both sides. On the left of a character it becomes 衤, as in 袜 (sock — 袜子) and 裤 (trousers).",
+        "strokeCount": 6
+      }
+    ],
+    "radicals": [
+      { "hanzi": "衤", "pinyin": "yī zì páng", "english": "clothing (related to things you wear)", "examples": ["袜 wà (sock)", "裤 kù (trousers)", "衬 chèn (shirt — 衬衫)", "裙 qún (skirt)"] },
+      { "hanzi": "月", "pinyin": "ròu yuè páng", "english": "flesh (related to the body; looks like 月 \"moon\")", "examples": ["肤 fū (skin — 皮肤)", "脸 liǎn (face)", "腿 tuǐ (leg)", "胖 pàng (fat)"] }
+    ]
+  },
+  "application": {
+    "prompt": { "hanzi": "两人一组，说说价格和质量。", "english": "In pairs, talk about price and quality." },
+    "activities": [
+      "At the counter: one partner is a 售货员 running a promotion (买满……免费送……); the other is a customer who only wants one cheap item. Negotiate.",
+      "Fix or replace?: describe something of yours that broke (情况怎么样？). Your partner compares repair cost and new price using 倍 and says whether it's 值得.",
+      "Surprise!: tell your partner about a product that turned out much better or worse than you expected, using 竟然.",
+      "Class survey: ask classmates whether they prefer cheap or expensive things, then report the result with 百分之 and 其中."
+    ]
+  },
+  "saying": {
+    "hanzi": "便宜没好货",
+    "pinyin": "Piányi méi hǎo huò",
+    "english": "Cheap things aren't good things.",
+    "meaning": "A warning that a price that looks too good usually hides poor quality. It's often paired with its other half, 好货不便宜 (good things aren't cheap). People say it with a sigh when a bargain falls apart, but you'll also hear it challenged — plenty of shoppers argue a smart buyer can find good things cheaply."
+  }
+}

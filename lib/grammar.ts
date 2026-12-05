@@ -19,7 +19,7 @@ export interface GrammarDetail extends GrammarSummary {
   point: GrammarPoint;   // full authored point
 }
 
-const LEVELS: HSKLevel[] = [1, 2];
+const LEVELS: HSKLevel[] = [1, 2, 3, 4];
 
 function makeGpId(level: HSKLevel, lessonNumber: number, gId: string): string {
   return `hsk${level}-l${lessonNumber}-${gId}`;
@@ -51,7 +51,7 @@ function summarize(level: HSKLevel, lessonNumber: number, lessonTitle: string, g
   };
 }
 
-/** All HSK 1-2 grammar points, ordered by level then lesson then point number. */
+/** All HSK 1–4 grammar points, ordered by level then lesson then point number. */
 export function listAllGrammar(): GrammarSummary[] {
   const out: GrammarSummary[] = [];
   for (const level of LEVELS) {
