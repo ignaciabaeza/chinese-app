@@ -89,7 +89,7 @@ function FlashcardsInner() {
   const loadDeck = useCallback(async () => {
     setLoading(true); setError(null);
     try {
-      const qs = deckParam ? `deck=${encodeURIComponent(deckParam)}`
+      const qs = deckParam ? `deck=${encodeURIComponent(deckParam)}&size=${size}`
         : lessonScope ? `lesson=${encodeURIComponent(lessonScope.param)}`
         : `level=${level}&size=${size}`;
       const res = await fetch(`/api/flashcards/deck?${qs}`);
@@ -302,7 +302,15 @@ function Setup({
             </Link>
           </div>
         </div>
-      ) : lessonScope ? (
+      ) : null}
+
+      {deckId && (
+        <Picker label="Deck size"
+          items={[{ k: 10, l: "10" }, { k: 20, l: "20" }, { k: "all", l: "All" }]}
+          value={size} onChange={(v) => onSizeChange(v as Size)} />
+      )}
+
+      {deckId ? null : lessonScope ? (
         <div className="rounded-xl p-3 flex items-center justify-between"
              style={{ background: "rgba(201,168,76,0.08)", border: "1px solid rgba(201,168,76,0.4)" }}>
           <div>
