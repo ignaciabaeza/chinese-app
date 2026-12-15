@@ -53,11 +53,22 @@ export default function LearnPage() {
     l.stub ? "outline" : isDone(l.number) ? "done" : l.number === current?.number ? "current" : "open";
 
   return (
-    <div className="mx-auto flex max-w-[1200px] flex-col gap-3.5 md:gap-14">
+    <div className="mx-auto flex w-full flex-col gap-3.5 md:gap-14">
       <div className="flex flex-col gap-3.5 md:gap-4">
+              <section className="hidden flex-col gap-5 md:flex" aria-labelledby="learn-practice">
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <h2 id="learn-practice" className="font-display text-[36px] leading-[1.1]">Practice</h2>
+          <span className="text-[16px] text-ink-soft">Review what&apos;s due first, then drill</span>
+        </div>
+        <div className="grid grid-cols-4 gap-4">
+          <PracticeTile tool={REVIEW} badge={due > 0 ? `${due} due` : undefined} tall />
+          {DRILLS.map((t) => <PracticeTile key={t.href} tool={t} tall />)}
+        </div>
+      </section>
         {current
           ? <ContinueHero level={level} lesson={current} steps={steps[current.number] ?? []} />
           : <LevelDone level={level} />}
+          
 
         <div className="grid gap-3.5 md:grid-cols-2 md:gap-4">
           {user && due > 0 && <DueCard due={due} />}
@@ -83,35 +94,9 @@ export default function LearnPage() {
         </div>
       </div>
 
-      {units.map((unit, u) => (
-        <section key={u} className="flex flex-col gap-3.5 md:gap-5" aria-labelledby={`unit-${u}`}>
-          <div className="flex flex-wrap items-baseline justify-between gap-2">
-            <h2 id={`unit-${u}`} className="font-display text-[20px] leading-[1.1] md:text-[36px]">
-              Unit {u + 1}<span className="hidden md:inline"> · Lessons {unit[0].number}–{unit[unit.length - 1].number}</span>
-            </h2>
-            <span className="text-[13px] text-ink-soft md:text-[16px]">
-              {unit.filter((l) => isDone(l.number)).length} of {unit.length} done
-            </span>
-          </div>
-          <PathRow level={level} unit={unit} stateOf={stateOf} />
-          <ol className="hidden grid-cols-5 gap-4 md:grid">
-            {unit.map((l) => (
-              <li key={l.number} className="flex"><LessonCard level={level} lesson={l} state={stateOf(l)} /></li>
-            ))}
-          </ol>
-        </section>
-      ))}
 
-      <section className="hidden flex-col gap-5 md:flex" aria-labelledby="learn-practice">
-        <div className="flex flex-wrap items-baseline justify-between gap-2">
-          <h2 id="learn-practice" className="font-display text-[36px] leading-[1.1]">Practice</h2>
-          <span className="text-[16px] text-ink-soft">Review what&apos;s due first, then drill</span>
-        </div>
-        <div className="grid grid-cols-4 gap-4">
-          <PracticeTile tool={REVIEW} badge={due > 0 ? `${due} due` : undefined} tall />
-          {DRILLS.map((t) => <PracticeTile key={t.href} tool={t} tall />)}
-        </div>
-      </section>
+
+
     </div>
   );
 }
