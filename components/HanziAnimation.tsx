@@ -35,7 +35,7 @@ export default function HanziAnimation({ char, size = 140, showOutline = true }:
           padding: 4,
           showOutline,
           strokeColor: "#A23A4A",          // seal crimson
-          outlineColor: "rgba(60,48,30,0.18)",
+          outlineColor: "#DBD3C0",
           radicalColor: "#4A788F",         // seigaiha blue (when known)
           delayBetweenStrokes: 90,
           strokeAnimationSpeed: 0.9,

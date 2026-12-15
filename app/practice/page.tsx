@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { useAuth } from "@/components/AuthProvider";
 import HubPage from "@/components/HubPage";
 import type { DashboardData } from "@/lib/dashboard";
@@ -29,7 +30,17 @@ export default function PracticePage() {
   return (
     <HubPage
       title="Practice"
-      subtitle="Spaced repetition first, then drills"
+      subtitle="Review what's due first, then drill"
+      hero={reviewDue > 0 ? (
+        <Link href="/review" className="flex items-center gap-4 rounded-3xl p-5" style={{ background: "var(--seal)", color: "var(--paper-3)", boxShadow: "0 5px 0 var(--seal-deep)" }}>
+          <span className="font-display shrink-0" style={{ fontSize: 44, lineHeight: 1 }}>复</span>
+          <span className="flex-1">
+            <span className="block" style={{ fontFamily: "Cormorant Garamond, serif", fontWeight: 600, fontSize: "1.4rem" }}>{reviewDue} card{reviewDue === 1 ? "" : "s"} due today</span>
+            <span className="block text-sm" style={{ fontFamily: "Spectral, serif" }}>Recognition and listening · a few minutes</span>
+          </span>
+          <span style={{ fontFamily: "Cormorant Garamond, serif", fontWeight: 600, fontSize: "1.15rem" }}>Start →</span>
+        </Link>
+      ) : undefined}
       items={[
         {
           href: "/review", hanzi: "复", title: "Review",

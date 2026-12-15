@@ -1,5 +1,6 @@
-// Shared layout for the top-level hub pages (/practice, /library): a header
-// plus a list of large tappable cards, one per tool.
+// Shared layout for the top-level hub pages (/practice, /library): a title,
+// an optional hero (e.g. today's due review), then a grid of large tiles, one
+// per tool.
 
 import Link from "next/link";
 
@@ -8,73 +9,68 @@ export interface HubItem {
   hanzi: string;
   title: string;
   sub: string;
-  /** Optional right-hand badge, e.g. "12 due". Highlighted cards get the rose accent. */
+  /** Optional badge, e.g. "12 due". Highlighted tiles get the seal accent. */
   badge?: string;
   highlight?: boolean;
 }
 
-export default function HubPage({ title, subtitle, items, footer }: {
+export default function HubPage({ title, subtitle, items, hero, footer }: {
   title: string;
   subtitle: string;
   items: HubItem[];
+  hero?: React.ReactNode;
   footer?: React.ReactNode;
 }) {
   return (
-    <div className="max-w-xl mx-auto space-y-6 animate-fade-up">
-      <div className="text-center">
-        <h1 className="text-2xl" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.08em" }}>
+    <div className="max-w-3xl mx-auto space-y-5 animate-fade-up">
+      <div>
+        <h1 className="text-3xl" style={{ color: "var(--ink)", fontFamily: "Cormorant Garamond, serif", fontWeight: 600 }}>
           {title}
         </h1>
-        <p className="text-xs mt-1" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+        <p className="text-sm mt-0.5" style={{ color: "var(--ink-soft)", fontFamily: "Spectral, serif" }}>
           {subtitle}
         </p>
       </div>
 
-      <div className="space-y-3">
+      {hero}
+
+      <div className="grid grid-cols-2 lg:grid-cols-3 gap-3">
         {items.map((item) => (
           <Link
             key={item.href}
             href={item.href}
-            className="flex items-center gap-4 rounded-xl px-4 py-4 transition-all"
+            className="flex flex-col gap-2 rounded-2xl p-4"
             style={{
-              background: item.highlight ? "rgba(196,133,122,0.06)" : "var(--bg-secondary)",
-              border: item.highlight ? "1px solid rgba(196,133,122,0.4)" : "1px solid var(--border-subtle)",
+              background: item.highlight ? "var(--seal-tint)" : "var(--paper-3)",
+              border: `1.5px solid ${item.highlight ? "var(--seal-line)" : "var(--paper-edge)"}`,
+              boxShadow: `0 4px 0 ${item.highlight ? "var(--seal-line)" : "var(--paper-edge)"}`,
+              minHeight: 150,
             }}
           >
-            <span className="font-display text-3xl shrink-0 w-10 text-center" style={{ color: "var(--ink)" }}>
-              {item.hanzi}
-            </span>
-            <div className="flex-1 min-w-0">
-              <div
-                className="font-semibold text-base"
-                style={{ color: item.highlight ? "var(--accent-rose)" : "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.04em" }}
+            <div className="flex items-start justify-between gap-2">
+              <span
+                className="font-display flex items-center justify-center rounded-xl shrink-0"
+                style={{ width: 48, height: 48, fontSize: 28, background: item.highlight ? "var(--seal)" : "var(--paper-2)", color: item.highlight ? "var(--paper-3)" : "var(--ink)" }}
               >
-                {item.title}
-              </div>
-              <div className="text-xs mt-0.5" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
-                {item.sub}
-              </div>
-              {/* Phones: badge under the text so the description keeps the width. */}
-              {item.badge && <Badge item={item} className="sm:hidden inline-block mt-1.5" />}
+                {item.hanzi}
+              </span>
+              {item.badge && (
+                <span className="text-xs rounded-full px-2 py-0.5" style={{ background: "var(--seal)", color: "var(--paper-3)", fontWeight: 600 }}>
+                  {item.badge}
+                </span>
+              )}
             </div>
-            {item.badge && <Badge item={item} className="hidden sm:inline-block shrink-0" />}
-            <span className="shrink-0" style={{ color: item.highlight ? "var(--accent-rose)" : "var(--text-muted)" }}>→</span>
+            <div style={{ color: "var(--ink)", fontFamily: "Cormorant Garamond, serif", fontWeight: 600, fontSize: "1.2rem", lineHeight: 1.2 }}>
+              {item.title}
+            </div>
+            <div className="text-xs" style={{ color: "var(--ink-soft)", fontFamily: "Spectral, serif" }}>
+              {item.sub}
+            </div>
           </Link>
         ))}
       </div>
 
       {footer}
     </div>
-  );
-}
-
-function Badge({ item, className }: { item: HubItem; className: string }) {
-  return (
-    <span
-      className={`badge-gold ${className}`}
-      style={item.highlight ? { background: "transparent", borderColor: "var(--accent-rose)", color: "var(--accent-rose)" } : undefined}
-    >
-      {item.badge}
-    </span>
   );
 }

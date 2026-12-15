@@ -157,7 +157,7 @@ export default function ShadowingPage() {
       {deckId == null && <LevelTabs value={level} onChange={changeLevel} />}
 
       {error && (
-        <div className="rounded-xl p-4" style={{ background: "rgba(196,133,122,0.08)", border: "1px solid rgba(196,133,122,0.4)" }}>
+        <div className="rounded-xl p-4" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
           <p className="text-sm" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{error}</p>
         </div>
       )}
@@ -222,7 +222,7 @@ export default function ShadowingPage() {
               className="py-4 rounded-xl text-sm font-semibold flex items-center justify-center gap-2"
               style={{ background: "transparent", border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.05em" }}
             >
-              ▶ Native {loopsLeft > 0 && <span className="text-xs opacity-60">×{loopsLeft + 1}</span>}
+              ▶ Native {loopsLeft > 0 && <span className="text-xs">×{loopsLeft + 1}</span>}
             </button>
             {recState === "recording" ? (
               <button

@@ -47,15 +47,15 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
                 style={{
                   background: "var(--bg-secondary)",
                   border: "1px solid var(--border-subtle)",
-                  opacity: s.stub ? 0.75 : 1,
+                  filter: s.stub ? "var(--dim-filter)" : undefined,
                 }}
               >
                 <div className="flex items-center gap-4">
                   <div
                     className="shrink-0 w-12 h-12 rounded-lg flex items-center justify-center"
                     style={{
-                      background: s.stub ? "rgba(160,152,128,0.12)" : "rgba(201,168,76,0.12)",
-                      border: `1px solid ${s.stub ? "var(--border-subtle)" : "rgba(201,168,76,0.5)"}`,
+                      background: s.stub ? "var(--paper-2)" : "var(--seal-soft)",
+                      border: `1px solid ${s.stub ? "var(--border-subtle)" : "var(--seal-line)"}`,
                     }}
                   >
                     <span className="text-lg font-bold" style={{ color: s.stub ? "var(--text-muted)" : "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>

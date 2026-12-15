@@ -96,9 +96,9 @@ export default function SentenceScramble({ tokens, pinyin, english }: Props) {
         className="min-h-[64px] p-3 rounded-lg flex flex-wrap gap-2 items-center"
         style={{
           background: verdict === "correct"
-            ? "rgba(201,168,76,0.10)"
+            ? "var(--seal-tint)"
             : verdict === "wrong"
-              ? "rgba(196,133,122,0.10)"
+              ? "var(--wave-tint)"
               : "var(--bg-parchment)",
           border: "1px dashed var(--border-subtle)",
         }}
@@ -147,7 +147,7 @@ export default function SentenceScramble({ tokens, pinyin, english }: Props) {
                 color: "var(--accent-gold)",
                 fontFamily: "Cormorant Garamond, serif",
                 letterSpacing: "0.05em",
-                opacity: answer.length === tokens.length ? 1 : 0.4,
+                filter: answer.length === tokens.length ? undefined : "var(--dim-filter)",
                 cursor: answer.length === tokens.length ? "pointer" : "default",
               }}
             >

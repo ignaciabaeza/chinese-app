@@ -89,8 +89,8 @@ export default function LessonStepper({ level, number, detail, initialProgress, 
           const bg = isActive
             ? "var(--accent-gold)"
             : isDone
-              ? "rgba(247, 242, 230, 1)"
-              : "rgba(247, 242, 230, 0.80)";
+              ? "var(--paper-3)"
+              : "var(--paper-3)";
           const fg = isActive
             ? "var(--accent-crane-white)"
             : isDone
@@ -327,7 +327,7 @@ function DialogueListenCard({
           <div
             key={l.id}
             className="flex items-center gap-3 rounded px-1 py-0.5"
-            style={isPlaying ? { background: "rgba(162,58,74,0.08)" } : undefined}
+            style={isPlaying ? { background: "var(--seal-tint)" } : undefined}
           >
             <SpeakerBadge speaker={l.speaker ?? ""} />
             {revealed ? (
@@ -336,7 +336,7 @@ function DialogueListenCard({
               // Wraps like the revealed text, so long lines don't widen the page on phones.
               <span className="flex flex-wrap gap-1 min-w-0">
                 {Array.from(l.simplified).map((_, i) => (
-                  <span key={i} className="inline-block rounded-sm" style={{ width: 16, height: 16, background: "rgba(60,48,30,0.10)" }} />
+                  <span key={i} className="inline-block rounded-sm" style={{ width: 16, height: 16, background: "var(--paper-edge)" }} />
                 ))}
               </span>
             )}
@@ -455,7 +455,7 @@ function VocabStep({
                 color: "var(--accent-gold)",
                 fontFamily: "Cormorant Garamond, serif",
                 letterSpacing: "0.05em",
-                opacity: unseen === 0 ? 0.4 : 1,
+                filter: unseen === 0 ? "var(--dim-filter)" : undefined,
               }}
             >
               {adding ? "Adding…" : unseen === 0 ? "All in deck" : `+ Add ${unseen} to deck`}
@@ -578,9 +578,9 @@ function DoneStep({ detail, completed, words }: { detail: LessonDetail; complete
 
 function SpeakerBadge({ speaker }: { speaker: string }) {
   const palette: Record<string, { bg: string; fg: string }> = {
-    A: { bg: "rgba(162,58,74,0.10)",  fg: "var(--accent-gold)" },
-    B: { bg: "rgba(74,120,143,0.10)", fg: "var(--wave-deep)" },
-    C: { bg: "rgba(140,130,104,0.10)",fg: "var(--ink-soft)" },
+    A: { bg: "var(--seal-tint)",  fg: "var(--accent-gold)" },
+    B: { bg: "var(--wave-tint)", fg: "var(--wave-deep)" },
+    C: { bg: "var(--paper-2)",fg: "var(--ink-soft)" },
   };
   const colors = palette[speaker] ?? palette.A;
   return (

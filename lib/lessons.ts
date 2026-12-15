@@ -190,6 +190,17 @@ export async function getLessonProgress(userId: string, lessonId: number): Promi
   return { steps_completed: rows[0].steps_completed ?? [], last_studied: rows[0].last_studied };
 }
 
+/** Completed steps per lesson number for one level (lessons with no progress are left out). */
+export async function getLevelProgress(userId: string, level: number): Promise<Record<number, StepKey[]>> {
+  const { rows } = await pool.query<{ number: number; steps_completed: StepKey[] }>(
+    `SELECT l.number, lp.steps_completed
+     FROM lesson_progress lp JOIN lessons l ON l.id = lp.lesson_id
+     WHERE lp.user_id = $1 AND l.book = 'hsk' || $2::int`,
+    [userId, level],
+  );
+  return Object.fromEntries(rows.map((r) => [r.number, r.steps_completed ?? []]));
+}
+
 export async function markStepComplete(userId: string, lessonId: number, step: StepKey): Promise<StepKey[]> {
   // jsonb's @> "contains" handles dedup: if the row already has this step,
   // keep steps_completed unchanged; otherwise append it.

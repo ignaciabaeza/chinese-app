@@ -143,7 +143,7 @@ export default function DeckEditorPage() {
       <Header deck={deck} onRename={rename} onDelete={remove} />
 
       {error && (
-        <div className="rounded-xl p-3" style={{ background: "rgba(196,133,122,0.08)", border: "1px solid rgba(196,133,122,0.4)" }}>
+        <div className="rounded-xl p-3" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
           <p className="text-sm text-center" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{error}</p>
         </div>
       )}
@@ -316,7 +316,7 @@ function WordSearch({ inDeck, onAdd }: { inDeck: Set<number>; onAdd: (wordId: nu
                     border: `1.5px solid ${added ? "var(--border-subtle)" : "var(--accent-gold)"}`,
                     color: added ? "var(--text-muted)" : "var(--accent-gold)",
                     fontFamily: "Cormorant Garamond, serif",
-                    opacity: adding === w.id ? 0.5 : 1,
+                    filter: adding === w.id ? "var(--dim-filter)" : undefined,
                   }}
                 >
                   {added ? "Added ✓" : "+ Add"}
@@ -380,7 +380,7 @@ function CustomWordForm({ onAdd }: {
         type="submit"
         disabled={!valid || saving}
         className="w-full py-2.5 rounded-xl text-sm"
-        style={{ border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.08em", opacity: !valid || saving ? 0.5 : 1 }}
+        style={{ border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.08em", filter: !valid || saving ? "var(--dim-filter)" : undefined }}
       >
         {saving ? "Adding…" : "Add to deck"}
       </button>
@@ -471,7 +471,7 @@ function BulkPaste({ deckId, onAdded }: { deckId: string; onAdded: (cards: DeckC
           {fresh.map((it, i) => {
             const ok = it.status === "word" || it.status === "custom";
             return (
-              <li key={i} className="flex items-center gap-3 px-3 py-1.5" style={{ borderColor: "var(--border-subtle)", opacity: ok ? 1 : 0.6 }}>
+              <li key={i} className="flex items-center gap-3 px-3 py-1.5" style={{ borderColor: "var(--border-subtle)", filter: ok ? undefined : "var(--dim-filter)" }}>
                 <span className="font-display text-lg shrink-0" style={{ color: "var(--text-primary)" }}>{it.hanzi}</span>
                 <div className="flex-1 min-w-0 text-xs truncate" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
                   {it.card && <span className="font-pinyin italic mr-2">{it.card.pinyin}</span>}
@@ -491,7 +491,7 @@ function BulkPaste({ deckId, onAdded }: { deckId: string; onAdded: (cards: DeckC
           onClick={() => void send(true)}
           disabled={busy || toAdd === 0}
           className="w-full py-2.5 rounded-xl text-sm"
-          style={{ background: "var(--accent-gold)", color: "var(--accent-crane-white)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.08em", opacity: busy || toAdd === 0 ? 0.5 : 1 }}
+          style={{ background: "var(--accent-gold)", color: "var(--accent-crane-white)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.08em", filter: busy || toAdd === 0 ? "var(--dim-filter)" : undefined }}
         >
           {busy ? "Adding…" : toAdd === 0 ? "Nothing to add" : `Add ${toAdd} word${toAdd === 1 ? "" : "s"}`}
         </button>
@@ -500,7 +500,7 @@ function BulkPaste({ deckId, onAdded }: { deckId: string; onAdded: (cards: DeckC
           onClick={() => void send(false)}
           disabled={busy || !text.trim()}
           className="w-full py-2.5 rounded-xl text-sm"
-          style={{ border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.08em", opacity: busy || !text.trim() ? 0.5 : 1 }}
+          style={{ border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.08em", filter: busy || !text.trim() ? "var(--dim-filter)" : undefined }}
         >
           {busy ? "Checking…" : "Preview"}
         </button>

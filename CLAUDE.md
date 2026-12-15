@@ -50,7 +50,7 @@ Content source: HSK Standard Course textbooks (PDFs in `/Users/ignaciabaeza/Docu
 
 ## Design System
 
-**Aesthetic:** Traditional Chinese ink-wash / blue-and-white porcelain. Navy background with chrysanthemum pattern, gold accents, parchment panels, moon circle flashcard hero.
+**Aesthetic:** "Ink & cream" (墨韵): warm paper background, ink text, seal-crimson primary accent, seigaiha-blue secondary, Chinese serif type. Solid colours only (below).
 
 **Fonts (Google Fonts, loaded in `app/layout.tsx`):**
 - `Noto Serif SC` — Chinese characters (display)
@@ -58,17 +58,7 @@ Content source: HSK Standard Course textbooks (PDFs in `/Users/ignaciabaeza/Docu
 - `Lora` — body text
 - `Cormorant Garamond` — pinyin (italic)
 
-**CSS custom properties (defined in `app/globals.css`):**
-```
---bg-primary:    #2D3561   (dark navy background)
---bg-secondary:  #3A4275   (card/panel background)
---bg-parchment:  #E8DEC8   (modal / card-back background)
---accent-gold:   #C9A84C   (primary accent, buttons, active states)
---accent-rose:   #C4857A   (dusty rose, moon circle, error states)
---text-primary:  #F0EDE4   (main text on dark)
---text-muted:    #A09880   (secondary text)
---border-subtle: rgba(201,168,76,0.25)  (subtle gold borders)
-```
+**CSS custom properties (defined in `app/globals.css`):** the palette is `--paper #E9E1CE` (page), `--paper-2 #F3ECDA`, `--paper-3 #F7F2E6` (cards), `--paper-edge #DDD2B8`, `--ink #2A2620`, `--ink-soft #5A5142`, `--ink-faint #8C8268`, `--seal #A23A4A` / `--seal-deep`, `--wave #4A788F` / `--wave-deep`. The old names are kept as aliases and repointed: `--bg-primary` = paper, `--bg-secondary` = paper-3, `--accent-gold` = **seal red**, `--accent-rose` = **wave blue**, `--text-muted` = ink-faint, `--border-subtle #DBD5C8`.
 
 **Tailwind `@theme` tokens** (same values, usable as Tailwind classes):
 - `--color-navy-dark`, `--color-navy`, `--color-gold`, `--color-rose-antique`, `--color-parchment`, `--color-crane`
@@ -84,7 +74,7 @@ Content source: HSK Standard Course textbooks (PDFs in `/Users/ignaciabaeza/Docu
 - `.font-pinyin` — Cormorant Garamond italic for pinyin
 - `animate-float`, `animate-drift`, `animate-fade-up` — keyframe animations
 
-**Background:** Chrysanthemum SVG pattern encoded as a `data:image/svg+xml` URI in `body { background-image: ... }`, tiled at 200×200px.
+**Solid colours only (user's rule, 2026-12-15):** no transparency anywhere: no `rgba()` / alpha colours, no `opacity` below 1 (except show/hide animations). Lighter shades are the solid tints in `app/globals.css` (`--seal-tint/-soft/-line`, `--wave-tint/-soft/-line`, `--paper-2/-3`, `--paper-edge`, `--border-subtle`); dimmed or disabled things use `filter: var(--dim-filter)` (`button:disabled` gets it automatically). Shadows are solid offsets (`0 4px 0 var(--paper-edge)`), never blurred. The body is plain `--paper` (no grain, no watercolor backdrop).
 
 ---
 
@@ -93,7 +83,8 @@ Content source: HSK Standard Course textbooks (PDFs in `/Users/ignaciabaeza/Docu
 ```
 chinese_app/
 ├── app/
-│   ├── page.tsx                  # Home dashboard (due cards, streak, coverage, weakest words)
+│   ├── page.tsx                  # Learn (home): level picker, Continue card, lesson path
+│   ├── me/                       # Stats (due, stages, coverage, weakest words) + account
 │   ├── auth/                     # Login / register
 │   ├── course/                   # Course tab: levels → lessons → guided LessonStepper
 │   ├── workbook/                 # HSK 2 workbook quiz (components/HSK2Quiz.jsx + data/quizData.js)
@@ -123,7 +114,7 @@ chinese_app/
                                   # backup.sh, harden.sh, setup.sh
 ```
 
-**Navigation** (`components/Navigation.tsx`) has four tabs — Home, Course, Practice, Library. Each tool keeps its own URL; a tab's `match` prefixes decide when it's highlighted. New tools go into a hub page (`/practice` or `/library` via `components/HubPage.tsx`), not into the nav.
+**Navigation** (`components/Navigation.tsx`) has four tabs — Learn (`/`, also lights for `/course`), Practice, Library, Me (`/me`: stats + account). Phones get a fixed bottom tab bar (the layout pads `main` for it), md+ shows the tabs in the top bar. Each tool keeps its own URL; a tab's `match` prefixes decide when it's highlighted. New tools go into a hub page (`/practice` or `/library` via `components/HubPage.tsx`), not into the nav. Learn = level picker, streak + daily-goal ring, a "Continue" card for the first unfinished authored lesson (`GET /api/lessons/[level]/progress`), and the lessons as a path in units of 5.
 
 **Source PDFs** (not in repo): `/Users/ignaciabaeza/Documents/chino/hsk{1,2,3,4}/HSK-N-Textbook.pdf` and `…Workbook.pdf`. HSK 4 ships as 4A and 4B.
 
@@ -230,7 +221,8 @@ Schema lives in `scripts/migrations/` (001 baseline → 013). Key tables:
 
 | Tab | Paths |
 |---|---|
-| Home | `/` |
+| Learn | `/` |
+| Me | `/me` |
 | Course | `/course`, `/course/[level]`, `/course/[level]/lesson/[number]`, `/workbook` |
 | Practice | `/practice` (hub), `/review`, `/writing`, `/listening`, `/shadowing`, `/flashcards`, `/flashcards/decks/[id]` — `?deck=ID` scopes review/writing/listening/flashcards to a user deck |
 | Library | `/library` (hub), `/vocab`, `/vocab/[word]`, `/reader`, `/reader/[textId]`, `/grammar`, `/grammar/[gpId]`, `/guide` (static how-to; box intervals come from `lib/leitner-rules.ts`) |

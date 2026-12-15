@@ -93,7 +93,7 @@ export default function PasteImporter() {
             color: "var(--bg-primary)",
             fontFamily: "Cormorant Garamond, serif",
             letterSpacing: "0.05em",
-            opacity: pending || !body.trim() ? 0.5 : 1,
+            filter: pending || !body.trim() ? "var(--dim-filter)" : undefined,
           }}
         >
           {pending ? "Importing…" : "Import"}

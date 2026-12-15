@@ -86,7 +86,7 @@ export default function DictationDrill({ deckId = null, level = "all" }: { deckI
       </div>
 
       {error && (
-        <div className="rounded-xl p-4" style={{ background: "rgba(196,133,122,0.08)", border: "1px solid rgba(196,133,122,0.4)" }}>
+        <div className="rounded-xl p-4" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
           <p className="text-sm" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{error}</p>
         </div>
       )}
@@ -118,7 +118,7 @@ export default function DictationDrill({ deckId = null, level = "all" }: { deckI
                   color: "var(--accent-gold)",
                   fontFamily: "Cormorant Garamond, serif",
                   letterSpacing: "0.05em",
-                  opacity: input.trim().length === 0 ? 0.4 : 1,
+                  filter: input.trim().length === 0 ? "var(--dim-filter)" : undefined,
                 }}
               >
                 Check

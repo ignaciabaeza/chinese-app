@@ -38,7 +38,7 @@ export default function AuthPage() {
         style={{
           background: "var(--bg-secondary)",
           border: "1px solid var(--border-subtle)",
-          boxShadow: "0 8px 32px rgba(0,0,0,0.3)",
+          boxShadow: "0 6px 0 var(--paper-edge)",
         }}
       >
         {/* Header */}
@@ -60,7 +60,7 @@ export default function AuthPage() {
         {/* Mode toggle */}
         <div
           className="flex rounded-lg mb-6 p-1"
-          style={{ background: "rgba(0,0,0,0.25)" }}
+          style={{ background: "var(--paper-2)" }}
         >
           {(["login", "register"] as const).map((m) => (
             <button
@@ -97,7 +97,7 @@ export default function AuthPage() {
               placeholder="your@email.com"
               className="w-full rounded-lg px-4 py-3 text-sm outline-none transition-all"
               style={{
-                background: "rgba(0,0,0,0.3)",
+                background: "var(--paper-3)",
                 border: "1px solid var(--border-subtle)",
                 color: "var(--text-primary)",
                 fontFamily: "Spectral, serif",
@@ -122,7 +122,7 @@ export default function AuthPage() {
               placeholder={mode === "register" ? "Min. 8 characters" : "••••••••"}
               className="w-full rounded-lg px-4 py-3 text-sm outline-none transition-all"
               style={{
-                background: "rgba(0,0,0,0.3)",
+                background: "var(--paper-3)",
                 border: "1px solid var(--border-subtle)",
                 color: "var(--text-primary)",
                 fontFamily: "Spectral, serif",
@@ -137,8 +137,8 @@ export default function AuthPage() {
               className="text-sm text-center rounded-lg py-2 px-4"
               style={{
                 color: "var(--accent-rose)",
-                background: "rgba(196,133,122,0.12)",
-                border: "1px solid rgba(196,133,122,0.3)",
+                background: "var(--wave-soft)",
+                border: "1px solid var(--wave-line)",
                 fontFamily: "Spectral, serif",
               }}
             >
@@ -153,10 +153,10 @@ export default function AuthPage() {
             style={{
               fontFamily: "Cormorant Garamond, serif",
               background: loading
-                ? "rgba(201,168,76,0.5)"
+                ? "var(--seal-line)"
                 : "linear-gradient(135deg, var(--accent-gold), #E8C76A)",
               color: "var(--bg-primary)",
-              opacity: loading ? 0.7 : 1,
+              filter: loading ? "var(--dim-filter)" : undefined,
               cursor: loading ? "not-allowed" : "pointer",
             }}
           >

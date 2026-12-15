@@ -288,7 +288,7 @@ function Setup({
 
       {deckId ? (
         <div className="rounded-xl p-3 flex items-center justify-between"
-             style={{ background: "rgba(201,168,76,0.08)", border: "1px solid rgba(201,168,76,0.4)" }}>
+             style={{ background: "var(--seal-tint)", border: "1px solid var(--seal-line)" }}>
           <div className="text-xs uppercase tracking-widest" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>
             Your deck
           </div>
@@ -313,7 +313,7 @@ function Setup({
 
       {deckId ? null : lessonScope ? (
         <div className="rounded-xl p-3 flex items-center justify-between"
-             style={{ background: "rgba(201,168,76,0.08)", border: "1px solid rgba(201,168,76,0.4)" }}>
+             style={{ background: "var(--seal-tint)", border: "1px solid var(--seal-line)" }}>
           <div>
             <div className="text-xs uppercase tracking-widest" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>
               Lesson scope
@@ -353,7 +353,7 @@ function Setup({
         value={mode} onChange={(v) => onModeChange(v as Mode)} />
 
       {error && (
-        <div className="rounded-xl p-4" style={{ background: "rgba(196,133,122,0.08)", border: "1px solid rgba(196,133,122,0.4)" }}>
+        <div className="rounded-xl p-4" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
           <p className="text-sm" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{error}</p>
         </div>
       )}
@@ -538,7 +538,7 @@ function CardView({
             {back.example ? (
               <div
                 className="rounded-lg p-3 space-y-1"
-                style={{ background: "rgba(247, 242, 230, 0.6)", border: "1px solid var(--border-subtle)" }}
+                style={{ background: "var(--paper-3)", border: "1px solid var(--border-subtle)" }}
               >
                 <div className="text-[10px] uppercase tracking-widest" style={{ color: "#7A6855", fontFamily: "Cormorant Garamond, serif" }}>
                   Example
@@ -589,7 +589,7 @@ function CardView({
 
       {/* Action buttons */}
       {saveError && (
-        <div className="rounded-xl p-3" style={{ background: "rgba(196,133,122,0.08)", border: "1px solid rgba(196,133,122,0.4)" }}>
+        <div className="rounded-xl p-3" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
           <p className="text-sm text-center" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{saveError}</p>
         </div>
       )}
@@ -607,7 +607,7 @@ function CardView({
               color: "var(--text-muted)",
               fontFamily: "Cormorant Garamond, serif",
               letterSpacing: "0.06em",
-              opacity: index === 0 ? 0.4 : 1,
+              filter: index === 0 ? "var(--dim-filter)" : undefined,
             }}
           >
             ← Prev

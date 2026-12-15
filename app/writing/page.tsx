@@ -265,7 +265,7 @@ function WritingInner() {
       ) : (
         <>
           {gradeError && (
-            <div className="rounded-xl p-3" style={{ background: "rgba(196,133,122,0.08)", border: "1px solid rgba(196,133,122,0.4)" }}>
+            <div className="rounded-xl p-3" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
               <p className="text-sm text-center" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{gradeError}</p>
             </div>
           )}
@@ -324,7 +324,7 @@ function Setup({
               onClick={() => onLevelChange(key)}
               className="py-2 rounded-lg text-xs"
               style={{
-                background: active ? "rgba(201,168,76,0.15)" : "transparent",
+                background: active ? "var(--seal-soft)" : "transparent",
                 color: active ? "var(--accent-gold)" : "var(--text-muted)",
                 fontFamily: "Cormorant Garamond, serif",
                 letterSpacing: "0.08em",
@@ -339,13 +339,13 @@ function Setup({
       </div>}
 
       {error && (
-        <div className="rounded-xl p-4" style={{ background: "rgba(196,133,122,0.08)", border: "1px solid rgba(196,133,122,0.4)" }}>
+        <div className="rounded-xl p-4" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
           <p className="text-sm" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{error}</p>
         </div>
       )}
 
       {seeded > 0 && (
-        <div className="rounded-xl p-4 text-sm" style={{ background: "rgba(201,168,76,0.08)", border: "1px solid rgba(201,168,76,0.4)", color: "var(--text-primary)", fontFamily: "Spectral, serif" }}>
+        <div className="rounded-xl p-4 text-sm" style={{ background: "var(--seal-tint)", border: "1px solid var(--seal-line)", color: "var(--text-primary)", fontFamily: "Spectral, serif" }}>
           ✦ Seeded {seeded.toLocaleString()} new card{seeded === 1 ? "" : "s"} for HSK 1–5 words.
         </div>
       )}
@@ -367,7 +367,7 @@ function Setup({
           color: "var(--accent-gold)",
           fontFamily: "Cormorant Garamond, serif",
           letterSpacing: "0.1em",
-          opacity: queue.length === 0 ? 0.4 : 1,
+          filter: queue.length === 0 ? "var(--dim-filter)" : undefined,
         }}
       >
         {queue.length === 0 ? "Nothing due right now" : `Begin · ${queue.length} card${queue.length === 1 ? "" : "s"}`}
@@ -378,7 +378,7 @@ function Setup({
 
 function Stat({ label, value, color, highlight }: { label: string; value: number; color: string; highlight?: boolean }) {
   return (
-    <div className="rounded-xl p-4" style={{ background: highlight ? "rgba(196,133,122,0.06)" : "var(--bg-secondary)", border: highlight ? "1px solid rgba(196,133,122,0.4)" : "1px solid var(--border-subtle)" }}>
+    <div className="rounded-xl p-4" style={{ background: highlight ? "var(--wave-tint)" : "var(--bg-secondary)", border: highlight ? "1px solid var(--wave-line)" : "1px solid var(--border-subtle)" }}>
       <div className="text-3xl font-bold mb-1" style={{ color, fontFamily: "Cormorant Garamond, serif" }}>{value}</div>
       <div className="text-xs" style={{ color: "var(--text-muted)" }}>{label}</div>
     </div>

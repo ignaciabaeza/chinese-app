@@ -43,7 +43,7 @@ export default async function WordDetailPage({
           <div className="font-pinyin text-2xl" style={{ color: "var(--text-muted)", fontStyle: "italic" }}>
             {word.pinyin}
             {word.pinyin_numbered && (
-              <span className="text-sm ml-3" style={{ opacity: 0.6 }}>{word.pinyin_numbered}</span>
+              <span className="text-sm ml-3" style={{ color: "var(--text-muted)" }}>{word.pinyin_numbered}</span>
             )}
           </div>
           {word.audio_path && (
@@ -55,7 +55,7 @@ export default async function WordDetailPage({
             <span className="badge-gold">HSK {word.hsk2_level}</span>
           )}
           {word.hsk3_level != null && (
-            <span className="badge-gold" style={{ background: "rgba(74, 120, 143, 0.12)", borderColor: "rgba(74, 120, 143, 0.4)", color: "var(--wave-deep)" }}>
+            <span className="badge-gold" style={{ background: "var(--wave-soft)", borderColor: "var(--wave-line)", color: "var(--wave-deep)" }}>
               HSK 3.0 · {word.hsk3_level}
             </span>
           )}
@@ -121,7 +121,7 @@ export default async function WordDetailPage({
                       </div>
                     )}
                     {!info && (
-                      <div className="text-xs" style={{ color: "var(--text-muted)", opacity: 0.7 }}>
+                      <div className="text-xs" style={{ color: "var(--text-muted)" }}>
                         No decomposition data (run db:build-vocab).
                       </div>
                     )}
@@ -169,7 +169,7 @@ export default async function WordDetailPage({
                   )}
                 </div>
                 {s.max_hsk_level != null && (
-                  <div className="text-xs" style={{ color: "var(--accent-gold)", opacity: 0.6, fontFamily: "Cormorant Garamond, serif" }}>
+                  <div className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>
                     HSK ≤ {s.max_hsk_level}
                   </div>
                 )}

@@ -94,7 +94,7 @@ export default function ToneDrill({ deckId = null, level = "all" }: { deckId?: n
       </div>
 
       {error && (
-        <div className="rounded-xl p-4" style={{ background: "rgba(196,133,122,0.08)", border: "1px solid rgba(196,133,122,0.4)" }}>
+        <div className="rounded-xl p-4" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
           <p className="text-sm" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{error}</p>
         </div>
       )}
@@ -123,8 +123,8 @@ export default function ToneDrill({ deckId = null, level = "all" }: { deckId?: n
               let color = "var(--accent-gold)";
               let bg = "transparent";
               if (showResult) {
-                if (isAnswer) { color = "var(--accent-gold)"; bg = "rgba(201,168,76,0.10)"; }
-                else if (isPicked) { color = "var(--accent-rose)"; bg = "rgba(196,133,122,0.10)"; }
+                if (isAnswer) { color = "var(--accent-gold)"; bg = "var(--seal-tint)"; }
+                else if (isPicked) { color = "var(--accent-rose)"; bg = "var(--wave-tint)"; }
                 else { color = "var(--text-muted)"; }
               }
               return (

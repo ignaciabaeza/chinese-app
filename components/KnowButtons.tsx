@@ -51,7 +51,7 @@ export default function KnowButtons({
             disabled={disabled}
             className={`py-3 rounded-xl text-sm font-semibold transition-all${flash === b.id ? " know-flash" : ""}`}
             style={{
-              opacity: disabled && flash !== b.id ? 0.5 : 1,
+              filter: disabled && flash !== b.id ? "var(--dim-filter)" : "none",
               background: filled ? b.color : "transparent",
               border: `1.5px solid ${b.color}`,
               color: filled ? "var(--bg-parchment)" : b.color,
@@ -60,7 +60,7 @@ export default function KnowButtons({
             }}
           >
             <div>{b.label}</div>
-            <div className="text-xs opacity-60 mt-0.5">[{b.key}]</div>
+            <div className="text-xs mt-0.5">[{b.key}]</div>
           </button>
         );
       })}

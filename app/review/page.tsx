@@ -264,7 +264,7 @@ function ReviewInner() {
 
 function GradeErrorBanner({ message }: { message: string }) {
   return (
-    <div className="max-w-xl mx-auto mb-4 rounded-xl p-3" style={{ background: "rgba(196,133,122,0.08)", border: "1px solid rgba(196,133,122,0.4)" }}>
+    <div className="max-w-xl mx-auto mb-4 rounded-xl p-3" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
       <p className="text-sm text-center" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{message}</p>
     </div>
   );
@@ -311,7 +311,7 @@ function Setup({
               onClick={() => onModeChange(m)}
               className="py-2 rounded-lg text-xs"
               style={{
-                background: active ? "rgba(201,168,76,0.15)" : "transparent",
+                background: active ? "var(--seal-soft)" : "transparent",
                 color: active ? "var(--accent-gold)" : "var(--text-muted)",
                 fontFamily: "Cormorant Garamond, serif",
                 letterSpacing: "0.08em",
@@ -331,13 +331,13 @@ function Setup({
       {deckId == null && <LevelTabs level={level} onChange={onLevelChange} />}
 
       {error && (
-        <div className="rounded-xl p-4" style={{ background: "rgba(196,133,122,0.08)", border: "1px solid rgba(196,133,122,0.4)" }}>
+        <div className="rounded-xl p-4" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
           <p className="text-sm" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{error}</p>
         </div>
       )}
 
       {seeded > 0 && (
-        <div className="rounded-xl p-4 text-sm" style={{ background: "rgba(201,168,76,0.08)", border: "1px solid rgba(201,168,76,0.4)", color: "var(--text-primary)", fontFamily: "Spectral, serif" }}>
+        <div className="rounded-xl p-4 text-sm" style={{ background: "var(--seal-tint)", border: "1px solid var(--seal-line)", color: "var(--text-primary)", fontFamily: "Spectral, serif" }}>
           ✦ Seeded {seeded.toLocaleString()} new card{seeded === 1 ? "" : "s"} for HSK 1–5 words.
         </div>
       )}
@@ -359,7 +359,7 @@ function Setup({
           color: "var(--accent-gold)",
           fontFamily: "Cormorant Garamond, serif",
           letterSpacing: "0.1em",
-          opacity: queue.length === 0 ? 0.4 : 1,
+          filter: queue.length === 0 ? "var(--dim-filter)" : undefined,
           cursor: queue.length === 0 ? "default" : "pointer",
         }}
       >
@@ -392,7 +392,7 @@ function LevelTabs({ level, onChange }: { level: Level; onChange: (l: Level) => 
             onClick={() => onChange(key)}
             className="py-2 rounded-lg text-xs"
             style={{
-              background: active ? "rgba(201,168,76,0.15)" : "transparent",
+              background: active ? "var(--seal-soft)" : "transparent",
               color: active ? "var(--accent-gold)" : "var(--text-muted)",
               fontFamily: "Cormorant Garamond, serif",
               letterSpacing: "0.08em",
@@ -413,8 +413,8 @@ function StatCard({ label, value, color, highlight }: { label: string; value: nu
     <div
       className="rounded-xl p-4"
       style={{
-        background: highlight ? "rgba(196,133,122,0.06)" : "var(--bg-secondary)",
-        border: highlight ? "1px solid rgba(196,133,122,0.4)" : "1px solid var(--border-subtle)",
+        background: highlight ? "var(--wave-tint)" : "var(--bg-secondary)",
+        border: highlight ? "1px solid var(--wave-line)" : "1px solid var(--border-subtle)",
       }}
     >
       <div className="text-3xl font-bold mb-1" style={{ color, fontFamily: "Cormorant Garamond, serif" }}>{value}</div>
@@ -513,7 +513,7 @@ function ReviewCard({
             className="card-back absolute inset-0 rounded-2xl flex flex-col items-center justify-center p-6 overflow-y-auto"
             style={{ background: "var(--bg-parchment)", border: "1px solid var(--accent-gold)" }}
           >
-            <div className="badge-gold mb-3" style={{ background: "rgba(201,168,76,0.15)" }}>
+            <div className="badge-gold mb-3" style={{ background: "var(--seal-soft)" }}>
               {boxLabel(back.box)}
             </div>
             <div className="chinese-md font-bold mb-1 text-center" style={{ color: "var(--text-parchment)", fontFamily: "Noto Serif SC, serif" }}>

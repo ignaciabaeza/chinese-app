@@ -5,7 +5,7 @@ import AuthProvider from "@/components/AuthProvider";
 
 export const metadata: Metadata = {
   title: "汉语学习 · Chinese Learning",
-  description: "HSK 1–4 course — structured lessons, vocabulary, grammar, characters, and spaced-repetition review.",
+  description: "HSK 1–5 course — structured lessons, vocabulary, grammar, characters, and spaced-repetition review.",
 };
 
 export const viewport: Viewport = {
@@ -34,9 +34,7 @@ export default function RootLayout({
       <body className="min-h-screen">
         <AuthProvider>
           <Navigation />
-          <div className="seigaiha-band" />
-          <main className="w-full px-4 sm:px-6 py-6 sm:py-8">{children}</main>
-          <div className="seigaiha-band flip" />
+          <main className="w-full px-4 sm:px-6 pt-6 sm:pt-8 pb-28 md:pb-10">{children}</main>
         </AuthProvider>
       </body>
     </html>

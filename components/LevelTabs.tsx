@@ -18,7 +18,7 @@ export default function LevelTabs({ value, onChange }: { value: LevelChoice; onC
             onClick={() => onChange(l)}
             className="py-2 rounded-lg text-xs"
             style={{
-              background: active ? "rgba(201,168,76,0.15)" : "transparent",
+              background: active ? "var(--seal-soft)" : "transparent",
               color: active ? "var(--accent-gold)" : "var(--text-muted)",
               fontFamily: "Cormorant Garamond, serif",
               letterSpacing: "0.08em",

@@ -117,17 +117,17 @@ export default async function VocabPage({
                     {w.pinyin}
                   </span>
                   {w.hsk2_level != null && (
-                    <span className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", opacity: 0.85 }}>
+                    <span className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>
                       HSK {w.hsk2_level}
                     </span>
                   )}
                   {w.hsk2_level == null && w.hsk3_level != null && (
-                    <span className="text-xs" style={{ color: "var(--wave)", fontFamily: "Cormorant Garamond, serif", opacity: 0.85 }}>
+                    <span className="text-xs" style={{ color: "var(--wave)", fontFamily: "Cormorant Garamond, serif" }}>
                       HSK3.0 {w.hsk3_level}
                     </span>
                   )}
                   {w.pos.length > 0 && (
-                    <span className="text-xs" style={{ color: "var(--text-muted)", opacity: 0.7 }}>
+                    <span className="text-xs" style={{ color: "var(--text-muted)" }}>
                       {w.pos.slice(0, 2).join(", ")}
                     </span>
                   )}
@@ -200,7 +200,7 @@ function LevelButton({
     >
       {label}
       {count != null && (
-        <span style={{ opacity: 0.65, fontWeight: 400 }}>({count})</span>
+        <span style={{ color: "var(--text-muted)", fontWeight: 400 }}>({count})</span>
       )}
     </Link>
   );

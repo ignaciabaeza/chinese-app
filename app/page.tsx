@@ -1,342 +1,234 @@
 "use client";
 
+// Learn (home): level picker, streak and daily goal, one big "Continue" card
+// for the next lesson, today's due reviews, and the level's lessons as a path
+// of units. Stats and account live on /me.
+
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useAuth } from "@/components/AuthProvider";
-import BoxStrip from "@/components/BoxStrip";
 import { getLessonSummaries } from "@/lib/content";
-import { STUDY_LEVELS } from "@/lib/leitner-rules";
-import type { HSKLevel } from "@/lib/types";
+import type { HSKLevel, LessonSummary } from "@/lib/types";
 
-const LEVELS: HSKLevel[] = [1, 2, 3, 4];
+const COURSE_LEVELS: HSKLevel[] = [1, 2, 3, 4];
+/** Reviews a day that fill the goal ring. */
+const DAILY_GOAL = 20;
+const UNIT_SIZE = 5;
+/** Lesson steps in order (lib/lessons.ts STEP_ORDER); "done" closes a lesson. */
+const STEPS = ["listen", "read", "vocab", "grammar", "practice", "done"] as const;
+const LEVEL_KEY = "hihanzi:learn-level";
+const NUMERALS = ["", "一", "二", "三", "四", "五", "六", "七", "八", "九", "十",
+  "十一", "十二", "十三", "十四", "十五", "十六", "十七", "十八", "十九", "二十"];
 
-// ─── Types matching /api/dashboard ───────────────────────────────────────────
-
-interface TypeStats {
-  due_now: number;
-  new_total: number;
-  boxes: number[];      // boxes 1–5
-  total: number;
-  reviewed_today: number;
-}
-interface CoverageBlock { mature: number; studied: number; total: number; pct: number; }
-interface WeakestWord {
-  word_id: number;
-  simplified: string;
-  pinyin: string;
-  hsk2_level: number | null;
-  lapses: number;
-  card_type: string;
-}
-interface DashboardData {
-  recognition: TypeStats;
-  listening: TypeStats;
-  writing: TypeStats;
+interface Dashboard {
+  recognition: { due_now: number };
+  listening: { due_now: number };
   streak: number;
   reviews_today: number;
-  coverage: Record<string, CoverageBlock>;
-  weakest: WeakestWord[];
 }
 
-export default function Dashboard() {
+type NodeState = "done" | "current" | "open" | "outline";
+
+export default function LearnPage() {
   const { user, loading } = useAuth();
-  const [data, setData] = useState<DashboardData | null>(null);
-  const [fetching, setFetching] = useState(false);
+  const [level, setLevel] = useState<HSKLevel>(1);
+  const [progress, setProgress] = useState<Record<number, string[]>>({});
+  const [dash, setDash] = useState<Dashboard | null>(null);
 
   useEffect(() => {
-    if (loading || !user) return;
-    setFetching(true);
+    const saved = Number(window.localStorage.getItem(LEVEL_KEY));
+    if (COURSE_LEVELS.includes(saved as HSKLevel)) setLevel(saved as HSKLevel);
+  }, []);
+
+  useEffect(() => {
+    if (loading || !user) { setProgress({}); return; }
+    let cancelled = false;
+    fetch(`/api/lessons/${level}/progress`)
+      .then((r) => (r.ok ? r.json() : { progress: {} }))
+      .then((d) => { if (!cancelled) setProgress(d.progress ?? {}); })
+      .catch(() => {});
+    return () => { cancelled = true; };
+  }, [user, loading, level]);
+
+  useEffect(() => {
+    if (loading || !user) { setDash(null); return; }
+    let cancelled = false;
     fetch("/api/dashboard")
       .then((r) => (r.ok ? r.json() : null))
-      .then((json) => setData(json))
-      .finally(() => setFetching(false));
+      .then((d) => { if (!cancelled) setDash(d); })
+      .catch(() => {});
+    return () => { cancelled = true; };
   }, [user, loading]);
 
-  const levelStats = LEVELS.map((lvl) => {
-    const summaries = getLessonSummaries(lvl);
-    const authored = summaries.filter((s) => !s.stub).length;
-    return { level: lvl, lessons: summaries.length, authored };
-  });
-  const totalAuthored = levelStats.reduce((a, s) => a + s.authored, 0);
-  const totalDue = (data?.recognition.due_now ?? 0) + (data?.listening.due_now ?? 0);
+  function pickLevel(l: HSKLevel) {
+    setLevel(l);
+    window.localStorage.setItem(LEVEL_KEY, String(l));
+  }
+
+  const lessons = getLessonSummaries(level);
+  const isDone = (n: number) => (progress[n] ?? []).includes("done");
+  const current = lessons.find((l) => !l.stub && !isDone(l.number)) ?? null;
+  const due = dash ? dash.recognition.due_now + dash.listening.due_now : 0;
+
+  const units: LessonSummary[][] = [];
+  for (let i = 0; i < lessons.length; i += UNIT_SIZE) units.push(lessons.slice(i, i + UNIT_SIZE));
+
+  const stateOf = (l: LessonSummary): NodeState =>
+    l.stub ? "outline" : isDone(l.number) ? "done" : l.number === current?.number ? "current" : "open";
 
   return (
-    <div className="space-y-7 animate-fade-up">
-      {/* Header */}
-      <div className="text-center pt-2 pb-2">
-        <h1 className="text-3xl sm:text-4xl mb-2" style={{ fontFamily: "Cormorant Garamond, serif", color: "var(--accent-gold)" }}>
-          你好
-        </h1>
-        <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
-          HSK course · {totalAuthored} lessons available
-        </p>
-        <Link href="/guide" className="inline-block text-xs mt-2 underline underline-offset-4" style={{ color: "var(--accent-gold)", fontFamily: "Spectral, serif" }}>
-          New here? How to use the app →
-        </Link>
-      </div>
+    <div className="max-w-xl mx-auto space-y-5 animate-fade-up">
+      <TopRow level={level} onLevel={pickLevel} dash={dash} />
 
-      {/* Signed-in stats. Signed-out: sign-in nudge. */}
-      {user && data && (
-        <SignedInStats data={data} fetching={fetching} totalDue={totalDue} />
-      )}
-      {user && !data && fetching && (
-        <div className="text-center text-xs" style={{ color: "var(--text-muted)" }}>Loading stats…</div>
+      {current
+        ? <ContinueCard level={level} lesson={current} steps={progress[current.number] ?? []} />
+        : <LevelDone level={level} onNext={pickLevel} />}
+
+      {user && due > 0 && (
+        <Link href="/review" className="flex items-center gap-3 rounded-2xl px-4" style={{ minHeight: 52, background: "var(--wave)", color: "var(--paper-3)", boxShadow: "0 4px 0 var(--wave-deep)" }}>
+          <CardsIcon />
+          <span className="flex-1 text-sm" style={{ fontFamily: "Spectral, serif" }}><b>{due} word{due === 1 ? "" : "s"}</b> due for review</span>
+          <span style={{ fontFamily: "Cormorant Garamond, serif", fontWeight: 600, fontSize: "1.05rem" }}>Review →</span>
+        </Link>
       )}
       {!user && !loading && (
-        <SignInPrompt />
+        <Link href="/auth" className="flex items-center justify-between rounded-2xl px-4" style={{ minHeight: 52, background: "var(--paper-3)", border: "1.5px dashed var(--seal-line)", color: "var(--ink)" }}>
+          <span className="text-sm" style={{ fontFamily: "Spectral, serif" }}>Sign in to save your progress and streak</span>
+          <span style={{ color: "var(--seal)", fontFamily: "Cormorant Garamond, serif", fontWeight: 600 }}>Sign in →</span>
+        </Link>
       )}
 
-      {/* Level grid */}
-      <Section title="Course">
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-          {levelStats.map((s) => (
-            <Link key={s.level} href={`/course/${s.level}`}>
-              <LevelCard level={s.level} authored={s.authored} total={s.lessons} />
-            </Link>
-          ))}
-        </div>
-      </Section>
-
-      {/* Quick actions */}
-      <Section title="Practice">
-        <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
-          <QuickAction href="/review" title="Review" sub={totalDue > 0 ? `${totalDue} due` : "Today's cards"} highlight={totalDue > 0} />
-          <QuickAction href="/practice" title="All practice" sub="Writing, listening, shadowing" />
-          <QuickAction href="/library" title="Library" sub="Dictionary, reader, grammar" />
-        </div>
-      </Section>
-    </div>
-  );
-}
-
-// ─── Signed-in widgets ───────────────────────────────────────────────────────
-
-function SignedInStats({ data, fetching, totalDue }: { data: DashboardData; fetching: boolean; totalDue: number }) {
-  return (
-    <div className="space-y-6">
-      {/* Top stat strip */}
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-        <Link href="/review">
-          <StatCard value={totalDue} label="Due Now" color="var(--accent-rose)" highlight={totalDue > 0} clickable />
-        </Link>
-        <StatCard value={data.reviews_today} label="Reviewed Today" color="var(--accent-gold)" />
-        <StatCard
-          value={data.recognition.boxes[4] + data.listening.boxes[4] + data.writing.boxes[4]}
-          label="Mastered"
-          color="var(--wave)"
-        />
-        <StatCard value={data.streak} label={`Day Streak${data.streak >= 7 ? " ✦" : ""}`} color="var(--wave)" />
-      </div>
-
-      {/* Due-now banner */}
-      {totalDue > 0 && (
-        <Link
-          href="/review"
-          className="flex items-center justify-between px-5 py-4 rounded-xl transition-all"
-          style={{ background: "rgba(196,133,122,0.08)", border: "1px solid rgba(196,133,122,0.4)" }}
-        >
-          <div>
-            <div className="font-semibold" style={{ color: "var(--text-primary)", fontFamily: "Cormorant Garamond, serif" }}>
-              {totalDue} card{totalDue !== 1 ? "s" : ""} ready for review
-            </div>
-            <div className="text-xs mt-0.5" style={{ color: "var(--text-muted)" }}>
-              {data.recognition.due_now} recognition · {data.listening.due_now} listening
-            </div>
+      {units.map((unit, u) => (
+        <section key={u} className="pt-2">
+          <div className="flex items-baseline justify-between mb-3">
+            <h2 style={{ fontFamily: "Cormorant Garamond, serif", fontWeight: 600, fontSize: "1.2rem", color: "var(--ink)" }}>
+              Unit {u + 1} · Lessons {unit[0].number}–{unit[unit.length - 1].number}
+            </h2>
+            <span className="text-xs" style={{ color: "var(--ink-soft)" }}>
+              {unit.filter((l) => isDone(l.number)).length} of {unit.length} done
+            </span>
           </div>
-          <span style={{ color: "var(--accent-rose)", fontSize: "1.25rem" }}>→</span>
-        </Link>
-      )}
-
-      {/* Per-type breakdown */}
-      <Section title="How Well You Know Your Words">
-        <div className="grid grid-cols-1 gap-3">
-          <TypeBreakdownCard label="Recognition" stats={data.recognition} href="/review?type=recognition" />
-          <TypeBreakdownCard label="Listening"   stats={data.listening}   href="/review?type=listening" />
-          <TypeBreakdownCard label="Writing"     stats={data.writing}     href="/writing" />
-        </div>
-      </Section>
-
-      {/* Coverage */}
-      <Section title="Mastery">
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          {STUDY_LEVELS.map((l) => data.coverage[`hsk${l}`] && (
-            <CoverageCard key={l} level={l} block={data.coverage[`hsk${l}`]} />
-          ))}
-        </div>
-      </Section>
-
-      {/* Weakest words */}
-      {data.weakest.length > 0 && (
-        <Section title="Words to Watch">
-          <div
-            className="rounded-xl divide-y"
-            style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)", borderColor: "var(--border-subtle)" }}
-          >
-            {data.weakest.map((w) => (
-              <Link
-                key={`${w.word_id}-${w.card_type}`}
-                href={`/vocab/${encodeURIComponent(w.simplified)}`}
-                className="flex items-center justify-between px-4 py-3"
-                style={{ borderColor: "var(--border-subtle)" }}
-              >
-                <div className="flex items-baseline gap-3 min-w-0">
-                  <span className="font-display text-lg" style={{ color: "var(--text-primary)" }}>{w.simplified}</span>
-                  <span className="font-pinyin text-sm truncate" style={{ color: "var(--text-muted)", fontStyle: "italic" }}>{w.pinyin}</span>
-                </div>
-                <div className="flex items-center gap-3 text-xs shrink-0">
-                  <span className="badge-gold" style={{ background: "transparent", borderColor: "var(--accent-rose)", color: "var(--accent-rose)" }}>
-                    {w.lapses}× lapsed
-                  </span>
-                  <span style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
-                    {w.card_type === "listening" ? "听" : "识"}
-                  </span>
-                </div>
-              </Link>
+          <ol className="space-y-3">
+            {unit.map((l, i) => (
+              <li key={l.number} style={{ paddingLeft: `${[4, 30, 50, 30, 4][i % 5]}%` }}>
+                <PathNode level={level} lesson={l} state={stateOf(l)} />
+              </li>
             ))}
-          </div>
-        </Section>
-      )}
-
-      {fetching && (
-        <div className="text-center text-xs" style={{ color: "var(--text-muted)" }}>Refreshing…</div>
-      )}
+          </ol>
+        </section>
+      ))}
     </div>
   );
 }
 
-function SignInPrompt() {
+// ─── Pieces ──────────────────────────────────────────────────────────────────
+
+function TopRow({ level, onLevel, dash }: { level: HSKLevel; onLevel: (l: HSKLevel) => void; dash: Dashboard | null }) {
+  const done = Math.min(dash?.reviews_today ?? 0, DAILY_GOAL);
+  const C = 2 * Math.PI * 18;
   return (
-    <Link
-      href="/auth"
-      className="block rounded-xl px-5 py-4 transition-all"
-      style={{ background: "rgba(201,168,76,0.06)", border: "1px solid rgba(201,168,76,0.4)" }}
-    >
-      <div className="flex items-center justify-between">
-        <div>
-          <div className="font-semibold" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>
-            Sign in to track progress
-          </div>
-          <div className="text-xs mt-0.5" style={{ color: "var(--text-muted)" }}>
-            Streaks, word progress, and coverage stats sync across devices.
-          </div>
+    <div className="flex items-center justify-between gap-3">
+      <label className="relative inline-flex items-center">
+        <span className="sr-only">Course level</span>
+        <select
+          value={level}
+          onChange={(e) => onLevel(Number(e.target.value) as HSKLevel)}
+          className="appearance-none rounded-full pl-4 pr-9"
+          style={{ minHeight: 44, border: "1.5px solid var(--ink)", background: "var(--paper-3)", color: "var(--ink)", fontFamily: "Cormorant Garamond, serif", fontWeight: 600, fontSize: "1.05rem" }}
+        >
+          {COURSE_LEVELS.map((l) => <option key={l} value={l}>HSK {l}</option>)}
+        </select>
+        <svg className="pointer-events-none absolute right-3" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--ink)" strokeWidth="2.5" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+      </label>
+      {dash && (
+        <div className="flex items-center gap-4">
+          <span className="flex items-center gap-1" style={{ color: "var(--seal)", fontWeight: 600 }} aria-label={`${dash.streak} day streak`}>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="M12 3c1 4 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-3.5 2-5 1 1.5 2 2 2.5 2C11 7 11 5 12 3z" /></svg>
+            {dash.streak}
+          </span>
+          <span className="relative inline-block" style={{ width: 44, height: 44 }} aria-label={`Daily goal: ${done} of ${DAILY_GOAL} reviews`}>
+            <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true">
+              <circle cx="22" cy="22" r="18" fill="none" stroke="var(--paper-edge)" strokeWidth="4" />
+              <circle cx="22" cy="22" r="18" fill="none" stroke="var(--wave)" strokeWidth="4" strokeLinecap="round"
+                strokeDasharray={`${(done / DAILY_GOAL) * C} ${C}`} transform="rotate(-90 22 22)" />
+            </svg>
+            <span className="absolute inset-0 flex items-center justify-center" style={{ fontSize: 10, fontWeight: 600, color: "var(--ink)" }}>{done}/{DAILY_GOAL}</span>
+          </span>
         </div>
-        <span style={{ color: "var(--accent-gold)", fontSize: "1.25rem" }}>→</span>
+      )}
+    </div>
+  );
+}
+
+function ContinueCard({ level, lesson, steps }: { level: HSKLevel; lesson: LessonSummary; steps: string[] }) {
+  const done = STEPS.filter((s) => steps.includes(s)).length;
+  const started = done > 0;
+  return (
+    <section className="rounded-3xl p-5 space-y-3" style={{ background: "var(--paper-3)", border: "1px solid var(--paper-edge)" }}>
+      <div className="text-xs uppercase tracking-widest" style={{ color: "var(--ink-soft)", fontFamily: "Cormorant Garamond, serif" }}>
+        HSK {level} · Lesson {lesson.number}{started ? ` · Step ${Math.min(done + 1, STEPS.length)} of ${STEPS.length}` : ""}
       </div>
+      <div className="font-display" style={{ fontSize: "2rem", lineHeight: 1.2, color: "var(--ink)", fontWeight: 700 }}>{lesson.title.hanzi}</div>
+      <div className="text-sm" style={{ color: "var(--ink-soft)", fontFamily: "Spectral, serif", marginTop: 2 }}>{lesson.title.english}</div>
+      <div className="h-1.5 rounded-full" style={{ background: "var(--paper-edge)" }}>
+        <div className="h-1.5 rounded-full" style={{ width: `${(done / STEPS.length) * 100}%`, background: "var(--seal)" }} />
+      </div>
+      <Link
+        href={`/course/${level}/lesson/${lesson.number}`}
+        className="flex items-center justify-center gap-2 rounded-2xl"
+        style={{ minHeight: 54, background: "var(--seal)", color: "var(--paper-3)", fontFamily: "Cormorant Garamond, serif", fontWeight: 600, fontSize: "1.25rem", letterSpacing: "0.04em", boxShadow: "0 5px 0 var(--seal-deep)" }}
+      >
+        {started ? "Continue" : "Start lesson"}
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+      </Link>
+    </section>
+  );
+}
+
+function LevelDone({ level, onNext }: { level: HSKLevel; onNext: (l: HSKLevel) => void }) {
+  const next = COURSE_LEVELS.find((l) => l > level);
+  return (
+    <section className="rounded-3xl p-5 space-y-3 text-center" style={{ background: "var(--paper-3)", border: "1px solid var(--paper-edge)" }}>
+      <div className="font-display" style={{ fontSize: "1.6rem", color: "var(--ink)" }}>完成了！</div>
+      <p className="text-sm" style={{ color: "var(--ink-soft)" }}>You&apos;ve finished every lesson written so far for HSK {level}.</p>
+      {next && (
+        <button onClick={() => onNext(next)} className="w-full rounded-2xl" style={{ minHeight: 52, background: "var(--seal)", color: "var(--paper-3)", fontFamily: "Cormorant Garamond, serif", fontWeight: 600, fontSize: "1.15rem", boxShadow: "0 5px 0 var(--seal-deep)" }}>
+          Go to HSK {next}
+        </button>
+      )}
+    </section>
+  );
+}
+
+function PathNode({ level, lesson, state }: { level: HSKLevel; lesson: LessonSummary; state: NodeState }) {
+  const big = state === "current";
+  const size = big ? 72 : 54;
+  const circle: React.CSSProperties =
+    state === "done" ? { background: "var(--ink)", color: "var(--paper)" }
+    : state === "current" ? { background: "var(--seal)", color: "var(--paper-3)", boxShadow: "0 0 0 5px var(--paper), 0 0 0 8px var(--seal)" }
+    : state === "open" ? { background: "var(--paper-3)", color: "var(--ink)", border: "2px solid var(--ink)" }
+    : { background: "var(--paper-2)", color: "var(--ink-faint)", border: "2px dashed var(--paper-edge)" };
+  return (
+    <Link href={`/course/${level}/lesson/${lesson.number}`} className="inline-flex items-center gap-3 max-w-full" aria-label={`Lesson ${lesson.number}: ${lesson.title.english}${state === "done" ? " (done)" : state === "outline" ? " (outline only)" : ""}`}>
+      <span className="shrink-0 rounded-full flex items-center justify-center font-display" style={{ width: size, height: size, fontSize: big ? 24 : 18, fontWeight: 700, ...circle }}>
+        {state === "done"
+          ? <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" aria-hidden="true"><path d="M5 12l5 5 9-10" /></svg>
+          : NUMERALS[lesson.number] ?? lesson.number}
+      </span>
+      <span className="min-w-0">
+        <span className="block font-display truncate" style={{ fontSize: "1rem", color: state === "outline" ? "var(--ink-soft)" : "var(--ink)" }}>{lesson.title.hanzi}</span>
+        <span className="block text-xs" style={{ color: state === "current" ? "var(--seal)" : "var(--ink-soft)", fontWeight: state === "current" ? 600 : 400 }}>
+          {state === "current" ? "Up next" : state === "outline" ? `Lesson ${lesson.number} · outline` : `Lesson ${lesson.number}`}
+        </span>
+      </span>
     </Link>
   );
 }
 
-// ─── Small components ────────────────────────────────────────────────────────
-
-function Section({ title, children }: { title: string; children: React.ReactNode }) {
+function CardsIcon() {
   return (
-    <div>
-      <div className="flex items-center gap-3 mb-3">
-        <div className="flex-1 h-px" style={{ background: "var(--border-subtle)" }} />
-        <span className="text-xs tracking-widest uppercase" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
-          {title}
-        </span>
-        <div className="flex-1 h-px" style={{ background: "var(--border-subtle)" }} />
-      </div>
-      {children}
-    </div>
-  );
-}
-
-function StatCard({ value, label, color, clickable, highlight }: {
-  value: number; label: string; color: string; clickable?: boolean; highlight?: boolean;
-}) {
-  return (
-    <div
-      className="rounded-xl p-4 transition-all"
-      style={{
-        background: highlight ? "rgba(196,133,122,0.06)" : "var(--bg-secondary)",
-        border: highlight ? "1px solid rgba(196,133,122,0.4)" : "1px solid var(--border-subtle)",
-        cursor: clickable ? "pointer" : "default",
-      }}
-    >
-      <div className="text-2xl sm:text-3xl font-bold mb-1" style={{ color, fontFamily: "Cormorant Garamond, serif" }}>{value}</div>
-      <div className="text-xs" style={{ color: "var(--text-muted)" }}>{label}</div>
-    </div>
-  );
-}
-
-function TypeBreakdownCard({ label, stats, href }: { label: string; stats: TypeStats; href: string }) {
-  return (
-    <Link
-      href={href}
-      className="block rounded-xl p-4"
-      style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}
-    >
-      <div className="flex items-baseline justify-between mb-3">
-        <span className="text-sm" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.05em" }}>
-          {label}
-        </span>
-        <span className="text-xs" style={{ color: stats.due_now > 0 ? "var(--accent-rose)" : "var(--text-muted)" }}>
-          {stats.due_now} due · {stats.total} total
-        </span>
-      </div>
-      <BoxStrip boxes={stats.boxes} newCount={stats.new_total} />
-    </Link>
-  );
-}
-
-function CoverageCard({ level, block }: { level: number; block: CoverageBlock }) {
-  return (
-    <div className="rounded-xl p-4" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
-      <div className="flex items-baseline justify-between mb-2">
-        <span className="text-sm font-semibold" style={{ color: "var(--text-primary)", fontFamily: "Cormorant Garamond, serif" }}>
-          HSK {level}
-        </span>
-        <span className="text-sm font-bold" style={{ color: "var(--accent-gold)" }}>{block.pct}%</span>
-      </div>
-      <div className="progress-ink mb-2">
-        <div className="progress-ink-fill" style={{ width: `${block.pct}%` }} />
-      </div>
-      <div className="text-xs" style={{ color: "var(--text-muted)" }}>
-        {block.mature} mastered · {block.studied} studied · {block.total} total
-      </div>
-    </div>
-  );
-}
-
-function LevelCard({ level, authored, total }: { level: HSKLevel; authored: number; total: number }) {
-  const pct = total > 0 ? Math.round((authored / total) * 100) : 0;
-  return (
-    <div
-      className="rounded-xl p-4 transition-all"
-      style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}
-    >
-      <div className="flex items-center justify-between mb-2">
-        <span className="text-sm font-semibold" style={{ color: "var(--text-primary)", fontFamily: "Cormorant Garamond, serif" }}>
-          HSK {level}
-        </span>
-        <span className="text-sm font-bold" style={{ color: "var(--accent-gold)" }}>{authored}/{total}</span>
-      </div>
-      <div className="progress-ink mb-2">
-        <div className="progress-ink-fill" style={{ width: `${pct}%` }} />
-      </div>
-      <div className="text-xs" style={{ color: "var(--text-muted)" }}>
-        {authored === 0 ? "Coming soon" : `${total} lessons`}
-      </div>
-    </div>
-  );
-}
-
-function QuickAction({ href, title, sub, highlight }: { href: string; title: string; sub: string; highlight?: boolean }) {
-  return (
-    <Link
-      href={href}
-      className="block rounded-xl p-4 transition-all"
-      style={{
-        background: highlight ? "rgba(196,133,122,0.06)" : "var(--bg-secondary)",
-        border: highlight ? "1px solid rgba(196,133,122,0.4)" : "1px solid var(--border-subtle)",
-      }}
-    >
-      <div className="font-semibold text-sm mb-1" style={{ color: highlight ? "var(--accent-rose)" : "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>
-        {title}
-      </div>
-      <div className="text-xs" style={{ color: "var(--text-muted)" }}>{sub}</div>
-    </Link>
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+      <rect x="4" y="5" width="13" height="16" rx="2" /><path d="M8 3h11a1 1 0 0 1 1 1v14" />
+    </svg>
   );
 }

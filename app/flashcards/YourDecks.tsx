@@ -113,7 +113,7 @@ export default function YourDecks() {
                 type="submit"
                 disabled={saving || !name.trim()}
                 className="text-xs px-3 rounded-lg"
-                style={{ background: "var(--accent-gold)", color: "var(--accent-crane-white)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.05em", opacity: saving || !name.trim() ? 0.5 : 1 }}
+                style={{ background: "var(--accent-gold)", color: "var(--accent-crane-white)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.05em", filter: saving || !name.trim() ? "var(--dim-filter)" : undefined }}
               >
                 {saving ? "Creating…" : "Create"}
               </button>

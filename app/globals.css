@@ -20,7 +20,7 @@
 
   /* Accents */
   --color-gold: #A23A4A;            /* primary accent → seal crimson */
-  --color-gold-dim: rgba(162, 58, 74, 0.12);
+  --color-gold-dim: #EAD6CF;
   --color-rose-antique: #4A788F;    /* secondary → seigaiha blue */
   --color-crane: #F4EAD7;
   --color-ink: #2A2620;
@@ -49,9 +49,20 @@
   --ink-soft: #5A5142;
   --ink-faint: #8C8268;
 
+  /* Solid tints. The app uses no transparency: each lighter shade of an
+     accent is that accent mixed onto --paper-3, as a solid colour. */
+  --seal-tint: #F0E3DA;
+  --seal-soft: #EAD6CF;
+  --seal-line: #D19FA0;
+  --wave-tint: #E9E8DF;
+  --wave-soft: #DDE0D9;
+  --wave-line: #A9BBBF;
+  /* Dimmed / disabled look (instead of opacity): a lighter solid grey. */
+  --dim-filter: grayscale(1) contrast(0.55) brightness(1.2);
+
   /* legacy aliases — keep names, point at new palette */
   --bg-primary: var(--paper);
-  --bg-secondary: rgba(247, 242, 230, 0.92);   /* translucent cream: lets backdrop show through */
+  --bg-secondary: var(--paper-3);
   --bg-parchment: var(--paper-3);
   --bg-parchment-dark: var(--paper-edge);
   --accent-gold: var(--seal);                  /* primary accent */
@@ -62,8 +73,8 @@
   --text-parchment: var(--ink);
   --text-muted: var(--ink-faint);
   --text-gold: var(--seal);
-  --border-subtle: rgba(60, 48, 30, 0.16);
-  --shadow-ink: rgba(40, 30, 16, 0.18);
+  --border-subtle: #DBD5C8;
+  --shadow-ink: var(--paper-edge);
 }
 
 /* ─── Base ─── */
@@ -72,15 +83,13 @@
    12pt (16px) to 15pt (20px); spacing tied to rem grows proportionally. */
 html { font-size: 20px; }
 
-/* Default any button to 80% opacity, lift to 100% on hover. Any button
-   that sets opacity inline (e.g. the disabled-state opacity:0.4 dimming
-   in /review and elsewhere) overrides this via specificity. */
+/* Buttons are fully opaque; disabled ones turn a lighter solid grey. */
 button {
-  opacity: 0.8;
-  transition: opacity 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
+  transition: transform 0.1s ease, box-shadow 0.15s ease, filter 0.15s ease;
 }
-button:hover:not(:disabled) {
-  opacity: 1;
+button:disabled {
+  filter: var(--dim-filter);
+  cursor: not-allowed;
 }
 
 /* Press feedback on every button (and button-styled links): a small sink
@@ -89,9 +98,8 @@ button:hover:not(:disabled) {
 button:active:not(:disabled),
 a.rounded-xl:active,
 a.rounded-lg:active {
-  opacity: 1;
   transform: scale(0.96);
-  box-shadow: inset 0 0 0 100vmax rgba(201, 168, 76, 0.22);
+  box-shadow: inset 0 0 0 100vmax var(--seal-soft);
 }
 button, a.rounded-xl, a.rounded-lg {
   -webkit-tap-highlight-color: transparent;
@@ -113,33 +121,9 @@ body {
   color: var(--text-primary);
   font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
-  /* subtle paper grain (replaces the navy chrysanthemum tile) */
-  background-image:
-    radial-gradient(circle at 14% 6%, rgba(255,255,255,0.45), transparent 32%),
-    radial-gradient(circle at 90% 90%, rgba(150,130,90,0.07), transparent 44%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
   min-height: 100vh;
 }
 
-/* ─── Full-page blossom backdrop ───
-   A real watercolor scan blended INTO the paper (white knocked out +
-   `multiply`) so the whole app reads as one Chinese-painting scroll.
-   Cards use the translucent --bg-secondary so it shows through faintly. */
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  background-image: url("/ink/blossom.png");
-  background-repeat: no-repeat;
-  background-position: right -6% top 6%;
-  background-size: min(1150px, 82%) auto;
-  mix-blend-mode: multiply;
-  opacity: 0.65;
-  -webkit-mask-image: radial-gradient(125% 115% at 80% 20%, #000 42%, transparent 80%);
-  mask-image: radial-gradient(125% 115% at 80% 20%, #000 42%, transparent 80%);
-}
 /* keep all real content above the backdrop. Unlayered, so it beats Tailwind's
    `fixed` / `sticky` utilities: skip those (they set their own z-index), or the
    sticky nav scrolls away and the mobile menu drops into the page flow. */
@@ -159,7 +143,6 @@ body > :not(.fixed, .sticky) { position: relative; z-index: 1; }
       var(--wave) 45% 49%, transparent 49% 67%, var(--wave) 67% 71%, transparent 71%);
   background-size: 28px 28px;
   background-position: 0 0, 14px 14px;
-  opacity: 0.8;
 }
 .seigaiha-band.flip { transform: scaleY(-1); }
 
@@ -186,17 +169,7 @@ body > :not(.fixed, .sticky) { position: relative; z-index: 1; }
   justify-content: center;
   position: relative;
   padding: 1.5rem;
-  box-shadow:
-    0 0 56px rgba(162, 58, 74, 0.25),
-    inset 0 0 42px rgba(0,0,0,0.18),
-    inset 0 0 0 2px rgba(247, 240, 226, 0.28);
-}
-.moon-circle::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  border-radius: 50%;
-  background: radial-gradient(circle at 35% 35%, rgba(255,255,255,0.10) 0%, transparent 60%);
+  box-shadow: 0 8px 0 var(--seal-deep);
 }
 
 /* ─── Parchment panel / card backs ─── */
@@ -222,7 +195,7 @@ body > :not(.fixed, .sticky) { position: relative; z-index: 1; }
 .btn-gold:hover {
   background: var(--seal);
   color: #F4EAD7;
-  box-shadow: 0 6px 16px rgba(162, 58, 74, 0.28);
+  box-shadow: 0 4px 0 var(--seal-deep);
 }
 
 /* ─── Card flip ─── */
@@ -235,7 +208,7 @@ body > :not(.fixed, .sticky) { position: relative; z-index: 1; }
 /* ─── Animations ─── */
 @keyframes float-crane { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
 @keyframes drift-cloud { 0%,100% { transform: translateX(0) translateY(0); } 50% { transform: translateX(4px) translateY(-2px); } }
-@keyframes fade-up { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-up { from { transform: translateY(16px); } to { transform: translateY(0); } }
 @keyframes brush-fill { from { width: 0%; } to { width: var(--fill-pct); } }
 @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
 .animate-float   { animation: float-crane 4s ease-in-out infinite; }
@@ -244,11 +217,11 @@ body > :not(.fixed, .sticky) { position: relative; z-index: 1; }
 .animate-spin    { animation: spin 1s linear infinite; }
 
 /* ─── Hover glow ─── */
-.hover-glow:hover { box-shadow: 0 6px 16px rgba(162, 58, 74, 0.22); }
+.hover-glow:hover { box-shadow: 0 4px 0 var(--paper-edge); }
 
 /* ─── Input — parchment style ─── */
 .input-parchment {
-  background: rgba(247, 242, 230, 0.7);
+  background: var(--paper-3);
   color: var(--ink);
   border: none;
   border-bottom: 1.5px solid var(--seal);
@@ -259,12 +232,12 @@ body > :not(.fixed, .sticky) { position: relative; z-index: 1; }
   transition: border-color 0.2s, box-shadow 0.2s;
 }
 .input-parchment::placeholder { color: var(--ink-faint); }
-.input-parchment:focus { border-bottom-color: var(--seal-deep); box-shadow: 0 2px 8px rgba(162,58,74,0.18); }
+.input-parchment:focus { border-bottom-color: var(--seal-deep); box-shadow: 0 2px 0 var(--seal-soft); }
 
 /* ─── Badge / tag — was .badge-gold ─── */
 .badge-gold {
-  background: rgba(162, 58, 74, 0.10);
-  border: 1px solid rgba(162, 58, 74, 0.28);
+  background: var(--seal-tint);
+  border: 1px solid var(--seal-line);
   color: var(--seal-deep);
   font-family: var(--font-heading);
   font-size: 0.65rem;
@@ -277,13 +250,13 @@ body > :not(.fixed, .sticky) { position: relative; z-index: 1; }
 /* ─── Ink-brush progress bar (now a blue ink wash) ─── */
 .progress-ink {
   height: 5px;
-  background: rgba(60, 48, 30, 0.12);
+  background: var(--paper-edge);
   border-radius: 3px;
   overflow: hidden;
 }
 .progress-ink-fill {
   height: 100%;
-  background: linear-gradient(90deg, var(--wave-deep), var(--wave));
+  background: var(--wave);
   border-radius: 3px;
   transition: width 0.7s cubic-bezier(0.4, 0, 0.2, 1);
 }

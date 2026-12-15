@@ -36,7 +36,7 @@ export default function HanziQuiz({ char, size = 280, onComplete, resetKey = 0 }
           showCharacter: false,
           showOutline: true,
           strokeColor: "#A23A4A",
-          outlineColor: "rgba(60,48,30,0.22)",
+          outlineColor: "#CFC6B4",
           drawingColor: "#4A788F",
           drawingWidth: 30,
           highlightColor: "#A23A4A",

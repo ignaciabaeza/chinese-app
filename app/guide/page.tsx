@@ -237,7 +237,7 @@ function Step({ n, title, children }: { n: number; title: string; children: Reac
 
 function Callout({ children }: { children: React.ReactNode }) {
   return (
-    <div className="mt-4 rounded-lg px-4 py-3 text-xs leading-relaxed" style={{ background: "rgba(201,168,76,0.06)", border: "1px solid rgba(201,168,76,0.3)", ...muted }}>
+    <div className="mt-4 rounded-lg px-4 py-3 text-xs leading-relaxed" style={{ background: "var(--seal-tint)", border: "1px solid var(--seal-line)", ...muted }}>
       {children}
     </div>
   );
