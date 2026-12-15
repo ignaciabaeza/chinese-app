@@ -37,30 +37,24 @@ export default function KnowButtons({
   useEffect(() => () => window.clearTimeout(timer.current), []);
 
   const buttons = [
-    { id: "miss", label: "Don't know", key: "1", color: "var(--accent-rose)", onClick: onMiss },
-    { id: "know", label: "Know it",    key: "2", color: "var(--accent-gold)", onClick: onKnow },
+    { id: "miss", label: "Don't know", key: "1", fill: "bg-orange", onClick: onMiss },
+    { id: "know", label: "Know it",    key: "2", fill: "bg-lime",   onClick: onKnow },
   ] as const;
   return (
-    <div className="grid grid-cols-2 gap-2">
+    <div className="grid grid-cols-2 gap-3">
       {buttons.map((b) => {
-        const filled = suggested === b.id || flash === b.id;
+        const lit = suggested === b.id || flash === b.id;
         return (
           <button
             key={b.id}
             onClick={() => { light(b.id); b.onClick(); }}
             disabled={disabled}
-            className={`py-3 rounded-xl text-sm font-semibold transition-all${flash === b.id ? " know-flash" : ""}`}
-            style={{
-              filter: disabled && flash !== b.id ? "var(--dim-filter)" : "none",
-              background: filled ? b.color : "transparent",
-              border: `1.5px solid ${b.color}`,
-              color: filled ? "var(--bg-parchment)" : b.color,
-              fontFamily: "var(--font-raleway), Verdana, sans-serif",
-              letterSpacing: "0.05em",
-            }}
+            aria-keyshortcuts={b.key}
+            className={`min-h-[60px] rounded-full ${b.fill} text-[17px] font-bold text-on-color${flash === b.id ? " know-flash" : ""}${lit ? " outline outline-[3px] outline-offset-[3px] outline-ink" : ""}`}
+            style={{ filter: disabled && flash !== b.id ? "var(--dim-filter)" : "none" }}
           >
-            <div>{b.label}</div>
-            <div className="text-xs mt-0.5">[{b.key}]</div>
+            {b.label}
+            <span className="sr-only"> (key {b.key})</span>
           </button>
         );
       })}

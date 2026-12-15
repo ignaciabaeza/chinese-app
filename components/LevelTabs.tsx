@@ -4,27 +4,20 @@ import { STUDY_LEVELS, type StudyLevel } from "@/lib/leitner-rules";
 
 export type LevelChoice = "all" | StudyLevel;
 
-/** All · HSK 1 … HSK 5 tabs, for study pages that filter by HSK level. */
+/** All · HSK 1 … HSK 5 pills for study pages that filter by HSK level. Active pill is lime. */
 export default function LevelTabs({ value, onChange }: { value: LevelChoice; onChange: (l: LevelChoice) => void }) {
   const items: LevelChoice[] = ["all", ...STUDY_LEVELS];
   return (
-    <div className="grid gap-1 p-1 rounded-xl"
-         style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)", gridTemplateColumns: `repeat(${items.length}, minmax(0,1fr))` }}>
+    <div role="radiogroup" aria-label="HSK level" className="flex gap-2 overflow-x-auto pb-1">
       {items.map((l) => {
         const active = l === value;
         return (
           <button
             key={String(l)}
+            role="radio"
+            aria-checked={active}
             onClick={() => onChange(l)}
-            className="py-2 rounded-lg text-xs"
-            style={{
-              background: active ? "var(--seal-soft)" : "transparent",
-              color: active ? "var(--accent-gold)" : "var(--text-muted)",
-              fontFamily: "var(--font-raleway), Verdana, sans-serif",
-              letterSpacing: "0.08em",
-              textTransform: "uppercase",
-              cursor: "pointer",
-            }}
+            className={`min-h-[44px] flex-1 whitespace-nowrap rounded-full px-4 text-[14px] font-bold ${active ? "bg-lime text-on-color" : "bg-surface text-ink"}`}
           >
             {l === "all" ? "All" : `HSK ${l}`}
           </button>

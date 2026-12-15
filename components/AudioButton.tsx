@@ -37,8 +37,9 @@ export default function AudioButton({ src, autoPlay = false, size = "md", label,
     if (autoPlay && src) play();
   }, [autoPlay, src, play]);
 
-  const px = size === "sm" ? 28 : size === "lg" ? 48 : 36;
-  const iconPx = size === "sm" ? 12 : size === "lg" ? 20 : 14;
+  // 44 px minimum touch target; "sm" keeps a 44 px hit area around a smaller disc.
+  const px = size === "sm" ? 36 : size === "lg" ? 56 : 44;
+  const iconPx = size === "sm" ? 14 : size === "lg" ? 24 : 18;
 
   return (
     <button
@@ -46,19 +47,17 @@ export default function AudioButton({ src, autoPlay = false, size = "md", label,
       onClick={(e) => { e.stopPropagation(); play(); }}
       aria-label={label ?? "Play audio"}
       title={label ?? "Play audio"}
-      className={className}
+      className={`${className ?? ""} ${playing ? "bg-lilac text-on-color" : "bg-surface text-ink hover:bg-line"}`}
       style={{
         width: px,
         height: px,
+        minWidth: 44,
+        minHeight: 44,
         borderRadius: "50%",
-        background: playing ? "var(--accent-gold)" : "transparent",
-        border: "1.5px solid var(--accent-gold)",
-        color: playing ? "var(--bg-parchment)" : "var(--accent-gold)",
         display: "inline-flex",
         alignItems: "center",
         justifyContent: "center",
         cursor: "pointer",
-        transition: "background 0.15s, color 0.15s",
         flexShrink: 0,
       }}
     >
