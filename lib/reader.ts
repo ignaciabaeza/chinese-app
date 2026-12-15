@@ -5,6 +5,7 @@
 import "server-only";
 import { pool } from "@/lib/db";
 import { knowledgeFromBox, type KnowledgeState as BoxKnowledge } from "@/lib/leitner-rules";
+import { getLessonsByLevel } from "@/lib/content";
 
 export type Segment = { t: string; w?: number; p?: true };
 
@@ -60,6 +61,62 @@ export async function getText(id: number, userId: string | null): Promise<FullTe
     [id, userId],
   );
   return rows[0] ?? null;
+}
+
+// ─── Pinyin ──────────────────────────────────────────────────────────────────
+
+const HAN = /\p{Script=Han}/u;
+
+/** hanzi → pinyin for every lesson word and proper noun (HSK 1–4), built once. */
+let lessonReadings: Map<string, string> | null = null;
+function getLessonReadings(): Map<string, string> {
+  if (lessonReadings) return lessonReadings;
+  const m = new Map<string, string>();
+  for (const level of [1, 2, 3, 4] as const) {
+    for (const lesson of getLessonsByLevel(level)) {
+      for (const t of lesson.texts ?? []) {
+        for (const w of [...t.newWords, ...(t.properNouns ?? [])]) {
+          if (!m.has(w.hanzi)) m.set(w.hanzi, w.pinyin);
+        }
+      }
+    }
+  }
+  lessonReadings = m;
+  return m;
+}
+
+/**
+ * Pinyin for each segment (null for punctuation, spaces and non-Chinese).
+ * Words matched to the dictionary use their `words.pinyin` reading. Tokens
+ * the dictionary lacks (names, 你好…) use the lesson word / proper-noun
+ * reading, else are read character by character from single-character
+ * `words` rows; if a character has no reading the token gets none.
+ */
+export async function getSegmentPinyin(segments: Segment[]): Promise<(string | null)[]> {
+  const wordIds = Array.from(new Set(segments.filter((s) => s.w).map((s) => s.w!)));
+  const lessonWords = getLessonReadings();
+  const chars = Array.from(new Set(
+    segments.filter((s) => !s.p && !s.w && !lessonWords.has(s.t)).flatMap((s) => Array.from(s.t).filter((c) => HAN.test(c))),
+  ));
+  const [byId, byChar] = await Promise.all([
+    wordIds.length
+      ? pool.query<{ id: number; pinyin: string }>("SELECT id, pinyin FROM words WHERE id = ANY($1::int[])", [wordIds])
+      : Promise.resolve({ rows: [] as { id: number; pinyin: string }[] }),
+    chars.length
+      ? pool.query<{ simplified: string; pinyin: string }>("SELECT simplified, pinyin FROM words WHERE simplified = ANY($1::text[])", [chars])
+      : Promise.resolve({ rows: [] as { simplified: string; pinyin: string }[] }),
+  ]);
+  const idPinyin = new Map(byId.rows.map((r) => [r.id, r.pinyin]));
+  const charPinyin = new Map(byChar.rows.map((r) => [r.simplified, r.pinyin]));
+  return segments.map((s) => {
+    if (s.p) return null;
+    if (s.w) return idPinyin.get(s.w) ?? null;
+    if (!HAN.test(s.t)) return null;
+    const lesson = getLessonReadings().get(s.t);
+    if (lesson) return lesson;
+    const read = Array.from(s.t).map((c) => (HAN.test(c) ? charPinyin.get(c) : c));
+    return read.every((r) => r !== undefined) ? read.join("") : null;
+  });
 }
 
 // ─── Knowledge state ─────────────────────────────────────────────────────────

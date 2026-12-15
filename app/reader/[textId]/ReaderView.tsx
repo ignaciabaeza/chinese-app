@@ -21,11 +21,13 @@ interface WordLookup {
 
 interface Props {
   segments: Segment[];
+  /** Reading per segment, same order as `segments` (null = punctuation etc.). */
+  pinyin: (string | null)[];
   initialKnowledge: Record<number, string>;
   signedIn: boolean;
 }
 
-export default function ReaderView({ segments, initialKnowledge, signedIn }: Props) {
+export default function ReaderView({ segments, pinyin, initialKnowledge, signedIn }: Props) {
   const [showPinyin, setShowPinyin] = useState(false);
   const [active, setActive] = useState<{ wordId: number; anchor: DOMRect } | null>(null);
   const [knowledge, setKnowledge] = useState(initialKnowledge);
@@ -42,17 +44,18 @@ export default function ReaderView({ segments, initialKnowledge, signedIn }: Pro
     setActive({ wordId, anchor: rect });
   }, []);
 
-  // Render: break into paragraphs on \n\n
-  const paragraphs: Segment[][] = [];
-  let current: Segment[] = [];
-  for (const s of segments) {
+  // Render: break into paragraphs on \n\n. Each item keeps its reading.
+  type Item = { seg: Segment; py: string | null };
+  const paragraphs: Item[][] = [];
+  let current: Item[] = [];
+  segments.forEach((s, i) => {
     if (s.t === "\n\n" || (s.p && s.t.includes("\n\n"))) {
       if (current.length) paragraphs.push(current);
       current = [];
-      continue;
+      return;
     }
-    current.push(s);
-  }
+    current.push({ seg: s, py: pinyin[i] ?? null });
+  });
   if (current.length) paragraphs.push(current);
 
   return (
@@ -83,20 +86,23 @@ export default function ReaderView({ segments, initialKnowledge, signedIn }: Pro
       >
         {paragraphs.map((para, i) => (
           <p key={i} className="mb-3 whitespace-pre-wrap break-words" style={{ lineHeight: showPinyin ? 2.4 : 1.7 }}>
-            {para.map((seg, j) => {
-              if (seg.p) return <span key={j}>{seg.t}</span>;
-              if (!seg.w) {
-                return <span key={j} className="text-ink-soft">{seg.t}</span>;
-              }
-              const k = knowledge[seg.w] ?? "unknown";
-              return (
+            {para.map(({ seg, py }, j) => {
+              let node: React.ReactNode;
+              if (seg.p) node = <span>{seg.t}</span>;
+              else if (!seg.w) node = <span className="text-ink-soft">{seg.t}</span>;
+              else node = (
                 <Word
-                  key={j}
                   segment={seg}
-                  state={k}
+                  state={knowledge[seg.w] ?? "unknown"}
                   onClick={(e) => onWordClick(e, seg.w!)}
                 />
               );
+              // Pinyin sits above each word as ruby text. The inline-block span
+              // stops Chrome from spreading the reading across the word, which
+              // splits a leading "Ā" into "A ¯".
+              return showPinyin && py
+                ? <ruby key={j} className="mx-[2px]">{node}<rt lang="zh-Latn-pinyin" className="font-pinyin text-[13px] font-semibold not-italic text-lilac"><span className="inline-block">{py}</span></rt></ruby>
+                : <span key={j}>{node}</span>;
             })}
           </p>
         ))}
