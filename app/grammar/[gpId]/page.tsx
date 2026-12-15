@@ -24,7 +24,7 @@ export default async function GrammarDetailPage({
   const scrambleViable = scrambleTokens.length >= 2 && scrambleTokens.length <= 10;
 
   return (
-    <div className="mx-auto max-w-[1200px] space-y-8 animate-fade-up">
+    <div className="mx-auto w-full space-y-8 animate-fade-up">
       <div>
         <Link href="/grammar" className="inline-flex min-h-[44px] items-center gap-2 text-[15px] font-bold text-ink-soft hover:text-ink">
           <span className="rotate-180"><Arrow size={16} /></span> Grammar

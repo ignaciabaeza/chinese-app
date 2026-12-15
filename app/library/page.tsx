@@ -34,7 +34,7 @@ export default function LibraryPage() {
   }, [user, loading]);
 
   return (
-    <div className="mx-auto flex max-w-[1200px] flex-col gap-5 md:gap-8">
+    <div className="mx-auto flex w-full flex-col gap-5 md:gap-8">
       <section className="grid items-end overflow-hidden md:grid-cols-2 md:rounded-hero md:bg-lilac md:px-10 md:pt-10 md:text-on-color">
         <div className="flex flex-col gap-4 md:gap-6 md:self-center md:pb-10">
           <h1 className="font-display text-[36px] leading-[1.1] md:text-[56px]">Library</h1>

@@ -12,7 +12,7 @@ export default function GrammarPage() {
   const levels = Array.from(byLevel.keys()).sort();
 
   return (
-    <div className="mx-auto max-w-[1200px] space-y-8 animate-fade-up">
+    <div className="mx-auto w-full space-y-8 animate-fade-up">
       <div>
         <h1 className="font-display text-[36px] leading-[1.1] md:text-[56px]">Grammar</h1>
         <p className="mt-1 text-[16px] text-ink-soft md:mt-3 md:text-[18px]">

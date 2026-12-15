@@ -25,7 +25,7 @@ export default function MePage() {
   }
 
   return (
-    <div className="mx-auto flex max-w-[1200px] flex-col gap-3 md:gap-6">
+    <div className="mx-auto flex w-full flex-col gap-3 md:gap-6">
       <section className="grid items-end overflow-hidden rounded-card bg-orange text-on-color md:grid-cols-2 md:rounded-hero">
         <div className="flex flex-col gap-3 p-[18px] pb-0 md:gap-5 md:self-center md:p-10">
           <h1 className="font-display text-[36px] leading-[1.1] md:text-[56px]">Me</h1>

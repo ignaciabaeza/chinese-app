@@ -118,7 +118,7 @@ export default function DeckEditorPage() {
 
   if (!user) {
     return (
-      <div className="mx-auto max-w-[680px] animate-fade-up">
+      <div className="mx-auto max-w-[680px] md:max-w-none animate-fade-up">
         <EmptyState
           title="Your decks"
           text="Sign in to edit your decks."
@@ -131,18 +131,18 @@ export default function DeckEditorPage() {
 
   if (loadError) {
     return (
-      <div className="mx-auto max-w-[680px] space-y-4 animate-fade-up">
+      <div className="mx-auto max-w-[680px] md:max-w-none space-y-4 animate-fade-up">
         <Notice kind="error">{loadError}</Notice>
         <Link href="/flashcards" className={LINK}><span className="rotate-180"><Arrow size={16} /></span> Back to flashcards</Link>
       </div>
     );
   }
 
-  if (!deck) return <div className="mx-auto max-w-[680px]"><SkeletonCard lines={3} /></div>;
+  if (!deck) return <div className="mx-auto max-w-[680px] md:max-w-none"><SkeletonCard lines={3} /></div>;
   const inDeck = new Set(deck.cards.flatMap((c) => (c.word_id != null ? [c.word_id] : [])));
 
   return (
-    <div className="mx-auto max-w-[680px] space-y-6 animate-fade-up">
+    <div className="mx-auto max-w-[680px] md:max-w-none space-y-6 animate-fade-up">
       <Header deck={deck} onRename={rename} onDelete={remove} />
 
       {error && <Notice kind="error">{error}</Notice>}

@@ -12,7 +12,7 @@ const LINK = "font-bold text-lilac underline underline-offset-4";
 
 export default function GuidePage() {
   return (
-    <div className="mx-auto max-w-[760px] space-y-6 animate-fade-up">
+    <div className="mx-auto max-w-[760px] md:max-w-none space-y-6 animate-fade-up">
       <div>
         <h1 className="font-display text-[36px] leading-[1.1] md:text-[56px]">How to use <span lang="zh-CN" className="font-hanzi font-bold">汉语学习</span></h1>
         <p className="mt-1 text-[16px] text-ink-soft md:mt-3 md:text-[18px]">

@@ -97,7 +97,7 @@ export default function Navigation() {
   if (pathname === "/auth") {
     return (
       <header className="sticky top-0 z-50 bg-paper">
-        <div className="mx-auto flex h-[60px] max-w-[1248px] items-center px-4 sm:px-6 md:h-[72px]"><Logo /></div>
+        <div className="mx-auto flex h-[60px] w-full items-center px-4 sm:px-6 md:h-[72px]"><Logo /></div>
       </header>
     );
   }
@@ -105,7 +105,7 @@ export default function Navigation() {
   return (
     <>
       <header className="sticky top-0 z-50 bg-paper">
-        <div className="mx-auto flex h-[60px] md:h-[72px] max-w-[1248px] items-center justify-between gap-3 px-4 sm:px-6">
+        <div className="mx-auto flex h-[60px] md:h-[72px] w-full items-center justify-between gap-3 px-4 sm:px-6">
           <Logo />
 
           <nav aria-label="Main" className="hidden items-center gap-1 md:flex">

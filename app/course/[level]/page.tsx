@@ -16,7 +16,7 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
   for (let i = 0; i < summaries.length; i += 5) units.push(summaries.slice(i, i + 5));
 
   return (
-    <div className="mx-auto flex max-w-[1200px] flex-col gap-5 animate-fade-up md:gap-8">
+    <div className="mx-auto flex w-full flex-col gap-5 animate-fade-up md:gap-8">
       <div>
         <Link href="/course" className="inline-flex min-h-[44px] items-center gap-2 text-[15px] font-bold text-ink-soft">
           <span className="rotate-180"><Arrow size={16} /></span> All levels

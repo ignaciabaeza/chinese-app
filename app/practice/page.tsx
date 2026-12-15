@@ -14,7 +14,7 @@ export default function PracticePage() {
   const writingDue = dash?.writing.due_now ?? 0;
 
   return (
-    <div className="mx-auto flex max-w-[1200px] flex-col gap-3.5 md:gap-6">
+    <div className="mx-auto flex w-full flex-col gap-3.5 md:gap-6">
       <div>
         <h1 className="font-display text-[36px] leading-[1.1] md:text-[56px]">Practice</h1>
         <p className="mt-1 text-[16px] text-ink-soft md:mt-3 md:text-[18px]">Review what&apos;s due first, then drill</p>

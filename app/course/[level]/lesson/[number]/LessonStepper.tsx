@@ -8,6 +8,7 @@ import PracticeStep, { type LessonExtras } from "./PracticeStep";
 import { PainterIllustration } from "@/components/Illustrations";
 import { Notice } from "@/components/StudyScreens";
 import { Arrow, Button, ButtonLink, CheckIcon, StudyShell, StudyTopBar } from "@/components/ui";
+import { useLessonPinyin } from "@/lib/use-lesson-pinyin";
 
 const STEPS: { key: StepKey; label: string; description: string }[] = [
   { key: "listen",  label: "Listen",  description: "Hear the dialogue first, text hidden." },
@@ -33,6 +34,10 @@ export default function LessonStepper({ level, number, detail, initialProgress, 
   const [completed, setCompleted] = useState<Set<StepKey>>(new Set(initialProgress));
   const [words, setWords] = useState<LessonWord[]>(detail.words);
   const [saveError, setSaveError] = useState(false);
+  // One pinyin switch for the whole lesson (default on for HSK 1–2, off from
+  // HSK 3; remembered per level). English is a Read-step switch only.
+  const [showPinyin, setShowPinyin] = useLessonPinyin(level);
+  const [showEnglish, setShowEnglish] = useState(true);
 
   // Persist step completion to the server every time the user advances past
   // a step. Signed-out users only get the in-page stamp. If the save fails,
@@ -114,26 +119,39 @@ export default function LessonStepper({ level, number, detail, initialProgress, 
         {activeIdx === 0 && <div className="mx-auto -mb-px w-[260px]"><PainterIllustration label="" /></div>}
       </div>
 
+      {/* Text switches: pinyin on every step with Chinese text, English on Read. */}
+      {step.key !== "done" && (
+        <div className="mt-4 flex flex-wrap items-center gap-2">
+          <Chip on={showPinyin} onChange={setShowPinyin}>Pinyin</Chip>
+          {step.key === "read" && <Chip on={showEnglish} onChange={setShowEnglish}>English</Chip>}
+          {step.key === "read" && readerTextId && (
+            <Link href={`/reader/${readerTextId}`} className="ml-auto inline-flex min-h-[44px] items-center gap-1 text-[14px] font-bold text-lilac">
+              Open in Reader <Arrow size={16} />
+            </Link>
+          )}
+        </div>
+      )}
+
       {/* Step body */}
       <div className="mt-4">
-        {step.key === "listen"  && <ListenStep detail={detail} />}
-        {step.key === "read"    && <ReadStep detail={detail} readerTextId={readerTextId} />}
-        {step.key === "vocab"   && <VocabStep level={level} number={number} words={words} setWords={setWords} signedIn={signedIn} />}
-        {step.key === "grammar" && <GrammarStep detail={detail} />}
-        {step.key === "practice" && <PracticeStep extras={extras} />}
+        {step.key === "listen"  && <ListenStep detail={detail} showPinyin={showPinyin} />}
+        {step.key === "read"    && <ReadStep detail={detail} showPinyin={showPinyin} showEnglish={showEnglish} />}
+        {step.key === "vocab"   && <VocabStep level={level} number={number} words={words} setWords={setWords} signedIn={signedIn} showPinyin={showPinyin} />}
+        {step.key === "grammar" && <GrammarStep detail={detail} showPinyin={showPinyin} />}
+        {step.key === "practice" && <PracticeStep extras={extras} showPinyin={showPinyin} />}
         {step.key === "done"    && <DoneStep detail={detail} completed={completed} words={words} />}
       </div>
 
       {/* Previous / Continue */}
-      <div className="mt-6 flex items-center gap-3">
+      <div className="mt-6 flex items-center gap-3 md:justify-between">
         <Button tone="quiet" onClick={() => goTo(activeIdx - 1)} disabled={activeIdx === 0} aria-label="Previous step" className="!px-5">
           <span className="rotate-180"><Arrow /></span>
         </Button>
         {!last && (
-          <Button onClick={advance} className="flex-1">Continue <Arrow /></Button>
+          <Button onClick={advance} className="flex-1 md:min-w-[320px] md:flex-none">Continue <Arrow /></Button>
         )}
         {last && (
-          <ButtonLink href="/" className="flex-1">Back to Learn <Arrow /></ButtonLink>
+          <ButtonLink href="/" className="flex-1 md:min-w-[320px] md:flex-none">Back to Learn <Arrow /></ButtonLink>
         )}
       </div>
     </StudyShell>
@@ -142,7 +160,7 @@ export default function LessonStepper({ level, number, detail, initialProgress, 
 
 // ─── Steps ───────────────────────────────────────────────────────────────────
 
-function ListenStep({ detail }: { detail: LessonDetail }) {
+function ListenStep({ detail, showPinyin }: { detail: LessonDetail; showPinyin: boolean }) {
   const [revealed, setRevealed] = useState(false);
   const [playingLineId, setPlayingLineId] = useState<number | null>(null);
   const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -221,12 +239,13 @@ function ListenStep({ detail }: { detail: LessonDetail }) {
         </div>
       )}
 
-      <div className="space-y-3">
+      <div className="grid items-start gap-3 lg:grid-cols-2">
         {detail.dialogues.map((d) => (
           <DialogueListenCard
             key={d.id}
             dialogue={d}
             revealed={revealed}
+            showPinyin={showPinyin}
             playingLineId={playingLineId}
             onPlaySituation={() => playSequence(d.lines.filter((l) => l.audio_path))}
           />
@@ -247,10 +266,11 @@ function ListenStep({ detail }: { detail: LessonDetail }) {
 }
 
 function DialogueListenCard({
-  dialogue, revealed, playingLineId, onPlaySituation,
+  dialogue, revealed, showPinyin, playingLineId, onPlaySituation,
 }: {
   dialogue: Dialogue;
   revealed: boolean;
+  showPinyin: boolean;
   playingLineId: number | null;
   onPlaySituation: () => void;
 }) {
@@ -273,7 +293,10 @@ function DialogueListenCard({
           <div key={l.id} className={`flex items-center gap-3 rounded-tile px-2 py-1 ${isPlaying ? "bg-line" : ""}`}>
             <SpeakerBadge speaker={l.speaker ?? ""} />
             {revealed ? (
-              <span lang="zh-CN" className="font-hanzi text-[19px] text-ink">{l.simplified}</span>
+              <span className="min-w-0">
+                <span lang="zh-CN" className="block font-hanzi text-[19px] text-ink">{l.simplified}</span>
+                {showPinyin && l.pinyin && <span className="block font-pinyin text-[15px] font-semibold text-lilac">{l.pinyin}</span>}
+              </span>
             ) : (
               // Wraps like the revealed text, so long lines don't widen the page on phones.
               <span className="flex min-w-0 flex-wrap gap-1" aria-label="Hidden line">
@@ -290,24 +313,13 @@ function DialogueListenCard({
   );
 }
 
-function ReadStep({ detail, readerTextId }: { detail: LessonDetail; readerTextId: number | null }) {
-  const [showPinyin, setShowPinyin] = useState(true);
-  const [showEnglish, setShowEnglish] = useState(true);
+function ReadStep({ detail, showPinyin, showEnglish }: { detail: LessonDetail; showPinyin: boolean; showEnglish: boolean }) {
   if (detail.dialogues.length === 0) {
     return <Empty message="No dialogues in this lesson." />;
   }
   return (
     <div className="space-y-4">
-      <div className="flex flex-wrap items-center gap-2">
-        <Chip on={showPinyin} onChange={setShowPinyin}>Pinyin</Chip>
-        <Chip on={showEnglish} onChange={setShowEnglish}>English</Chip>
-        {readerTextId && (
-          <Link href={`/reader/${readerTextId}`} className="ml-auto inline-flex min-h-[44px] items-center gap-1 text-[14px] font-bold text-lilac">
-            Open in Reader <Arrow size={16} />
-          </Link>
-        )}
-      </div>
-      <div className="space-y-3">
+      <div className="grid items-start gap-3 lg:grid-cols-2">
         {detail.dialogues.map((d) => (
           <div key={d.id} className="space-y-2 rounded-tile bg-surface p-4">
             <p className="mb-1 text-[14px] font-bold text-ink-soft">
@@ -332,9 +344,9 @@ function ReadStep({ detail, readerTextId }: { detail: LessonDetail; readerTextId
 }
 
 function VocabStep({
-  level, number, words, setWords, signedIn,
+  level, number, words, setWords, signedIn, showPinyin,
 }: {
-  level: number; number: number; words: LessonWord[]; setWords: (w: LessonWord[]) => void; signedIn: boolean;
+  level: number; number: number; words: LessonWord[]; setWords: (w: LessonWord[]) => void; signedIn: boolean; showPinyin: boolean;
 }) {
   const [adding, setAdding] = useState(false);
   const [added, setAdded] = useState<number | null>(null);
@@ -376,7 +388,7 @@ function VocabStep({
         <Notice kind="ok">{added.toLocaleString()} card{added === 1 ? "" : "s"} added to your recognition deck.</Notice>
       )}
 
-      <ul className="grid grid-cols-1 gap-2">
+      <ul className="grid grid-cols-1 gap-2 md:grid-cols-2 xl:grid-cols-3">
         {words.map((w) => (
           <li key={w.word_id} className="flex items-center gap-3 rounded-tile bg-surface px-4 py-3">
             <div className="min-w-0 flex-1">
@@ -384,7 +396,7 @@ function VocabStep({
                 <Link href={`/vocab/${encodeURIComponent(w.simplified)}`} target="_blank" rel="noopener" lang="zh-CN" className="font-hanzi text-[22px] font-bold text-ink">
                   {w.simplified}
                 </Link>
-                <span className="font-pinyin text-[16px] font-semibold text-lilac">{w.pinyin}</span>
+                {showPinyin && <span className="font-pinyin text-[16px] font-semibold text-lilac">{w.pinyin}</span>}
                 <StateBadge state={w.state} />
               </div>
               <p className="truncate text-[14px] font-medium text-ink-soft">{w.meanings?.slice(0, 2).join("; ")}</p>
@@ -397,12 +409,12 @@ function VocabStep({
   );
 }
 
-function GrammarStep({ detail }: { detail: LessonDetail }) {
+function GrammarStep({ detail, showPinyin }: { detail: LessonDetail; showPinyin: boolean }) {
   if (detail.grammar.length === 0) {
     return <Empty message="No grammar points in this lesson." />;
   }
   return (
-    <div className="space-y-3">
+    <div className="grid items-start gap-3 lg:grid-cols-2">
       {detail.grammar.map((g) => (
         <div key={g.gpId} className="rounded-tile bg-surface p-5">
           <div className="mb-2 flex flex-wrap items-start justify-between gap-3">
@@ -421,7 +433,7 @@ function GrammarStep({ detail }: { detail: LessonDetail }) {
               {g.point.examples.slice(0, 3).map((ex, i) => (
                 <li key={i} className="flex flex-col">
                   <span lang="zh-CN" className="font-hanzi text-[18px] text-ink">{ex.hanzi}</span>
-                  <span className="font-pinyin text-[14px] font-semibold text-lilac">{ex.pinyin}</span>
+                  {showPinyin && <span className="font-pinyin text-[14px] font-semibold text-lilac">{ex.pinyin}</span>}
                   {ex.english && <span className="text-[14px] text-ink-soft">{ex.english}</span>}
                 </li>
               ))}

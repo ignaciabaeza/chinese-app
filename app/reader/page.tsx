@@ -38,7 +38,7 @@ export default async function ReaderListPage() {
   };
 
   return (
-    <div className="mx-auto flex max-w-[1200px] flex-col gap-6 animate-fade-up md:gap-8">
+    <div className="mx-auto flex w-full flex-col gap-6 animate-fade-up md:gap-8">
       <section className="relative grid items-end overflow-hidden rounded-card bg-lilac px-6 pt-6 text-on-color md:grid-cols-2 md:rounded-hero md:px-10 md:pt-10">
         <div className="pb-6 md:self-center md:pb-10">
           <h1 className="font-display text-[36px] leading-[1.1] md:text-[56px]">Reader</h1>

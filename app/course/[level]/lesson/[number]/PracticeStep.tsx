@@ -12,8 +12,7 @@ import type { Lesson, Exercise } from "@/lib/types";
 export type LessonExtras = Pick<Lesson, "exercises" | "pinyinSection" | "characters" | "application" | "saying" | "culture">;
 
 
-export default function PracticeStep({ extras }: { extras: LessonExtras | null }) {
-  const [showPinyin, setShowPinyin] = useState(true);
+export default function PracticeStep({ extras, showPinyin }: { extras: LessonExtras | null; showPinyin: boolean }) {
   if (!extras) {
     return <p className="text-sm text-ink-soft">No extra practice for this lesson yet.</p>;
   }
@@ -23,14 +22,10 @@ export default function PracticeStep({ extras }: { extras: LessonExtras | null }
   return (
     <div className="space-y-8">
       {exercises && exercises.length > 0 && (
-        <Section title="Exercises" hanzi="练习"
-          action={
-            <button onClick={() => setShowPinyin((v) => !v)} className="inline-flex min-h-[44px] items-center text-[14px] font-bold text-lilac">
-              {showPinyin ? "Hide pinyin" : "Show pinyin"}
-            </button>
-          }
-        >
-          {exercises.map((ex) => <ExerciseCard key={ex.number} ex={ex} showPinyin={showPinyin} />)}
+        <Section title="Exercises" hanzi="练习">
+          <div className="grid items-start gap-3 lg:grid-cols-2">
+            {exercises.map((ex) => <ExerciseCard key={ex.number} ex={ex} showPinyin={showPinyin} />)}
+          </div>
         </Section>
       )}
 
@@ -67,7 +62,7 @@ export default function PracticeStep({ extras }: { extras: LessonExtras | null }
       {hasChars && characters && (
         <Section title="Characters" hanzi="汉字">
           {characters.singleComponentChars && characters.singleComponentChars.length > 0 && (
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3">
               {characters.singleComponentChars.map((c) => (
                 <Card key={c.id}>
                   <div className="flex gap-3 items-start">
@@ -75,7 +70,7 @@ export default function PracticeStep({ extras }: { extras: LessonExtras | null }
                     <div className="min-w-0">
                       <div lang="zh-CN" className="font-hanzi text-2xl text-ink">{c.hanzi}</div>
                       <div className="text-xs text-ink-soft">
-                        <span className="font-pinyin font-semibold text-lilac">{c.pinyin}</span> · {c.meaning}
+                        {showPinyin && <><span className="font-pinyin font-semibold text-lilac">{c.pinyin}</span> · </>}{c.meaning}
                         {c.strokeCount ? ` · ${c.strokeCount} strokes` : ""}
                       </div>
                       {c.etymology && <p className="text-xs mt-1 text-ink-soft">{c.etymology}</p>}
@@ -94,7 +89,7 @@ export default function PracticeStep({ extras }: { extras: LessonExtras | null }
                     <span lang="zh-CN" className="font-hanzi text-2xl w-8 text-center text-ink">{s.shape}</span>
                     <span className="text-sm text-ink">{s.name.hanzi}</span>
                     <span className="text-xs text-ink-soft">
-                      <span className="font-pinyin font-semibold text-lilac">{s.name.pinyin}</span> · {s.name.english}
+                      {showPinyin && <><span className="font-pinyin font-semibold text-lilac">{s.name.pinyin}</span> · </>}{s.name.english}
                     </span>
                     <span className="text-xs text-ink-soft">e.g. {s.examples.map((e) => e.hanzi).join(" ")}</span>
                   </div>
@@ -110,7 +105,7 @@ export default function PracticeStep({ extras }: { extras: LessonExtras | null }
                   <div key={i} className="flex items-baseline gap-3 flex-wrap">
                     <span lang="zh-CN" className="font-hanzi text-2xl w-8 text-center text-ink">{r.hanzi}</span>
                     <span className="text-xs text-ink-soft">
-                      <span className="font-pinyin font-semibold text-lilac">{r.pinyin}</span> · {r.english}
+                      {showPinyin && <><span className="font-pinyin font-semibold text-lilac">{r.pinyin}</span> · </>}{r.english}
                     </span>
                     <span lang="zh-CN" className="font-hanzi text-sm text-ink">{r.examples.join(" ")}</span>
                   </div>
@@ -138,7 +133,7 @@ export default function PracticeStep({ extras }: { extras: LessonExtras | null }
         <Section title="Saying" hanzi="俗语">
           <Card>
             <div lang="zh-CN" className="font-hanzi text-xl text-ink">{saying.hanzi}</div>
-            <div className="font-pinyin text-[16px] font-semibold text-lilac">{saying.pinyin}</div>
+            {showPinyin && <div className="font-pinyin text-[16px] font-semibold text-lilac">{saying.pinyin}</div>}
             <div className="text-xs mt-1 font-bold text-lilac">“{saying.english}”</div>
             <p className="text-sm mt-2 text-ink-soft">{saying.meaning}</p>
           </Card>
@@ -264,14 +259,13 @@ function MatchPair({ item, showPinyin }: { item: Item; showPinyin: boolean }) {
 
 // ─── Layout atoms ────────────────────────────────────────────────────────────
 
-function Section({ title, hanzi, action, children }: { title: string; hanzi: string; action?: React.ReactNode; children: React.ReactNode }) {
+function Section({ title, hanzi, children }: { title: string; hanzi: string; children: React.ReactNode }) {
   return (
     <section className="space-y-3">
       <div className="flex items-center justify-between gap-3">
         <h3 className="font-display text-[22px] text-ink">
           <span lang="zh-CN" className="mr-2 font-hanzi font-bold text-lime">{hanzi}</span>{title}
         </h3>
-        {action}
       </div>
       {children}
     </section>

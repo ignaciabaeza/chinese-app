@@ -273,7 +273,7 @@ function Setup({
   onStart: () => void;
 }) {
   return (
-    <div className="mx-auto max-w-[680px] space-y-6 animate-fade-up">
+    <div className="mx-auto max-w-[680px] md:max-w-none space-y-6 animate-fade-up">
       <div>
         <h1 className="font-display text-[36px] leading-tight md:text-[56px]">Flashcards</h1>
         <p className="mt-1 text-[16px] font-medium text-ink-soft">
@@ -419,7 +419,7 @@ function CardView({
   const back = useBackFace(card, flipped);
 
   return (
-    <div className="mx-auto max-w-[560px] space-y-4 animate-fade-up">
+    <div className="mx-auto max-w-[560px] md:max-w-none space-y-4 animate-fade-up">
       {/* Progress + back to setup */}
       <div className="flex items-center gap-3">
         <button onClick={onQuit} aria-label="Back to setup" className="flex h-11 w-11 flex-none items-center justify-center rounded-full bg-ink text-on-color">
@@ -553,7 +553,7 @@ function Finished({
 }) {
   const acc = passed + skipped > 0 ? Math.round((passed / (passed + skipped)) * 100) : 0;
   return (
-    <div className="mx-auto max-w-[560px] space-y-4 animate-fade-up">
+    <div className="mx-auto max-w-[560px] md:max-w-none space-y-4 animate-fade-up">
       <div className="overflow-hidden rounded-card bg-lime text-on-color">
         <div className="p-6">
           <p lang="zh-CN" className="font-hanzi text-[64px] font-bold leading-none">好!</p>

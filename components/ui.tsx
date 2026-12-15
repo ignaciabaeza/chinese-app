@@ -4,7 +4,7 @@
 // fill is always --on-color (#222).
 
 import Link from "next/link";
-import type { ButtonHTMLAttributes, ReactNode } from "react";
+import type { ButtonHTMLAttributes, CSSProperties, ReactNode } from "react";
 
 const TONES = {
   lilac: "bg-lilac text-on-color hover:bg-lilac-hover active:bg-lilac-deep",
@@ -120,7 +120,11 @@ export function StudyShell({ bg = "paper", width = 560, children }: {
   return (
     <>
       <div aria-hidden="true" className={`fixed inset-0 -z-10 ${SHELL_BG[bg]}`} />
-      <div className={`mx-auto -mt-3 w-full sm:-mt-5 ${bg === "paper" ? "" : "text-on-color"}`} style={{ maxWidth: width }}>
+      {/* Phones and tablets: a centred column `width` wide. Desktop (md+): the full screen width. */}
+      <div
+        className={`mx-auto -mt-3 w-full max-w-[var(--shell-w)] sm:-mt-5 md:max-w-none ${bg === "paper" ? "" : "text-on-color"}`}
+        style={{ "--shell-w": `${width}px` } as CSSProperties}
+      >
         {children}
       </div>
     </>

@@ -27,7 +27,7 @@ export default async function VocabPage({
   const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
 
   return (
-    <div className="mx-auto max-w-[1200px] space-y-5 animate-fade-up">
+    <div className="mx-auto w-full space-y-5 animate-fade-up">
       <div>
         <h1 className="font-display text-[36px] leading-[1.1] md:text-[56px]">Dictionary</h1>
         <p className="mt-1 text-[16px] text-ink-soft md:mt-3 md:text-[18px]">

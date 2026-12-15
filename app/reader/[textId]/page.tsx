@@ -39,7 +39,7 @@ export default async function TextPage({
   }
 
   return (
-    <div className="mx-auto max-w-[760px] space-y-5 animate-fade-up">
+    <div className="mx-auto max-w-[760px] md:max-w-none space-y-5 animate-fade-up">
       <div>
         <Link href="/reader" className="inline-flex min-h-[44px] items-center gap-2 text-[15px] font-bold text-ink-soft">
           <span className="rotate-180"><Arrow size={16} /></span> Reader

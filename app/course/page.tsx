@@ -16,7 +16,7 @@ const FILLS = ["bg-lime", "bg-lilac", "bg-orange", "bg-white"] as const;
 
 export default function CoursePage() {
   return (
-    <div className="mx-auto flex max-w-[1200px] flex-col gap-4 animate-fade-up md:gap-6">
+    <div className="mx-auto flex w-full flex-col gap-4 animate-fade-up md:gap-6">
       <div>
         <h1 className="font-display text-[36px] leading-[1.1] md:text-[56px]">HSK Course</h1>
         <p className="mt-1 text-[16px] text-ink-soft md:mt-3 md:text-[18px]">
