@@ -64,7 +64,6 @@
   --text-parchment: var(--ink);
   --text-muted: var(--ink-faint);
   --text-gold: var(--seal);
-  --shadow-ink: var(--paper-edge);
 }
 
 @theme inline {

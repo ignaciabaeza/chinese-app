@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Arrow } from "@/components/ui";
 import { searchWords, getLevelCounts, parseLevelFilter, type LevelFilter } from "@/lib/vocab";
 
 export const dynamic = "force-dynamic";
@@ -26,40 +27,31 @@ export default async function VocabPage({
   const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
 
   return (
-    <div className="space-y-5 animate-fade-up">
+    <div className="mx-auto max-w-[1200px] space-y-5 animate-fade-up">
       <div>
-        <h1
-          className="text-2xl sm:text-3xl mb-1"
-          style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif", color: "var(--accent-gold)", letterSpacing: "0.06em" }}
-        >
-          Dictionary
-        </h1>
-        <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
+        <h1 className="font-display text-[36px] leading-[1.1] md:text-[56px]">Dictionary</h1>
+        <p className="mt-1 text-[16px] text-ink-soft md:mt-3 md:text-[18px]">
           {total.toLocaleString()} {query || level !== "all" ? "matching" : "total"} words
         </p>
       </div>
 
-      <form className="space-y-3" action="/vocab" method="get">
-        <input
-          type="text"
-          name="q"
-          defaultValue={query}
-          placeholder="Search hanzi, pinyin, or English…"
-          className="w-full px-4 py-2.5 rounded-lg text-sm"
-          style={{
-            background: "var(--bg-secondary)",
-            border: "1px solid var(--border-subtle)",
-            color: "var(--text-primary)",
-            fontFamily: "var(--font-raleway), Verdana, sans-serif",
-            outline: "none",
-          }}
-        />
+      <form className="space-y-3" action="/vocab" method="get" role="search">
+        <div className="relative">
+          <label htmlFor="vocab-search" className="sr-only">Search the dictionary</label>
+          <svg className="pointer-events-none absolute left-5 top-1/2 -translate-y-1/2 text-ink-soft" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4-4" /></svg>
+          <input
+            id="vocab-search"
+            type="search"
+            name="q"
+            defaultValue={query}
+            placeholder="Search hanzi, pinyin, or English…"
+            className="min-h-[56px] w-full rounded-full border-2 border-line bg-surface pl-14 pr-5 text-[16px] text-ink focus:border-lilac"
+          />
+        </div>
 
-        <div className="flex gap-1.5 flex-wrap items-center">
+        <div className="flex flex-wrap items-center gap-2">
           <LevelButton current={level} value="all" label="All" />
-          <span className="text-xs ml-2" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-            HSK 2.0:
-          </span>
+          <span className="ml-1 text-[14px] font-bold text-ink-soft">HSK 2.0</span>
           {[1, 2, 3, 4, 5, 6].map((n) => (
             <LevelButton
               key={`h2-${n}`}
@@ -69,9 +61,7 @@ export default async function VocabPage({
               count={levelCounts.hsk2[n]}
             />
           ))}
-          <span className="text-xs ml-3" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-            HSK 3.0:
-          </span>
+          <span className="ml-1 text-[14px] font-bold text-ink-soft">HSK 3.0</span>
           {[1, 2, 3, 4, 5, 6, 7].map((n) => (
             <LevelButton
               key={`h3-${n}`}
@@ -87,54 +77,46 @@ export default async function VocabPage({
         {level !== "all" && <input type="hidden" name="level" value={level} />}
 
         <noscript>
-          <button type="submit" className="px-3 py-1.5 rounded-md text-xs" style={{ border: "1px solid var(--accent-gold)", color: "var(--accent-gold)" }}>
+          <button type="submit" className="min-h-[44px] rounded-full bg-lilac px-5 text-[15px] font-bold text-on-color">
             Search
           </button>
         </noscript>
       </form>
 
       {rows.length === 0 ? (
-        <div className="rounded-2xl p-8 text-center" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
-          <p style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-            No words match this filter. {query && <Link href="/vocab" style={{ color: "var(--accent-gold)" }}>Clear search</Link>}
+        <div className="rounded-card bg-surface p-8 text-center">
+          <p className="text-[16px] font-semibold text-ink-soft">
+            No words match this filter.{" "}
+            {query && <Link href="/vocab" className="inline-flex min-h-[44px] items-center font-bold text-lilac underline underline-offset-4">Clear search</Link>}
           </p>
         </div>
       ) : (
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {rows.map((w) => (
             <Link
               key={w.id}
               href={`/vocab/${encodeURIComponent(w.simplified)}`}
-              className="rounded-xl p-3 flex items-baseline gap-3 transition-all"
-              style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}
+              className="flex items-start gap-4 rounded-tile bg-surface p-4 transition-colors hover:bg-line"
             >
-              <span className="font-hanzi text-2xl shrink-0" style={{ color: "var(--text-primary)", minWidth: "3rem" }}>
+              <span lang="zh-CN" className="min-w-[3rem] shrink-0 break-all font-hanzi text-[28px] font-bold leading-tight text-ink">
                 {w.simplified}
               </span>
-              <div className="flex-1 min-w-0">
-                <div className="flex items-baseline gap-2 flex-wrap">
-                  <span className="font-pinyin text-sm" style={{ color: "var(--text-muted)" }}>
-                    {w.pinyin}
-                  </span>
+              <div className="min-w-0 flex-1">
+                <div className="flex flex-wrap items-baseline gap-2">
+                  <span className="font-pinyin text-[16px] font-semibold text-lilac">{w.pinyin}</span>
                   {w.hsk2_level != null && (
-                    <span className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-                      HSK {w.hsk2_level}
-                    </span>
+                    <span className="rounded-full bg-lime px-2.5 py-0.5 text-[12px] font-bold text-on-color">HSK {w.hsk2_level}</span>
                   )}
                   {w.hsk2_level == null && w.hsk3_level != null && (
-                    <span className="text-xs" style={{ color: "var(--wave)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-                      HSK3.0 {w.hsk3_level}
-                    </span>
+                    <span className="rounded-full bg-orange px-2.5 py-0.5 text-[12px] font-bold text-on-color">HSK3.0 {w.hsk3_level}</span>
                   )}
                   {w.pos.length > 0 && (
-                    <span className="text-xs" style={{ color: "var(--text-muted)" }}>
-                      {w.pos.slice(0, 2).join(", ")}
-                    </span>
+                    <span className="text-[13px] text-ink-soft">{w.pos.slice(0, 2).join(", ")}</span>
                   )}
                 </div>
-                <div className="text-sm mt-0.5 line-clamp-2" style={{ color: "var(--text-primary)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
+                <p className="mt-1 line-clamp-2 break-words text-[15px] text-ink">
                   {w.meanings.slice(0, 3).join("; ")}
-                </div>
+                </p>
               </div>
             </Link>
           ))}
@@ -143,27 +125,23 @@ export default async function VocabPage({
 
       {/* pagination */}
       {totalPages > 1 && (
-        <div className="flex items-center justify-between text-sm" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-          <span style={{ color: "var(--text-muted)" }}>
-            Page {page} of {totalPages}
-          </span>
+        <div className="flex flex-wrap items-center justify-between gap-3 text-[15px]">
+          <span className="font-semibold text-ink-soft">Page {page} of {totalPages}</span>
           <div className="flex gap-2">
             {page > 1 && (
               <Link
                 href={buildHref({ q: query, level, page: page - 1 })}
-                className="px-3 py-1.5 rounded-md"
-                style={{ border: "1px solid var(--border-subtle)", color: "var(--text-muted)" }}
+                className="inline-flex min-h-[48px] items-center gap-2 rounded-full bg-surface px-5 font-bold text-ink hover:bg-line"
               >
-                ← Prev
+                <span className="rotate-180"><Arrow size={16} /></span> Prev
               </Link>
             )}
             {page < totalPages && (
               <Link
                 href={buildHref({ q: query, level, page: page + 1 })}
-                className="px-3 py-1.5 rounded-md"
-                style={{ border: "1px solid var(--accent-gold)", color: "var(--accent-gold)" }}
+                className="inline-flex min-h-[48px] items-center gap-2 rounded-full bg-lilac px-5 font-bold text-on-color hover:bg-lilac-hover"
               >
-                Next →
+                Next <Arrow size={16} />
               </Link>
             )}
           </div>
@@ -188,24 +166,16 @@ function LevelButton({
   return (
     <Link
       href={value === "all" ? "/vocab" : `/vocab?level=${value}`}
-      className="px-2 py-1 rounded-md text-xs font-bold transition-all inline-flex items-center gap-1"
-      style={{
-        fontFamily: "var(--font-raleway), Verdana, sans-serif",
-        background: active ? "var(--accent-gold)" : "transparent",
-        color: active ? "var(--bg-primary)" : "var(--text-muted)",
-        border: "1px solid var(--border-subtle)",
-        minWidth: "1.75rem",
-        justifyContent: "center",
-      }}
+      aria-current={active ? "page" : undefined}
+      className={`inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1 rounded-full px-3.5 text-[14px] font-bold transition-colors ${active ? "bg-lime text-on-color" : "bg-surface text-ink hover:bg-line"}`}
     >
       {label}
       {count != null && (
-        <span style={{ color: "var(--text-muted)", fontWeight: 400 }}>({count})</span>
+        <span className={`font-medium ${active ? "" : "text-ink-soft"}`}>({count})</span>
       )}
     </Link>
   );
 }
-
 function buildHref(params: { q?: string; level?: string; page?: number }): string {
   const u = new URLSearchParams();
   if (params.q) u.set("q", params.q);

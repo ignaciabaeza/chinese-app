@@ -85,7 +85,7 @@ export default function HSK2Quiz({ imageBase = '/hsk2/images' }) {
                   onClick={() => has && startLesson(L)}
                 >
                   <span className={styles.num}>{L.id}</span>
-                  <div className={styles.zh}>{L.zh}</div>
+                  <div lang="zh-CN" className={styles.zh}>{L.zh}</div>
                   <div className={styles.en}>{L.en}</div>
                   <div className={`${styles.meta} ${has ? '' : styles.soon}`}>
                     {has ? `${L.questions.length} questions` : 'Coming soon'}
@@ -159,7 +159,7 @@ export default function HSK2Quiz({ imageBase = '/hsk2/images' }) {
               ← All lessons
             </button>
             <div style={{ marginTop: 8 }}>
-              <span className={styles.qnum}>第 {lesson.id} 课</span>
+              <span lang="zh-CN" className={styles.qnum}>第 {lesson.id} 课</span>
             </div>
           </div>
           <div className={styles.toolbar}>
@@ -172,7 +172,7 @@ export default function HSK2Quiz({ imageBase = '/hsk2/images' }) {
           </div>
         </div>
 
-        <h2 className={styles.qh2}>{lesson.zh}</h2>
+        <h2 lang="zh-CN" className={styles.qh2}>{lesson.zh}</h2>
         <div className={styles.qen}>{lesson.en}</div>
 
         <div className={styles.progressbar}>
@@ -204,7 +204,7 @@ export default function HSK2Quiz({ imageBase = '/hsk2/images' }) {
                   chosen === q.answer ? styles.ok : styles.no
                 }`}
               >
-                {chosen === q.answer ? 'Correct.' : 'Not quite.'}
+                {chosen === q.answer ? '✓ Correct.' : '✗ Not quite.'}
               </span>
               {q.explain}
             </div>
@@ -249,10 +249,10 @@ function Question({
     return (
       <>
         <div className={styles.qtype}>
-          <span className={styles.badge}>词语填空</span> Fill in the blank
+          <span lang="zh-CN" className={styles.badge}>词语填空</span> Fill in the blank
         </div>
         {showPinyin && <div className={styles.pinyin}>{q.pinyin}</div>}
-        <div className={styles.sentence}>
+        <div lang="zh-CN" className={styles.sentence}>
           {before}
           <span className={`${styles.blank} ${answered ? styles.blankFilled : ''}`}>
             {answered ? correctWord : '？'}
@@ -292,10 +292,10 @@ function Question({
     return (
       <>
         <div className={styles.qtype}>
-          <span className={styles.badge}>看图片</span> Match the picture
+          <span lang="zh-CN" className={styles.badge}>看图片</span> Match the picture
         </div>
         {showPinyin && <div className={styles.pinyin}>{q.pinyin}</div>}
-        <div className={styles.sentence}>{q.prompt}</div>
+        <div lang="zh-CN" className={styles.sentence}>{q.prompt}</div>
         {showEnglish && <div className={styles.english}>{q.en}</div>}
         <div className={styles.picgrid}>
           {['A', 'B', 'C', 'D', 'E', 'F'].map((k) => {
@@ -329,12 +329,12 @@ function Question({
   return (
     <>
       <div className={styles.qtype}>
-        <span className={styles.badge}>判断对错</span> True or false
+        <span lang="zh-CN" className={styles.badge}>判断对错</span> True or false
       </div>
       {showPinyin && <div className={styles.pinyin}>{q.contextPy}</div>}
-      <div className={styles.sentence}>{q.context}</div>
+      <div lang="zh-CN" className={styles.sentence}>{q.context}</div>
       {showEnglish && <div className={styles.english}>{q.contextEn}</div>}
-      <div className={styles.sentence} style={{ marginTop: 16 }}>
+      <div lang="zh-CN" className={styles.sentence} style={{ marginTop: 16 }}>
         <span className={styles.star}>★</span>
         {q.statement}
       </div>
@@ -372,7 +372,7 @@ function Header({ showPinyin, showEnglish, onTogglePinyin, onToggleEnglish }) {
   return (
     <header className={styles.appHeader}>
       <div className={styles.brandrow}>
-        <div className={styles.seal}>课</div>
+        <div lang="zh-CN" className={styles.seal}>课</div>
         <div>
           <h1 className={styles.titleH1}>HSK 2 Workbook — Reading Quiz</h1>
           <p className={styles.titleP}>

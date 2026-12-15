@@ -56,15 +56,9 @@ export default function HanziAnimation({ char, size = 140, showOutline = true }:
       <div
         ref={ref}
         id={id}
-        className="font-hanzi rounded-lg flex items-center justify-center"
-        style={{
-          width: size,
-          height: size,
-          background: "var(--bg-secondary)",
-          border: "1px solid var(--border-subtle)",
-          fontSize: size * 0.55,
-          color: "var(--text-muted)",
-        }}
+        lang="zh-CN"
+        className="flex flex-none items-center justify-center rounded-[16px] bg-paper font-hanzi text-ink-soft"
+        style={{ width: size, height: size, fontSize: size * 0.55 }}
         title={`stroke data unavailable: ${error}`}
       >
         {char}
@@ -78,13 +72,8 @@ export default function HanziAnimation({ char, size = 140, showOutline = true }:
       id={id}
       role="img"
       aria-label={`Stroke order for ${char}`}
-      className="rounded-lg cursor-pointer"
-      style={{
-        width: size,
-        height: size,
-        background: "var(--bg-secondary)",
-        border: "1px solid var(--border-subtle)",
-      }}
+      className="flex-none cursor-pointer rounded-[16px] bg-paper"
+      style={{ width: size, height: size }}
       onClick={() => writerRef.current?.animateCharacter()}
     />
   );

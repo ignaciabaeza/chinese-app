@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { getWordBySimplified, getSentencesForWord, getCharacters } from "@/lib/vocab";
 import HanziAnimation from "@/components/HanziAnimation";
 import AudioButton from "@/components/AudioButton";
+import { Arrow } from "@/components/ui";
 
 export const dynamic = "force-dynamic";
 
@@ -23,51 +24,40 @@ export default async function WordDetailPage({
     getCharacters(chars),
   ]);
 
+  const chip = "rounded-full px-3 py-1 text-[13px] font-bold";
   return (
-    <div className="space-y-7 animate-fade-up">
-      <Link href="/vocab" className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-        ← Dictionary
+    <div className="mx-auto max-w-[1200px] space-y-8 animate-fade-up">
+      <Link href="/vocab" className="inline-flex min-h-[44px] items-center gap-2 text-[15px] font-bold text-ink-soft hover:text-ink">
+        <span className="rotate-180"><Arrow size={16} /></span> Dictionary
       </Link>
 
       {/* hero */}
-      <div className="space-y-2">
-        <div className="font-hanzi" style={{ fontSize: "clamp(4rem, 12vw, 6.5rem)", lineHeight: 1, color: "var(--text-primary)" }}>
+      <div className="rounded-card bg-lime p-6 text-on-color sm:p-8">
+        <div lang="zh-CN" className="break-all font-hanzi font-bold leading-none" style={{ fontSize: "clamp(4rem, 12vw, 6.5rem)" }}>
           {word.simplified}
         </div>
         {word.traditional && word.traditional !== word.simplified && (
-          <div className="text-sm" style={{ color: "var(--text-muted)" }}>
-            繁體 <span className="font-hanzi text-lg" style={{ color: "var(--text-primary)" }}>{word.traditional}</span>
-          </div>
+          <p className="mt-2 text-[15px] font-semibold">
+            繁體 <span lang="zh-CN" className="font-hanzi text-[19px] font-bold">{word.traditional}</span>
+          </p>
         )}
-        <div className="flex items-center gap-3 flex-wrap">
-          <div className="font-pinyin text-2xl" style={{ color: "var(--text-muted)" }}>
-            {word.pinyin}
+        <div className="mt-3 flex flex-wrap items-center gap-3">
+          <p>
+            <span className="font-pinyin text-[26px] font-semibold">{word.pinyin}</span>
             {word.pinyin_numbered && (
-              <span className="text-sm ml-3" style={{ color: "var(--text-muted)" }}>{word.pinyin_numbered}</span>
+              <span className="ml-3 font-pinyin text-[15px] font-semibold">{word.pinyin_numbered}</span>
             )}
-          </div>
+          </p>
           {word.audio_path && (
             <AudioButton src={word.audio_path} size="md" label={`Play ${word.simplified}`} />
           )}
         </div>
-        <div className="flex flex-wrap gap-2 pt-1">
-          {word.hsk2_level != null && (
-            <span className="badge-gold">HSK {word.hsk2_level}</span>
-          )}
-          {word.hsk3_level != null && (
-            <span className="badge-gold" style={{ background: "var(--wave-soft)", borderColor: "var(--wave-line)", color: "var(--wave-deep)" }}>
-              HSK 3.0 · {word.hsk3_level}
-            </span>
-          )}
-          {word.frequency_rank && (
-            <span className="badge-gold" style={{ background: "transparent", borderColor: "var(--border-subtle)", color: "var(--text-muted)" }}>
-              freq #{word.frequency_rank.toLocaleString()}
-            </span>
-          )}
+        <div className="flex flex-wrap gap-2 pt-3">
+          {word.hsk2_level != null && <span className={`${chip} bg-paper text-ink`}>HSK {word.hsk2_level}</span>}
+          {word.hsk3_level != null && <span className={`${chip} bg-orange text-on-color`}>HSK 3.0 · {word.hsk3_level}</span>}
+          {word.frequency_rank && <span className={`${chip} bg-white text-on-color`}>freq #{word.frequency_rank.toLocaleString()}</span>}
           {word.pos.map((p) => (
-            <span key={p} className="badge-gold" style={{ background: "transparent", borderColor: "var(--border-subtle)", color: "var(--text-muted)" }}>
-              {p}
-            </span>
+            <span key={p} className={`${chip} bg-white text-on-color`}>{p}</span>
           ))}
         </div>
       </div>
@@ -75,11 +65,11 @@ export default async function WordDetailPage({
       {/* meanings */}
       <section>
         <SectionHeader chinese="释义" english="Meanings" />
-        <ol className="space-y-1.5 ml-1">
+        <ol className="space-y-2">
           {word.meanings.map((m, i) => (
-            <li key={i} className="flex gap-3 text-base" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif", color: "var(--text-primary)" }}>
-              <span style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", minWidth: "1rem" }}>{i + 1}.</span>
-              <span>{m}</span>
+            <li key={i} className="flex gap-3 break-words text-[17px] text-ink">
+              <span className="min-w-[1.25rem] font-display text-lilac">{i + 1}.</span>
+              <span className="min-w-0">{m}</span>
             </li>
           ))}
         </ol>
@@ -89,42 +79,32 @@ export default async function WordDetailPage({
       {chars.length > 0 && (
         <section>
           <SectionHeader chinese="汉字" english="Characters" />
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             {chars.map((c, i) => {
               const info = charMap.get(c);
               return (
-                <div
-                  key={`${c}-${i}`}
-                  className="rounded-xl p-4 flex gap-4"
-                  style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}
-                >
+                <div key={`${c}-${i}`} className="flex gap-4 rounded-tile bg-surface p-4">
                   <HanziAnimation char={c} size={120} />
-                  <div className="flex-1 min-w-0 text-sm space-y-1" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif", color: "var(--text-muted)" }}>
+                  <div className="min-w-0 flex-1 space-y-1 text-[15px] text-ink-soft">
                     {info?.etymology?.pinyin && info.etymology.pinyin.length > 0 && (
-                      <div className="font-pinyin" style={{ color: "var(--text-primary)" }}>
-                        {info.etymology.pinyin.join(" / ")}
-                      </div>
+                      <p className="font-pinyin font-semibold text-lilac">{info.etymology.pinyin.join(" / ")}</p>
                     )}
                     {info?.etymology?.definition && (
-                      <div style={{ color: "var(--text-primary)" }}>{info.etymology.definition}</div>
+                      <p className="break-words text-ink">{info.etymology.definition}</p>
                     )}
                     {info?.radical && (
-                      <div>
-                        <span style={{ color: "var(--accent-gold)" }}>radical:</span>{" "}
-                        <span className="font-hanzi text-base" style={{ color: "var(--text-primary)" }}>{info.radical}</span>
-                      </div>
+                      <p>
+                        <span className="font-bold">radical:</span>{" "}
+                        <span lang="zh-CN" className="font-hanzi text-[17px] text-ink">{info.radical}</span>
+                      </p>
                     )}
                     {info?.decomposition && info.decomposition !== "？" && (
-                      <div>
-                        <span style={{ color: "var(--accent-gold)" }}>decomp:</span>{" "}
-                        <span className="font-hanzi" style={{ color: "var(--text-primary)" }}>{info.decomposition}</span>
-                      </div>
+                      <p>
+                        <span className="font-bold">decomp:</span>{" "}
+                        <span lang="zh-CN" className="font-hanzi text-ink">{info.decomposition}</span>
+                      </p>
                     )}
-                    {!info && (
-                      <div className="text-xs" style={{ color: "var(--text-muted)" }}>
-                        No decomposition data (run db:build-vocab).
-                      </div>
-                    )}
+                    {!info && <p className="text-[14px]">No decomposition data (run db:build-vocab).</p>}
                   </div>
                 </div>
               );
@@ -137,41 +117,27 @@ export default async function WordDetailPage({
       <section>
         <SectionHeader chinese="例句" english="Examples" />
         {sentences.length === 0 ? (
-          <div className="rounded-2xl p-5 text-center" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
-            <p style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-              No example sentences yet. Run <code style={{ color: "var(--accent-gold)" }}>npm run db:match-sentences</code> to populate from Tatoeba.
+          <div className="rounded-tile bg-surface p-5 text-center">
+            <p className="text-[15px] font-semibold text-ink-soft">
+              No example sentences yet. Run <code className="text-lilac">npm run db:match-sentences</code> to populate from Tatoeba.
             </p>
           </div>
         ) : (
           <ul className="space-y-3">
             {sentences.map((s) => (
-              <li
-                key={s.id}
-                className="rounded-xl p-4 space-y-1"
-                style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}
-              >
+              <li key={s.id} className="space-y-1 rounded-tile bg-surface p-4">
                 <div className="flex items-start gap-3">
-                  <div className="flex-1 min-w-0">
-                    <div className="font-hanzi text-lg" style={{ color: "var(--text-primary)" }}>
+                  <div className="min-w-0 flex-1">
+                    <p lang="zh-CN" className="break-words font-hanzi text-[19px] text-ink">
                       {highlightTarget(s.simplified, word.simplified)}
-                    </div>
-                    {s.pinyin && (
-                      <div className="text-sm font-pinyin mt-1" style={{ color: "var(--text-muted)" }}>
-                        {s.pinyin}
-                      </div>
-                    )}
-                    <div className="text-sm mt-1" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-                      {s.english}
-                    </div>
+                    </p>
+                    {s.pinyin && <p className="mt-1 break-words font-pinyin text-[15px] font-semibold text-lilac">{s.pinyin}</p>}
+                    <p className="mt-1 break-words text-[15px] text-ink-soft">{s.english}</p>
                   </div>
-                  {s.audio_path && (
-                    <AudioButton src={s.audio_path} size="sm" label="Play sentence" />
-                  )}
+                  {s.audio_path && <AudioButton src={s.audio_path} size="sm" label="Play sentence" />}
                 </div>
                 {s.max_hsk_level != null && (
-                  <div className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-                    HSK ≤ {s.max_hsk_level}
-                  </div>
+                  <span className="inline-block rounded-full bg-paper px-2.5 py-0.5 text-[12px] font-bold text-ink-soft">HSK ≤ {s.max_hsk_level}</span>
                 )}
               </li>
             ))}
@@ -184,15 +150,10 @@ export default async function WordDetailPage({
 
 function SectionHeader({ chinese, english }: { chinese: string; english: string }) {
   return (
-    <div className="flex items-baseline gap-3 mb-3">
-      <span className="font-hanzi text-xl" style={{ color: "var(--accent-gold)" }}>
-        {chinese}
-      </span>
-      <span className="text-sm tracking-widest uppercase" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-        {english}
-      </span>
-      <div className="flex-1 h-px" style={{ background: "var(--border-subtle)" }} />
-    </div>
+    <h2 className="mb-3 flex items-baseline gap-3">
+      <span lang="zh-CN" className="font-hanzi text-[22px] font-bold text-lime">{chinese}</span>
+      <span className="font-display text-[22px] text-ink">{english}</span>
+    </h2>
   );
 }
 
@@ -205,7 +166,7 @@ function highlightTarget(sentence: string, target: string) {
     out.push(part);
     if (i < parts.length - 1) {
       out.push(
-        <span key={i} style={{ color: "var(--seal)", fontWeight: 600 }}>
+        <span key={i} className="font-bold text-lime underline decoration-2 underline-offset-4">
           {target}
         </span>,
       );

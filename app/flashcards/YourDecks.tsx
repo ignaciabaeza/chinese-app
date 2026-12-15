@@ -4,6 +4,8 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
+import { Notice } from "@/components/StudyScreens";
+import { Button } from "@/components/ui";
 
 interface DeckSummary {
   id: number;
@@ -57,41 +59,36 @@ export default function YourDecks() {
   if (loading) return null;
 
   return (
-    <section className="space-y-2">
-      <div className="text-xs uppercase tracking-widest" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-        Your decks
-      </div>
+    <section className="space-y-3">
+      <h2 className="font-display text-[24px]">Your decks</h2>
 
       {!user ? (
-        <div className="rounded-xl p-4 text-sm text-center" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)", color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-          <Link href="/auth" style={{ color: "var(--accent-gold)" }}>Sign in</Link> to create your own decks with the words you&apos;re learning.
+        <div className="rounded-tile bg-surface p-5 text-[15px] font-medium text-ink-soft">
+          <Link href="/auth" className="font-bold text-lilac underline underline-offset-4">Sign in</Link> to create your own decks with the words you&apos;re learning.
         </div>
       ) : (
         <>
+          {decks?.length === 0 && !creating && (
+            <p className="rounded-tile bg-surface p-5 text-[15px] font-medium text-ink-soft">No decks yet. Make one with the words you&apos;re learning.</p>
+          )}
           {decks?.map((d) => (
-            <div
-              key={d.id}
-              className="rounded-xl p-3 flex items-center gap-3"
-              style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}
-            >
-              <div className="flex-1 min-w-0">
-                <div className="text-sm truncate" style={{ color: "var(--text-primary)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{d.name}</div>
-                <div className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
+            <div key={d.id} className="flex items-center gap-3 rounded-tile bg-surface p-4">
+              <div className="min-w-0 flex-1">
+                <p className="truncate text-[17px] font-bold text-ink">{d.name}</p>
+                <p className="text-[14px] font-medium text-ink-soft">
                   {d.card_count} word{d.card_count === 1 ? "" : "s"}
-                </div>
+                </p>
               </div>
               <Link
                 href={`/flashcards/decks/${d.id}`}
-                className="text-xs px-3 py-1.5 rounded-lg"
-                style={{ border: "1px solid var(--border-subtle)", color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}
+                className="inline-flex min-h-[44px] items-center rounded-full bg-line px-4 text-[14px] font-bold text-ink"
               >
                 Edit
               </Link>
               {d.card_count > 0 && (
                 <Link
                   href={`/flashcards?deck=${d.id}`}
-                  className="text-xs px-3 py-1.5 rounded-lg"
-                  style={{ border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}
+                  className="inline-flex min-h-[44px] items-center rounded-full bg-lilac px-4 text-[14px] font-bold text-on-color"
                 >
                   Study
                 </Link>
@@ -100,28 +97,23 @@ export default function YourDecks() {
           ))}
 
           {creating ? (
-            <form onSubmit={create} className="rounded-xl p-3 flex gap-2" style={{ background: "var(--bg-secondary)", border: "1px solid var(--accent-gold)" }}>
+            <form onSubmit={create} className="flex flex-wrap gap-2 rounded-tile bg-surface p-3">
               <input
                 autoFocus
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 maxLength={80}
                 placeholder="Deck name, e.g. Food words"
-                className="input-parchment flex-1 min-w-0 text-sm"
+                aria-label="Deck name"
+                className="input-parchment min-h-[48px] min-w-0 flex-1"
               />
-              <button
-                type="submit"
-                disabled={saving || !name.trim()}
-                className="text-xs px-3 rounded-lg"
-                style={{ background: "var(--accent-gold)", color: "var(--accent-crane-white)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em", filter: saving || !name.trim() ? "var(--dim-filter)" : undefined }}
-              >
+              <Button type="submit" disabled={saving || !name.trim()} className="!min-h-[48px]">
                 {saving ? "Creating…" : "Create"}
-              </button>
+              </Button>
               <button
                 type="button"
                 onClick={() => { setCreating(false); setName(""); }}
-                className="text-xs px-2"
-                style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}
+                className="min-h-[48px] px-3 text-[15px] font-bold text-ink-soft"
               >
                 Cancel
               </button>
@@ -129,16 +121,13 @@ export default function YourDecks() {
           ) : (
             <button
               onClick={() => setCreating(true)}
-              className="w-full py-3 rounded-xl text-sm"
-              style={{ background: "transparent", border: "1.5px dashed var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.08em" }}
+              className="flex min-h-[54px] w-full items-center justify-center gap-2 rounded-tile border-2 border-dashed border-lilac text-[16px] font-bold text-lilac"
             >
-              + Create your own deck
+              <span aria-hidden="true" className="text-[20px] leading-none">+</span> Create your own deck
             </button>
           )}
 
-          {error && (
-            <p className="text-xs text-center" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{error}</p>
-          )}
+          {error && <Notice kind="error">{error}</Notice>}
         </>
       )}
     </section>

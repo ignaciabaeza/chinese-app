@@ -11,16 +11,13 @@ export default function MoonHanzi({ text }: { text: string }) {
   const chars = Math.max(1, Array.from(text).length);
   return (
     <div
-      className="text-center"
+      lang="zh-CN"
+      className="relative z-[1] text-center font-hanzi font-bold text-on-color"
       style={{
         // 0.88: each glyph is ~1em wide; leave a little air at the edges.
         fontSize: `min(${MAX_SINGLE_CHAR_PX}px, calc(${CIRCLE_INNER} * 0.88 / ${chars}))`,
         whiteSpace: "nowrap",
         lineHeight: 1,
-        color: "var(--accent-crane-white)",
-        fontFamily: "var(--font-hanzi)",
-        fontWeight: 700,
-        zIndex: 1,
       }}
     >
       {text}

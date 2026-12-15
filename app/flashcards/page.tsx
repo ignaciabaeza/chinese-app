@@ -12,6 +12,9 @@ import { useBackFace } from "@/lib/use-back-face";
 import { submitGrade, type GradeOutcome, type GradeTarget } from "@/lib/review-client";
 import { STUDY_LEVELS, type StudyLevel } from "@/lib/leitner-rules";
 import YourDecks from "./YourDecks";
+import { CardsIllustration } from "@/components/Illustrations";
+import { Notice } from "@/components/StudyScreens";
+import { Arrow, Button, CheckIcon, CrossIcon, StepProgress } from "@/components/ui";
 
 type Level = "all" | StudyLevel;
 type Size = 10 | 20 | "all";
@@ -270,12 +273,10 @@ function Setup({
   onStart: () => void;
 }) {
   return (
-    <div className="max-w-md mx-auto space-y-6 animate-fade-up">
-      <div className="text-center">
-        <h1 className="text-2xl" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-orelega), Rockwell, serif", letterSpacing: "0.08em" }}>
-          Flashcards
-        </h1>
-        <p className="text-xs mt-1" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
+    <div className="mx-auto max-w-[680px] space-y-6 animate-fade-up">
+      <div>
+        <h1 className="font-display text-[36px] leading-tight md:text-[56px]">Flashcards</h1>
+        <p className="mt-1 text-[16px] font-medium text-ink-soft">
           {deckId
             ? "Practising your own deck, shuffled."
             : lessonScope
@@ -287,19 +288,14 @@ function Setup({
       </div>
 
       {deckId ? (
-        <div className="rounded-xl p-3 flex items-center justify-between"
-             style={{ background: "var(--seal-tint)", border: "1px solid var(--seal-line)" }}>
-          <div className="text-xs uppercase tracking-widest" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-            Your deck
-          </div>
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-tile bg-lilac px-5 py-4 text-on-color">
+          <p className="text-[16px] font-bold">Your deck</p>
           <div className="flex gap-4">
-            <Link href={`/flashcards/decks/${deckId}`} className="text-xs"
-                  style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
+            <Link href={`/flashcards/decks/${deckId}`} className="inline-flex min-h-[44px] items-center text-[15px] font-bold underline underline-offset-4">
               Edit deck
             </Link>
-            <Link href="/flashcards" className="text-xs"
-                  style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-              All decks →
+            <Link href="/flashcards" className="inline-flex min-h-[44px] items-center gap-1 text-[15px] font-bold">
+              All decks <Arrow size={16} />
             </Link>
           </div>
         </div>
@@ -312,28 +308,20 @@ function Setup({
       )}
 
       {deckId ? null : lessonScope ? (
-        <div className="rounded-xl p-3 flex items-center justify-between"
-             style={{ background: "var(--seal-tint)", border: "1px solid var(--seal-line)" }}>
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-tile bg-lilac px-5 py-4 text-on-color">
           <div>
-            <div className="text-xs uppercase tracking-widest" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-              Lesson scope
-            </div>
-            <div className="text-sm" style={{ color: "var(--ink)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-              {lessonScope.param.toUpperCase()}
-            </div>
+            <p className="text-[14px] font-bold">Lesson scope</p>
+            <p className="text-[16px] font-semibold">{lessonScope.param.toUpperCase()}</p>
           </div>
-          <Link href="/flashcards" className="text-xs"
-                style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-            Use general deck instead →
+          <Link href="/flashcards" className="inline-flex min-h-[44px] items-center gap-1 text-[15px] font-bold">
+            Use general deck instead <Arrow size={16} />
           </Link>
         </div>
       ) : (
         <>
           <YourDecks />
 
-          <div className="pt-2 text-xs uppercase tracking-widest" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif", borderTop: "1px solid var(--border-subtle)" }}>
-            Or shuffle an HSK deck
-          </div>
+          <h2 className="border-t border-line pt-5 font-display text-[24px]">Or shuffle an HSK deck</h2>
 
           <Picker label="HSK level"
             items={[{ k: "all", l: "All" }, ...STUDY_LEVELS.map((n) => ({ k: n, l: `HSK ${n}` }))]}
@@ -352,27 +340,15 @@ function Setup({
         ]}
         value={mode} onChange={(v) => onModeChange(v as Mode)} />
 
-      {error && (
-        <div className="rounded-xl p-4" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
-          <p className="text-sm" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{error}</p>
-        </div>
-      )}
+      {error && <Notice kind="error">{error}</Notice>}
 
-      <button
-        onClick={onStart}
-        disabled={loading}
-        className="w-full py-4 rounded-xl text-sm font-semibold"
-        style={{
-          background: "var(--accent-gold)", color: "var(--accent-crane-white)",
-          border: "1.5px solid var(--accent-gold)",
-          fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.1em",
-        }}
-      >
-        {loading ? "Shuffling…" : "Start"}
-      </button>
+      <Button onClick={onStart} disabled={loading} className="w-full">
+        {loading ? "Shuffling…" : <>Start <Arrow /></>}
+      </Button>
 
-      <p className="text-xs text-center" style={{ color: "var(--text-muted)" }}>
-        For the words due today use <Link href="/review" style={{ color: "var(--accent-gold)" }}>Review →</Link>
+      <p className="text-center text-[15px] font-medium text-ink-soft">
+        For the words due today use{" "}
+        <Link href="/review" className="inline-flex min-h-[44px] items-center gap-1 font-bold text-lilac">Review <Arrow size={16} /></Link>
       </p>
     </div>
   );
@@ -388,29 +364,21 @@ function Picker<T extends string | number>({
 }) {
   const hint = items.find((i) => i.k === value)?.hint;
   return (
-    <div className="space-y-1.5">
-      <div className="flex items-baseline justify-between">
-        <span className="text-xs uppercase tracking-widest" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-          {label}
-        </span>
-        {hint && <span className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{hint}</span>}
+    <div className="space-y-2">
+      <div className="flex flex-wrap items-baseline justify-between gap-2">
+        <span className="text-[16px] font-bold">{label}</span>
+        {hint && <span className="text-[14px] font-medium text-ink-soft">{hint}</span>}
       </div>
-      <div className={`grid gap-1 p-1 rounded-xl`} style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)", gridTemplateColumns: `repeat(${items.length}, minmax(0,1fr))` }}>
+      <div role="radiogroup" aria-label={label} className="grid gap-1 rounded-full bg-surface p-1" style={{ gridTemplateColumns: `repeat(${items.length}, minmax(0,1fr))` }}>
         {items.map(({ k, l }) => {
           const active = k === value;
           return (
             <button
               key={String(k)}
+              role="radio"
+              aria-checked={active}
               onClick={() => onChange(k)}
-              className="py-2 rounded-lg text-xs"
-              style={{
-                background: active ? "var(--accent-gold)" : "transparent",
-                color: active ? "var(--accent-crane-white)" : "var(--text-muted)",
-                fontFamily: "var(--font-raleway), Verdana, sans-serif",
-                letterSpacing: "0.08em",
-                textTransform: "uppercase",
-                cursor: "pointer",
-              }}
+              className={`min-h-[44px] whitespace-nowrap rounded-full px-2 text-[14px] font-bold ${active ? "bg-lime text-on-color" : "text-ink"}`}
             >
               {l}
             </button>
@@ -451,75 +419,53 @@ function CardView({
   const back = useBackFace(card, flipped);
 
   return (
-    <div className="max-w-xl mx-auto space-y-5 animate-fade-up">
-      {lessonTitle && (
-        <p className="text-xs text-center" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}>
-          {lessonTitle}
-        </p>
-      )}
-
-      {/* Progress + quit */}
+    <div className="mx-auto max-w-[560px] space-y-4 animate-fade-up">
+      {/* Progress + back to setup */}
       <div className="flex items-center gap-3">
-        <button
-          onClick={onQuit}
-          className="text-xs"
-          style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}
-        >
-          ← Setup
+        <button onClick={onQuit} aria-label="Back to setup" className="flex h-11 w-11 flex-none items-center justify-center rounded-full bg-ink text-on-color">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
         </button>
-        <div className="flex-1 progress-ink">
-          <div className="progress-ink-fill" style={{ width: `${((index + 1) / total) * 100}%` }} />
-        </div>
-        <span className="text-xs shrink-0" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-          {index + 1} / {total}
-        </span>
+        <StepProgress step={index + 1} total={total} />
+        <span className="flex-none text-[15px] font-bold">{index + 1}/{total}</span>
       </div>
 
-      {mode === "drill" && (
-        <div className="flex justify-center gap-5 text-xs" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-          <span style={{ color: "var(--accent-gold)" }}>✓ {stats.passed}</span>
-          <span style={{ color: "var(--accent-rose)" }}>↺ {stats.skipped}</span>
+      {lessonTitle && <p className="text-[15px] font-bold text-lilac">{lessonTitle}</p>}
+
+      {mode === "drill" && (stats.passed + stats.skipped > 0 || lastMove) && (
+        <div className="flex flex-wrap items-center gap-3 text-[14px] font-bold">
+          <span className="inline-flex items-center gap-1 text-lime"><CheckIcon size={16} />{stats.passed}</span>
+          <span className="inline-flex items-center gap-1 text-orange"><CrossIcon size={16} />{stats.skipped}</span>
+          {lastMove && <BoxMoveNote word={lastMove.word} outcome={lastMove.outcome} />}
         </div>
       )}
-      {mode === "drill" && lastMove && <BoxMoveNote word={lastMove.word} outcome={lastMove.outcome} />}
 
       {/* Card flip surface */}
-      <div className="card-flip" style={{ height: "440px" }} onClick={onFlip}>
+      <div className="card-flip h-[440px]" onClick={onFlip}>
         <div className={`card-inner relative h-full cursor-pointer ${flipped ? "flipped" : ""}`}>
           {/* Front */}
-          <div
-            className="card-front absolute inset-0 rounded-2xl flex flex-col items-center justify-center p-6 overflow-hidden"
-            style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}
-          >
+          <div className="card-front absolute inset-0 flex flex-col items-center justify-center overflow-hidden rounded-card bg-surface p-6">
             {card.hsk2_level != null && (
-              <div className="badge-gold mb-4">HSK {card.hsk2_level}</div>
+              <span className="absolute left-5 top-5 rounded-full bg-paper px-3 py-1.5 text-[13px] font-bold text-ink-soft">HSK {card.hsk2_level}</span>
             )}
             <div className="moon-circle">
               <MoonHanzi text={card.simplified} />
             </div>
             {showPinyinFront && (
-              <div className="text-xl mt-4 font-pinyin" style={{ color: "var(--text-muted)" }}>
-                {card.pinyin}
-              </div>
+              <p className="mt-4 font-pinyin text-[22px] font-semibold text-lilac">{card.pinyin}</p>
             )}
             {card.audio_path && (
               <div className="mt-4" onClick={(e) => e.stopPropagation()}>
                 <AudioButton src={card.audio_path} size="sm" label="Play word" />
               </div>
             )}
-            <p className="text-xs mt-4" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-              tap or press space to flip
-            </p>
+            <p className="mt-4 text-[15px] font-semibold text-ink-soft">Tap or press space to flip</p>
           </div>
 
           {/* Back */}
-          <div
-            className="card-back absolute inset-0 rounded-2xl flex flex-col p-5 overflow-y-auto"
-            style={{ background: "var(--bg-parchment)", border: "1px solid var(--accent-gold)" }}
-          >
-            <div className="flex items-baseline gap-2 mb-2 flex-wrap">
-              <span className="font-hanzi text-2xl" style={{ color: "var(--text-parchment)" }}>{back.simplified}</span>
-              <span className="font-pinyin text-base" style={{ color: "var(--ink-soft)" }}>{back.pinyin}</span>
+          <div className="card-back absolute inset-0 flex flex-col overflow-y-auto rounded-card bg-surface p-6">
+            <div className="mb-3 flex flex-wrap items-center gap-3">
+              <span lang="zh-CN" className="font-hanzi text-[40px] font-bold leading-none text-lime">{back.simplified}</span>
+              <span className="font-pinyin text-[20px] font-semibold text-lilac">{back.pinyin}</span>
               {back.audio_path && (
                 <span onClick={(e) => e.stopPropagation()}>
                   <AudioButton src={back.audio_path} size="sm" label="Play word" />
@@ -527,36 +473,25 @@ function CardView({
               )}
             </div>
 
-            <ol className="space-y-0.5 text-sm mb-3" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif", color: "var(--text-parchment)" }}>
+            <ol className="mb-4 space-y-1">
               {back.meanings.slice(0, 4).map((m, i) => (
-                <li key={i}>
-                  <span style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{i + 1}.</span> {m}
+                <li key={i} className={i === 0 ? "font-display text-[22px] leading-tight" : "text-[15px] font-medium text-ink-soft"}>
+                  {m}
                 </li>
               ))}
             </ol>
 
             {back.example ? (
-              <div
-                className="rounded-lg p-3 space-y-1"
-                style={{ background: "var(--paper-3)", border: "1px solid var(--border-subtle)" }}
-              >
-                <div className="text-[10px] uppercase tracking-widest" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-                  Example
-                </div>
+              <div className="space-y-1 rounded-tile bg-paper p-4">
+                <p className="text-[13px] font-bold text-ink-soft">Example</p>
                 <div className="flex items-start gap-2">
-                  <div className="flex-1 min-w-0">
-                    <div className="font-hanzi text-base" style={{ color: "var(--text-parchment)" }}>
-                      {back.example.simplified}
-                    </div>
+                  <div className="min-w-0 flex-1">
+                    <p lang="zh-CN" className="font-hanzi text-[18px] text-ink">{back.example.simplified}</p>
                     {back.example.pinyin && (
-                      <div className="text-xs font-pinyin" style={{ color: "var(--ink-soft)" }}>
-                        {back.example.pinyin}
-                      </div>
+                      <p className="font-pinyin text-[14px] font-semibold text-lilac">{back.example.pinyin}</p>
                     )}
                     {showEnglishBack && (
-                      <div className="text-xs mt-0.5" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-                        {back.example.english}
-                      </div>
+                      <p className="mt-0.5 text-[14px] font-medium text-ink-soft">{back.example.english}</p>
                     )}
                   </div>
                   {back.example.audio_path && (
@@ -567,61 +502,44 @@ function CardView({
                 </div>
               </div>
             ) : (
-              <div className="text-xs" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-                No example sentence in DB for this word.
-              </div>
+              <p className="text-[14px] font-medium text-ink-soft">No example sentence in DB for this word.</p>
             )}
           </div>
         </div>
       </div>
 
       {/* Toggles */}
-      <div className="flex items-center justify-center gap-4 text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-        <label className="inline-flex items-center gap-1.5 cursor-pointer">
-          <input type="checkbox" checked={showPinyinFront} onChange={onTogglePinyinFront} />
-          Pinyin on front
-        </label>
-        <label className="inline-flex items-center gap-1.5 cursor-pointer">
-          <input type="checkbox" checked={showEnglishBack} onChange={onToggleEnglishBack} />
-          English on back
-        </label>
+      <div className="flex flex-wrap items-center justify-center gap-2">
+        <Toggle on={showPinyinFront} onChange={onTogglePinyinFront}>Pinyin on front</Toggle>
+        <Toggle on={showEnglishBack} onChange={onToggleEnglishBack}>English on back</Toggle>
       </div>
 
       {/* Action buttons */}
-      {saveError && (
-        <div className="rounded-xl p-3" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
-          <p className="text-sm text-center" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{saveError}</p>
-        </div>
-      )}
+      {saveError && <Notice kind="error">{saveError}</Notice>}
       {mode === "drill" ? (
         <KnowButtons onMiss={() => onAnswer(false)} onKnow={() => onAnswer(true)} />
       ) : (
-        <div className="grid grid-cols-2 gap-2">
-          <button
-            onClick={onPrev}
-            disabled={index === 0}
-            className="py-3 rounded-xl text-sm"
-            style={{
-              background: "transparent",
-              border: "1.5px solid var(--border-subtle)",
-              color: "var(--text-muted)",
-              fontFamily: "var(--font-raleway), Verdana, sans-serif",
-              letterSpacing: "0.06em",
-              filter: index === 0 ? "var(--dim-filter)" : undefined,
-            }}
-          >
-            ← Prev
-          </button>
-          <button
-            onClick={onNext}
-            className="py-3 rounded-xl text-sm"
-            style={{ background: "transparent", border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.06em" }}
-          >
-            Next →
-          </button>
+        <div className="grid grid-cols-2 gap-3">
+          <Button tone="quiet" onClick={onPrev} disabled={index === 0} aria-keyshortcuts="ArrowLeft">
+            <span className="rotate-180"><Arrow /></span> Prev
+          </Button>
+          <Button onClick={onNext} aria-keyshortcuts="ArrowRight">Next <Arrow /></Button>
         </div>
       )}
     </div>
+  );
+}
+
+function Toggle({ on, onChange, children }: { on: boolean; onChange: () => void; children: React.ReactNode }) {
+  return (
+    <button
+      role="switch"
+      aria-checked={on}
+      onClick={onChange}
+      className={`inline-flex min-h-[44px] items-center gap-2 rounded-full px-4 text-[14px] font-bold ${on ? "bg-ink text-on-color" : "bg-surface text-ink-soft"}`}
+    >
+      {on && <CheckIcon size={14} />}{children}
+    </button>
   );
 }
 
@@ -635,52 +553,35 @@ function Finished({
 }) {
   const acc = passed + skipped > 0 ? Math.round((passed / (passed + skipped)) * 100) : 0;
   return (
-    <div className="max-w-md mx-auto text-center space-y-5 animate-fade-up">
-      <div className="text-5xl py-3" style={{ color: "var(--accent-gold)" }}>✦</div>
-      <h2 style={{ color: "var(--accent-gold)", fontFamily: "var(--font-orelega), Rockwell, serif", fontSize: "1.4rem", letterSpacing: "0.08em" }}>
-        Deck Complete
-      </h2>
-      {mode === "drill" ? (
-        <div className="rounded-2xl p-6 grid grid-cols-3 gap-3" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
-          <Stat label="Total"   value={total}   color="var(--ink)" />
-          <Stat label="Know it"    value={passed}  color="var(--accent-gold)" />
-          <Stat label="Don't know" value={skipped} color="var(--accent-rose)" />
-          {passed + skipped > 0 && (
-            <div className="col-span-3 text-sm" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-              {acc}% known
-            </div>
-          )}
+    <div className="mx-auto max-w-[560px] space-y-4 animate-fade-up">
+      <div className="overflow-hidden rounded-card bg-lime text-on-color">
+        <div className="p-6">
+          <p lang="zh-CN" className="font-hanzi text-[64px] font-bold leading-none">好!</p>
+          <h1 className="mt-2 font-display text-[30px] leading-tight">Deck complete</h1>
+          <p className="mt-1 text-[16px] font-semibold">
+            {mode === "drill"
+              ? `${total} card${total === 1 ? "" : "s"}${passed + skipped > 0 ? ` · ${acc}% known` : ""}`
+              : `${total} card${total === 1 ? "" : "s"} reviewed.`}
+          </p>
         </div>
-      ) : (
-        <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-          {total} card{total === 1 ? "" : "s"} reviewed.
-        </p>
-      )}
-      <div className="grid grid-cols-2 gap-2">
-        <button
-          onClick={onChangeDeck}
-          className="py-3 rounded-xl text-sm"
-          style={{ background: "transparent", border: "1.5px solid var(--border-subtle)", color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.06em" }}
-        >
-          New deck
-        </button>
-        <button
-          onClick={onAgain}
-          className="py-3 rounded-xl text-sm"
-          style={{ background: "var(--accent-gold)", color: "var(--accent-crane-white)", border: "1.5px solid var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.06em" }}
-        >
-          Shuffle again
-        </button>
+        <div className="mx-auto -mb-px w-[220px]"><CardsIllustration label="" /></div>
       </div>
-    </div>
-  );
-}
-
-function Stat({ label, value, color }: { label: string; value: number; color: string }) {
-  return (
-    <div>
-      <div className="text-2xl font-bold" style={{ color, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{value}</div>
-      <div className="text-xs mt-1" style={{ color: "var(--text-muted)" }}>{label}</div>
+      {mode === "drill" && (
+        <div className="grid grid-cols-2 gap-3">
+          <div className="rounded-tile bg-white p-5 text-on-color">
+            <p className="font-display text-[34px] leading-none">{passed}</p>
+            <p className="mt-2 inline-flex items-center gap-1 text-[15px] font-semibold"><CheckIcon size={16} />Know it</p>
+          </div>
+          <div className="rounded-tile bg-orange p-5 text-on-color">
+            <p className="font-display text-[34px] leading-none">{skipped}</p>
+            <p className="mt-2 inline-flex items-center gap-1 text-[15px] font-semibold"><CrossIcon size={16} />Don&apos;t know</p>
+          </div>
+        </div>
+      )}
+      <div className="grid grid-cols-2 gap-3">
+        <Button tone="quiet" onClick={onChangeDeck}>New deck</Button>
+        <Button onClick={onAgain}>Shuffle again</Button>
+      </div>
     </div>
   );
 }

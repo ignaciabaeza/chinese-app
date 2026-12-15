@@ -11,6 +11,9 @@ import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
+import { CardsIllustration } from "@/components/Illustrations";
+import { Notice } from "@/components/StudyScreens";
+import { Arrow, Button, ButtonLink, CheckIcon, CrossIcon, EmptyState, SkeletonCard } from "@/components/ui";
 
 interface DeckCard {
   id: number;
@@ -36,8 +39,8 @@ interface SearchResult {
   hsk2_level: number | null;
 }
 
-const label = { color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" } as const;
-const panel = { background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" } as const;
+const LINK = "inline-flex min-h-[44px] items-center gap-1 text-[15px] font-bold text-lilac";
+const SECTION_TITLE = "font-display text-[22px]";
 
 export default function DeckEditorPage() {
   const { id } = useParams<{ id: string }>();
@@ -115,38 +118,34 @@ export default function DeckEditorPage() {
 
   if (!user) {
     return (
-      <div className="max-w-md mx-auto text-center pt-10 space-y-4 animate-fade-up">
-        <p style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>Sign in to edit your decks.</p>
-        <Link href="/auth" className="inline-block px-4 py-2 rounded-lg text-sm" style={{ border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-          Sign In
-        </Link>
+      <div className="mx-auto max-w-[680px] animate-fade-up">
+        <EmptyState
+          title="Your decks"
+          text="Sign in to edit your decks."
+          picture={<CardsIllustration label="" />}
+          action={<ButtonLink href="/auth" tone="dark" className="!min-h-[48px]">Sign in <Arrow /></ButtonLink>}
+        />
       </div>
     );
   }
 
   if (loadError) {
     return (
-      <div className="max-w-md mx-auto text-center pt-10 space-y-4 animate-fade-up">
-        <p style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{loadError}</p>
-        <Link href="/flashcards" className="text-sm" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-          ← Back to flashcards
-        </Link>
+      <div className="mx-auto max-w-[680px] space-y-4 animate-fade-up">
+        <Notice kind="error">{loadError}</Notice>
+        <Link href="/flashcards" className={LINK}><span className="rotate-180"><Arrow size={16} /></span> Back to flashcards</Link>
       </div>
     );
   }
 
-  if (!deck) return null;
+  if (!deck) return <div className="mx-auto max-w-[680px]"><SkeletonCard lines={3} /></div>;
   const inDeck = new Set(deck.cards.flatMap((c) => (c.word_id != null ? [c.word_id] : [])));
 
   return (
-    <div className="max-w-xl mx-auto space-y-6 animate-fade-up">
+    <div className="mx-auto max-w-[680px] space-y-6 animate-fade-up">
       <Header deck={deck} onRename={rename} onDelete={remove} />
 
-      {error && (
-        <div className="rounded-xl p-3" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
-          <p className="text-sm text-center" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{error}</p>
-        </div>
-      )}
+      {error && <Notice kind="error">{error}</Notice>}
 
       <WordSearch inDeck={inDeck} onAdd={(wordId) => addCard({ wordId })} />
       <BulkPaste
@@ -155,34 +154,31 @@ export default function DeckEditorPage() {
       />
       <CustomWordForm onAdd={addCard} />
 
-      <section className="space-y-2">
-        <div className="text-xs uppercase tracking-widest" style={label}>
-          In this deck · {deck.cards.length}
-        </div>
+      <section className="space-y-3">
+        <h2 className={SECTION_TITLE}>In this deck · {deck.cards.length}</h2>
         {deck.cards.length === 0 ? (
-          <p className="text-sm text-center py-6 rounded-xl" style={{ ...panel, color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-            No words yet — search above to add some.
-          </p>
+          <EmptyState
+            title="No words yet"
+            text="Search above to add some."
+            picture={<CardsIllustration label="" />}
+          />
         ) : (
-          <ul className="rounded-xl divide-y" style={{ ...panel, borderColor: "var(--border-subtle)" }}>
+          <ul className="space-y-2">
             {deck.cards.map((c) => (
-              <li key={c.id} className="flex items-center gap-3 px-3 py-2" style={{ borderColor: "var(--border-subtle)" }}>
-                <span className="font-hanzi text-xl shrink-0" style={{ color: "var(--text-primary)" }}>{c.simplified}</span>
-                <div className="flex-1 min-w-0">
-                  <div className="font-pinyin text-sm" style={{ color: "var(--text-muted)" }}>
-                    {c.pinyin}{c.custom && <span className="badge-gold text-[10px] ml-2">custom</span>}
-                  </div>
-                  <div className="text-xs truncate" style={{ color: "var(--text-primary)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-                    {c.meanings.slice(0, 2).join("; ")}
-                  </div>
+              <li key={c.id} className="flex items-center gap-3 rounded-tile bg-surface px-4 py-3">
+                <span lang="zh-CN" className="shrink-0 font-hanzi text-[24px] font-bold text-ink">{c.simplified}</span>
+                <div className="min-w-0 flex-1">
+                  <p className="font-pinyin text-[15px] font-semibold text-lilac">
+                    {c.pinyin}{c.custom && <span className="ml-2 rounded-full bg-paper px-2 py-0.5 font-sans text-[12px] font-bold text-ink-soft">custom</span>}
+                  </p>
+                  <p className="truncate text-[14px] font-medium text-ink">{c.meanings.slice(0, 2).join("; ")}</p>
                 </div>
                 <button
                   onClick={() => void removeCard(c.id)}
                   aria-label={`Remove ${c.simplified}`}
-                  className="text-lg px-2 shrink-0"
-                  style={{ color: "var(--text-muted)" }}
+                  className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-line text-ink"
                 >
-                  ×
+                  <CrossIcon size={16} />
                 </button>
               </li>
             ))}
@@ -210,41 +206,34 @@ function Header({ deck, onRename, onDelete }: {
   }
 
   return (
-    <div className="space-y-3">
-      <Link href="/flashcards" className="text-xs" style={label}>← Flashcards</Link>
+    <div className="space-y-4">
+      <Link href="/flashcards" className={LINK}><span className="rotate-180"><Arrow size={16} /></span> Flashcards</Link>
       {editing ? (
-        <form onSubmit={save} className="flex gap-2">
+        <form onSubmit={save} className="flex flex-wrap gap-2">
           <input
             autoFocus
             value={name}
             onChange={(e) => setName(e.target.value)}
             maxLength={80}
-            className="input-parchment flex-1 min-w-0"
+            aria-label="Deck name"
+            className="input-parchment min-h-[48px] min-w-0 flex-1"
           />
-          <button type="submit" className="text-xs px-3 rounded-lg" style={{ background: "var(--accent-gold)", color: "var(--accent-crane-white)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-            Save
-          </button>
-          <button type="button" onClick={() => { setEditing(false); setName(deck.name); }} className="text-xs px-2" style={label}>
+          <Button type="submit" className="!min-h-[48px]">Save</Button>
+          <button type="button" onClick={() => { setEditing(false); setName(deck.name); }} className="min-h-[48px] px-3 text-[15px] font-bold text-ink-soft">
             Cancel
           </button>
         </form>
       ) : (
-        <div className="flex items-baseline gap-3">
-          <h1 className="text-2xl flex-1 min-w-0 break-words" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-orelega), Rockwell, serif", letterSpacing: "0.06em" }}>
-            {deck.name}
-          </h1>
-          <button onClick={() => setEditing(true)} className="text-xs" style={label}>Rename</button>
-          <button onClick={onDelete} className="text-xs" style={{ ...label, color: "var(--accent-rose)" }}>Delete</button>
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+          <h1 className="min-w-0 flex-1 break-words font-display text-[36px] leading-tight md:text-[48px]">{deck.name}</h1>
+          <button onClick={() => setEditing(true)} className="min-h-[44px] text-[15px] font-bold text-ink-soft">Rename</button>
+          <button onClick={onDelete} className="inline-flex min-h-[44px] items-center gap-1 text-[15px] font-bold text-orange"><CrossIcon size={14} />Delete</button>
         </div>
       )}
       {deck.cards.length > 0 ? (
-        <Link
-          href={`/flashcards?deck=${deck.id}`}
-          className="block w-full py-3 rounded-xl text-sm font-semibold text-center"
-          style={{ background: "var(--accent-gold)", color: "var(--accent-crane-white)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.1em" }}
-        >
-          Study this deck · {deck.cards.length} word{deck.cards.length === 1 ? "" : "s"}
-        </Link>
+        <ButtonLink href={`/flashcards?deck=${deck.id}`} className="w-full">
+          Study this deck · {deck.cards.length} word{deck.cards.length === 1 ? "" : "s"} <Arrow />
+        </ButtonLink>
       ) : null}
     </div>
   );
@@ -285,47 +274,40 @@ function WordSearch({ inDeck, onAdd }: { inDeck: Set<number>; onAdd: (wordId: nu
   }
 
   return (
-    <section className="space-y-2">
-      <div className="text-xs uppercase tracking-widest" style={label}>Add words</div>
+    <section className="space-y-3">
+      <h2 className={SECTION_TITLE}>Add words</h2>
       <input
         value={query}
         onChange={(e) => setQuery(e.target.value)}
         placeholder="Search 汉字, pinyin (hanyu, hàn yǔ) or English"
-        className="input-parchment w-full"
+        aria-label="Search the dictionary"
+        className="input-parchment min-h-[54px] w-full"
       />
       {q && (
-        <ul className="rounded-xl divide-y max-h-80 overflow-y-auto" style={{ ...panel, borderColor: "var(--border-subtle)" }}>
+        <ul className="max-h-80 space-y-1 overflow-y-auto rounded-tile bg-surface p-2">
           {results.map((w) => {
             const added = inDeck.has(w.id);
             return (
-              <li key={w.id} className="flex items-center gap-3 px-3 py-2" style={{ borderColor: "var(--border-subtle)" }}>
-                <span className="font-hanzi text-xl shrink-0" style={{ color: "var(--text-primary)" }}>{w.simplified}</span>
-                <div className="flex-1 min-w-0">
-                  <div className="font-pinyin text-sm" style={{ color: "var(--text-muted)" }}>
-                    {w.pinyin}{w.hsk2_level != null && <span className="text-[10px] ml-2" style={label}>HSK {w.hsk2_level}</span>}
-                  </div>
-                  <div className="text-xs truncate" style={{ color: "var(--text-primary)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-                    {w.meanings.slice(0, 2).join("; ")}
-                  </div>
+              <li key={w.id} className="flex items-center gap-3 rounded-[16px] px-3 py-2">
+                <span lang="zh-CN" className="shrink-0 font-hanzi text-[22px] font-bold text-ink">{w.simplified}</span>
+                <div className="min-w-0 flex-1">
+                  <p className="font-pinyin text-[15px] font-semibold text-lilac">
+                    {w.pinyin}{w.hsk2_level != null && <span className="ml-2 font-sans text-[12px] font-bold text-ink-soft">HSK {w.hsk2_level}</span>}
+                  </p>
+                  <p className="truncate text-[14px] font-medium text-ink">{w.meanings.slice(0, 2).join("; ")}</p>
                 </div>
                 <button
                   onClick={() => void add(w.id)}
                   disabled={added || adding != null}
-                  className="text-xs px-3 py-1.5 rounded-lg shrink-0"
-                  style={{
-                    border: `1.5px solid ${added ? "var(--border-subtle)" : "var(--accent-gold)"}`,
-                    color: added ? "var(--text-muted)" : "var(--accent-gold)",
-                    fontFamily: "var(--font-raleway), Verdana, sans-serif",
-                    filter: adding === w.id ? "var(--dim-filter)" : undefined,
-                  }}
+                  className={`inline-flex min-h-[44px] shrink-0 items-center gap-1 rounded-full px-4 text-[14px] font-bold disabled:[filter:none] ${added ? "bg-paper text-lime" : "bg-lilac text-on-color"}`}
                 >
-                  {added ? "Added ✓" : "+ Add"}
+                  {added ? <><CheckIcon size={14} />Added</> : adding === w.id ? "Adding…" : "Add"}
                 </button>
               </li>
             );
           })}
           {!searching && results.length === 0 && (
-            <li className="px-3 py-3 text-xs text-center" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
+            <li className="px-3 py-3 text-center text-[14px] font-medium text-ink-soft">
               No dictionary match — add it as a custom word below.
             </li>
           )}
@@ -359,31 +341,26 @@ function CustomWordForm({ onAdd }: {
 
   if (!open) {
     return (
-      <button onClick={() => setOpen(true)} className="text-xs" style={{ ...label, color: "var(--accent-gold)" }}>
-        Can&apos;t find a word? Add a custom one →
+      <button onClick={() => setOpen(true)} className={`${LINK} block`}>
+        Can&apos;t find a word? Add a custom one <Arrow size={16} />
       </button>
     );
   }
 
   return (
-    <form onSubmit={submit} className="rounded-xl p-4 space-y-3" style={panel}>
-      <div className="flex items-baseline justify-between">
-        <div className="text-xs uppercase tracking-widest" style={label}>Custom word</div>
-        <button type="button" onClick={() => setOpen(false)} className="text-xs" style={label}>Close</button>
+    <form onSubmit={submit} className="space-y-3 rounded-tile bg-surface p-5">
+      <div className="flex items-center justify-between">
+        <h2 className={SECTION_TITLE}>Custom word</h2>
+        <button type="button" onClick={() => setOpen(false)} className="min-h-[44px] text-[15px] font-bold text-ink-soft">Close</button>
       </div>
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-        <input value={simplified} onChange={(e) => setSimplified(e.target.value)} maxLength={40} placeholder="Characters, e.g. 奶茶" className="input-parchment" />
-        <input value={pinyin} onChange={(e) => setPinyin(e.target.value)} maxLength={120} placeholder="Pinyin (optional), e.g. nǎichá" className="input-parchment" />
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+        <input value={simplified} onChange={(e) => setSimplified(e.target.value)} maxLength={40} placeholder="Characters, e.g. 奶茶" aria-label="Characters" lang="zh-CN" className="input-parchment min-h-[50px]" />
+        <input value={pinyin} onChange={(e) => setPinyin(e.target.value)} maxLength={120} placeholder="Pinyin (optional), e.g. nǎichá" aria-label="Pinyin" className="input-parchment min-h-[50px] font-pinyin" />
       </div>
-      <input value={meaning} onChange={(e) => setMeaning(e.target.value)} maxLength={300} placeholder="Meaning, e.g. milk tea" className="input-parchment w-full" />
-      <button
-        type="submit"
-        disabled={!valid || saving}
-        className="w-full py-2.5 rounded-xl text-sm"
-        style={{ border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.08em", filter: !valid || saving ? "var(--dim-filter)" : undefined }}
-      >
+      <input value={meaning} onChange={(e) => setMeaning(e.target.value)} maxLength={300} placeholder="Meaning, e.g. milk tea" aria-label="Meaning" className="input-parchment min-h-[50px] w-full" />
+      <Button type="submit" disabled={!valid || saving} className="w-full">
         {saving ? "Adding…" : "Add to deck"}
-      </button>
+      </Button>
     </form>
   );
 }
@@ -437,8 +414,8 @@ function BulkPaste({ deckId, onAdded }: { deckId: string; onAdded: (cards: DeckC
 
   if (!open) {
     return (
-      <button onClick={() => setOpen(true)} className="block text-xs" style={{ ...label, color: "var(--accent-gold)" }}>
-        Paste a list of words →
+      <button onClick={() => setOpen(true)} className={`${LINK} block`}>
+        Paste a list of words <Arrow size={16} />
       </button>
     );
   }
@@ -447,12 +424,12 @@ function BulkPaste({ deckId, onAdded }: { deckId: string; onAdded: (cards: DeckC
   const toAdd = fresh?.filter((i) => i.status === "word" || i.status === "custom").length ?? 0;
 
   return (
-    <section className="rounded-xl p-4 space-y-3" style={panel}>
-      <div className="flex items-baseline justify-between">
-        <div className="text-xs uppercase tracking-widest" style={label}>Paste a list</div>
-        <button type="button" onClick={() => setOpen(false)} className="text-xs" style={label}>Close</button>
+    <section className="space-y-3 rounded-tile bg-surface p-5">
+      <div className="flex items-center justify-between">
+        <h2 className={SECTION_TITLE}>Paste a list</h2>
+        <button type="button" onClick={() => setOpen(false)} className="min-h-[44px] text-[15px] font-bold text-ink-soft">Close</button>
       </div>
-      <p className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
+      <p className="text-[14px] font-medium text-ink-soft">
         One word per line, or separated by commas. You can also paste rows from Excel or Google Sheets:
         characters · pinyin · meaning. Words in the dictionary only need the characters.
       </p>
@@ -460,24 +437,26 @@ function BulkPaste({ deckId, onAdded }: { deckId: string; onAdded: (cards: DeckC
         value={text}
         onChange={(e) => setText(e.target.value)}
         rows={6}
+        aria-label="Words to add"
         placeholder={"你好\n谢谢, 再见\n奶茶\tnǎichá\tmilk tea"}
-        className="input-parchment w-full font-hanzi"
+        className="input-parchment w-full !rounded-tile font-hanzi"
       />
-      {error && <p className="text-xs" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{error}</p>}
-      {done && <p className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{done}</p>}
+      {error && <Notice kind="error">{error}</Notice>}
+      {done && <Notice kind="ok">{done}</Notice>}
 
       {fresh && (
-        <ul className="rounded-lg divide-y max-h-72 overflow-y-auto" style={{ border: "1px solid var(--border-subtle)", borderColor: "var(--border-subtle)" }}>
+        <ul className="max-h-72 space-y-1 overflow-y-auto rounded-[16px] bg-paper p-2">
           {fresh.map((it, i) => {
             const ok = it.status === "word" || it.status === "custom";
             return (
-              <li key={i} className="flex items-center gap-3 px-3 py-1.5" style={{ borderColor: "var(--border-subtle)", filter: ok ? undefined : "var(--dim-filter)" }}>
-                <span className="font-hanzi text-lg shrink-0" style={{ color: "var(--text-primary)" }}>{it.hanzi}</span>
-                <div className="flex-1 min-w-0 text-xs truncate" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-                  {it.card && <span className="font-pinyin mr-2">{it.card.pinyin}</span>}
+              <li key={i} className="flex items-center gap-3 px-2 py-1.5">
+                <span className={`shrink-0 ${ok ? "text-lime" : "text-orange"}`}>{ok ? <CheckIcon size={14} /> : <CrossIcon size={14} />}</span>
+                <span lang="zh-CN" className={`shrink-0 font-hanzi text-[19px] ${ok ? "text-ink" : "text-ink-soft"}`}>{it.hanzi}</span>
+                <div className="min-w-0 flex-1 truncate text-[14px] font-medium text-ink-soft">
+                  {it.card && <span className="mr-2 font-pinyin font-semibold text-lilac">{it.card.pinyin}</span>}
                   {it.card?.meanings.slice(0, 2).join("; ")}
                 </div>
-                <span className="text-[10px] shrink-0" style={{ color: ok ? "var(--accent-gold)" : "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
+                <span className={`shrink-0 text-[12px] font-bold ${ok ? "text-ink-soft" : "text-orange"}`}>
                   {BULK_LABEL[it.status]}
                 </span>
               </li>
@@ -487,23 +466,13 @@ function BulkPaste({ deckId, onAdded }: { deckId: string; onAdded: (cards: DeckC
       )}
 
       {fresh ? (
-        <button
-          onClick={() => void send(true)}
-          disabled={busy || toAdd === 0}
-          className="w-full py-2.5 rounded-xl text-sm"
-          style={{ background: "var(--accent-gold)", color: "var(--accent-crane-white)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.08em", filter: busy || toAdd === 0 ? "var(--dim-filter)" : undefined }}
-        >
+        <Button onClick={() => void send(true)} disabled={busy || toAdd === 0} className="w-full">
           {busy ? "Adding…" : toAdd === 0 ? "Nothing to add" : `Add ${toAdd} word${toAdd === 1 ? "" : "s"}`}
-        </button>
+        </Button>
       ) : (
-        <button
-          onClick={() => void send(false)}
-          disabled={busy || !text.trim()}
-          className="w-full py-2.5 rounded-xl text-sm"
-          style={{ border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.08em", filter: busy || !text.trim() ? "var(--dim-filter)" : undefined }}
-        >
+        <Button tone="quiet" onClick={() => void send(false)} disabled={busy || !text.trim()} className="w-full !bg-line">
           {busy ? "Checking…" : "Preview"}
-        </button>
+        </Button>
       )}
     </section>
   );

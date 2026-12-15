@@ -4,6 +4,7 @@ import { cookies } from "next/headers";
 import { verifyToken } from "@/lib/auth";
 import { getText, getUserKnowledgeMap, type Segment } from "@/lib/reader";
 import ReaderView from "./ReaderView";
+import { Arrow } from "@/components/ui";
 
 export const dynamic = "force-dynamic";
 
@@ -38,19 +39,16 @@ export default async function TextPage({
   }
 
   return (
-    <div className="space-y-5 animate-fade-up">
+    <div className="mx-auto max-w-[760px] space-y-5 animate-fade-up">
       <div>
-        <Link href="/reader" className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-          ← Reader
+        <Link href="/reader" className="inline-flex min-h-[44px] items-center gap-2 text-[15px] font-bold text-ink-soft">
+          <span className="rotate-180"><Arrow size={16} /></span> Reader
         </Link>
-        <h1
-          className="text-xl sm:text-2xl mt-2 mb-1 font-hanzi"
-          style={{ color: "var(--text-primary)" }}
-        >
+        <h1 lang="zh-CN" className="mt-1 break-words font-hanzi text-[28px] font-bold leading-snug sm:text-[36px]">
           {text.title}
         </h1>
-        <div className="flex gap-2 items-center text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-          {text.hsk_level != null && <span className="badge-gold">HSK {text.hsk_level}</span>}
+        <div className="mt-2 flex flex-wrap items-center gap-2 text-[14px] font-semibold text-ink-soft">
+          {text.hsk_level != null && <span className="rounded-full bg-lime px-3 py-1 text-[13px] font-bold text-on-color">HSK {text.hsk_level}</span>}
           <span>{text.body.length} chars · {segments.filter((s) => !s.p).length} tokens</span>
         </div>
       </div>

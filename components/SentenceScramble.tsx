@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { Button, CheckIcon, CrossIcon } from "@/components/ui";
 
 interface Props {
   /** Tokens in their CORRECT order. */
@@ -80,122 +81,84 @@ export default function SentenceScramble({ tokens, pinyin, english }: Props) {
 
   const slotsToFill = tokens.length - answer.length;
 
+  const full = answer.length === tokens.length;
+  const answerBox = verdict === "correct"
+    ? "border-lime"
+    : verdict === "wrong"
+      ? "border-orange"
+      : "border-dashed border-line";
   return (
-    <div className="rounded-2xl p-5 space-y-4" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
+    <div className="space-y-4 rounded-tile bg-surface p-5">
       <div className="flex items-baseline justify-between">
-        <span className="text-xs uppercase tracking-widest" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-          Arrange the sentence
-        </span>
-        <span className="text-xs" style={{ color: "var(--text-muted)" }}>
-          {answer.length}/{tokens.length}
-        </span>
+        <span className="text-[15px] font-bold text-ink">Arrange the sentence</span>
+        <span className="text-[14px] font-semibold text-ink-soft">{answer.length}/{tokens.length}</span>
       </div>
 
       {/* Answer row */}
-      <div
-        className="min-h-[64px] p-3 rounded-lg flex flex-wrap gap-2 items-center"
-        style={{
-          background: verdict === "correct"
-            ? "var(--seal-tint)"
-            : verdict === "wrong"
-              ? "var(--wave-tint)"
-              : "var(--bg-parchment)",
-          border: "1px dashed var(--border-subtle)",
-        }}
-      >
+      <div className={`flex min-h-[72px] flex-wrap items-center gap-2 rounded-tile border-2 bg-paper p-3 ${answerBox}`}>
         {answer.map((c) => (
-          <Chip key={`a-${c.idx}`} chip={c} onClick={() => popFromAnswer(c)} variant="answer" />
+          <Chip key={`a-${c.idx}`} chip={c} onClick={() => popFromAnswer(c)} variant="answer" verdict={verdict} />
         ))}
         {Array.from({ length: slotsToFill }).map((_, i) => (
-          <span key={`slot-${i}`} className="inline-block" style={{ width: 36, height: 1, borderBottom: "1px solid var(--border-subtle)" }} />
+          <span key={`slot-${i}`} aria-hidden="true" className="inline-block h-[3px] w-9 rounded-full bg-line" />
         ))}
       </div>
 
       {/* Bank */}
-      <div className="flex flex-wrap gap-2 min-h-[44px]">
+      <div className="flex min-h-[48px] flex-wrap gap-2">
         {bank.map((c) => (
-          <Chip key={`b-${c.idx}`} chip={c} onClick={() => pickFromBank(c)} variant="bank" />
+          <Chip key={`b-${c.idx}`} chip={c} onClick={() => pickFromBank(c)} variant="bank" verdict={verdict} />
         ))}
         {bank.length === 0 && verdict === "idle" && (
-          <span className="text-xs" style={{ color: "var(--text-muted)" }}>(all chips placed — tap one in the answer to take it back)</span>
+          <span className="text-[14px] text-ink-soft">(all chips placed — tap one in the answer to take it back)</span>
         )}
       </div>
 
       {/* Result + buttons */}
-      <div className="flex items-center justify-between flex-wrap gap-2">
-        <div className="text-sm" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="min-w-0 text-[15px] font-bold" aria-live="polite">
           {verdict === "correct" && (
-            <span style={{ color: "var(--accent-gold)" }}>
-              ✓ Correct{english ? ` — ${english}` : ""}
+            <span className="inline-flex items-start gap-2 text-lime">
+              <span className="mt-0.5 flex-none"><CheckIcon /></span>
+              <span className="break-words">Correct{english ? ` — ${english}` : ""}</span>
             </span>
           )}
           {verdict === "wrong" && (
-            <span style={{ color: "var(--accent-rose)" }}>
-              ✗ Not quite — try again
+            <span className="inline-flex items-center gap-2 text-orange">
+              <CrossIcon /> Not quite — try again
             </span>
           )}
         </div>
-        <div className="flex gap-2">
-          {verdict === "idle" ? (
-            <button
-              onClick={check}
-              disabled={answer.length !== tokens.length}
-              className="px-4 py-2 rounded-lg text-sm"
-              style={{
-                background: "transparent",
-                border: "1.5px solid var(--accent-gold)",
-                color: "var(--accent-gold)",
-                fontFamily: "var(--font-raleway), Verdana, sans-serif",
-                letterSpacing: "0.05em",
-                filter: answer.length === tokens.length ? undefined : "var(--dim-filter)",
-                cursor: answer.length === tokens.length ? "pointer" : "default",
-              }}
-            >
-              Check
-            </button>
-          ) : (
-            <button
-              onClick={reset}
-              className="px-4 py-2 rounded-lg text-sm"
-              style={{
-                background: "transparent",
-                border: "1.5px solid var(--accent-gold)",
-                color: "var(--accent-gold)",
-                fontFamily: "var(--font-raleway), Verdana, sans-serif",
-                letterSpacing: "0.05em",
-              }}
-            >
-              Try again
-            </button>
-          )}
-        </div>
+        {verdict === "idle" ? (
+          <Button onClick={check} disabled={!full}>Check</Button>
+        ) : (
+          <Button onClick={reset}>Try again</Button>
+        )}
       </div>
     </div>
   );
 }
 
-function Chip({ chip, onClick, variant }: { chip: { idx: number; t: string; p?: string }; onClick: () => void; variant: "bank" | "answer" }) {
+function Chip({ chip, onClick, variant, verdict }: {
+  chip: { idx: number; t: string; p?: string }; onClick: () => void; variant: "bank" | "answer"; verdict: Verdict;
+}) {
+  const answerCls = verdict === "correct"
+    ? "bg-lime text-on-color"
+    : verdict === "wrong"
+      ? "bg-orange text-on-color"
+      : "bg-lilac text-on-color";
   return (
     <button
       type="button"
       onClick={onClick}
-      className="inline-flex flex-col items-center px-3 py-1.5 rounded-lg transition-all"
-      style={{
-        background: variant === "answer" ? "var(--bg-parchment)" : "var(--bg-secondary)",
-        border: variant === "answer" ? "1px solid var(--accent-gold)" : "1px solid var(--border-subtle)",
-        color: variant === "answer" ? "var(--text-parchment)" : "var(--text-primary)",
-        minHeight: 40,
-        cursor: "pointer",
-      }}
+      className={`inline-flex min-h-[48px] min-w-[48px] flex-col items-center justify-center rounded-[16px] px-3 py-1.5 transition-colors ${variant === "answer" ? answerCls : "bg-line text-ink hover:bg-paper"}`}
     >
       {chip.p && (
-        <span className="text-[10px] font-pinyin" style={{ color: "var(--text-muted)", lineHeight: 1 }}>
+        <span className={`font-pinyin text-[12px] font-semibold leading-none ${variant === "answer" ? "" : "text-lilac"}`}>
           {chip.p}
         </span>
       )}
-      <span className="font-hanzi text-base leading-tight" style={{ fontFamily: "var(--font-noto-serif-sc), serif" }}>
-        {chip.t}
-      </span>
+      <span lang="zh-CN" className="font-hanzi text-[20px] leading-tight">{chip.t}</span>
     </button>
   );
 }

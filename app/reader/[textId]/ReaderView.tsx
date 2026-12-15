@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import AudioButton from "@/components/AudioButton";
+import { CheckIcon, CrossIcon } from "@/components/ui";
 
 type Segment = { t: string; w?: number; p?: true };
 
@@ -55,41 +56,37 @@ export default function ReaderView({ segments, initialKnowledge, signedIn }: Pro
   if (current.length) paragraphs.push(current);
 
   return (
-    <div className="space-y-5">
-      <div className="flex items-center gap-3 text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-        <label className="inline-flex items-center gap-1.5 cursor-pointer">
-          <input
-            type="checkbox"
-            checked={showPinyin}
-            onChange={(e) => setShowPinyin(e.target.checked)}
-          />
-          <span>Show pinyin</span>
-        </label>
+    <div className="space-y-4">
+      <div className="flex flex-wrap items-center gap-3">
+        <button
+          role="switch"
+          aria-checked={showPinyin}
+          onClick={() => setShowPinyin((v) => !v)}
+          className={`inline-flex min-h-[44px] items-center gap-2 rounded-full px-4 text-[14px] font-bold ${showPinyin ? "bg-ink text-on-color" : "bg-surface text-ink-soft"}`}
+        >
+          {showPinyin && <CheckIcon size={14} />}Show pinyin
+        </button>
         {signedIn && (
-          <>
-            <Legend color="var(--accent-gold)" label="new" />
-            <Legend color="var(--wave)" label="learning" />
-            <Legend color="var(--text-muted)" label="mastered" />
-          </>
+          <div className="flex flex-wrap items-center gap-3 text-[13px] font-semibold text-ink-soft">
+            <Legend state="new" label="new" />
+            <Legend state="learning" label="learning" />
+            <Legend state="review" label="known" />
+            <Legend state="unknown" label="not in deck" />
+          </div>
         )}
       </div>
 
       <div
         ref={containerRef}
-        className="rounded-2xl p-5 sm:p-6 leading-relaxed"
-        style={{
-          background: "var(--bg-secondary)",
-          border: "1px solid var(--border-subtle)",
-          fontSize: "1.5rem",
-          fontFamily: "var(--font-noto-serif-sc), serif",
-        }}
+        lang="zh-CN"
+        className="rounded-card bg-surface p-5 font-hanzi text-[24px] leading-relaxed text-ink sm:p-7"
       >
         {paragraphs.map((para, i) => (
-          <p key={i} className="mb-3 whitespace-pre-wrap" style={{ lineHeight: showPinyin ? 2.4 : 1.7 }}>
+          <p key={i} className="mb-3 whitespace-pre-wrap break-words" style={{ lineHeight: showPinyin ? 2.4 : 1.7 }}>
             {para.map((seg, j) => {
               if (seg.p) return <span key={j}>{seg.t}</span>;
               if (!seg.w) {
-                return <span key={j} style={{ color: "var(--text-muted)" }}>{seg.t}</span>;
+                return <span key={j} className="text-ink-soft">{seg.t}</span>;
               }
               const k = knowledge[seg.w] ?? "unknown";
               return (
@@ -121,6 +118,15 @@ export default function ReaderView({ segments, initialKnowledge, signedIn }: Pro
 
 // ─── Word span ───────────────────────────────────────────────────────────────
 
+// Knowledge states differ by line style as well as colour (never colour alone).
+const WORD_STATE: Record<string, string> = {
+  new: "underline decoration-lilac decoration-dotted decoration-2 underline-offset-[6px]",
+  learning: "underline decoration-orange decoration-solid decoration-2 underline-offset-[6px]",
+  review: "text-ink-soft",
+  mature: "",
+  unknown: "underline decoration-line decoration-dashed decoration-2 underline-offset-[6px]",
+};
+
 function Word({
   segment, state, onClick,
 }: {
@@ -128,44 +134,28 @@ function Word({
   state: string;
   onClick: (e: React.MouseEvent<HTMLSpanElement>) => void;
 }) {
-  const style: React.CSSProperties = { cursor: "pointer", transition: "background 0.1s" };
-  switch (state) {
-    case "new":
-      style.textDecoration = "underline";
-      style.textDecorationColor = "var(--accent-gold)";
-      style.textDecorationStyle = "dotted";
-      break;
-    case "learning":
-      style.color = "var(--wave-deep)";
-      break;
-    case "review":
-      style.color = "var(--ink-soft)";
-      break;
-    case "mature":
-      // no decoration
-      break;
-    case "unknown":
-    default:
-      // word user hasn't added — soft accent border under it
-      style.borderBottom = "1px dashed var(--accent-rose)";
-      break;
-  }
   return (
     <span
       role="button"
       tabIndex={0}
       onClick={onClick}
-      style={style}
+      onKeyDown={(e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          onClick(e as unknown as React.MouseEvent<HTMLSpanElement>);
+        }
+      }}
+      className={`cursor-pointer rounded-[6px] transition-colors hover:bg-line ${WORD_STATE[state] ?? WORD_STATE.unknown}`}
     >
       {segment.t}
     </span>
   );
 }
 
-function Legend({ color, label }: { color: string; label: string }) {
+function Legend({ state, label }: { state: string; label: string }) {
   return (
-    <span className="inline-flex items-center gap-1">
-      <span style={{ width: 10, height: 4, background: color, borderRadius: 2, display: "inline-block" }} />
+    <span className="inline-flex items-center gap-1.5">
+      <span lang="zh-CN" className={`font-hanzi text-[16px] text-ink ${WORD_STATE[state]}`}>字</span>
       {label}
     </span>
   );
@@ -245,50 +235,43 @@ function WordPopover({
   return (
     <div
       id="word-popover"
-      className="absolute z-50 rounded-xl p-4 shadow-lg"
-      style={{
-        top, left, width: 300,
-        background: "var(--bg-parchment)",
-        border: "1px solid var(--accent-gold)",
-        color: "var(--ink)",
-        fontFamily: "var(--font-raleway), Verdana, sans-serif",
-      }}
+      role="dialog"
+      aria-label={word ? `${word.simplified}: ${word.meanings[0] ?? ""}` : "Word"}
+      className="absolute z-50 rounded-tile border-2 border-line bg-paper p-5 text-ink"
+      style={{ top, left, width: "min(300px, calc(100vw - 16px))" }}
     >
       {!word && !error && (
-        <div className="text-sm" style={{ color: "var(--ink-soft)" }}>Loading…</div>
+        <div className="space-y-2" aria-busy="true"><div className="skeleton h-8 w-1/2" /><div className="skeleton h-4 w-3/4" /></div>
       )}
-      {error && (
-        <div className="text-sm" style={{ color: "var(--accent-rose)" }}>{error}</div>
-      )}
+      {error && <p className="inline-flex items-center gap-2 text-[15px] font-semibold text-orange"><CrossIcon size={16} />{error}</p>}
       {word && (
         <div className="space-y-2">
-          <div className="flex items-center gap-2 flex-wrap">
-            <span className="font-hanzi text-3xl" style={{ color: "var(--ink)" }}>{word.simplified}</span>
-            <span className="font-pinyin text-lg" style={{ color: "var(--ink-soft)" }}>{word.pinyin}</span>
+          <div className="flex flex-wrap items-center gap-2">
+            <span lang="zh-CN" className="font-hanzi text-[32px] font-bold text-ink">{word.simplified}</span>
+            <span className="font-pinyin text-[18px] font-semibold text-lilac">{word.pinyin}</span>
             {word.audio_path && (
               <AudioButton src={word.audio_path} size="sm" label={`Play ${word.simplified}`} />
             )}
           </div>
-          <div className="flex gap-1.5 flex-wrap text-xs" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
+          <div className="flex flex-wrap gap-1.5">
             {word.hsk2_level != null && (
-              <span className="badge-gold">HSK {word.hsk2_level}</span>
+              <span className="rounded-full bg-lime px-2.5 py-0.5 text-[12px] font-bold text-on-color">HSK {word.hsk2_level}</span>
             )}
             <StateBadge state={word.state} />
           </div>
-          <ol className="space-y-0.5 text-sm">
+          <ol className="space-y-0.5 text-[15px]">
             {word.meanings.slice(0, 4).map((m, i) => (
               <li key={i}>
-                <span style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{i + 1}.</span> {m}
+                <span className="text-ink-soft">{i + 1}.</span> {m}
               </li>
             ))}
           </ol>
-          <div className="flex gap-2 pt-1">
+          <div className="flex flex-wrap gap-2 pt-1">
             <Link
               href={`/vocab/${encodeURIComponent(word.simplified)}`}
               target="_blank"
               rel="noopener"
-              className="text-xs px-3 py-1.5 rounded"
-              style={{ border: "1px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}
+              className="inline-flex min-h-[44px] items-center rounded-full bg-surface px-4 text-[14px] font-bold text-ink"
               onClick={() => onClose()}
             >
               Full detail ↗
@@ -297,8 +280,7 @@ function WordPopover({
               <button
                 onClick={addToDeck}
                 disabled={adding}
-                className="text-xs px-3 py-1.5 rounded font-semibold"
-                style={{ background: "var(--accent-gold)", color: "var(--bg-parchment)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.04em" }}
+                className="inline-flex min-h-[44px] items-center rounded-full bg-lilac px-4 text-[14px] font-bold text-on-color"
               >
                 {adding ? "Adding…" : "+ Review deck"}
               </button>
@@ -311,15 +293,10 @@ function WordPopover({
 }
 
 function StateBadge({ state }: { state: string }) {
-  const color =
-    state === "new" ? "var(--accent-gold)"
-    : state === "learning" ? "var(--wave)"
-    : state === "review" ? "var(--ink-soft)"
-    : state === "mature" ? "var(--ink-soft)"
-    : "var(--accent-rose)";
-  return (
-    <span className="badge-gold" style={{ background: "transparent", borderColor: color, color }}>
-      {state}
-    </span>
-  );
+  const cls =
+    state === "new" ? "bg-lilac text-on-color"
+    : state === "learning" ? "bg-orange text-on-color"
+    : state === "review" || state === "mature" ? "bg-white text-on-color"
+    : "bg-surface text-ink-soft";
+  return <span className={`rounded-full px-2.5 py-0.5 text-[12px] font-bold ${cls}`}>{state}</span>;
 }

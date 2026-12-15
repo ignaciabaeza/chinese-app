@@ -4,18 +4,18 @@
 
 import Link from "next/link";
 import { BOX_DAYS, BOX_NAMES, MASTERED_DAYS } from "@/lib/leitner-rules";
+import { Arrow, ButtonLink, CheckIcon, CrossIcon } from "@/components/ui";
 
 export const metadata = { title: "How to use · 汉语学习" };
 
-const muted = { color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" };
-const heading = { color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.04em" };
+const LINK = "font-bold text-lilac underline underline-offset-4";
 
 export default function GuidePage() {
   return (
-    <div className="max-w-2xl mx-auto space-y-8 animate-fade-up">
-      <div className="text-center">
-        <h1 className="text-2xl sm:text-3xl" style={{ ...heading, letterSpacing: "0.08em" }}>How to use 汉语学习</h1>
-        <p className="text-sm mt-2" style={muted}>
+    <div className="mx-auto max-w-[760px] space-y-6 animate-fade-up">
+      <div>
+        <h1 className="font-display text-[36px] leading-[1.1] md:text-[56px]">How to use <span lang="zh-CN" className="font-hanzi font-bold">汉语学习</span></h1>
+        <p className="mt-1 text-[16px] text-ink-soft md:mt-3 md:text-[18px]">
           Learn a lesson, then let the app tell you what to review each day.
         </p>
       </div>
@@ -33,7 +33,7 @@ export default function GuidePage() {
           A good day looks like this: clear the cards that are due in <b>Review</b>, then do a lesson or a drill if you have time.
         </p>
         <Callout>
-          <Link href="/auth" style={{ color: "var(--accent-gold)" }}>Sign in</Link> to save your progress.
+          <Link href="/auth" className={LINK}>Sign in</Link> to save your progress.
           Without an account you can use everything, but nothing is remembered.
         </Callout>
       </Section>
@@ -68,11 +68,11 @@ export default function GuidePage() {
         <p className="mt-4">Each time you see a card, you answer honestly:</p>
         <ul className="space-y-2 mt-2">
           <Bullet>
-            <b style={{ color: "var(--accent-gold)" }}>Know it</b>: the card moves <b>one stage forward</b> and comes back later.
+            <b className="inline-flex items-center gap-1 text-lime"><CheckIcon size={14} />Know it</b>: the card moves <b>one stage forward</b> and comes back later.
             A new word you already know goes straight to {BOX_NAMES[2]}.
           </Bullet>
           <Bullet>
-            <b style={{ color: "var(--accent-rose)" }}>Don&apos;t know</b>: the card goes <b>back to {BOX_NAMES[1]}</b> and you&apos;ll see it again today.
+            <b className="inline-flex items-center gap-1 text-orange"><CrossIcon size={14} />Don&apos;t know</b>: the card goes <b>back to {BOX_NAMES[1]}</b> and you&apos;ll see it again today.
           </Bullet>
           <Bullet>
             <b>{BOX_NAMES[5]}</b> is the last stage. If you still know the word, it stays there and is checked every {MASTERED_DAYS} days.
@@ -103,18 +103,18 @@ export default function GuidePage() {
       <Section id="daily" n={4} hanzi="日" title="Your daily routine">
         <ol className="space-y-2">
           <Step n={1} title="Review">
-            Open <Link href="/review" style={{ color: "var(--accent-gold)" }}>Review</Link>. Look at the card, try to remember it,
+            Open <Link href="/review" className={LINK}>Review</Link>. Look at the card, try to remember it,
             then tap <b>Reveal</b> and answer honestly. Due cards come first, then a few new words.
           </Step>
           <Step n={2} title="Writing">
-            In <Link href="/writing" style={{ color: "var(--accent-gold)" }}>Writing</Link>, draw each character. The app shows the stroke order if you get stuck.
+            In <Link href="/writing" className={LINK}>Writing</Link>, draw each character. The app shows the stroke order if you get stuck.
           </Step>
           <Step n={3} title="Listening">
-            In <Link href="/listening" style={{ color: "var(--accent-gold)" }}>Listening</Link>, the tone drill updates your listening progress;
+            In <Link href="/listening" className={LINK}>Listening</Link>, the tone drill updates your listening progress;
             dictation trains your ear with full sentences.
           </Step>
           <Step n={4} title="Something new">
-            If you still have energy, do the next lesson in <Link href="/course" style={{ color: "var(--accent-gold)" }}>Course</Link>.
+            If you still have energy, do the next lesson in <Link href="/course" className={LINK}>Course</Link>.
           </Step>
         </ol>
         <Callout>
@@ -126,7 +126,7 @@ export default function GuidePage() {
         <p>You can make decks with the words you care about and study only those.</p>
         <ol className="mt-3 space-y-2">
           <Step n={1} title="Create a deck">
-            Go to <Link href="/flashcards" style={{ color: "var(--accent-gold)" }}>Flashcards</Link> and tap <b>New deck</b>.
+            Go to <Link href="/flashcards" className={LINK}>Flashcards</Link> and tap <b>New deck</b>.
           </Step>
           <Step n={2} title="Add words">
             Search the dictionary and add words. If a word isn&apos;t in the dictionary, add it as a <b>custom</b> word with your own meaning.
@@ -156,7 +156,7 @@ export default function GuidePage() {
 
       <Section id="keys" n={7} hanzi="键" title="Keyboard shortcuts">
         <p>On a computer you can study without the mouse:</p>
-        <div className="mt-3 rounded-xl overflow-hidden" style={{ border: "1px solid var(--border-subtle)" }}>
+        <div className="mt-3 overflow-hidden rounded-tile bg-paper">
           <Key k="Space" what="Reveal the answer (Review)" />
           <Key k="1" what="Don't know" />
           <Key k="2" what="Know it" />
@@ -165,8 +165,8 @@ export default function GuidePage() {
         </div>
       </Section>
 
-      <div className="text-center pb-4">
-        <Link href="/review" className="btn-gold inline-block px-6 py-3 rounded-xl">Start reviewing →</Link>
+      <div className="pb-4 text-center">
+        <ButtonLink href="/review">Start reviewing <Arrow /></ButtonLink>
       </div>
     </div>
   );
@@ -186,9 +186,9 @@ const SECTIONS = [
 
 function Contents() {
   return (
-    <nav className="flex flex-wrap justify-center gap-2">
+    <nav aria-label="Contents" className="flex flex-wrap gap-2">
       {SECTIONS.map(([id, label]) => (
-        <a key={id} href={`#${id}`} className="badge-gold">{label}</a>
+        <a key={id} href={`#${id}`} className="inline-flex min-h-[44px] items-center rounded-full bg-surface px-4 text-[14px] font-bold text-ink hover:bg-line">{label}</a>
       ))}
     </nav>
   );
@@ -198,14 +198,14 @@ function Section({ id, n, hanzi, title, children }: {
   id: string; n: number; hanzi: string; title: string; children: React.ReactNode;
 }) {
   return (
-    <section id={id} className="rounded-xl p-5 scroll-mt-24" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
-      <div className="flex items-center gap-3 mb-3">
-        <span className="font-hanzi text-3xl shrink-0" style={{ color: "var(--ink)" }}>{hanzi}</span>
-        <h2 className="text-lg sm:text-xl" style={heading}>
-          <span style={{ color: "var(--text-muted)" }}>{n}.</span> {title}
+    <section id={id} className="scroll-mt-24 rounded-card bg-surface p-5 sm:p-7">
+      <div className="mb-4 flex items-center gap-4">
+        <span lang="zh-CN" className="flex h-14 w-14 flex-none items-center justify-center rounded-[18px] bg-lime font-hanzi text-[30px] font-bold text-on-color">{hanzi}</span>
+        <h2 className="font-display text-[22px] leading-tight sm:text-[26px]">
+          <span className="text-ink-soft">{n}.</span> {title}
         </h2>
       </div>
-      <div className="text-sm leading-relaxed" style={{ color: "var(--text-primary)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
+      <div className="text-[16px] leading-relaxed text-ink">
         {children}
       </div>
     </section>
@@ -214,8 +214,8 @@ function Section({ id, n, hanzi, title, children }: {
 
 function Bullet({ children }: { children: React.ReactNode }) {
   return (
-    <li className="flex gap-2">
-      <span style={{ color: "var(--accent-gold)" }}>·</span>
+    <li className="flex gap-3">
+      <span aria-hidden="true" className="mt-[0.6em] h-2 w-2 flex-none rounded-full bg-lilac" />
       <span>{children}</span>
     </li>
   );
@@ -224,27 +224,24 @@ function Bullet({ children }: { children: React.ReactNode }) {
 function Step({ n, title, children }: { n: number; title: string; children: React.ReactNode }) {
   return (
     <li className="flex gap-3">
-      <span
-        className="shrink-0 w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold"
-        style={{ border: "1px solid var(--accent-gold)", color: "var(--accent-gold)" }}
-      >
+      <span className="flex h-8 w-8 flex-none items-center justify-center rounded-full bg-lilac text-[14px] font-bold text-on-color">
         {n}
       </span>
-      <span><b style={heading}>{title}</b> · {children}</span>
+      <span className="pt-0.5"><b>{title}</b> · {children}</span>
     </li>
   );
 }
 
 function Callout({ children }: { children: React.ReactNode }) {
   return (
-    <div className="mt-4 rounded-lg px-4 py-3 text-xs leading-relaxed" style={{ background: "var(--seal-tint)", border: "1px solid var(--seal-line)", ...muted }}>
+    <div className="mt-4 rounded-tile bg-paper px-5 py-4 text-[15px] leading-relaxed text-ink-soft">
       {children}
     </div>
   );
 }
 
 function Mono({ children }: { children: React.ReactNode }) {
-  return <span className="badge-gold whitespace-nowrap">{children}</span>;
+  return <span className="whitespace-nowrap rounded-full bg-paper px-3 py-0.5 text-[14px] font-bold text-ink">{children}</span>;
 }
 
 const STAGE_MEANINGS = [
@@ -260,27 +257,24 @@ const STAGE_MEANINGS = [
 function BoxDiagram() {
   const boxes = BOX_DAYS.slice(1);
   return (
-    <div className="mt-4 space-y-1.5">
+    <div className="mt-4 space-y-2">
       {boxes.map((days, i) => (
-        <div key={i} className="flex items-center gap-3 rounded-lg px-3 py-2" style={{ background: "var(--bg-primary)", border: "1px solid var(--border-subtle)" }}>
-          <div className="shrink-0 w-20">
-            <div
-              className="text-base font-bold leading-tight"
-              style={{ color: i === 0 ? "var(--accent-rose)" : i === boxes.length - 1 ? "var(--ink)" : "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}
-            >
+        <div key={i} className="flex items-center gap-4 rounded-tile bg-paper px-4 py-3">
+          <div className="w-24 flex-none">
+            <p className={`font-display text-[18px] leading-tight ${i === 0 ? "text-orange" : i === boxes.length - 1 ? "text-lime" : "text-ink"}`}>
               {BOX_NAMES[i + 1]}
-            </div>
-            <div className="text-[10px]" style={{ color: "var(--text-muted)" }}>
+            </p>
+            <p className="text-[12px] font-semibold text-ink-soft">
               {i === boxes.length - 1 ? `every ${days}–${MASTERED_DAYS} days` : days === 1 ? "every day" : `every ${days} days`}
-            </div>
+            </p>
           </div>
-          <div className="text-xs" style={muted}>{STAGE_MEANINGS[i + 1]}</div>
+          <p className="text-[14px] text-ink-soft">{STAGE_MEANINGS[i + 1]}</p>
         </div>
       ))}
-      <div className="text-[11px] pt-1" style={muted}>
-        <span style={{ color: "var(--accent-gold)" }}>Know it</span> moves a word one step down this list.{" "}
-        <span style={{ color: "var(--accent-rose)" }}>Don&apos;t know</span> sends it back to {BOX_NAMES[1]}.
-      </div>
+      <p className="pt-1 text-[14px] text-ink-soft">
+        <b className="text-lime">Know it</b> moves a word one step down this list.{" "}
+        <b className="text-orange">Don&apos;t know</b> sends it back to {BOX_NAMES[1]}.
+      </p>
     </div>
   );
 }
@@ -294,12 +288,12 @@ function Example() {
     [`Day ${2 + BOX_DAYS[2] + BOX_DAYS[3]}`, `You know it again → ${BOX_NAMES[2]}, and it moves forward again.`],
   ];
   return (
-    <div className="mt-4 rounded-lg p-4" style={{ background: "var(--bg-primary)", border: "1px solid var(--border-subtle)" }}>
-      <div className="text-xs uppercase tracking-widest mb-2" style={{ ...muted, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>Example</div>
-      <ul className="space-y-1.5 text-xs">
+    <div className="mt-4 rounded-tile bg-paper p-5">
+      <p className="mb-2 text-[14px] font-bold text-ink-soft">Example</p>
+      <ul className="space-y-2 text-[15px]">
         {rows.map(([day, text]) => (
           <li key={day} className="flex gap-3">
-            <span className="shrink-0 w-14" style={{ color: "var(--accent-gold)" }}>{day}</span>
+            <span className="w-16 flex-none font-bold text-lilac">{day}</span>
             <span>{text}</span>
           </li>
         ))}
@@ -310,11 +304,11 @@ function Example() {
 
 function Tool({ href, hanzi, title, sub }: { href: string; hanzi: string; title: string; sub: string }) {
   return (
-    <Link href={href} className="flex items-center gap-3 rounded-lg px-3 py-3" style={{ background: "var(--bg-primary)", border: "1px solid var(--border-subtle)" }}>
-      <span className="font-hanzi text-2xl shrink-0 w-8 text-center" style={{ color: "var(--ink)" }}>{hanzi}</span>
+    <Link href={href} className="flex items-center gap-4 rounded-tile bg-paper px-4 py-4 hover:bg-line">
+      <span lang="zh-CN" className="flex h-12 w-12 flex-none items-center justify-center rounded-[16px] bg-ink font-hanzi text-[24px] font-bold text-on-color">{hanzi}</span>
       <div className="min-w-0">
-        <div className="font-semibold" style={heading}>{title}</div>
-        <div className="text-xs" style={muted}>{sub}</div>
+        <p className="font-display text-[18px] leading-tight">{title}</p>
+        <p className="text-[14px] text-ink-soft">{sub}</p>
       </div>
     </Link>
   );
@@ -322,9 +316,9 @@ function Tool({ href, hanzi, title, sub }: { href: string; hanzi: string; title:
 
 function Key({ k, what }: { k: string; what: string }) {
   return (
-    <div className="flex items-center gap-3 px-4 py-2 text-sm" style={{ borderBottom: "1px solid var(--border-subtle)" }}>
-      <span className="badge-gold shrink-0 w-14 text-center">{k}</span>
-      <span style={muted}>{what}</span>
+    <div className="flex items-center gap-4 border-b border-line px-4 py-3 text-[15px] last:border-b-0">
+      <kbd className="w-16 flex-none rounded-full bg-surface py-1 text-center font-sans text-[14px] font-bold text-ink">{k}</kbd>
+      <span className="text-ink-soft">{what}</span>
     </div>
   );
 }

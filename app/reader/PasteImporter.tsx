@@ -2,6 +2,8 @@
 
 import { useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
+import { Notice } from "@/components/StudyScreens";
+import { Button } from "@/components/ui";
 
 export default function PasteImporter() {
   const router = useRouter();
@@ -41,63 +43,41 @@ export default function PasteImporter() {
     return (
       <button
         onClick={() => setOpen(true)}
-        className="w-full py-3 rounded-xl text-sm font-semibold"
-        style={{
-          background: "transparent",
-          border: "1.5px dashed var(--accent-gold)",
-          color: "var(--accent-gold)",
-          fontFamily: "var(--font-raleway), Verdana, sans-serif",
-          letterSpacing: "0.08em",
-        }}
+        className="flex min-h-[60px] w-full items-center justify-center gap-2 rounded-tile border-2 border-dashed border-line text-[16px] font-bold text-ink hover:bg-surface"
       >
-        + Paste in a new text
+        <span aria-hidden="true" className="text-[22px] leading-none">+</span> Paste in a new text
       </button>
     );
   }
 
   return (
-    <div className="rounded-xl p-4 space-y-3" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
+    <div className="space-y-3 rounded-card bg-surface p-5">
       <input
         type="text"
         value={title}
         onChange={(e) => setTitle(e.target.value)}
         placeholder="Title (optional)"
-        className="w-full px-3 py-2 rounded-md text-sm"
-        style={{ background: "var(--bg-parchment)", border: "1px solid var(--border-subtle)", color: "var(--ink)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}
+        aria-label="Title"
+        className="input-parchment min-h-[52px] w-full"
       />
       <textarea
         value={body}
         onChange={(e) => setBody(e.target.value)}
         placeholder="Paste Chinese text here…"
+        aria-label="Chinese text"
+        aria-invalid={error ? true : undefined}
         rows={8}
-        className="w-full px-3 py-2 rounded-md text-sm font-hanzi"
-        style={{ background: "var(--bg-parchment)", border: "1px solid var(--border-subtle)", color: "var(--ink)", resize: "vertical" }}
+        lang="zh-CN"
+        className="input-parchment w-full resize-y !rounded-tile py-3 font-hanzi text-[17px]"
       />
-      {error && (
-        <p className="text-xs" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{error}</p>
-      )}
-      <div className="flex gap-2 justify-end">
-        <button
-          onClick={() => { setOpen(false); setTitle(""); setBody(""); setError(null); }}
-          className="px-3 py-1.5 rounded-md text-xs"
-          style={{ border: "1px solid var(--border-subtle)", color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}
-        >
+      {error && <Notice kind="error">{error}</Notice>}
+      <div className="flex flex-wrap justify-end gap-2">
+        <Button tone="quiet" onClick={() => { setOpen(false); setTitle(""); setBody(""); setError(null); }}>
           Cancel
-        </button>
-        <button
-          onClick={submit}
-          disabled={pending || !body.trim()}
-          className="px-4 py-1.5 rounded-md text-xs font-semibold"
-          style={{
-            background: "var(--accent-gold)",
-            color: "var(--bg-primary)",
-            fontFamily: "var(--font-raleway), Verdana, sans-serif",
-            letterSpacing: "0.05em",
-            filter: pending || !body.trim() ? "var(--dim-filter)" : undefined,
-          }}
-        >
+        </Button>
+        <Button onClick={submit} disabled={pending || !body.trim()}>
           {pending ? "Importing…" : "Import"}
-        </button>
+        </Button>
       </div>
     </div>
   );

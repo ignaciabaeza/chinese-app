@@ -50,31 +50,15 @@ Content source: HSK Standard Course textbooks (PDFs in `/Users/ignaciabaeza/Docu
 
 ## Design System
 
-**Aesthetic:** "Ink & cream" (墨韵): warm paper background, ink text, seal-crimson primary accent, seigaiha-blue secondary, Chinese serif type. Solid colours only (below).
+**Aesthetic: "Neón"** (redesign 2026-12-15, spec in `public/design/hihanzi-neon/REDISENO.md`, screens in `…/pantallas/*.png`; that folder is not committed). Dark only: charcoal page, light ink, lilac / orange / lime blocks with flat illustrations (`components/Illustrations.tsx`).
 
-**Fonts (Google Fonts, loaded in `app/layout.tsx`):**
-- `Noto Serif SC` — Chinese characters (display)
-- `Cinzel` — navigation and headings
-- `Lora` — body text
-- `Cormorant Garamond` — pinyin (italic)
+**Fonts** (`lib/fonts.ts`, loaded in `app/layout.tsx`): Orelega One 400 (`font-display`: titles and big figures), Raleway 500–700 (`font-sans`: UI, lining numbers), Montserrat 600 (`font-pinyin`: **all** pinyin, so "nǐ hǎo", "lǜ" render in one font), Noto Serif SC 700 (`font-hanzi`: hanzi, put `lang="zh-CN"` on them), Ma Shan Zheng (`font-logo`: the logo only). The Latin three come from next/font; the two CJK fonts load from a Google Fonts `<link>` (`CJK_FONTS_HREF`) because next/font timed out downloading their slices.
 
-**CSS custom properties (defined in `app/globals.css`):** the palette is `--paper #E9E1CE` (page), `--paper-2 #F3ECDA`, `--paper-3 #F7F2E6` (cards), `--paper-edge #DDD2B8`, `--ink #2A2620`, `--ink-soft #5A5142`, `--ink-faint #8C8268`, `--seal #A23A4A` / `--seal-deep`, `--wave #4A788F` / `--wave-deep`. The old names are kept as aliases and repointed: `--bg-primary` = paper, `--bg-secondary` = paper-3, `--accent-gold` = **seal red**, `--accent-rose` = **wave blue**, `--text-muted` = ink-faint, `--border-subtle #DBD5C8`.
+**Colour tokens** (`app/globals.css`, `@theme inline` → Tailwind classes): `bg-paper #222222` (page), `bg-surface #2E2E2E` (cards), `bg-line #4A4A4A` (borders, empty tracks), `text-ink #ECECEC` / `bg-ink` (light panels), `text-ink-soft #B4B4B4`, `bg-lilac #AB93E0` (main button, primary), `bg-orange #EC704B`, `bg-lime #DCF57A` (active tab, success), `bg-white`, and `text-on-color #222222` for **any text on lilac, orange, lime or white**. Radii: `rounded-tile` 24px, `rounded-card` 28px, `rounded-hero` 36px; buttons, fields, tabs and chips are pills. The old variable names (`--accent-gold`, `--seal`, `--wave`, `--paper-2`…) still exist as aliases of these values; use the classes in new code.
 
-**Tailwind `@theme` tokens** (same values, usable as Tailwind classes):
-- `--color-navy-dark`, `--color-navy`, `--color-gold`, `--color-rose-antique`, `--color-parchment`, `--color-crane`
-- `--font-display`, `--font-heading`, `--font-body`, `--font-pinyin`
+**Base pieces** (`components/ui.tsx`): `Button` / `ButtonLink` (54 px pills, tones lilac / orange / lime / dark / quiet), `Arrow`, `StepProgress`, `StudyTopBar` (close + progress), `StudyShell` (study frame: full-page colour + centred column, 560 px, review 680), `Segmented`, `GoalRing`, `MasteryRings`, `Streak`, `CheckIcon` / `CrossIcon`, `EmptyState` (lime, "All caught up"), `ErrorState` (light, "Try again"), `SkeletonCard`. `components/StudyScreens.tsx`: `Notice` (one line + icon), `SessionFinished` (lime 好! screen), `SignedOutStudy`. Practice tiles: `components/PracticeTiles.tsx`.
 
-**Key CSS component classes:**
-- `.moon-circle` — dusty rose circular hero for flashcard fronts
-- `.parchment-panel` — cream/parchment background panel
-- `.btn-gold` / `.badge-gold` — gold accents for buttons / tags
-- `.progress-ink` / `.progress-ink-fill` — gold ink progress bar
-- `.card-flip` / `.card-inner` / `.card-front` / `.card-back` — 3D card flip (CSS `preserve-3d`)
-- `.chinese-xl` / `.chinese-lg` / `.chinese-md` — Noto Serif SC at large sizes
-- `.font-pinyin` — Cormorant Garamond italic for pinyin
-- `animate-float`, `animate-drift`, `animate-fade-up` — keyframe animations
-
-**Solid colours only (user's rule, 2026-12-15):** no transparency anywhere: no `rgba()` / alpha colours, no `opacity` below 1 (except show/hide animations). Lighter shades are the solid tints in `app/globals.css` (`--seal-tint/-soft/-line`, `--wave-tint/-soft/-line`, `--paper-2/-3`, `--paper-edge`, `--border-subtle`); dimmed or disabled things use `filter: var(--dim-filter)` (`button:disabled` gets it automatically). Shadows are solid offsets (`0 4px 0 var(--paper-edge)`), never blurred. The body is plain `--paper` (no grain, no watercolor backdrop).
+**Rules:** solid colours only (user's rule): no `rgba()` / alpha colours, no `opacity` below 1 (except show/hide animations), no gradients, no shadows of any kind; disabled things use `filter: var(--dim-filter)` (`button:disabled` gets it). Right / wrong answers always carry an icon (`CheckIcon` / `CrossIcon`), never colour alone. Touch targets ≥ 44 px, visible lime focus ring (`:focus-visible`). Colour transitions 150 ms, card flip 250 ms, `prefers-reduced-motion` respected. Illustrations sit on the bottom edge of an `overflow-hidden` card, only on lilac / orange / lime / white / light backgrounds; decorative ones get `label=""`.
 
 ---
 
@@ -99,7 +83,7 @@ chinese_app/
 │   ├── reader/                   # Tap-to-read texts + paste importer
 │   ├── grammar/                  # Grammar points + sentence scramble
 │   └── api/                      # auth/*, review/*, dashboard, cards, lessons/*, flashcards, …
-├── components/                   # Navigation (4 tabs), AuthProvider, HubPage, drills, …
+├── components/                   # Navigation (4 tabs), AuthProvider, ui.tsx (Neón pieces), Illustrations, drills, …
 ├── data/hsk{1,2,3,4}/            # Authored lesson JSON + registries
 ├── lib/
 │   ├── leitner.ts                # Leitner seeding, queue, grading (row-locked), stats
@@ -114,7 +98,7 @@ chinese_app/
                                   # backup.sh, harden.sh, setup.sh
 ```
 
-**Navigation** (`components/Navigation.tsx`) has four tabs — Learn (`/`, also lights for `/course`), Practice, Library, Me (`/me`: stats + account). Phones get a fixed bottom tab bar (the layout pads `main` for it), md+ shows the tabs in the top bar. Each tool keeps its own URL; a tab's `match` prefixes decide when it's highlighted. New tools go into a hub page (`/practice` or `/library` via `components/HubPage.tsx`), not into the nav. Learn = level picker, streak + daily-goal ring, a "Continue" card for the first unfinished authored lesson (`GET /api/lessons/[level]/progress`), and the lessons as a path in units of 5.
+**Navigation** (`components/Navigation.tsx`) has four tabs — Learn (`/`, also lights for `/course`), Practice, Library, Me (`/me`: stats + account). Phones get a fixed 68 px bottom tab bar (active tab lime; the layout pads `main` for it), md+ shows the tabs in the top bar (active tab in a light pill). Study routes (`isStudyRoute()`: lessons, /review, /writing, /listening, /shadowing) show **no** navigation, only their own `StudyTopBar`; `/auth` shows the logo only. Each tool keeps its own URL; a tab's `match` prefixes decide when it's highlighted. New tools go into a hub page (`/practice` tiles in `components/PracticeTiles.tsx`, `/library`), not into the nav. Learn = level picker, streak + daily-goal ring, a "Continue" card for the first unfinished authored lesson (`GET /api/lessons/[level]/progress`), and the lessons as a path in units of 5.
 
 **Source PDFs** (not in repo): `/Users/ignaciabaeza/Documents/chino/hsk{1,2,3,4}/HSK-N-Textbook.pdf` and `…Workbook.pdf`. HSK 4 ships as 4A and 4B.
 
@@ -236,7 +220,7 @@ Schema lives in `scripts/migrations/` (001 baseline → 013). Key tables:
 
 - Viewport meta set in `layout.tsx` via `export const viewport: Viewport` (Next.js 16 requirement)
 - `maximumScale: 1` prevents double-tap zoom on iOS
-- Navigation: `md:` breakpoint — desktop uses horizontal links + auth row; mobile uses hamburger dropdown
+- Navigation: `md:` breakpoint — desktop tabs in the top bar; phones a bottom tab bar (see Navigation above)
 - All grids use responsive Tailwind classes (`grid-cols-1 sm:grid-cols-2`, etc.)
 
 ---
