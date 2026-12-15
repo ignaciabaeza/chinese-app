@@ -62,8 +62,6 @@ async function main() {
   const client = await pool.connect();
   try {
     await client.query("BEGIN");
-    // A dry run before deploy: add the column inside the rolled-back transaction.
-    if (DRY_RUN) await client.query(readFileSync(join(process.cwd(), "scripts", "migrations", "013_hsk5_word_list.sql"), "utf8"));
     const existing = await client.query<{ simplified: string; pinyin: string }>(
       "SELECT simplified, pinyin FROM words WHERE simplified = ANY($1)", [[...byHanzi.keys()]]);
     const have = new Map(existing.rows.map((r) => [r.simplified, r.pinyin]));
