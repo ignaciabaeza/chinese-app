@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import Navigation from "@/components/Navigation";
 import AuthProvider from "@/components/AuthProvider";
-import { fontVariables } from "@/lib/fonts";
+import { CJK_FONTS_HREF, fontVariables } from "@/lib/fonts";
 
 export const metadata: Metadata = {
   title: "汉语学习 · Chinese Learning",
@@ -23,6 +23,11 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={fontVariables}>
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
+        <link rel="stylesheet" href={CJK_FONTS_HREF} />
+      </head>
       <body className="min-h-screen">
         <AuthProvider>
           <Navigation />

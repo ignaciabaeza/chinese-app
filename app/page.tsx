@@ -1,234 +1,241 @@
 "use client";
 
-// Learn (home): level picker, streak and daily goal, one big "Continue" card
-// for the next lesson, today's due reviews, and the level's lessons as a path
-// of units. Stats and account live on /me.
+// Learn (home). One main action: Continue, on a lime hero with the painter.
+// Under it: words due for review (orange), the daily goal (desktop), the
+// level's lessons in units of five (a row of circles on phones, cards on
+// desktop) and, on desktop, the Practice tiles. The level is picked in the
+// top bar (lib/learn-level). Stats and account live on /me.
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useAuth } from "@/components/AuthProvider";
+import { PainterIllustration } from "@/components/Illustrations";
+import { DRILLS, PracticeTile, REVIEW } from "@/components/PracticeTiles";
+import { Arrow, Button, ButtonLink, CheckIcon, GoalRing } from "@/components/ui";
 import { getLessonSummaries } from "@/lib/content";
+import { COURSE_LEVELS, setLearnLevel, useLearnLevel } from "@/lib/learn-level";
+import { DAILY_GOAL, useDashboard } from "@/lib/use-dashboard";
 import type { HSKLevel, LessonSummary } from "@/lib/types";
 
-const COURSE_LEVELS: HSKLevel[] = [1, 2, 3, 4];
-/** Reviews a day that fill the goal ring. */
-const DAILY_GOAL = 20;
 const UNIT_SIZE = 5;
 /** Lesson steps in order (lib/lessons.ts STEP_ORDER); "done" closes a lesson. */
 const STEPS = ["listen", "read", "vocab", "grammar", "practice", "done"] as const;
-const LEVEL_KEY = "hihanzi:learn-level";
 const NUMERALS = ["", "一", "二", "三", "四", "五", "六", "七", "八", "九", "十",
   "十一", "十二", "十三", "十四", "十五", "十六", "十七", "十八", "十九", "二十"];
-
-interface Dashboard {
-  recognition: { due_now: number };
-  listening: { due_now: number };
-  streak: number;
-  reviews_today: number;
-}
 
 type NodeState = "done" | "current" | "open" | "outline";
 
 export default function LearnPage() {
   const { user, loading } = useAuth();
-  const [level, setLevel] = useState<HSKLevel>(1);
-  const [progress, setProgress] = useState<Record<number, string[]>>({});
-  const [dash, setDash] = useState<Dashboard | null>(null);
+  const level = useLearnLevel();
+  const dash = useDashboard();
+  const [progress, setProgress] = useState<{ level: HSKLevel; steps: Record<number, string[]> } | null>(null);
 
   useEffect(() => {
-    const saved = Number(window.localStorage.getItem(LEVEL_KEY));
-    if (COURSE_LEVELS.includes(saved as HSKLevel)) setLevel(saved as HSKLevel);
-  }, []);
-
-  useEffect(() => {
-    if (loading || !user) { setProgress({}); return; }
+    if (loading || !user) return;
     let cancelled = false;
     fetch(`/api/lessons/${level}/progress`)
       .then((r) => (r.ok ? r.json() : { progress: {} }))
-      .then((d) => { if (!cancelled) setProgress(d.progress ?? {}); })
+      .then((d) => { if (!cancelled) setProgress({ level, steps: d.progress ?? {} }); })
       .catch(() => {});
     return () => { cancelled = true; };
   }, [user, loading, level]);
 
-  useEffect(() => {
-    if (loading || !user) { setDash(null); return; }
-    let cancelled = false;
-    fetch("/api/dashboard")
-      .then((r) => (r.ok ? r.json() : null))
-      .then((d) => { if (!cancelled) setDash(d); })
-      .catch(() => {});
-    return () => { cancelled = true; };
-  }, [user, loading]);
-
-  function pickLevel(l: HSKLevel) {
-    setLevel(l);
-    window.localStorage.setItem(LEVEL_KEY, String(l));
-  }
-
+  const steps = user && progress?.level === level ? progress.steps : {};
   const lessons = getLessonSummaries(level);
-  const isDone = (n: number) => (progress[n] ?? []).includes("done");
+  const isDone = (n: number) => (steps[n] ?? []).includes("done");
   const current = lessons.find((l) => !l.stub && !isDone(l.number)) ?? null;
   const due = dash ? dash.recognition.due_now + dash.listening.due_now : 0;
 
   const units: LessonSummary[][] = [];
   for (let i = 0; i < lessons.length; i += UNIT_SIZE) units.push(lessons.slice(i, i + UNIT_SIZE));
-
   const stateOf = (l: LessonSummary): NodeState =>
     l.stub ? "outline" : isDone(l.number) ? "done" : l.number === current?.number ? "current" : "open";
 
   return (
-    <div className="max-w-xl mx-auto space-y-5 animate-fade-up">
-      <TopRow level={level} onLevel={pickLevel} dash={dash} />
+    <div className="mx-auto flex max-w-[1200px] flex-col gap-3.5 md:gap-14">
+      <div className="flex flex-col gap-3.5 md:gap-4">
+        {current
+          ? <ContinueHero level={level} lesson={current} steps={steps[current.number] ?? []} />
+          : <LevelDone level={level} />}
 
-      {current
-        ? <ContinueCard level={level} lesson={current} steps={progress[current.number] ?? []} />
-        : <LevelDone level={level} onNext={pickLevel} />}
-
-      {user && due > 0 && (
-        <Link href="/review" className="flex items-center gap-3 rounded-2xl px-4" style={{ minHeight: 52, background: "var(--wave)", color: "var(--paper-3)" }}>
-          <CardsIcon />
-          <span className="flex-1 text-sm" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif" }}><b>{due} word{due === 1 ? "" : "s"}</b> due for review</span>
-          <span style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif", fontWeight: 600, fontSize: "1.05rem" }}>Review →</span>
-        </Link>
-      )}
-      {!user && !loading && (
-        <Link href="/auth" className="flex items-center justify-between rounded-2xl px-4" style={{ minHeight: 52, background: "var(--paper-3)", border: "1.5px dashed var(--seal-line)", color: "var(--ink)" }}>
-          <span className="text-sm" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>Sign in to save your progress and streak</span>
-          <span style={{ color: "var(--seal)", fontFamily: "var(--font-raleway), Verdana, sans-serif", fontWeight: 600 }}>Sign in →</span>
-        </Link>
-      )}
+        <div className="grid gap-3.5 md:grid-cols-2 md:gap-4">
+          {user && due > 0 && <DueCard due={due} />}
+          {dash && (
+            <div className="hidden items-center gap-[22px] rounded-card bg-surface px-7 py-5 md:flex">
+              <GoalRing done={dash.reviews_today} goal={DAILY_GOAL} size={104} />
+              <span>
+                <span className="block font-display text-[26px] leading-[1.1]">Daily goal</span>
+                <span className="mt-1.5 block text-[16px] text-ink-soft">
+                  {dash.reviews_today >= DAILY_GOAL
+                    ? `Goal reached: ${dash.reviews_today} reviews today`
+                    : `${DAILY_GOAL - dash.reviews_today} to go today`}
+                </span>
+              </span>
+            </div>
+          )}
+          {!user && !loading && (
+            <Link href="/auth" className="flex min-h-[60px] items-center justify-between rounded-[20px] bg-surface px-[18px] text-[16px] font-semibold hover:bg-line md:col-span-2">
+              <span>Sign in to save your progress and streak</span>
+              <span className="text-lilac"><Arrow /></span>
+            </Link>
+          )}
+        </div>
+      </div>
 
       {units.map((unit, u) => (
-        <section key={u} className="pt-2">
-          <div className="flex items-baseline justify-between mb-3">
-            <h2 style={{ fontFamily: "var(--font-orelega), Rockwell, serif", fontWeight: 600, fontSize: "1.2rem", color: "var(--ink)" }}>
-              Unit {u + 1} · Lessons {unit[0].number}–{unit[unit.length - 1].number}
+        <section key={u} className="flex flex-col gap-3.5 md:gap-5" aria-labelledby={`unit-${u}`}>
+          <div className="flex flex-wrap items-baseline justify-between gap-2">
+            <h2 id={`unit-${u}`} className="font-display text-[20px] leading-[1.1] md:text-[36px]">
+              Unit {u + 1}<span className="hidden md:inline"> · Lessons {unit[0].number}–{unit[unit.length - 1].number}</span>
             </h2>
-            <span className="text-xs" style={{ color: "var(--ink-soft)" }}>
+            <span className="text-[13px] text-ink-soft md:text-[16px]">
               {unit.filter((l) => isDone(l.number)).length} of {unit.length} done
             </span>
           </div>
-          <ol className="space-y-3">
-            {unit.map((l, i) => (
-              <li key={l.number} style={{ paddingLeft: `${[4, 30, 50, 30, 4][i % 5]}%` }}>
-                <PathNode level={level} lesson={l} state={stateOf(l)} />
-              </li>
+          <PathRow level={level} unit={unit} stateOf={stateOf} />
+          <ol className="hidden grid-cols-5 gap-4 md:grid">
+            {unit.map((l) => (
+              <li key={l.number} className="flex"><LessonCard level={level} lesson={l} state={stateOf(l)} /></li>
             ))}
           </ol>
         </section>
       ))}
+
+      <section className="hidden flex-col gap-5 md:flex" aria-labelledby="learn-practice">
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <h2 id="learn-practice" className="font-display text-[36px] leading-[1.1]">Practice</h2>
+          <span className="text-[16px] text-ink-soft">Review what&apos;s due first, then drill</span>
+        </div>
+        <div className="grid grid-cols-4 gap-4">
+          <PracticeTile tool={REVIEW} badge={due > 0 ? `${due} due` : undefined} tall />
+          {DRILLS.map((t) => <PracticeTile key={t.href} tool={t} tall />)}
+        </div>
+      </section>
     </div>
   );
 }
 
 // ─── Pieces ──────────────────────────────────────────────────────────────────
 
-function TopRow({ level, onLevel, dash }: { level: HSKLevel; onLevel: (l: HSKLevel) => void; dash: Dashboard | null }) {
-  const done = Math.min(dash?.reviews_today ?? 0, DAILY_GOAL);
-  const C = 2 * Math.PI * 18;
-  return (
-    <div className="flex items-center justify-between gap-3">
-      <label className="relative inline-flex items-center">
-        <span className="sr-only">Course level</span>
-        <select
-          value={level}
-          onChange={(e) => onLevel(Number(e.target.value) as HSKLevel)}
-          className="appearance-none rounded-full pl-4 pr-9"
-          style={{ minHeight: 44, border: "1.5px solid var(--ink)", background: "var(--paper-3)", color: "var(--ink)", fontFamily: "var(--font-raleway), Verdana, sans-serif", fontWeight: 600, fontSize: "1.05rem" }}
-        >
-          {COURSE_LEVELS.map((l) => <option key={l} value={l}>HSK {l}</option>)}
-        </select>
-        <svg className="pointer-events-none absolute right-3" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--ink)" strokeWidth="2.5" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
-      </label>
-      {dash && (
-        <div className="flex items-center gap-4">
-          <span className="flex items-center gap-1" style={{ color: "var(--seal)", fontWeight: 600 }} aria-label={`${dash.streak} day streak`}>
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="M12 3c1 4 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-3.5 2-5 1 1.5 2 2 2.5 2C11 7 11 5 12 3z" /></svg>
-            {dash.streak}
-          </span>
-          <span className="relative inline-block" style={{ width: 44, height: 44 }} aria-label={`Daily goal: ${done} of ${DAILY_GOAL} reviews`}>
-            <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true">
-              <circle cx="22" cy="22" r="18" fill="none" stroke="var(--paper-edge)" strokeWidth="4" />
-              <circle cx="22" cy="22" r="18" fill="none" stroke="var(--wave)" strokeWidth="4" strokeLinecap="round"
-                strokeDasharray={`${(done / DAILY_GOAL) * C} ${C}`} transform="rotate(-90 22 22)" />
-            </svg>
-            <span className="absolute inset-0 flex items-center justify-center" style={{ fontSize: 10, fontWeight: 600, color: "var(--ink)" }}>{done}/{DAILY_GOAL}</span>
-          </span>
-        </div>
-      )}
-    </div>
-  );
-}
-
-function ContinueCard({ level, lesson, steps }: { level: HSKLevel; lesson: LessonSummary; steps: string[] }) {
+function ContinueHero({ level, lesson, steps }: { level: HSKLevel; lesson: LessonSummary; steps: string[] }) {
   const done = STEPS.filter((s) => steps.includes(s)).length;
   const started = done > 0;
   return (
-    <section className="rounded-3xl p-5 space-y-3" style={{ background: "var(--paper-3)", border: "1px solid var(--paper-edge)" }}>
-      <div className="text-xs uppercase tracking-widest" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-        HSK {level} · Lesson {lesson.number}{started ? ` · Step ${Math.min(done + 1, STEPS.length)} of ${STEPS.length}` : ""}
+    <section className="grid items-center gap-2 overflow-hidden rounded-card bg-lime px-[18px] pb-[18px] pt-3.5 text-on-color md:grid-cols-2 md:gap-8 md:rounded-hero md:p-10">
+      <div className="mx-auto w-[300px] max-w-full md:order-2 md:w-full">
+        <PainterIllustration label="" />
       </div>
-      <div className="font-hanzi" style={{ fontSize: "2rem", lineHeight: 1.2, color: "var(--ink)", fontWeight: 700 }}>{lesson.title.hanzi}</div>
-      <div className="text-sm" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif", marginTop: 2 }}>{lesson.title.english}</div>
-      <div className="h-1.5 rounded-full" style={{ background: "var(--paper-edge)" }}>
-        <div className="h-1.5 rounded-full" style={{ width: `${(done / STEPS.length) * 100}%`, background: "var(--seal)" }} />
+      <div className="flex flex-col gap-2 md:gap-4">
+        <div className="text-[14px] font-bold">
+          HSK {level} · Lesson {lesson.number}{started ? ` · Step ${Math.min(done + 1, STEPS.length)} of ${STEPS.length}` : ""}
+        </div>
+        <h1 lang="zh-CN" className="font-hanzi text-[42px] font-bold leading-[1.15] md:text-[84px]">{lesson.title.hanzi}</h1>
+        <div className="font-display text-[20px] leading-[1.1] md:text-[34px]">{lesson.title.english}</div>
+        <div className="h-2.5 rounded-full bg-white md:mt-2 md:max-w-[380px]" role="img" aria-label={`${done} of ${STEPS.length} steps done`}>
+          <div className="h-2.5 rounded-full bg-paper" style={{ width: `${(done / STEPS.length) * 100}%` }} />
+        </div>
+        <div className="mt-1 md:mt-2">
+          <ButtonLink href={`/course/${level}/lesson/${lesson.number}`} tone="dark" className="w-full !text-lime md:w-auto">
+            {started ? "Continue" : "Start lesson"} <Arrow />
+          </ButtonLink>
+        </div>
       </div>
-      <Link
-        href={`/course/${level}/lesson/${lesson.number}`}
-        className="flex items-center justify-center gap-2 rounded-2xl"
-        style={{ minHeight: 54, background: "var(--seal)", color: "var(--paper-3)", fontFamily: "var(--font-raleway), Verdana, sans-serif", fontWeight: 600, fontSize: "1.25rem", letterSpacing: "0.04em" }}
-      >
-        {started ? "Continue" : "Start lesson"}
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-      </Link>
     </section>
   );
 }
 
-function LevelDone({ level, onNext }: { level: HSKLevel; onNext: (l: HSKLevel) => void }) {
+function LevelDone({ level }: { level: HSKLevel }) {
   const next = COURSE_LEVELS.find((l) => l > level);
   return (
-    <section className="rounded-3xl p-5 space-y-3 text-center" style={{ background: "var(--paper-3)", border: "1px solid var(--paper-edge)" }}>
-      <div className="font-hanzi" style={{ fontSize: "1.6rem", color: "var(--ink)" }}>完成了！</div>
-      <p className="text-sm" style={{ color: "var(--ink-soft)" }}>You&apos;ve finished every lesson written so far for HSK {level}.</p>
+    <section className="flex flex-col gap-3 rounded-card bg-lime p-6 text-on-color md:rounded-hero md:p-10">
+      <div lang="zh-CN" className="font-hanzi text-[42px] font-bold leading-[1.15]">完成了！</div>
+      <p className="font-display text-[20px]">You&apos;ve finished every lesson written so far for HSK {level}.</p>
       {next && (
-        <button onClick={() => onNext(next)} className="w-full rounded-2xl" style={{ minHeight: 52, background: "var(--seal)", color: "var(--paper-3)", fontFamily: "var(--font-raleway), Verdana, sans-serif", fontWeight: 600, fontSize: "1.15rem" }}>
-          Go to HSK {next}
-        </button>
+        <Button tone="dark" className="w-full !text-lime md:w-auto md:self-start" onClick={() => setLearnLevel(next)}>
+          Go to HSK {next} <Arrow />
+        </Button>
       )}
     </section>
   );
 }
 
-function PathNode({ level, lesson, state }: { level: HSKLevel; lesson: LessonSummary; state: NodeState }) {
-  const big = state === "current";
-  const size = big ? 72 : 54;
-  const circle: React.CSSProperties =
-    state === "done" ? { background: "var(--ink)", color: "var(--paper)" }
-    : state === "current" ? { background: "var(--seal)", color: "var(--paper-3)" }
-    : state === "open" ? { background: "var(--paper-3)", color: "var(--ink)", border: "2px solid var(--ink)" }
-    : { background: "var(--paper-2)", color: "var(--ink-faint)", border: "2px dashed var(--paper-edge)" };
+function DueCard({ due }: { due: number }) {
+  const words = `${due} word${due === 1 ? "" : "s"}`;
   return (
-    <Link href={`/course/${level}/lesson/${lesson.number}`} className="inline-flex items-center gap-3 max-w-full" aria-label={`Lesson ${lesson.number}: ${lesson.title.english}${state === "done" ? " (done)" : state === "outline" ? " (outline only)" : ""}`}>
-      <span className="shrink-0 rounded-full flex items-center justify-center font-hanzi" style={{ width: size, height: size, fontSize: big ? 24 : 18, fontWeight: 700, ...circle }}>
-        {state === "done"
-          ? <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" aria-hidden="true"><path d="M5 12l5 5 9-10" /></svg>
-          : NUMERALS[lesson.number] ?? lesson.number}
+    <Link href="/review" className="flex min-h-[60px] items-center justify-between gap-4 rounded-[20px] bg-orange px-[18px] text-on-color md:rounded-card md:px-7 md:py-[26px]">
+      <span className="text-[16px] font-semibold md:hidden"><b className="font-display text-[20px] font-normal">{words}</b> due for review</span>
+      <span className="hidden md:block">
+        <span className="block font-display text-[40px] leading-[1.1]">{words}</span>
+        <span className="mt-1 block text-[17px] font-semibold">due for review</span>
       </span>
-      <span className="min-w-0">
-        <span className="block font-hanzi truncate" style={{ fontSize: "1rem", color: state === "outline" ? "var(--ink-soft)" : "var(--ink)" }}>{lesson.title.hanzi}</span>
-        <span className="block text-xs" style={{ color: state === "current" ? "var(--seal)" : "var(--ink-soft)", fontWeight: state === "current" ? 600 : 400 }}>
-          {state === "current" ? "Up next" : state === "outline" ? `Lesson ${lesson.number} · outline` : `Lesson ${lesson.number}`}
-        </span>
-      </span>
+      <span className="md:hidden"><Arrow /></span>
+      <span className="hidden h-14 w-14 flex-none items-center justify-center rounded-full bg-paper text-orange md:flex"><Arrow size={22} /></span>
     </Link>
   );
 }
 
-function CardsIcon() {
+const STATE_LABEL: Record<NodeState, string> = { done: "done", current: "up next", open: "", outline: "outline only" };
+
+function nodeLabel(lesson: LessonSummary, state: NodeState) {
+  return `Lesson ${lesson.number}: ${lesson.title.english}${STATE_LABEL[state] ? ` (${STATE_LABEL[state]})` : ""}`;
+}
+
+/** Phones: the unit as a row of circles on a rail. */
+function PathRow({ level, unit, stateOf }: { level: HSKLevel; unit: LessonSummary[]; stateOf: (l: LessonSummary) => NodeState }) {
   return (
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-      <rect x="4" y="5" width="13" height="16" rx="2" /><path d="M8 3h11a1 1 0 0 1 1 1v14" />
-    </svg>
+    <div className="relative md:hidden">
+      <span className="absolute left-[30px] right-[30px] top-[26px] h-1 bg-line" aria-hidden="true" />
+      <ol className="relative flex justify-between">
+        {unit.map((l) => {
+          const state = stateOf(l);
+          const circle =
+            state === "done" ? "bg-ink text-on-color"
+            : state === "current" ? "bg-lilac text-on-color"
+            : state === "open" ? "bg-paper text-ink border-2 border-ink"
+            : "bg-paper text-ink-faint border-2 border-dashed border-line";
+          return (
+            <li key={l.number} className="flex flex-col items-center gap-1.5 text-center">
+              <Link href={`/course/${level}/lesson/${l.number}`} aria-label={nodeLabel(l, state)}
+                className={`flex h-14 w-14 items-center justify-center rounded-full font-hanzi text-[22px] font-bold ${circle}`}>
+                {state === "done" ? <CheckIcon size={22} /> : <span lang="zh-CN">{NUMERALS[l.number] ?? l.number}</span>}
+              </Link>
+              <span className={`text-[12px] font-semibold ${state === "current" ? "text-lilac" : "text-ink-soft"}`} aria-hidden="true">
+                {state === "current" ? "Up next" : `Lesson ${l.number}`}
+              </span>
+            </li>
+          );
+        })}
+      </ol>
+    </div>
+  );
+}
+
+/** Desktop: one card per lesson. */
+function LessonCard({ level, lesson, state }: { level: HSKLevel; lesson: LessonSummary; state: NodeState }) {
+  const card =
+    state === "done" ? "bg-surface text-ink"
+    : state === "current" ? "bg-lilac text-on-color"
+    : state === "open" ? "bg-paper text-ink border-[1.5px] border-line"
+    : "bg-paper text-ink border-[1.5px] border-dashed border-line";
+  const dot =
+    state === "done" ? "bg-lime text-on-color"
+    : state === "current" ? "bg-paper text-lilac"
+    : state === "open" ? "border-2 border-ink"
+    : "border-2 border-dashed border-line text-ink-faint";
+  const sub = state === "current" ? "Up next" : state === "outline" ? "Outline only" : `Lesson ${lesson.number}`;
+  return (
+    <Link href={`/course/${level}/lesson/${lesson.number}`} aria-label={nodeLabel(lesson, state)}
+      className={`flex min-h-[176px] flex-1 flex-col justify-between gap-4 rounded-tile p-5 ${card}`}>
+      <span className={`flex h-10 w-10 items-center justify-center rounded-full font-hanzi text-[18px] font-bold ${dot}`}>
+        {state === "done" ? <CheckIcon /> : <span lang="zh-CN">{NUMERALS[lesson.number] ?? lesson.number}</span>}
+      </span>
+      <span>
+        {state === "outline"
+          ? <span className="block font-display text-[24px] leading-[1.3]">Lesson {lesson.number}</span>
+          : <span lang="zh-CN" className="block font-hanzi text-[24px] font-bold leading-[1.3]">{lesson.title.hanzi}</span>}
+        <span className={`mt-1 block text-[14px] font-semibold ${state === "current" ? "" : "text-ink-soft"}`}>{sub}</span>
+      </span>
+    </Link>
   );
 }

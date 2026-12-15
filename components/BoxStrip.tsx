@@ -25,7 +25,7 @@ export default function BoxStrip({ boxes, newCount }: { boxes: number[]; newCoun
 
 function Cell({ value, label, sub, color }: { value: number; label: string; sub: string; color: string }) {
   return (
-    <div className="min-w-0 rounded-tile bg-paper px-1 py-2.5 text-center">
+    <div className="min-w-0 rounded-tile bg-surface px-1 py-2.5 text-center">
       <div className="font-display text-[22px] leading-tight" style={{ color }}>{value}</div>
       <div className="truncate text-[12px] font-semibold text-ink">{label}</div>
       <div className="truncate text-[11px] text-ink-faint">{sub}</div>

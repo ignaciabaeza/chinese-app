@@ -1,61 +1,44 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import Link from "next/link";
-import { useAuth } from "@/components/AuthProvider";
-import HubPage from "@/components/HubPage";
-import type { DashboardData } from "@/lib/dashboard";
+// Practice hub. Review goes first and shows how many cards are due; then the
+// drills as illustrated tiles, then Flashcards (no drawing).
 
-function dueBadge(n: number | undefined) {
-  return n ? `${n} due` : undefined;
-}
+import { CardsIllustration } from "@/components/Illustrations";
+import { DRILLS, FlashcardsTile, PracticeTile, REVIEW } from "@/components/PracticeTiles";
+import { Arrow, ButtonLink } from "@/components/ui";
+import { useDashboard } from "@/lib/use-dashboard";
 
 export default function PracticePage() {
-  const { user, loading } = useAuth();
-  const [data, setData] = useState<DashboardData | null>(null);
-
-  useEffect(() => {
-    if (loading || !user) return;
-    let cancelled = false;
-    fetch("/api/dashboard")
-      .then((r) => (r.ok ? r.json() : null))
-      .then((json) => { if (!cancelled) setData(json); })
-      .catch(() => {});
-    return () => { cancelled = true; };
-  }, [user, loading]);
-
-  const reviewDue = data ? data.recognition.due_now + data.listening.due_now : 0;
-  const writingDue = data?.writing.due_now ?? 0;
+  const dash = useDashboard();
+  const reviewDue = dash ? dash.recognition.due_now + dash.listening.due_now : 0;
+  const writingDue = dash?.writing.due_now ?? 0;
 
   return (
-    <HubPage
-      title="Practice"
-      subtitle="Review what's due first, then drill"
-      hero={reviewDue > 0 ? (
-        <Link href="/review" className="flex items-center gap-4 rounded-3xl p-5" style={{ background: "var(--seal)", color: "var(--paper-3)" }}>
-          <span className="font-hanzi shrink-0" style={{ fontSize: 44, lineHeight: 1 }}>复</span>
-          <span className="flex-1">
-            <span className="block" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif", fontWeight: 600, fontSize: "1.4rem" }}>{reviewDue} card{reviewDue === 1 ? "" : "s"} due today</span>
-            <span className="block text-sm" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>Recognition and listening · a few minutes</span>
-          </span>
-          <span style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif", fontWeight: 600, fontSize: "1.15rem" }}>Start →</span>
-        </Link>
-      ) : undefined}
-      items={[
-        {
-          href: "/review", hanzi: "复", title: "Review",
-          sub: "Today's due cards — recognition and listening",
-          badge: dueBadge(reviewDue), highlight: reviewDue > 0,
-        },
-        {
-          href: "/writing", hanzi: "写", title: "Writing",
-          sub: "Stroke-order practice for the words you study",
-          badge: dueBadge(writingDue), highlight: writingDue > 0,
-        },
-        { href: "/listening", hanzi: "听", title: "Listening", sub: "Dictation and tone drills, from HSK or your decks" },
-        { href: "/shadowing", hanzi: "说", title: "Shadowing", sub: "Listen to a word, record yourself, compare" },
-        { href: "/flashcards", hanzi: "卡", title: "Flashcards", sub: "Shuffle an HSK deck or build your own — answers count as review" },
-      ]}
-    />
+    <div className="mx-auto flex max-w-[1200px] flex-col gap-3.5 md:gap-6">
+      <div>
+        <h1 className="font-display text-[36px] leading-[1.1] md:text-[56px]">Practice</h1>
+        <p className="mt-1 text-[16px] text-ink-soft md:mt-3 md:text-[18px]">Review what&apos;s due first, then drill</p>
+      </div>
+
+      {/* Desktop: Review as a wide orange hero */}
+      <section className="hidden grid-cols-2 items-end gap-8 overflow-hidden rounded-hero bg-orange px-10 pt-10 text-on-color md:grid">
+        <div className="flex flex-col gap-4 self-center pb-10">
+          <h2 className="font-display text-[44px] leading-[1.1]">
+            {reviewDue > 0 ? `${reviewDue} card${reviewDue === 1 ? "" : "s"} due today` : "Review"}
+          </h2>
+          <p className="text-[18px] font-semibold">{reviewDue > 0 ? "Recognition and listening" : "No cards due right now. Your next review will show up here."}</p>
+          <div><ButtonLink href="/review" tone="dark"><span>{reviewDue > 0 ? "Start" : "Open review"}</span> <Arrow /></ButtonLink></div>
+        </div>
+        <div className="mx-auto w-full max-w-[340px]"><CardsIllustration label="" /></div>
+      </section>
+
+      <div className="grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-4">
+        <div className="md:hidden"><PracticeTile tool={REVIEW} badge={reviewDue > 0 ? `${reviewDue} due` : undefined} /></div>
+        {DRILLS.map((t) => (
+          <PracticeTile key={t.href} tool={t} badge={t.href === "/writing" && writingDue > 0 ? `${writingDue} due` : undefined} tall />
+        ))}
+      </div>
+      <FlashcardsTile />
+    </div>
   );
 }

@@ -13,6 +13,10 @@
 :root {
   color-scheme: dark;
 
+  /* Chinese faces come from the Google Fonts <link> in app/layout.tsx. */
+  --font-noto-serif-sc: "Noto Serif SC";
+  --font-ma-shan-zheng: "Ma Shan Zheng";
+
   /* Surfaces and text */
   --paper: #222222;         /* page background, illustration stroke */
   --paper-2: #2e2e2e;       /* surface */
@@ -106,6 +110,7 @@
     font-variant-numeric: lining-nums; /* Raleway ships old-style figures */
     -webkit-font-smoothing: antialiased;
     min-height: 100vh;
+    overflow-x: clip;
   }
   :focus-visible {
     outline: 3px solid var(--lime);

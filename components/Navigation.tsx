@@ -94,7 +94,7 @@ export default function Navigation() {
   return (
     <>
       <header className="sticky top-0 z-50 bg-paper">
-        <div className="mx-auto flex h-[72px] max-w-[1248px] items-center justify-between gap-3 px-4 sm:px-6">
+        <div className="mx-auto flex h-[60px] md:h-[72px] max-w-[1248px] items-center justify-between gap-3 px-4 sm:px-6">
           <Logo />
 
           <nav aria-label="Main" className="hidden items-center gap-1 md:flex">
@@ -118,7 +118,7 @@ export default function Navigation() {
             {dash && <span className="md:hidden"><GoalRing done={dash.reviews_today} goal={DAILY_GOAL} /></span>}
             {onLearn && <LevelPicker />}
             {!user && !loading && (
-              <Link href="/auth" className="flex min-h-[44px] items-center rounded-full bg-lilac px-5 text-[15px] font-bold text-on-color hover:bg-lilac-hover">
+              <Link href="/auth" className="hidden min-h-[44px] items-center rounded-full bg-lilac md:flex px-5 text-[15px] font-bold text-on-color hover:bg-lilac-hover">
                 Sign in
               </Link>
             )}
@@ -128,7 +128,7 @@ export default function Navigation() {
 
       <nav
         aria-label="Main"
-        className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-4 border-t border-line bg-paper md:hidden"
+        className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-4 border-t border-line bg-surface md:hidden"
         style={{ paddingBottom: "env(safe-area-inset-bottom)" }}
       >
         {links.map((link) => {
@@ -138,7 +138,7 @@ export default function Navigation() {
               key={link.href}
               href={link.href}
               aria-current={active ? "page" : undefined}
-              className={`flex h-[68px] flex-col items-center justify-center gap-1 text-[13px] ${active ? "font-bold text-lime" : "font-semibold text-ink-soft"}`}
+              className={`flex h-[68px] flex-col items-center justify-center gap-1 text-[12px] ${active ? "font-bold text-lime" : "font-semibold text-ink-soft"}`}
             >
               <Icon name={link.icon} />
               {link.label}

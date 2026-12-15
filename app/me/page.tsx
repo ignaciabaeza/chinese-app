@@ -1,56 +1,23 @@
 "use client";
 
-import { useEffect, useState } from "react";
+// Me: account (orange hero with the waving student), four stat tiles,
+// mastery rings (first three levels drawn; every level listed), the
+// per-type stage breakdown, words to watch, and the guide.
+
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
 import BoxStrip from "@/components/BoxStrip";
+import { WaveIllustration } from "@/components/Illustrations";
+import { Arrow, Button, ButtonLink, MasteryRings, RING_COLORS } from "@/components/ui";
+import type { DashboardData, TypeStats } from "@/lib/dashboard";
 import { STUDY_LEVELS } from "@/lib/leitner-rules";
-
-// ─── Types matching /api/dashboard ───────────────────────────────────────────
-
-interface TypeStats {
-  due_now: number;
-  new_total: number;
-  boxes: number[];      // boxes 1–5
-  total: number;
-  reviewed_today: number;
-}
-interface CoverageBlock { mature: number; studied: number; total: number; pct: number; }
-interface WeakestWord {
-  word_id: number;
-  simplified: string;
-  pinyin: string;
-  hsk2_level: number | null;
-  lapses: number;
-  card_type: string;
-}
-interface DashboardData {
-  recognition: TypeStats;
-  listening: TypeStats;
-  writing: TypeStats;
-  streak: number;
-  reviews_today: number;
-  coverage: Record<string, CoverageBlock>;
-  weakest: WeakestWord[];
-}
+import { useDashboard } from "@/lib/use-dashboard";
 
 export default function MePage() {
   const { user, loading, logout } = useAuth();
   const router = useRouter();
-  const [data, setData] = useState<DashboardData | null>(null);
-  const [fetching, setFetching] = useState(false);
-
-  useEffect(() => {
-    if (loading || !user) return;
-    setFetching(true);
-    fetch("/api/dashboard")
-      .then((r) => (r.ok ? r.json() : null))
-      .then((json) => setData(json))
-      .finally(() => setFetching(false));
-  }, [user, loading]);
-
-  const totalDue = (data?.recognition.due_now ?? 0) + (data?.listening.due_now ?? 0);
+  const data = useDashboard();
 
   async function signOut() {
     await logout();
@@ -58,212 +25,133 @@ export default function MePage() {
   }
 
   return (
-    <div className="max-w-2xl mx-auto space-y-7 animate-fade-up">
-      <h1 className="text-3xl" style={{ fontFamily: "var(--font-orelega), Rockwell, serif", fontWeight: 600, color: "var(--ink)" }}>Me</h1>
-
-      {/* Account */}
-      <div className="rounded-2xl p-5 flex flex-wrap items-center gap-4" style={{ background: "var(--paper-3)", border: "1px solid var(--paper-edge)" }}>
-        <div className="flex-1 min-w-0">
+    <div className="mx-auto flex max-w-[1200px] flex-col gap-3 md:gap-6">
+      <section className="grid items-end overflow-hidden rounded-card bg-orange text-on-color md:grid-cols-2 md:rounded-hero">
+        <div className="flex flex-col gap-3 p-[18px] pb-0 md:gap-5 md:self-center md:p-10">
+          <h1 className="font-display text-[36px] leading-[1.1] md:text-[56px]">Me</h1>
           {user ? (
             <>
-              <div className="text-xs uppercase tracking-widest" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>Signed in as</div>
-              <div className="truncate" style={{ color: "var(--ink)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }} title={user.email}>{user.email}</div>
+              <p className="truncate text-[16px] font-semibold md:text-[20px]" title={user.email}>{user.email}</p>
+              <div><Button tone="dark" className="!min-h-[48px] !px-5 !text-[16px]" onClick={() => void signOut()}>Sign out</Button></div>
             </>
           ) : !loading && (
-            <div style={{ color: "var(--ink)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>Sign in to save your progress, streak and decks.</div>
+            <>
+              <p className="text-[16px] font-semibold md:text-[20px]">Sign in to save your progress, streak and decks.</p>
+              <div><ButtonLink href="/auth" tone="dark" className="!min-h-[48px] !px-5 !text-[16px]">Sign in <Arrow /></ButtonLink></div>
+            </>
           )}
         </div>
-        {user ? (
-          <button onClick={() => void signOut()} className="px-4 rounded-xl text-sm" style={{ minHeight: 44, border: "1.5px solid var(--wave)", color: "var(--wave)", background: "transparent", fontFamily: "var(--font-raleway), Verdana, sans-serif", fontWeight: 600 }}>
-            Sign out
-          </button>
-        ) : !loading && (
-          <Link href="/auth" className="px-5 rounded-xl text-sm flex items-center" style={{ minHeight: 44, background: "var(--seal)", color: "var(--paper-3)", fontFamily: "var(--font-raleway), Verdana, sans-serif", fontWeight: 600 }}>
-            Sign in
-          </Link>
-        )}
-      </div>
-
-      {user && data && <SignedInStats data={data} fetching={fetching} totalDue={totalDue} />}
-      {user && !data && fetching && (
-        <div className="text-center text-xs" style={{ color: "var(--text-muted)" }}>Loading stats…</div>
-      )}
-
-      <Link href="/guide" className="flex items-center justify-between rounded-2xl px-5 py-4" style={{ background: "var(--paper-3)", border: "1px solid var(--paper-edge)" }}>
-        <div>
-          <div style={{ color: "var(--ink)", fontFamily: "var(--font-raleway), Verdana, sans-serif", fontWeight: 600, fontSize: "1.05rem" }}>How to use the app</div>
-          <div className="text-xs" style={{ color: "var(--ink-soft)" }}>Stages, review, decks and the study pages</div>
+        <div className="ml-auto -mt-16 w-[200px] md:mt-0 md:w-[320px] md:justify-self-center">
+          <WaveIllustration label="" />
         </div>
-        <span style={{ color: "var(--seal)" }}>→</span>
+      </section>
+
+      {user && !data && (
+        <div className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4" aria-label="Loading stats">
+          {[0, 1, 2, 3].map((i) => <div key={i} className="skeleton h-[80px] !rounded-tile md:h-[92px]" />)}
+        </div>
+      )}
+      {user && data && <Stats data={data} />}
+
+      <Link href="/guide" className="flex min-h-[60px] items-center justify-between gap-3 rounded-tile bg-surface px-5 py-4 hover:bg-line">
+        <span>
+          <span className="block font-display text-[20px]">How to use the app</span>
+          <span className="block text-[14px] text-ink-soft">Stages, review, decks and the study pages</span>
+        </span>
+        <Arrow />
       </Link>
     </div>
   );
 }
 
-// ─── Signed-in widgets ───────────────────────────────────────────────────────
+function Stats({ data }: { data: DashboardData }) {
+  const due = data.recognition.due_now + data.listening.due_now;
+  const mastered = data.recognition.boxes[4] + data.listening.boxes[4] + data.writing.boxes[4];
+  const levels = STUDY_LEVELS
+    .map((l) => ({ level: l, block: data.coverage[`hsk${l}`] }))
+    .filter((x) => x.block && x.block.total > 0);
 
-function SignedInStats({ data, fetching, totalDue }: { data: DashboardData; fetching: boolean; totalDue: number }) {
   return (
-    <div className="space-y-6">
-      {/* Top stat strip */}
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-        <Link href="/review">
-          <StatCard value={totalDue} label="Due Now" color="var(--accent-rose)" highlight={totalDue > 0} clickable />
-        </Link>
-        <StatCard value={data.reviews_today} label="Reviewed Today" color="var(--accent-gold)" />
-        <StatCard
-          value={data.recognition.boxes[4] + data.listening.boxes[4] + data.writing.boxes[4]}
-          label="Mastered"
-          color="var(--wave)"
-        />
-        <StatCard value={data.streak} label={`Day Streak${data.streak >= 7 ? " ✦" : ""}`} color="var(--wave)" />
+    <>
+      <div className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
+        <StatTile value={due} label="Due now" bg="bg-lilac" href="/review" />
+        <StatTile value={data.reviews_today} label="Reviewed today" bg="bg-ink" />
+        <StatTile value={mastered} label="Mastered" bg="bg-ink" />
+        <StatTile value={data.streak} label="Day streak" bg="bg-lime" />
       </div>
 
-      {/* Due-now banner */}
-      {totalDue > 0 && (
-        <Link
-          href="/review"
-          className="flex items-center justify-between px-5 py-4 rounded-xl transition-all"
-          style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}
-        >
-          <div>
-            <div className="font-semibold" style={{ color: "var(--text-primary)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-              {totalDue} card{totalDue !== 1 ? "s" : ""} ready for review
+      {levels.length > 0 && (
+        <section className="grid items-center gap-6 rounded-card bg-surface p-[18px] md:grid-cols-[1fr_auto_1fr] md:gap-10 md:rounded-hero md:p-10" aria-labelledby="mastery">
+          <h2 id="mastery" className="font-display text-[22px] md:text-[34px]">Mastery</h2>
+          <div className="grid grid-cols-[minmax(0,150px)_1fr] items-center gap-5 md:contents">
+            <div className="w-full max-w-[150px] md:w-[200px] md:max-w-none">
+              <MasteryRings levels={levels.map((x) => ({ name: `HSK ${x.level}`, percent: x.block.pct }))} />
             </div>
-            <div className="text-xs mt-0.5" style={{ color: "var(--text-muted)" }}>
-              {data.recognition.due_now} recognition · {data.listening.due_now} listening
-            </div>
+            <ul className="flex flex-col gap-3">
+              {levels.map((x, i) => (
+                <li key={x.level} className="flex gap-2.5">
+                  <span className="mt-[5px] h-3.5 w-3.5 flex-none rounded-[4px]" style={{ background: RING_COLORS[i] ?? "var(--paper-edge)" }} aria-hidden="true" />
+                  <span>
+                    <span className="block text-[16px] font-bold">HSK {x.level} · {x.block.pct}%</span>
+                    <span className="block text-[13px] text-ink-soft">{x.block.mature} of {x.block.total} mastered · {x.block.studied} studied</span>
+                  </span>
+                </li>
+              ))}
+            </ul>
           </div>
-          <span style={{ color: "var(--accent-rose)", fontSize: "1.25rem" }}>→</span>
-        </Link>
+        </section>
       )}
 
-      {/* Per-type breakdown */}
-      <Section title="How Well You Know Your Words">
-        <div className="grid grid-cols-1 gap-3">
-          <TypeBreakdownCard label="Recognition" stats={data.recognition} href="/review?type=recognition" />
-          <TypeBreakdownCard label="Listening"   stats={data.listening}   href="/review?type=listening" />
-          <TypeBreakdownCard label="Writing"     stats={data.writing}     href="/writing" />
-        </div>
-      </Section>
+      <section className="flex flex-col gap-3 rounded-card bg-surface p-[18px] md:p-8" aria-labelledby="stages">
+        <h2 id="stages" className="font-display text-[22px] md:text-[28px]">How well you know your words</h2>
+        <TypeRow label="Recognition" stats={data.recognition} href="/review?type=recognition" />
+        <TypeRow label="Listening" stats={data.listening} href="/review?type=listening" />
+        <TypeRow label="Writing" stats={data.writing} href="/writing" />
+      </section>
 
-      {/* Coverage */}
-      <Section title="Mastery">
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          {STUDY_LEVELS.map((l) => data.coverage[`hsk${l}`] && (
-            <CoverageCard key={l} level={l} block={data.coverage[`hsk${l}`]} />
-          ))}
-        </div>
-      </Section>
-
-      {/* Weakest words */}
       {data.weakest.length > 0 && (
-        <Section title="Words to Watch">
-          <div
-            className="rounded-xl divide-y"
-            style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)", borderColor: "var(--border-subtle)" }}
-          >
+        <section className="flex flex-col gap-2 rounded-card bg-surface p-[18px] md:p-8" aria-labelledby="watch">
+          <h2 id="watch" className="font-display text-[22px] md:text-[28px]">Words to watch</h2>
+          <ul className="divide-y divide-line">
             {data.weakest.map((w) => (
-              <Link
-                key={`${w.word_id}-${w.card_type}`}
-                href={`/vocab/${encodeURIComponent(w.simplified)}`}
-                className="flex items-center justify-between px-4 py-3"
-                style={{ borderColor: "var(--border-subtle)" }}
-              >
-                <div className="flex items-baseline gap-3 min-w-0">
-                  <span className="font-hanzi text-lg" style={{ color: "var(--text-primary)" }}>{w.simplified}</span>
-                  <span className="font-pinyin text-sm truncate" style={{ color: "var(--text-muted)" }}>{w.pinyin}</span>
-                </div>
-                <div className="flex items-center gap-3 text-xs shrink-0">
-                  <span className="badge-gold" style={{ background: "transparent", borderColor: "var(--accent-rose)", color: "var(--accent-rose)" }}>
-                    {w.lapses}× lapsed
+              <li key={`${w.word_id}-${w.card_type}`}>
+                <Link href={`/vocab/${encodeURIComponent(w.simplified)}`} className="flex min-h-[56px] items-center justify-between gap-3 py-2">
+                  <span className="flex min-w-0 items-baseline gap-3">
+                    <span lang="zh-CN" className="font-hanzi text-[24px] font-bold">{w.simplified}</span>
+                    <span className="truncate font-pinyin text-[15px] text-lilac">{w.pinyin}</span>
                   </span>
-                  <span style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-                    {w.card_type === "listening" ? "听" : "识"}
+                  <span className="flex flex-none items-center gap-2 text-[13px] font-bold text-orange">
+                    {w.lapses}× missed · {w.card_type === "listening" ? "listening" : "recognition"}
                   </span>
-                </div>
-              </Link>
+                </Link>
+              </li>
             ))}
-          </div>
-        </Section>
+          </ul>
+        </section>
       )}
-
-      {fetching && (
-        <div className="text-center text-xs" style={{ color: "var(--text-muted)" }}>Refreshing…</div>
-      )}
-    </div>
+    </>
   );
 }
 
-function Section({ title, children }: { title: string; children: React.ReactNode }) {
-  return (
-    <div>
-      <div className="flex items-center gap-3 mb-3">
-        <div className="flex-1 h-px" style={{ background: "var(--border-subtle)" }} />
-        <span className="text-xs tracking-widest uppercase" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-          {title}
-        </span>
-        <div className="flex-1 h-px" style={{ background: "var(--border-subtle)" }} />
-      </div>
-      {children}
-    </div>
+function StatTile({ value, label, bg, href }: { value: number; label: string; bg: string; href?: string }) {
+  const body = (
+    <>
+      <span className="block font-display text-[30px] leading-none md:text-[40px]">{value}</span>
+      <span className="mt-2 block text-[14px] font-semibold">{label}</span>
+    </>
   );
+  const cls = `block rounded-tile px-4 py-4 text-on-color md:px-5 ${bg}`;
+  return href ? <Link href={href} className={cls}>{body}</Link> : <div className={cls}>{body}</div>;
 }
 
-function StatCard({ value, label, color, clickable, highlight }: {
-  value: number; label: string; color: string; clickable?: boolean; highlight?: boolean;
-}) {
+function TypeRow({ label, stats, href }: { label: string; stats: TypeStats; href: string }) {
   return (
-    <div
-      className="rounded-xl p-4 transition-all"
-      style={{
-        background: highlight ? "var(--wave-tint)" : "var(--bg-secondary)",
-        border: highlight ? "1px solid var(--wave-line)" : "1px solid var(--border-subtle)",
-        cursor: clickable ? "pointer" : "default",
-      }}
-    >
-      <div className="text-2xl sm:text-3xl font-bold mb-1" style={{ color, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{value}</div>
-      <div className="text-xs" style={{ color: "var(--text-muted)" }}>{label}</div>
-    </div>
-  );
-}
-
-function TypeBreakdownCard({ label, stats, href }: { label: string; stats: TypeStats; href: string }) {
-  return (
-    <Link
-      href={href}
-      className="block rounded-xl p-4"
-      style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}
-    >
-      <div className="flex items-baseline justify-between mb-3">
-        <span className="text-sm" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}>
-          {label}
-        </span>
-        <span className="text-xs" style={{ color: stats.due_now > 0 ? "var(--accent-rose)" : "var(--text-muted)" }}>
-          {stats.due_now} due · {stats.total} total
-        </span>
-      </div>
+    <Link href={href} className="block rounded-tile bg-paper p-4 hover:bg-line">
+      <span className="mb-3 flex items-baseline justify-between gap-2">
+        <span className="text-[16px] font-bold">{label}</span>
+        <span className={`text-[13px] font-semibold ${stats.due_now > 0 ? "text-orange" : "text-ink-soft"}`}>{stats.due_now} due · {stats.total} total</span>
+      </span>
       <BoxStrip boxes={stats.boxes} newCount={stats.new_total} />
     </Link>
   );
 }
-
-function CoverageCard({ level, block }: { level: number; block: CoverageBlock }) {
-  return (
-    <div className="rounded-xl p-4" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
-      <div className="flex items-baseline justify-between mb-2">
-        <span className="text-sm font-semibold" style={{ color: "var(--text-primary)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-          HSK {level}
-        </span>
-        <span className="text-sm font-bold" style={{ color: "var(--accent-gold)" }}>{block.pct}%</span>
-      </div>
-      <div className="progress-ink mb-2">
-        <div className="progress-ink-fill" style={{ width: `${block.pct}%` }} />
-      </div>
-      <div className="text-xs" style={{ color: "var(--text-muted)" }}>
-        {block.mature} mastered · {block.studied} studied · {block.total} total
-      </div>
-    </div>
-  );
-}
-
