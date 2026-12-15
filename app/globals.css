@@ -77,10 +77,34 @@ html { font-size: 20px; }
    in /review and elsewhere) overrides this via specificity. */
 button {
   opacity: 0.8;
-  transition: opacity 0.15s ease;
+  transition: opacity 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
 }
 button:hover:not(:disabled) {
   opacity: 1;
+}
+
+/* Press feedback on every button (and button-styled links): a small sink
+   plus a gold wash over whatever background the button sets inline. iOS
+   only applies :active with a touchstart listener (components/Navigation). */
+button:active:not(:disabled),
+a.rounded-xl:active,
+a.rounded-lg:active {
+  opacity: 1;
+  transform: scale(0.96);
+  box-shadow: inset 0 0 0 100vmax rgba(201, 168, 76, 0.22);
+}
+button, a.rounded-xl, a.rounded-lg {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* KnowButtons: the answer just given flashes filled in its colour. */
+@keyframes know-flash {
+  0%   { transform: scale(0.94); }
+  60%  { transform: scale(1.03); }
+  100% { transform: scale(1); }
+}
+.know-flash {
+  animation: know-flash 0.35s ease-out;
 }
 
 body {

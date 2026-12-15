@@ -42,6 +42,14 @@ export default function Navigation() {
   const userMenuRef = useRef<HTMLDivElement | null>(null);
   const mobileDrawerRef = useRef<HTMLDivElement | null>(null);
 
+  // iOS Safari only shows :active (button press feedback, globals.css) when
+  // the page listens for touchstart.
+  useEffect(() => {
+    const noop = () => {};
+    document.addEventListener("touchstart", noop, { passive: true });
+    return () => document.removeEventListener("touchstart", noop);
+  }, []);
+
   // Close the desktop user dropdown on outside click or Escape.
   useEffect(() => {
     if (!userMenuOpen) return;
