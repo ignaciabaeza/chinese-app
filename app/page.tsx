@@ -70,6 +70,8 @@ export default function LearnPage() {
           : <LevelDone level={level} />}
           
 
+        <AllLessons level={level} count={lessons.length} />
+
         <div className="grid gap-3.5 md:grid-cols-2 md:gap-4">
           {user && due > 0 && <DueCard due={due} />}
           {dash && (
@@ -125,6 +127,22 @@ function ContinueHero({ level, lesson, steps }: { level: HSKLevel; lesson: Lesso
             {started ? "Continue" : "Start lesson"} <Arrow />
           </ButtonLink>
         </div>
+      </div>
+    </section>
+  );
+}
+
+/** Links to the full lesson lists: this level's, and every level's. */
+function AllLessons({ level, count }: { level: HSKLevel; count: number }) {
+  return (
+    <section aria-labelledby="learn-all-lessons" className="flex flex-col gap-3 rounded-card bg-surface p-5 md:flex-row md:items-center md:justify-between md:gap-6 md:px-7 md:py-6">
+      <div>
+        <h2 id="learn-all-lessons" className="font-display text-[22px] leading-[1.1] md:text-[26px]">Lessons</h2>
+        <p className="mt-1 text-[15px] text-ink-soft md:text-[16px]">HSK {level} has {count} lessons. Jump to any of them.</p>
+      </div>
+      <div className="flex flex-col gap-2 sm:flex-row md:flex-none">
+        <ButtonLink href={`/course/${level}`} tone="lilac">All HSK {level} lessons <Arrow /></ButtonLink>
+        <ButtonLink href="/course" tone="dark">All lessons <Arrow /></ButtonLink>
       </div>
     </section>
   );

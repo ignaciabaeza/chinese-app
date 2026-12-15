@@ -1,6 +1,6 @@
 "use client";
 
-// Four tabs: Learn (home + course), Practice, Library, Me.
+// Five tabs: Learn (home), Lessons (course), Practice, Library, Me.
 // Phones: a top bar (logo, streak, goal ring; HSK picker on Learn) and a
 // fixed 68 px bottom tab bar, active tab in lime. From md up: one top bar
 // with the tabs in the middle, the active one in a white pill.
@@ -16,10 +16,11 @@ import { DAILY_GOAL, useDashboard } from "@/lib/use-dashboard";
 import { COURSE_LEVELS, setLearnLevel, useLearnLevel } from "@/lib/learn-level";
 import type { HSKLevel } from "@/lib/types";
 
-type IconName = "learn" | "practice" | "library" | "me";
+type IconName = "learn" | "lessons" | "practice" | "library" | "me";
 
 const links: { href: string; label: string; icon: IconName; match: string[] }[] = [
-  { href: "/",         label: "Learn",    icon: "learn",    match: ["/", "/course", "/workbook"] },
+  { href: "/",         label: "Learn",    icon: "learn",    match: ["/"] },
+  { href: "/course",   label: "Lessons",  icon: "lessons",  match: ["/course", "/workbook"] },
   { href: "/practice", label: "Practice", icon: "practice", match: ["/practice", "/review", "/writing", "/listening", "/shadowing", "/flashcards"] },
   { href: "/library",  label: "Library",  icon: "library",  match: ["/library", "/vocab", "/reader", "/grammar", "/guide"] },
   { href: "/me",       label: "Me",       icon: "me",       match: ["/me", "/auth"] },
@@ -42,6 +43,8 @@ function Icon({ name, size = 24 }: { name: IconName; size?: number }) {
   switch (name) {
     case "learn":
       return <svg {...p}><path d="M3 11l9-7 9 7" /><path d="M5 10v10h14V10" /><path d="M10 20v-5h4v5" /></svg>;
+    case "lessons":
+      return <svg {...p}><path d="M12 6c-2-1.5-5-2-8-1.5v14c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-14c-3-.5-6 0-8 1.5z" /><path d="M12 6v14" /></svg>;
     case "practice":
       return <svg {...p}><rect x="4" y="5" width="13" height="16" rx="2" /><path d="M8 3h11a1 1 0 0 1 1 1v14" /></svg>;
     case "library":
@@ -139,7 +142,7 @@ export default function Navigation() {
 
       <nav
         aria-label="Main"
-        className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-4 border-t border-line bg-surface md:hidden"
+        className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-5 border-t border-line bg-surface md:hidden"
         style={{ paddingBottom: "env(safe-area-inset-bottom)" }}
       >
         {links.map((link) => {
