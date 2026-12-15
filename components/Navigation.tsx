@@ -93,6 +93,14 @@ export default function Navigation() {
 
   // Lessons, review and drills show only close + progress (their own StudyTopBar).
   if (isStudyRoute(pathname)) return null;
+  // Sign in: the logo only.
+  if (pathname === "/auth") {
+    return (
+      <header className="sticky top-0 z-50 bg-paper">
+        <div className="mx-auto flex h-[60px] max-w-[1248px] items-center px-4 sm:px-6 md:h-[72px]"><Logo /></div>
+      </header>
+    );
+  }
 
   return (
     <>

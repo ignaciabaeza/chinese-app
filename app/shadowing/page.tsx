@@ -4,9 +4,9 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
 import DeckPicker from "@/components/DeckPicker";
 import LevelTabs, { type LevelChoice } from "@/components/LevelTabs";
-import { SpeakIllustration } from "@/components/Illustrations";
+import { ListenIllustration, SpeakIllustration } from "@/components/Illustrations";
 import { Notice } from "@/components/StudyScreens";
-import { Arrow, CheckIcon, StudyShell, StudyTopBar } from "@/components/ui";
+import { Arrow, CheckIcon, ErrorState, StudyShell, StudyTopBar } from "@/components/ui";
 
 interface ShadowWord {
   id: number;
@@ -153,7 +153,14 @@ export default function ShadowingPage() {
         {user && <DeckPicker value={deckId} onChange={changeDeck} />}
         {deckId == null && <LevelTabs value={level} onChange={changeLevel} />}
 
-        {error && <Notice kind="error">{error}</Notice>}
+        {error && (
+          <ErrorState
+            title="Couldn't load"
+            text={`${error}. Check your connection.`}
+            picture={<ListenIllustration label="" />}
+            onRetry={() => void loadNext(sentence?.id)}
+          />
+        )}
 
         {loading && !sentence && <div className="skeleton h-[340px] rounded-card" />}
 

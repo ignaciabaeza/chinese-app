@@ -207,6 +207,9 @@ a.rounded-tile:active {
 .animate-fade-up { animation: fade-up 0.3s ease-out both; }
 .animate-spin    { animation: spin 1s linear infinite; }
 .skeleton        { animation: pulse-bg 1.4s ease-in-out infinite; background: var(--paper-2); border-radius: 999px; }
+/* Bars inside a surface card (SkeletonCard): line grey, pulsing a step darker. */
+@keyframes pulse-line { 0%,100% { background-color: var(--paper-edge); } 50% { background-color: #3c3c3c; } }
+.skeleton-bar    { animation: pulse-line 1.4s ease-in-out infinite; background: var(--paper-edge); }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {

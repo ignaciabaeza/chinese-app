@@ -210,3 +210,51 @@ export function CheckIcon({ size = 18 }: { size?: number }) {
 export function CrossIcon({ size = 18 }: { size?: number }) {
   return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>;
 }
+
+// ─── Empty / error / loading ────────────────────────────────────────────────
+// Illustrations are imported lazily by the caller (they're big SVGs); these
+// blocks take the picture as a prop.
+
+/** Nothing to do (lime): "All caught up". */
+export function EmptyState({ title, text, picture, action }: {
+  title: string; text: string; picture?: ReactNode; action?: ReactNode;
+}) {
+  return (
+    <div className="flex items-center gap-5 overflow-hidden rounded-card bg-lime p-6 text-on-color">
+      {picture && <div className="w-[96px] flex-none sm:w-[130px]">{picture}</div>}
+      <div className="min-w-0">
+        <h2 className="font-display text-[24px] leading-tight">{title}</h2>
+        <p className="mt-1 text-[15px] font-semibold">{text}</p>
+        {action && <div className="mt-4">{action}</div>}
+      </div>
+    </div>
+  );
+}
+
+/** Something failed (light panel) with a retry. */
+export function ErrorState({ title, text, picture, onRetry }: {
+  title: string; text: string; picture?: ReactNode; onRetry?: () => void;
+}) {
+  return (
+    <div role="alert" className="flex items-center gap-5 overflow-hidden rounded-card bg-ink p-6 text-on-color">
+      {picture && <div className="w-[96px] flex-none sm:w-[120px]">{picture}</div>}
+      <div className="min-w-0">
+        <h2 className="font-display text-[24px] leading-tight">{title}</h2>
+        <p className="mt-1 text-[15px] font-semibold">{text}</p>
+        {onRetry && <Button tone="dark" onClick={onRetry} className="mt-4 !min-h-[48px]">Try again</Button>}
+      </div>
+    </div>
+  );
+}
+
+/** Loading placeholder: grey bars in a surface card. */
+export function SkeletonCard({ lines = 2 }: { lines?: number }) {
+  return (
+    <div className="space-y-3 rounded-card bg-surface p-6" aria-busy="true" aria-label="Loading">
+      <div className="skeleton-bar h-4 w-2/5 rounded-full" />
+      {Array.from({ length: lines }, (_, i) => (
+        <div key={i} className={`skeleton-bar h-10 rounded-full ${i % 2 ? "w-full" : "w-3/4"}`} />
+      ))}
+    </div>
+  );
+}

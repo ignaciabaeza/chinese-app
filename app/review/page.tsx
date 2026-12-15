@@ -10,9 +10,9 @@ import DeckPicker from "@/components/DeckPicker";
 import BoxStrip from "@/components/BoxStrip";
 import BoxMoveNote from "@/components/BoxMoveNote";
 import LevelTabs from "@/components/LevelTabs";
-import { CardsIllustration, ListenIllustration } from "@/components/Illustrations";
+import { CardsIllustration, ListenIllustration, TeaIllustration } from "@/components/Illustrations";
 import { Notice, SessionFinished, SignedOutStudy } from "@/components/StudyScreens";
-import { Arrow, Button, CheckIcon, CrossIcon, Segmented, StudyShell, StudyTopBar } from "@/components/ui";
+import { Arrow, Button, ButtonLink, CheckIcon, CrossIcon, EmptyState, Segmented, StudyShell, StudyTopBar } from "@/components/ui";
 import { boxName, type StudyLevel } from "@/lib/leitner-rules";
 import { useBackFace } from "@/lib/use-back-face";
 import { submitGrade, type GradeOutcome } from "@/lib/review-client";
@@ -304,6 +304,15 @@ function Setup({
 
         {seeded > 0 && (
           <Notice kind="ok">Added {seeded.toLocaleString()} new card{seeded === 1 ? "" : "s"} for HSK 1–5 words.</Notice>
+        )}
+
+        {!error && stats && queue.length === 0 && (
+          <EmptyState
+            title="All caught up"
+            text="No cards due. Your next review will show up here."
+            picture={<TeaIllustration label="" />}
+            action={<ButtonLink href="/flashcards" tone="dark" className="!min-h-[48px]">Practice anyway</ButtonLink>}
+          />
         )}
 
         {stats && <BoxStrip boxes={stats.boxes} newCount={stats.new_total} />}

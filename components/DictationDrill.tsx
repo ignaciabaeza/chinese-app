@@ -3,8 +3,8 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { LevelChoice } from "@/components/LevelTabs";
 import ListenStage from "@/components/ListenStage";
-import { Notice } from "@/components/StudyScreens";
-import { Arrow, Button, CheckIcon, CrossIcon } from "@/components/ui";
+import { ListenIllustration } from "@/components/Illustrations";
+import { Arrow, Button, CheckIcon, CrossIcon, ErrorState } from "@/components/ui";
 
 interface Sentence {
   id: number;
@@ -82,7 +82,14 @@ export default function DictationDrill({ deckId = null, level = "all" }: { deckI
   const correct = sentence != null && stripPunct(input) === stripPunct(sentence.simplified);
   return (
     <div className="space-y-4">
-      {error && <Notice kind="error">{error}</Notice>}
+      {error && (
+          <ErrorState
+            title="Couldn't load"
+            text={`${error}. Check your connection.`}
+            picture={<ListenIllustration label="" />}
+            onRetry={() => void loadNext(sentence?.id)}
+          />
+        )}
 
       {loading && !sentence && <div className="skeleton h-[300px] rounded-card" />}
 

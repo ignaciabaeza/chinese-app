@@ -7,8 +7,8 @@ import { formatTonePattern } from "@/lib/pinyin";
 import { submitGrade, type GradeOutcome } from "@/lib/review-client";
 import type { LevelChoice } from "@/components/LevelTabs";
 import ListenStage from "@/components/ListenStage";
-import { Notice } from "@/components/StudyScreens";
-import { Arrow, Button, CheckIcon, CrossIcon } from "@/components/ui";
+import { ListenIllustration } from "@/components/Illustrations";
+import { Arrow, Button, CheckIcon, CrossIcon, ErrorState } from "@/components/ui";
 
 interface Drill {
   word_id: number;
@@ -89,7 +89,14 @@ export default function ToneDrill({ deckId = null, level = "all" }: { deckId?: n
 
   return (
     <div className="space-y-4">
-      {error && <Notice kind="error">{error}</Notice>}
+      {error && (
+          <ErrorState
+            title="Couldn't load"
+            text={`${error}. Check your connection.`}
+            picture={<ListenIllustration label="" />}
+            onRetry={() => void loadNext(drill?.word_id)}
+          />
+        )}
 
       {loading && !drill && <div className="skeleton h-[300px] rounded-card" />}
 

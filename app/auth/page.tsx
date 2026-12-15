@@ -3,6 +3,8 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
+import { PainterIllustration } from "@/components/Illustrations";
+import { Arrow, Button, CrossIcon, Segmented } from "@/components/ui";
 
 export default function AuthPage() {
   const router = useRouter();
@@ -31,150 +33,69 @@ export default function AuthPage() {
     }
   }
 
+  const register_ = mode === "register";
   return (
-    <div className="min-h-[80vh] flex items-center justify-center px-4">
-      <div
-        className="w-full max-w-sm rounded-2xl p-8"
-        style={{
-          background: "var(--bg-secondary)",
-          border: "1px solid var(--border-subtle)",
-        }}
-      >
-        {/* Header */}
-        <div className="text-center mb-8">
-          <div
-            className="text-4xl mb-2"
-            style={{ fontFamily: "var(--font-noto-serif-sc), serif", color: "var(--accent-gold)" }}
-          >
-            汉语学习
-          </div>
-          <p
-            className="text-xs tracking-widest"
-            style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif", color: "var(--text-muted)" }}
-          >
-            HÀNYǓ XUÉXÍ
-          </p>
+    <div className="mx-auto w-full max-w-[1040px] animate-fade-up md:grid md:grid-cols-[1.1fr_1fr] md:items-center md:gap-10">
+      <div className="overflow-hidden rounded-card bg-lime md:rounded-hero">
+        <div className="mx-auto w-full max-w-[460px] px-4 pt-6"><PainterIllustration label="" /></div>
+      </div>
+
+      <div className="mt-6 md:mt-0">
+        <h1 className="font-display text-[32px] leading-tight sm:text-[40px]">{register_ ? "Start your streak" : "Keep your streak"}</h1>
+        <p className="mt-1 text-[16px] font-medium text-ink-soft">
+          {register_ ? "Make an account: your words and progress sync across devices." : "Sign in to save your words and progress."}
+        </p>
+
+        <div className="mt-5">
+          <Segmented
+            label="Account"
+            value={mode}
+            onChange={(m) => { setMode(m); setError(""); }}
+            options={[{ value: "login", label: "Sign in" }, { value: "register", label: "Create account" }]}
+          />
         </div>
 
-        {/* Mode toggle */}
-        <div
-          className="flex rounded-lg mb-6 p-1"
-          style={{ background: "var(--paper-2)" }}
-        >
-          {(["login", "register"] as const).map((m) => (
-            <button
-              key={m}
-              onClick={() => { setMode(m); setError(""); }}
-              className="flex-1 py-2 text-sm rounded-md transition-all"
-              style={{
-                fontFamily: "var(--font-raleway), Verdana, sans-serif",
-                letterSpacing: "0.05em",
-                background: mode === m ? "var(--accent-gold)" : "transparent",
-                color: mode === m ? "var(--bg-primary)" : "var(--text-muted)",
-                fontWeight: mode === m ? "600" : "400",
-              }}
-            >
-              {m === "login" ? "Sign In" : "Register"}
-            </button>
-          ))}
-        </div>
-
-        {/* Form */}
-        <form onSubmit={handleSubmit} className="flex flex-col gap-4">
-          <div className="flex flex-col gap-1.5">
-            <label
-              className="text-xs tracking-wider"
-              style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif", color: "var(--text-muted)" }}
-            >
-              EMAIL
-            </label>
+        <form onSubmit={handleSubmit} className="mt-5 flex flex-col gap-4" noValidate={false}>
+          <label className="flex flex-col gap-2">
+            <span className="text-[16px] font-bold">Email</span>
             <input
               type="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               required
-              placeholder="your@email.com"
-              className="w-full rounded-lg px-4 py-3 text-sm outline-none transition-all"
-              style={{
-                background: "var(--paper-3)",
-                border: "1px solid var(--border-subtle)",
-                color: "var(--text-primary)",
-                fontFamily: "var(--font-raleway), Verdana, sans-serif",
-              }}
-              onFocus={(e) => (e.currentTarget.style.borderColor = "var(--accent-gold)")}
-              onBlur={(e) => (e.currentTarget.style.borderColor = "var(--border-subtle)")}
+              autoComplete="email"
+              placeholder="ana@example.com"
+              aria-invalid={error ? true : undefined}
+              className="input-parchment min-h-[56px] w-full"
             />
-          </div>
+          </label>
 
-          <div className="flex flex-col gap-1.5">
-            <label
-              className="text-xs tracking-wider"
-              style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif", color: "var(--text-muted)" }}
-            >
-              PASSWORD
-            </label>
+          <label className="flex flex-col gap-2">
+            <span className="text-[16px] font-bold">Password</span>
             <input
               type="password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               required
-              placeholder={mode === "register" ? "Min. 8 characters" : "••••••••"}
-              className="w-full rounded-lg px-4 py-3 text-sm outline-none transition-all"
-              style={{
-                background: "var(--paper-3)",
-                border: "1px solid var(--border-subtle)",
-                color: "var(--text-primary)",
-                fontFamily: "var(--font-raleway), Verdana, sans-serif",
-              }}
-              onFocus={(e) => (e.currentTarget.style.borderColor = "var(--accent-gold)")}
-              onBlur={(e) => (e.currentTarget.style.borderColor = "var(--border-subtle)")}
+              minLength={register_ ? 8 : undefined}
+              autoComplete={register_ ? "new-password" : "current-password"}
+              placeholder={register_ ? "At least 8 characters" : "Your password"}
+              aria-invalid={error ? true : undefined}
+              aria-describedby={error ? "auth-error" : undefined}
+              className="input-parchment min-h-[56px] w-full"
             />
-          </div>
+          </label>
 
           {error && (
-            <p
-              className="text-sm text-center rounded-lg py-2 px-4"
-              style={{
-                color: "var(--accent-rose)",
-                background: "var(--wave-soft)",
-                border: "1px solid var(--wave-line)",
-                fontFamily: "var(--font-raleway), Verdana, sans-serif",
-              }}
-            >
-              {error}
+            <p id="auth-error" role="alert" className="inline-flex items-center gap-2 text-[15px] font-bold text-orange">
+              <CrossIcon size={16} />{error}
             </p>
           )}
 
-          <button
-            type="submit"
-            disabled={loading}
-            className="w-full py-3 rounded-lg text-sm font-semibold tracking-wider transition-all mt-2"
-            style={{
-              fontFamily: "var(--font-raleway), Verdana, sans-serif",
-              background: loading
-                ? "var(--seal-line)"
-                : "var(--seal)",
-              color: "var(--bg-primary)",
-              filter: loading ? "var(--dim-filter)" : undefined,
-              cursor: loading ? "not-allowed" : "pointer",
-            }}
-          >
-            {loading
-              ? "请稍候…"
-              : mode === "login"
-              ? "Sign In"
-              : "Create Account"}
-          </button>
+          <Button type="submit" disabled={loading} className="mt-2 w-full">
+            {loading ? "Please wait…" : register_ ? <>Create account <Arrow /></> : <>Sign in <Arrow /></>}
+          </Button>
         </form>
-
-        {mode === "register" && (
-          <p
-            className="text-center text-xs mt-6"
-            style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}
-          >
-            Your progress will sync across all your devices.
-          </p>
-        )}
       </div>
     </div>
   );

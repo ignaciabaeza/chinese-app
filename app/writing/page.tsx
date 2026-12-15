@@ -21,9 +21,9 @@ import BoxMoveNote from "@/components/BoxMoveNote";
 import { submitGrade, type GradeOutcome } from "@/lib/review-client";
 import { type StudyLevel } from "@/lib/leitner-rules";
 import LevelTabs from "@/components/LevelTabs";
-import { BrushIllustration } from "@/components/Illustrations";
+import { BrushIllustration, TeaIllustration } from "@/components/Illustrations";
 import { Notice, SessionFinished, SignedOutStudy } from "@/components/StudyScreens";
-import { Arrow, Button, CheckIcon, CrossIcon, StudyShell, StudyTopBar } from "@/components/ui";
+import { Arrow, Button, ButtonLink, CheckIcon, CrossIcon, EmptyState, StudyShell, StudyTopBar } from "@/components/ui";
 
 interface WritingCard {
   id: number;
@@ -311,6 +311,15 @@ function Setup({
 
         {seeded > 0 && (
           <Notice kind="ok">Added {seeded.toLocaleString()} new card{seeded === 1 ? "" : "s"} for HSK 1–5 words.</Notice>
+        )}
+
+        {!error && stats && queue.length === 0 && (
+          <EmptyState
+            title="All caught up"
+            text="No cards due. Your next review will show up here."
+            picture={<TeaIllustration label="" />}
+            action={<ButtonLink href="/flashcards" tone="dark" className="!min-h-[48px]">Practice anyway</ButtonLink>}
+          />
         )}
 
         {stats && <BoxStrip boxes={stats.boxes} newCount={stats.new_total} />}
