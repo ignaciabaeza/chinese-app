@@ -1,10 +1,10 @@
 "use client";
 
 // Practice hub. Review goes first and shows how many cards are due; then the
-// drills as illustrated tiles, then Flashcards (no drawing).
+// drills and Flashcards as illustrated tiles.
 
 import { CardsIllustration } from "@/components/Illustrations";
-import { DRILLS, FlashcardsTile, PracticeTile, REVIEW } from "@/components/PracticeTiles";
+import { DRILLS, FLASHCARDS, PracticeTile, REVIEW } from "@/components/PracticeTiles";
 import { Arrow, ButtonLink } from "@/components/ui";
 import { useDashboard } from "@/lib/use-dashboard";
 
@@ -32,13 +32,14 @@ export default function PracticePage() {
         <div className="mx-auto w-full max-w-[340px]"><CardsIllustration label="" /></div>
       </section>
 
-      <div className="grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-4">
+      {/* Phones: Review + 3 drills in two columns, Flashcards full width under them. Desktop: 4 across. */}
+      <div className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
         <div className="md:hidden"><PracticeTile tool={REVIEW} badge={reviewDue > 0 ? `${reviewDue} due` : undefined} /></div>
         {DRILLS.map((t) => (
           <PracticeTile key={t.href} tool={t} badge={t.href === "/writing" && writingDue > 0 ? `${writingDue} due` : undefined} tall />
         ))}
+        <div className="col-span-2 md:col-span-1"><PracticeTile tool={FLASHCARDS} tall /></div>
       </div>
-      <FlashcardsTile />
     </div>
   );
 }

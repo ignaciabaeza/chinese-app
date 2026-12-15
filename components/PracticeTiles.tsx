@@ -4,7 +4,7 @@
 
 import Link from "next/link";
 import type { ComponentType, SVGProps } from "react";
-import { BrushIllustration, CardsIllustration, ListenIllustration, SpeakIllustration } from "@/components/Illustrations";
+import { BrushIllustration, CardsIllustration, FlipCardsIllustration, ListenIllustration, SpeakIllustration } from "@/components/Illustrations";
 
 type Illo = ComponentType<Omit<SVGProps<SVGSVGElement>, "children" | "viewBox"> & { label?: string }>;
 
@@ -23,6 +23,8 @@ export const DRILLS: PracticeTool[] = [
   { href: "/shadowing", title: "Shadowing", sub: "Hear it, record yourself, compare",    bg: "bg-lime",  Illustration: SpeakIllustration },
 ];
 
+export const FLASHCARDS: PracticeTool = { href: "/flashcards", title: "Flashcards", sub: "Shuffle an HSK deck or build your own", bg: "bg-orange", Illustration: FlipCardsIllustration };
+
 export function PracticeTile({ tool, badge, tall = false }: { tool: PracticeTool; badge?: string; tall?: boolean }) {
   const { Illustration } = tool;
   return (
@@ -40,19 +42,6 @@ export function PracticeTile({ tool, badge, tall = false }: { tool: PracticeTool
       <span className="mx-auto block w-full max-w-[260px]">
         <Illustration label="" />
       </span>
-    </Link>
-  );
-}
-
-/** Flashcards has no drawing: a plain tile with an arrow. */
-export function FlashcardsTile() {
-  return (
-    <Link href="/flashcards" className="flex min-h-[72px] items-center justify-between gap-3 rounded-tile bg-surface px-5 py-4 text-ink hover:bg-line">
-      <span>
-        <span className="block font-display text-[22px] leading-[1.1]">Flashcards</span>
-        <span className="block text-[14px] font-semibold text-ink-soft">Shuffle an HSK deck or build your own: answers count as review</span>
-      </span>
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
     </Link>
   );
 }

@@ -116,6 +116,22 @@ export function CardsIllustration({ label = "Hand holding three word cards", sty
   );
 }
 
+/** Uso: Practice: Flashcards. Una tarjeta con el hanzi y otra con su pinyin, y la flecha de dar vuelta. */
+export function FlipCardsIllustration({ label = "Two flashcards: the character 学 and its pinyin xué", style, ...props }: Props) {
+  return (
+    <svg viewBox="0 0 240 216" {...a11y(label)} style={{ display: "block", width: "100%", height: "auto", overflow: "visible", ...style }} {...props}>
+      <path d="M72 50C96 14 144 14 168 50" fill="none" stroke="#222222" strokeWidth="4.5" strokeLinecap="round" />
+      <path d="M154 46L168 50L170 35" fill="none" stroke="#222222" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" />
+      <g transform="translate(76 152) rotate(-10)">
+      <rect x="-46" y="-72" width="92" height="140" rx="12" fill="#DCF57A" stroke="#222222" strokeWidth="4.5" />
+      <text x="0" y="8" textAnchor="middle" fontFamily="var(--font-montserrat), sans-serif" fontWeight="700" fontSize="30" fill="#222222">xué</text></g>
+      <g transform="translate(164 152) rotate(9)">
+      <rect x="-46" y="-72" width="92" height="140" rx="12" fill="#FFFFFF" stroke="#222222" strokeWidth="4.5" />
+      <text x="0" y="18" textAnchor="middle" fontFamily="var(--font-noto-serif-sc), serif" fontWeight="700" fontSize="62" fill="#222222">学</text></g>
+    </svg>
+  );
+}
+
 /** Uso: Practice: Writing. */
 export function BrushIllustration({ label = "Hand painting the character 永 with a brush", style, ...props }: Props) {
   return (
