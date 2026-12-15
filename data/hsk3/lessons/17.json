@@ -1,0 +1,712 @@
+{
+  "id": "hsk3-17",
+  "level": 3,
+  "number": 17,
+  "title": {
+    "hanzi": "办法总是有的",
+    "pinyin": "Bànfǎ zǒngshì yǒu de",
+    "english": "There's always a way"
+  },
+  "theme": "Solving Problems",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "请两天假",
+        "pinyin": "qǐng liǎng tiān jià",
+        "english": "to ask for two days off"
+      },
+      {
+        "hanzi": "一共多少钱",
+        "pinyin": "yígòng duōshao qián",
+        "english": "how much altogether"
+      },
+      {
+        "hanzi": "新邻居",
+        "pinyin": "xīn línjū",
+        "english": "a new neighbour"
+      },
+      {
+        "hanzi": "我的爱好",
+        "pinyin": "wǒ de àihào",
+        "english": "my hobby"
+      },
+      {
+        "hanzi": "想办法",
+        "pinyin": "xiǎng bànfǎ",
+        "english": "to think of a way"
+      },
+      {
+        "hanzi": "吃饱了",
+        "pinyin": "chībǎo le",
+        "english": "to have eaten one's fill"
+      },
+      {
+        "hanzi": "口渴",
+        "pinyin": "kǒu kě",
+        "english": "thirsty"
+      },
+      {
+        "hanzi": "冬天",
+        "pinyin": "dōngtiān",
+        "english": "winter"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "请假",
+        "english": "Asking for time off"
+      },
+      "audioRef": "17-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "刘老师，我想请假，可以吗？",
+          "pinyin": "Liú lǎoshī, wǒ xiǎng qǐng jià, kěyǐ ma?",
+          "english": "Ms Liu, could I ask for some time off?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "怎么了？身体不舒服吗？",
+          "pinyin": "Zěnme le? Shēntǐ bù shūfu ma?",
+          "english": "What's the matter? Are you not feeling well?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "不是。我妈妈下星期三来中国，我必须去机场接她。我想请两天假。",
+          "pinyin": "Bú shì. Wǒ māma xià xīngqīsān lái Zhōngguó, wǒ bìxū qù jīchǎng jiē tā. Wǒ xiǎng qǐng liǎng tiān jià.",
+          "english": "No. My mom is coming to China next Wednesday, and I have to pick her up at the airport. I'd like two days off."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "可以。不过这两天的作业你也必须完成。",
+          "pinyin": "Kěyǐ. Búguò zhè liǎng tiān de zuòyè nǐ yě bìxū wánchéng.",
+          "english": "All right. But you still have to do the homework for those two days."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "没问题。我会问问同学上课学了什么。",
+          "pinyin": "Méi wèntí. Wǒ huì wènwen tóngxué shàng kè xuéle shénme.",
+          "english": "No problem. I'll ask my classmates what we covered in class."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好。欢迎你妈妈来中国！",
+          "pinyin": "Hǎo. Huānyíng nǐ māma lái Zhōngguó!",
+          "english": "Good. And welcome your mom to China for me!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_17_qingjia",
+          "hanzi": "请假",
+          "pinyin": "qǐng jià",
+          "pos": "v.",
+          "english": "to ask for leave"
+        },
+        {
+          "id": "hsk3_17_bixu",
+          "hanzi": "必须",
+          "pinyin": "bìxū",
+          "pos": "adv.",
+          "english": "must"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_17_pn_liulaoshi",
+          "hanzi": "刘老师",
+          "pinyin": "Liú lǎoshī",
+          "english": "Ms Liu (teacher)"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "新邻居",
+        "english": "The new neighbour"
+      },
+      "audioRef": "17-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "马克，你最近怎么总是不高兴？",
+          "pinyin": "Mǎkè, nǐ zuìjìn zěnme zǒngshì bù gāoxìng?",
+          "english": "Mark, why have you been so down lately?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我的新邻居每天晚上都唱歌，一共唱三四个小时，我都睡不着。",
+          "pinyin": "Wǒ de xīn línjū měi tiān wǎnshang dōu chàng gē, yígòng chàng sān sì ge xiǎoshí, wǒ dōu shuì bu zháo.",
+          "english": "My new neighbour sings every evening — three or four hours in all — and I can't get to sleep."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "唱歌是他的爱好吧？你跟他说过吗？",
+          "pinyin": "Chàng gē shì tā de àihào ba? Nǐ gēn tā shuōguo ma?",
+          "english": "Singing must be his hobby. Have you talked to him about it?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "还没有。我不知道怎么说。",
+          "pinyin": "Hái méiyǒu. Wǒ bù zhīdào zěnme shuō.",
+          "english": "Not yet. I don't know what to say."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "别担心，办法总是有的。你先去认识认识他，跟他聊聊。",
+          "pinyin": "Bié dānxīn, bànfǎ zǒngshì yǒu de. Nǐ xiān qù rènshi rènshi tā, gēn tā liáoliao.",
+          "english": "Don't worry, there's always a way. First go and get to know him a bit, have a chat."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好主意！说不定我们还能一起唱歌呢。",
+          "pinyin": "Hǎo zhǔyi! Shuō bu dìng wǒmen hái néng yìqǐ chàng gē ne.",
+          "english": "Good idea! Who knows, maybe we'll even sing together."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_17_linju",
+          "hanzi": "邻居",
+          "pinyin": "línjū",
+          "pos": "n.",
+          "english": "neighbor"
+        },
+        {
+          "id": "hsk3_17_yigong",
+          "hanzi": "一共",
+          "pinyin": "yígòng",
+          "pos": "adv.",
+          "english": "altogether, in total"
+        },
+        {
+          "id": "hsk3_17_aihao",
+          "hanzi": "爱好",
+          "pinyin": "àihào",
+          "pos": "n.",
+          "english": "hobby, interest"
+        },
+        {
+          "id": "hsk3_17_banfa",
+          "hanzi": "办法",
+          "pinyin": "bànfǎ",
+          "pos": "n.",
+          "english": "way, approach"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_17_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "爬山以后",
+        "english": "After the hike"
+      },
+      "audioRef": "17-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，你口渴吗？我带了水。",
+          "pinyin": "Ānnà, nǐ kǒu kě ma? Wǒ dàile shuǐ.",
+          "english": "Anna, are you thirsty? I brought some water."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "渴极了，谢谢！我们找个地方吃饭吧，我饿得走不动了。",
+          "pinyin": "Kě jí le, xièxie! Wǒmen zhǎo ge dìfang chī fàn ba, wǒ è de zǒu bu dòng le.",
+          "english": "I'm so thirsty — thanks! Let's find somewhere to eat. I'm so hungry I can't walk any further."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "前面有两个饭馆，你选择哪个？",
+          "pinyin": "Qiánmian yǒu liǎng ge fànguǎn, nǐ xuǎnzé nǎge?",
+          "english": "There are two restaurants up ahead. Which one do you choose?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "哪个都可以！我现在什么都想吃。",
+          "pinyin": "Nǎge dōu kěyǐ! Wǒ xiànzài shénme dōu xiǎng chī.",
+          "english": "Either one! Right now I'd eat anything."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那去左边那个吧，那儿的菜又好吃又便宜。",
+          "pinyin": "Nà qù zuǒbian nàge ba, nàr de cài yòu hǎochī yòu piányi.",
+          "english": "Then let's go to the one on the left. The food there is tasty and cheap."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "怎么样，吃饱了吗？",
+          "pinyin": "Zěnmeyàng, chībǎo le ma?",
+          "english": "So, have you had enough?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "饱了，饱了！我一口也吃不下了。",
+          "pinyin": "Bǎo le, bǎo le! Wǒ yì kǒu yě chī bu xià le.",
+          "english": "Full, totally full! I can't eat another bite."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_17_kou",
+          "hanzi": "口",
+          "pinyin": "kǒu",
+          "pos": "n.",
+          "english": "mouth"
+        },
+        {
+          "id": "hsk3_17_ke",
+          "hanzi": "渴",
+          "pinyin": "kě",
+          "pos": "adj.",
+          "english": "thirsty"
+        },
+        {
+          "id": "hsk3_17_xuanze",
+          "hanzi": "选择",
+          "pinyin": "xuǎnzé",
+          "pos": "v.",
+          "english": "to choose"
+        },
+        {
+          "id": "hsk3_17_bao",
+          "hanzi": "饱",
+          "pinyin": "bǎo",
+          "pos": "adj.",
+          "english": "full (after eating)"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_17_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "我的冬天",
+        "english": "My winter"
+      },
+      "audioRef": "17-4",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "去年冬天，我刚来北京的时候，常常生病。",
+          "pinyin": "Qùnián dōngtiān, wǒ gāng lái Běijīng de shíhou, chángcháng shēng bìng.",
+          "english": "Last winter, when I'd just arrived in Beijing, I was often ill."
+        },
+        {
+          "speaker": "",
+          "hanzi": "医生根据我的情况说，我的身体没什么问题，就是运动太少了。",
+          "pinyin": "Yīshēng gēnjù wǒ de qíngkuàng shuō, wǒ de shēntǐ méi shénme wèntí, jiùshì yùndòng tài shǎo le.",
+          "english": "Based on my situation, the doctor said there was nothing really wrong with me — I just wasn't getting enough exercise."
+        },
+        {
+          "speaker": "",
+          "hanzi": "为了身体健康，我决定每天早上去公园跑步。",
+          "pinyin": "Wèile shēntǐ jiànkāng, wǒ juédìng měi tiān zǎoshang qù gōngyuán pǎo bù.",
+          "english": "To get healthy, I decided to go running in the park every morning."
+        },
+        {
+          "speaker": "",
+          "hanzi": "刚开始的时候，外面冷得我不想起床。",
+          "pinyin": "Gāng kāishǐ de shíhou, wàimian lěng de wǒ bù xiǎng qǐ chuáng.",
+          "english": "At first it was so cold outside that I didn't want to get out of bed."
+        },
+        {
+          "speaker": "",
+          "hanzi": "后来，我认识了几个一起跑步的邻居，跑步就变得有意思了。",
+          "pinyin": "Hòulái, wǒ rènshile jǐ ge yìqǐ pǎo bù de línjū, pǎo bù jiù biàn de yǒu yìsi le.",
+          "english": "Later I got to know a few neighbours who ran too, and running became fun."
+        },
+        {
+          "speaker": "",
+          "hanzi": "现在我很少生病了。我发现，遇到问题的时候，办法总是有的。",
+          "pinyin": "Xiànzài wǒ hěn shǎo shēng bìng le. Wǒ fāxiàn, yùdào wèntí de shíhou, bànfǎ zǒngshì yǒu de.",
+          "english": "Now I hardly ever get ill. I've found that whenever you run into a problem, there's always a way."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_17_dong",
+          "hanzi": "冬",
+          "pinyin": "dōng",
+          "pos": "n.",
+          "english": "winter (also 冬天)"
+        },
+        {
+          "id": "hsk3_17_genju",
+          "hanzi": "根据",
+          "pinyin": "gēnjù",
+          "pos": "prep.",
+          "english": "according to, based on"
+        },
+        {
+          "id": "hsk3_17_qingkuang",
+          "hanzi": "情况",
+          "pinyin": "qíngkuàng",
+          "pos": "n.",
+          "english": "situation, condition"
+        },
+        {
+          "id": "hsk3_17_weile",
+          "hanzi": "为了",
+          "pinyin": "wèile",
+          "pos": "prep.",
+          "english": "in order to, for the sake of"
+        },
+        {
+          "id": "hsk3_17_jueding",
+          "hanzi": "决定",
+          "pinyin": "juédìng",
+          "pos": "v.",
+          "english": "to decide"
+        },
+        {
+          "id": "hsk3_17_houlai",
+          "hanzi": "后来",
+          "pinyin": "hòulái",
+          "pos": "n.",
+          "english": "later, afterwards"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk3_17_g_abab",
+      "number": 1,
+      "title": {
+        "hanzi": "双音节动词重叠：ABAB",
+        "english": "Doubling Two-Syllable Verbs: ABAB"
+      },
+      "explanation": {
+        "hanzi": "两个字的动词也可以重叠，形式是\"ABAB\"，比如\"休息休息、认识认识\"。意思是动作时间短、次数少，或者试一试，说起来比较轻松、客气。",
+        "english": "A two-syllable verb AB doubles as ABAB — 休息休息, 认识认识, 介绍介绍 — never AABB. Just like doubled one-syllable verbs (看看, 聊聊), it makes the action short and casual (\"have a little rest\", \"get to know a bit\") or suggests giving something a try. Because it sounds light and friendly, it's very common in suggestions and requests, often with 吧. Only action verbs double this way: verbs like 是, 有 or 喜欢 don't."
+      },
+      "examples": [
+        {
+          "hanzi": "你忙了一天了，休息休息吧。",
+          "pinyin": "Nǐ mángle yì tiān le, xiūxi xiūxi ba.",
+          "english": "You've been busy all day — have a little rest."
+        },
+        {
+          "hanzi": "我们一起去认识认识新邻居。",
+          "pinyin": "Wǒmen yìqǐ qù rènshi rènshi xīn línjū.",
+          "english": "Let's go and get to know the new neighbours."
+        },
+        {
+          "hanzi": "写完以后，你再检查检查。",
+          "pinyin": "Xiěwán yǐhòu, nǐ zài jiǎnchá jiǎnchá.",
+          "english": "When you've finished writing, check it over again."
+        },
+        {
+          "hanzi": "你给大家介绍介绍你的爱好吧。",
+          "pinyin": "Nǐ gěi dàjiā jièshào jièshào nǐ de àihào ba.",
+          "english": "Tell everyone a bit about your hobbies."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "AB",
+          "ABAB",
+          "例子 Example"
+        ],
+        "rows": [
+          [
+            "休息",
+            "休息休息",
+            "你休息休息吧"
+          ],
+          [
+            "认识",
+            "认识认识",
+            "去认识认识他"
+          ],
+          [
+            "检查",
+            "检查检查",
+            "你再检查检查"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_17_g_renzhi",
+      "number": 2,
+      "title": {
+        "hanzi": "疑问代词活用（3）：谁都、什么都、哪儿都",
+        "english": "Flexible Use of Question Words (3): Anyone, Anything, Anywhere"
+      },
+      "explanation": {
+        "hanzi": "\"谁、什么、哪儿、哪个、怎么\"这些疑问代词后面加\"都\"或者\"也\"，不是问问题，是说一个范围里的每一个人、每一个东西或者每一个地方，都是一样的，没有不一样的。否定句常常用\"也\"。",
+        "english": "Put 都 (or 也) after a question word and it stops asking: it now means \"every single one, no exceptions\". 谁都 = everyone / anyone, 什么都 = everything / anything, 哪儿都 = everywhere, 哪个都 = any of them, 怎么……都 = however you do it. So 这个问题谁都会回答 is \"anyone can answer this question\", and 我什么都想吃 is \"I'd eat anything\". With a negative it means no one / nothing / nowhere: 我哪儿也不想去 \"I don't want to go anywhere\". 也 is especially common in negative sentences. The question word always comes before 都 / 也."
+      },
+      "examples": [
+        {
+          "hanzi": "这个问题谁都会回答。",
+          "pinyin": "Zhège wèntí shéi dōu huì huídá.",
+          "english": "Anyone can answer this question."
+        },
+        {
+          "hanzi": "我饿极了，现在什么都想吃。",
+          "pinyin": "Wǒ è jí le, xiànzài shénme dōu xiǎng chī.",
+          "english": "I'm starving — I'd eat anything right now."
+        },
+        {
+          "hanzi": "今天太冷了，我哪儿也不想去。",
+          "pinyin": "Jīntiān tài lěng le, wǒ nǎr yě bù xiǎng qù.",
+          "english": "It's too cold today. I don't want to go anywhere."
+        },
+        {
+          "hanzi": "这两个饭馆哪个都可以。",
+          "pinyin": "Zhè liǎng ge fànguǎn nǎge dōu kěyǐ.",
+          "english": "Either of these two restaurants is fine."
+        },
+        {
+          "hanzi": "这个字我怎么写都写不好。",
+          "pinyin": "Zhège zì wǒ zěnme xiě dōu xiě bu hǎo.",
+          "english": "However I write this character, I can't get it right."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "疑问代词",
+          "都 / 也",
+          "谓语 Predicate"
+        ],
+        "rows": [
+          [
+            "谁",
+            "都",
+            "会回答"
+          ],
+          [
+            "什么",
+            "都",
+            "想吃"
+          ],
+          [
+            "哪儿",
+            "也",
+            "不想去"
+          ],
+          [
+            "怎么写",
+            "都",
+            "写不好"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据你的情况回答问题。",
+        "english": "Answer the questions about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你的爱好是什么？",
+          "pinyin": "Nǐ de àihào shì shénme?",
+          "english": "What are your hobbies?"
+        },
+        {
+          "hanzi": "你请过假吗？为什么请假？",
+          "pinyin": "Nǐ qǐngguo jià ma? Wèi shénme qǐng jià?",
+          "english": "Have you ever asked for time off? Why?"
+        },
+        {
+          "hanzi": "你认识你的邻居吗？他们怎么样？",
+          "pinyin": "Nǐ rènshi nǐ de línjū ma? Tāmen zěnmeyàng?",
+          "english": "Do you know your neighbours? What are they like?"
+        },
+        {
+          "hanzi": "你喜欢冬天吗？冬天你常常做什么？",
+          "pinyin": "Nǐ xǐhuan dōngtiān ma? Dōngtiān nǐ chángcháng zuò shénme?",
+          "english": "Do you like winter? What do you usually do in winter?"
+        },
+        {
+          "hanzi": "遇到问题的时候，你会怎么做？",
+          "pinyin": "Yùdào wèntí de shíhou, nǐ huì zěnme zuò?",
+          "english": "What do you do when you run into a problem?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"一共、为了、必须、决定、选择、后来\"填空。",
+        "english": "Fill in the blanks with 一共, 为了, 必须, 决定, 选择 or 后来."
+      },
+      "items": [
+        {
+          "hanzi": "这些水果____多少钱？",
+          "english": "How much is all this fruit altogether?",
+          "blank": "一共"
+        },
+        {
+          "hanzi": "____提高汉语水平，他每天都看中文新闻。",
+          "english": "To improve his Chinese, he reads the news in Chinese every day.",
+          "blank": "为了"
+        },
+        {
+          "hanzi": "明天的考试很重要，你____早点儿到。",
+          "english": "Tomorrow's exam is important — you must get there early.",
+          "blank": "必须"
+        },
+        {
+          "hanzi": "我____明年去中国留学。",
+          "english": "I've decided to go and study in China next year.",
+          "blank": "决定"
+        },
+        {
+          "hanzi": "这两件衣服都很好看，我不知道____哪件。",
+          "english": "Both of these are nice — I don't know which one to choose.",
+          "blank": "选择"
+        },
+        {
+          "hanzi": "他以前不喜欢运动，____每天都去跑步。",
+          "english": "He didn't use to like exercise, but later he went running every day.",
+          "blank": "后来"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "你吃饱了吗？ — 饱了，谢谢！",
+          "pinyin": "Nǐ chībǎo le ma? — Bǎo le, xièxie!",
+          "english": "Have you had enough to eat? — Yes, I'm full, thanks!"
+        },
+        {
+          "hanzi": "我口渴了。 — 冰箱里有水，你自己拿吧。",
+          "pinyin": "Wǒ kǒu kě le. — Bīngxiāng li yǒu shuǐ, nǐ zìjǐ ná ba.",
+          "english": "I'm thirsty. — There's water in the fridge, help yourself."
+        },
+        {
+          "hanzi": "你想去哪儿玩儿？ — 哪儿都可以，你决定吧。",
+          "pinyin": "Nǐ xiǎng qù nǎr wánr? — Nǎr dōu kěyǐ, nǐ juédìng ba.",
+          "english": "Where do you want to go? — Anywhere's fine, you decide."
+        },
+        {
+          "hanzi": "这件事怎么办？ — 别担心，办法总是有的。",
+          "pinyin": "Zhè jiàn shì zěnme bàn? — Bié dānxīn, bànfǎ zǒngshì yǒu de.",
+          "english": "What are we going to do about this? — Don't worry, there's always a way."
+        },
+        {
+          "hanzi": "你的爱好是什么？ — 我喜欢唱歌和游泳。",
+          "pinyin": "Nǐ de àihào shì shénme? — Wǒ xǐhuan chàng gē hé yóuyǒng.",
+          "english": "What are your hobbies? — I like singing and swimming."
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk3_17_c_kou",
+        "hanzi": "口",
+        "pinyin": "kǒu",
+        "meaning": "mouth",
+        "etymology": "A picture of an open mouth. On its own it means \"mouth\" (口渴 \"thirsty\", literally \"mouth dry\") and counts mouthfuls (一口) and family members (三口人). As a component it marks many words for eating, speaking and sounds: 吃, 喝, 叫, 唱.",
+        "strokeCount": 3
+      },
+      {
+        "id": "hsk3_17_c_wei",
+        "hanzi": "为",
+        "pinyin": "wèi / wéi",
+        "meaning": "for; to do, to act as",
+        "etymology": "The old form showed a hand leading an elephant — getting heavy work done. Simplified to four strokes, it is read wèi when it means \"for\" (为了 \"in order to\", 为什么 \"why\") and wéi when it means \"to do, to be\" (认为 \"to think\").",
+        "strokeCount": 4
+      },
+      {
+        "id": "hsk3_17_c_bi",
+        "hanzi": "必",
+        "pinyin": "bì",
+        "meaning": "must, certainly",
+        "etymology": "It looks like 心 (heart) with a slanting stroke through it. Historically the two aren't related, but the shape makes a handy memory aid: something that goes straight through your heart is something you must do. 必须 = must.",
+        "strokeCount": 5
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "阝",
+        "pinyin": "yòu ěr páng",
+        "english": "town (\"right ear\": on the right side it comes from 邑, a settlement; related to places and areas)",
+        "examples": [
+          "邻 lín (neighbouring; 邻居 neighbour)",
+          "都 dū / dōu (capital; all)",
+          "那 nà (that)",
+          "部 bù (part, section)"
+        ]
+      },
+      {
+        "hanzi": "尸",
+        "pinyin": "shī zì tóu",
+        "english": "body / roof (a roof-like top; in many characters it stands for a building or a body)",
+        "examples": [
+          "居 jū (to live; 邻居 neighbour)",
+          "层 céng (floor, storey)",
+          "屋 wū (room, house)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，遇到问题的时候一起想办法。",
+      "english": "In pairs, solve everyday problems together."
+    },
+    "activities": [
+      "Asking for leave: role-play a student asking a teacher (or a worker asking a boss) for a day or two off. Give a reason with 必须, and agree on how you'll catch up.",
+      "Problem clinic: each pair gets a problem — a noisy neighbour, a hard exam, no money left this month. Suggest solutions with ABAB verbs (你去认识认识他、我们再复习复习) and finish with 办法总是有的！",
+      "Anything goes: answer each question with a question word + 都 / 也 — 你想吃什么？什么都行。你想去哪儿？哪儿都可以。谁会唱这个歌？谁都会。",
+      "Hobby survey: find out classmates' 爱好, how many hours a week they spend on them altogether (一共……个小时) and why they chose (选择) them. Report the most popular hobby."
+    ]
+  },
+  "saying": {
+    "hanzi": "办法总比困难多",
+    "pinyin": "Bànfǎ zǒng bǐ kùnnan duō",
+    "english": "There are always more solutions than difficulties.",
+    "meaning": "A modern everyday saying used to cheer someone up when they feel stuck: however big the problem looks, if you keep thinking you'll find more ways round it than there are obstacles in the way. Teachers say it before exams, colleagues say it when a project goes wrong, and you can say it to yourself. It's close in spirit to \"where there's a will, there's a way\" — and it's exactly what this lesson's title, 办法总是有的, is getting at."
+  }
+}

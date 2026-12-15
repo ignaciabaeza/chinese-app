@@ -1,0 +1,1112 @@
+{
+  "id": "hsk4-10",
+  "level": 4,
+  "number": 10,
+  "title": {
+    "hanzi": "幸福的标准",
+    "pinyin": "Xìngfú de biāozhǔn",
+    "english": "Standards of happiness"
+  },
+  "theme": "Happiness",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "礼拜天有空儿",
+        "pinyin": "lǐbàitiān yǒu kòngr",
+        "english": "to be free on Sunday"
+      },
+      {
+        "hanzi": "困得想睡觉",
+        "pinyin": "kùn de xiǎng shuì jiào",
+        "english": "so sleepy you want to go to bed"
+      },
+      {
+        "hanzi": "优秀的学生",
+        "pinyin": "yōuxiù de xuésheng",
+        "english": "an outstanding student"
+      },
+      {
+        "hanzi": "读硕士",
+        "pinyin": "dú shuòshì",
+        "english": "to study for a master's degree"
+      },
+      {
+        "hanzi": "选择职业",
+        "pinyin": "xuǎnzé zhíyè",
+        "english": "to choose a profession"
+      },
+      {
+        "hanzi": "经济发展",
+        "pinyin": "jīngjì fāzhǎn",
+        "english": "economic development"
+      },
+      {
+        "hanzi": "生活条件",
+        "pinyin": "shēnghuó tiáojiàn",
+        "english": "living conditions"
+      },
+      {
+        "hanzi": "永远快乐",
+        "pinyin": "yǒngyuǎn kuàilè",
+        "english": "happy forever"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "礼拜天去哪儿",
+        "english": "Where to go on Sunday"
+      },
+      "audioRef": "10-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "小美，这个礼拜天你有空儿吗？",
+          "pinyin": "Xiǎoměi, zhège lǐbàitiān nǐ yǒu kòngr ma?",
+          "english": "Xiaomei, are you free this Sunday?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "有空儿是有空儿，可是我只想在床上躺一天。最近太累了，每天都很困。",
+          "pinyin": "Yǒu kòngr shì yǒu kòngr, kěshì wǒ zhǐ xiǎng zài chuáng shang tǎng yì tiān. Zuìjìn tài lèi le, měi tiān dōu hěn kùn.",
+          "english": "Free, yes — but I just want to lie in bed all day. I've been so tired lately, sleepy every single day."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "别躺着了！城里新开了一个花园，听说特别漂亮。",
+          "pinyin": "Bié tǎngzhe le! Chéng li xīn kāile yí ge huāyuán, tīngshuō tèbié piàoliang.",
+          "english": "Stop lying around! A new garden has opened in town, and I've heard it's beautiful."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "安娜，你怎么这么兴奋？不就是一个花园吗？",
+          "pinyin": "Ānnà, nǐ zěnme zhème xīngfèn? Bú jiù shì yí ge huāyuán ma?",
+          "english": "Anna, why are you so excited? It's only a garden, isn't it?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "不只是花园，那儿礼拜天还有音乐节！走吧，我拉你出门！",
+          "pinyin": "Bù zhǐ shì huāyuán, nàr lǐbàitiān hái yǒu yīnyuè jié! Zǒu ba, wǒ lā nǐ chū mén!",
+          "english": "It's not just a garden — there's a music festival there on Sunday too! Come on, I'll drag you out of the house!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好吧好吧，你别拉我了，我去还不行吗？",
+          "pinyin": "Hǎo ba hǎo ba, nǐ bié lā wǒ le, wǒ qù hái bù xíng ma?",
+          "english": "OK, OK, stop pulling me — I'll go, all right?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "太好了！你一定不会后悔的。",
+          "pinyin": "Tài hǎo le! Nǐ yídìng bú huì hòuhuǐ de.",
+          "english": "Great! You won't regret it."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "不过，我们得十点以后再出发，让我多睡一会儿。",
+          "pinyin": "Búguò, wǒmen děi shí diǎn yǐhòu zài chūfā, ràng wǒ duō shuì yíhuìr.",
+          "english": "But we have to leave after ten — let me sleep a bit longer."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_10_libaitian",
+          "hanzi": "礼拜天",
+          "pinyin": "lǐbàitiān",
+          "pos": "n.",
+          "english": "Sunday"
+        },
+        {
+          "id": "hsk4_10_kongr",
+          "hanzi": "空儿",
+          "pinyin": "kòngr",
+          "pos": "n.",
+          "english": "free time, spare time"
+        },
+        {
+          "id": "hsk4_10_tang",
+          "hanzi": "躺",
+          "pinyin": "tǎng",
+          "pos": "v.",
+          "english": "to lie (on one's back)"
+        },
+        {
+          "id": "hsk4_10_kun",
+          "hanzi": "困",
+          "pinyin": "kùn",
+          "pos": "adj.",
+          "english": "sleepy"
+        },
+        {
+          "id": "hsk4_10_xingfen",
+          "hanzi": "兴奋",
+          "pinyin": "xīngfèn",
+          "pos": "adj.",
+          "english": "excited"
+        },
+        {
+          "id": "hsk4_10_la",
+          "hanzi": "拉",
+          "pinyin": "lā",
+          "pos": "v.",
+          "english": "to pull, to drag"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_10_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        },
+        {
+          "id": "hsk4_10_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "毕业以后做什么",
+        "english": "What to do after graduating"
+      },
+      "audioRef": "10-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "刘老师，我快毕业了，可是还不知道将来做什么。",
+          "pinyin": "Liú lǎoshī, wǒ kuài bì yè le, kěshì hái bù zhīdào jiānglái zuò shénme.",
+          "english": "Ms. Liu, I'm graduating soon, but I still don't know what I'll do in the future."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "王明，你的成绩这么优秀，有没有想过读硕士？",
+          "pinyin": "Wáng Míng, nǐ de chéngjì zhème yōuxiù, yǒu méiyǒu xiǎngguo dú shuòshì?",
+          "english": "Wang Ming, your grades are excellent. Have you thought about doing a master's?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "想过。不过我爸爸妈妈希望我早点儿工作。",
+          "pinyin": "Xiǎngguo. Búguò wǒ bàba māma xīwàng wǒ zǎo diǎnr gōngzuò.",
+          "english": "I have. But my parents want me to start working soon."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "在我看来，读不读硕士不是最重要的。最重要的是先找到自己的方向。",
+          "pinyin": "Zài wǒ kànlái, dú bu dú shuòshì bú shì zuì zhòngyào de. Zuì zhòngyào de shì xiān zhǎodào zìjǐ de fāngxiàng.",
+          "english": "As I see it, whether you do a master's isn't the most important thing. The most important thing is to find your direction first."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "方向？我喜欢的东西太多了。",
+          "pinyin": "Fāngxiàng? Wǒ xǐhuan de dōngxi tài duō le.",
+          "english": "My direction? I like too many things."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "那你想一想：什么样的职业能让你每天都很愉快？",
+          "pinyin": "Nà nǐ xiǎng yi xiǎng: shénme yàng de zhíyè néng ràng nǐ měi tiān dōu hěn yúkuài?",
+          "english": "Then think about it: what kind of job would make you happy every day?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我喜欢跟人聊天，也喜欢学外语。",
+          "pinyin": "Wǒ xǐhuan gēn rén liáo tiān, yě xǐhuan xué wàiyǔ.",
+          "english": "I like chatting with people, and I like learning foreign languages."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "那我建议你先去一个学校或者公司试一试，找到方向以后再决定。",
+          "pinyin": "Nà wǒ jiànyì nǐ xiān qù yí ge xuéxiào huòzhě gōngsī shì yi shì, zhǎodào fāngxiàng yǐhòu zài juédìng.",
+          "english": "Then my advice is to try working at a school or a company first, and decide once you've found your direction."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "谢谢您的建议，我回去好好儿想想。",
+          "pinyin": "Xièxie nín de jiànyì, wǒ huíqu hǎohāor xiǎngxiang.",
+          "english": "Thank you for the advice. I'll go home and think it over carefully."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_10_jianglai",
+          "hanzi": "将来",
+          "pinyin": "jiānglái",
+          "pos": "n.",
+          "english": "future"
+        },
+        {
+          "id": "hsk4_10_youxiu",
+          "hanzi": "优秀",
+          "pinyin": "yōuxiù",
+          "pos": "adj.",
+          "english": "excellent, outstanding"
+        },
+        {
+          "id": "hsk4_10_shuoshi",
+          "hanzi": "硕士",
+          "pinyin": "shuòshì",
+          "pos": "n.",
+          "english": "master's degree; person who has a master's degree"
+        },
+        {
+          "id": "hsk4_10_fangxiang",
+          "hanzi": "方向",
+          "pinyin": "fāngxiàng",
+          "pos": "n.",
+          "english": "direction, orientation"
+        },
+        {
+          "id": "hsk4_10_zhiye",
+          "hanzi": "职业",
+          "pinyin": "zhíyè",
+          "pos": "n.",
+          "english": "occupation, profession"
+        },
+        {
+          "id": "hsk4_10_jianyi",
+          "hanzi": "建议",
+          "pinyin": "jiànyì",
+          "pos": "n.",
+          "english": "suggestion, advice; to suggest"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_10_pn_liulaoshi",
+          "hanzi": "刘老师",
+          "pinyin": "Liú lǎoshī",
+          "english": "Ms. Liu (teacher)"
+        },
+        {
+          "id": "hsk4_10_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "孩子们的答案",
+        "english": "The children's answers"
+      },
+      "audioRef": "10-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，你在看什么呢？笑得这么开心。",
+          "pinyin": "Wáng Míng, nǐ zài kàn shénme ne? Xiào de zhème kāixīn.",
+          "english": "Wang Ming, what are you reading? You're grinning from ear to ear."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我姐姐的儿子的作业。老师问孩子们：什么是幸福？",
+          "pinyin": "Wǒ jiějie de érzi de zuòyè. Lǎoshī wèn háizimen: shénme shì xìngfú?",
+          "english": "My nephew's homework. The teacher asked the kids: what is happiness?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "孩子们的答案一定很有意思。",
+          "pinyin": "Háizimen de dá'àn yídìng hěn yǒu yìsi.",
+          "english": "The children's answers must be fun."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "马克，你听听：有的说，有糖吃就是幸福；有的说，有一块新橡皮就很幸福。",
+          "pinyin": "Mǎkè, nǐ tīngting: yǒude shuō, yǒu táng chī jiù shì xìngfú; yǒude shuō, yǒu yí kuài xīn xiàngpí jiù hěn xìngfú.",
+          "english": "Listen to this, Mark: one says having sweets to eat is happiness; another says a new eraser makes them happy."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "真可爱！还有别的吗？",
+          "pinyin": "Zhēn kě'ài! Hái yǒu bié de ma?",
+          "english": "How sweet! Are there any others?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "还有很多，比如不用写作业、能去公园玩儿等。",
+          "pinyin": "Hái yǒu hěn duō, bǐrú bú yòng xiě zuòyè, néng qù gōngyuán wánr děng.",
+          "english": "Lots more — for example, not having homework, getting to play in the park, and so on."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那你姐姐的儿子写的是什么？",
+          "pinyin": "Nà nǐ jiějie de érzi xiě de shì shénme?",
+          "english": "So what did your nephew write?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "他写：“我母亲每天晚上给我讲故事，这就是幸福。”",
+          "pinyin": "Tā xiě: \"Wǒ mǔqīn měi tiān wǎnshang gěi wǒ jiǎng gùshi, zhè jiù shì xìngfú.\"",
+          "english": "He wrote: \"My mother tells me a story every night. That's happiness.\""
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我觉得这个答案最好。",
+          "pinyin": "Wǒ juéde zhège dá'àn zuì hǎo.",
+          "english": "I think that's the best answer."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_10_daan",
+          "hanzi": "答案",
+          "pinyin": "dá'àn",
+          "pos": "n.",
+          "english": "answer, key"
+        },
+        {
+          "id": "hsk4_10_tang2",
+          "hanzi": "糖",
+          "pinyin": "táng",
+          "pos": "n.",
+          "english": "sugar, candy"
+        },
+        {
+          "id": "hsk4_10_xiangpi",
+          "hanzi": "橡皮",
+          "pinyin": "xiàngpí",
+          "pos": "n.",
+          "english": "eraser, rubber"
+        },
+        {
+          "id": "hsk4_10_biru",
+          "hanzi": "比如",
+          "pinyin": "bǐrú",
+          "pos": "v.",
+          "english": "for example, such as"
+        },
+        {
+          "id": "hsk4_10_deng",
+          "hanzi": "等",
+          "pinyin": "děng",
+          "pos": "part.",
+          "english": "etc., and so on"
+        },
+        {
+          "id": "hsk4_10_muqin",
+          "hanzi": "母亲",
+          "pinyin": "mǔqīn",
+          "pos": "n.",
+          "english": "mother"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_10_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "钱和幸福",
+        "english": "Money and happiness"
+      },
+      "audioRef": "10-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "马克，你看这个新闻：有人调查了一百多个国家，看哪儿的人最幸福。",
+          "pinyin": "Mǎkè, nǐ kàn zhège xīnwén: yǒu rén diàochále yìbǎi duō ge guójiā, kàn nǎr de rén zuì xìngfú.",
+          "english": "Mark, look at this news story: someone surveyed over a hundred countries to see where people are happiest."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是不是经济发展得越快，人就越幸福？",
+          "pinyin": "Shì bu shì jīngjì fāzhǎn de yuè kuài, rén jiù yuè xìngfú?",
+          "english": "Is it that the faster the economy grows, the happier people are?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "不一定。有的国家很富，可是那儿的人觉得自己不太幸福。",
+          "pinyin": "Bù yídìng. Yǒude guójiā hěn fù, kěshì nàr de rén juéde zìjǐ bú tài xìngfú.",
+          "english": "Not necessarily. Some countries are very rich, but the people there don't feel very happy."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "那穷一点儿的地方呢？",
+          "pinyin": "Nà qióng yìdiǎnr de dìfang ne?",
+          "english": "What about poorer places?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "有些地方经济条件不太好，收入也比较低，可是人们每天都过得很快乐。",
+          "pinyin": "Yǒuxiē dìfang jīngjì tiáojiàn bú tài hǎo, shōurù yě bǐjiào dī, kěshì rénmen měi tiān dōu guò de hěn kuàilè.",
+          "english": "In some places economic conditions aren't great and incomes are low, but people live happily every day."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "看来钱和幸福没有那么大的关系。",
+          "pinyin": "Kànlái qián hé xìngfú méiyǒu nàme dà de guānxi.",
+          "english": "So it seems money and happiness aren't that closely linked."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "也不能这么说。在我看来，生活条件太差的话，也很难幸福。",
+          "pinyin": "Yě bù néng zhème shuō. Zài wǒ kànlái, shēnghuó tiáojiàn tài chà dehuà, yě hěn nán xìngfú.",
+          "english": "You can't put it like that either. In my view, if living conditions are too poor, it's hard to be happy."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "你说得对。钱确实重要，但不是最重要的。",
+          "pinyin": "Nǐ shuō de duì. Qián quèshí zhòngyào, dàn bú shì zuì zhòngyào de.",
+          "english": "You're right. Money really does matter, but it isn't what matters most."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_10_jingji",
+          "hanzi": "经济",
+          "pinyin": "jīngjì",
+          "pos": "n.",
+          "english": "economy"
+        },
+        {
+          "id": "hsk4_10_fazhan",
+          "hanzi": "发展",
+          "pinyin": "fāzhǎn",
+          "pos": "v.",
+          "english": "to develop, to promote"
+        },
+        {
+          "id": "hsk4_10_fu",
+          "hanzi": "富",
+          "pinyin": "fù",
+          "pos": "adj.",
+          "english": "rich, wealthy"
+        },
+        {
+          "id": "hsk4_10_qiong",
+          "hanzi": "穷",
+          "pinyin": "qióng",
+          "pos": "adj.",
+          "english": "poor, impoverished"
+        },
+        {
+          "id": "hsk4_10_tiaojian",
+          "hanzi": "条件",
+          "pinyin": "tiáojiàn",
+          "pos": "n.",
+          "english": "condition"
+        },
+        {
+          "id": "hsk4_10_di",
+          "hanzi": "低",
+          "pinyin": "dī",
+          "pos": "adj.",
+          "english": "low"
+        }
+      ]
+    },
+    {
+      "situationNumber": 5,
+      "title": {
+        "hanzi": "安娜的博客：我的幸福标准",
+        "english": "Anna's blog: my standard of happiness"
+      },
+      "audioRef": "10-5",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "什么是幸福？每个人的标准都不一样。",
+          "pinyin": "Shénme shì xìngfú? Měi ge rén de biāozhǔn dōu bù yíyàng.",
+          "english": "What is happiness? Everyone's standard is different."
+        },
+        {
+          "speaker": "",
+          "hanzi": "由于我从小就喜欢学外语，我的理想一直是当一名翻译。",
+          "pinyin": "Yóuyú wǒ cóng xiǎo jiù xǐhuan xué wàiyǔ, wǒ de lǐxiǎng yìzhí shì dāng yì míng fānyì.",
+          "english": "Because I've loved learning foreign languages since I was little, my dream has always been to become an interpreter."
+        },
+        {
+          "speaker": "",
+          "hanzi": "以前我以为，找到一个好工作、有很多钱，就会幸福。",
+          "pinyin": "Yǐqián wǒ yǐwéi, zhǎodào yí ge hǎo gōngzuò, yǒu hěn duō qián, jiù huì xìngfú.",
+          "english": "I used to think that finding a good job and having lots of money would make me happy."
+        },
+        {
+          "speaker": "",
+          "hanzi": "不过，来中国以后，我的想法变了。钱确实能让生活更舒服，可是它不能让人永远快乐。",
+          "pinyin": "Búguò, lái Zhōngguó yǐhòu, wǒ de xiǎngfǎ biàn le. Qián quèshí néng ràng shēnghuó gèng shūfu, kěshì tā bù néng ràng rén yǒngyuǎn kuàilè.",
+          "english": "But since coming to China, my thinking has changed. Money really can make life more comfortable, but it can't make you happy forever."
+        },
+        {
+          "speaker": "",
+          "hanzi": "在我看来，幸福的关键不是有多少钱，而是能不能做自己喜欢的事，能不能跟喜欢的人在一起。",
+          "pinyin": "Zài wǒ kànlái, xìngfú de guānjiàn bú shì yǒu duōshao qián, ér shì néng bu néng zuò zìjǐ xǐhuan de shì, néng bu néng gēn xǐhuan de rén zài yìqǐ.",
+          "english": "As I see it, the key to happiness isn't how much money you have, but whether you can do what you love and be with the people you love."
+        },
+        {
+          "speaker": "",
+          "hanzi": "你的幸福标准是什么呢？",
+          "pinyin": "Nǐ de xìngfú biāozhǔn shì shénme ne?",
+          "english": "What's your standard of happiness?"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_10_youyu",
+          "hanzi": "由于",
+          "pinyin": "yóuyú",
+          "pos": "conj.",
+          "english": "because, since, due to"
+        },
+        {
+          "id": "hsk4_10_fanyi",
+          "hanzi": "翻译",
+          "pinyin": "fānyì",
+          "pos": "n.",
+          "english": "translator, interpreter; to translate"
+        },
+        {
+          "id": "hsk4_10_buguo",
+          "hanzi": "不过",
+          "pinyin": "búguò",
+          "pos": "conj.",
+          "english": "but, yet"
+        },
+        {
+          "id": "hsk4_10_queshi",
+          "hanzi": "确实",
+          "pinyin": "quèshí",
+          "pos": "adv.",
+          "english": "truly, indeed"
+        },
+        {
+          "id": "hsk4_10_yongyuan",
+          "hanzi": "永远",
+          "pinyin": "yǒngyuǎn",
+          "pos": "adv.",
+          "english": "forever, always"
+        },
+        {
+          "id": "hsk4_10_guanjian",
+          "hanzi": "关键",
+          "pinyin": "guānjiàn",
+          "pos": "n.",
+          "english": "hinge, crux, key"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk4_10_g_buguo",
+      "number": 1,
+      "title": {
+        "hanzi": "不过",
+        "english": "不过: But, Though"
+      },
+      "explanation": {
+        "hanzi": "“不过”是连词，用在后一个句子的开头，表示转折，意思跟“但是、可是”差不多，可是语气比较轻，常常是对前面的话做一点儿补充或者提出一个小问题。",
+        "english": "不过 means \"but, though\". Like 但是 and 可是 it starts the second clause and turns the meaning around, but it's softer: it usually adds a small condition or reservation rather than a strong contrast. 我去，不过得十点以后 \"I'll go — but not before ten.\" It's very common in conversation, and can also start a new sentence after a full stop. Unlike 但是/可是, it doesn't pair with 虽然 as often."
+      },
+      "examples": [
+        {
+          "hanzi": "这个花园很漂亮，不过人太多了。",
+          "pinyin": "Zhège huāyuán hěn piàoliang, búguò rén tài duō le.",
+          "english": "This garden is lovely, though there are too many people."
+        },
+        {
+          "hanzi": "我可以跟你去，不过我们得早点儿回来。",
+          "pinyin": "Wǒ kěyǐ gēn nǐ qù, búguò wǒmen děi zǎo diǎnr huílai.",
+          "english": "I can go with you — but we have to come back early."
+        },
+        {
+          "hanzi": "他汉语说得很好，不过写得一般。",
+          "pinyin": "Tā Hànyǔ shuō de hěn hǎo, búguò xiě de yìbān.",
+          "english": "He speaks Chinese very well, but his writing is only so-so."
+        },
+        {
+          "hanzi": "我很想读硕士。不过，我还没想好读什么。",
+          "pinyin": "Wǒ hěn xiǎng dú shuòshì. Búguò, wǒ hái méi xiǎnghǎo dú shénme.",
+          "english": "I'd really like to do a master's. I haven't decided what to study yet, though."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "A",
+          "不过",
+          "B（补充 Small reservation）"
+        ],
+        "rows": [
+          [
+            "这个花园很漂亮",
+            "不过",
+            "人太多了"
+          ],
+          [
+            "我可以跟你去",
+            "不过",
+            "我们得早点儿回来"
+          ],
+          [
+            "他汉语说得很好",
+            "不过",
+            "写得一般"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_10_g_queshi",
+      "number": 2,
+      "title": {
+        "hanzi": "确实",
+        "english": "确实: Really, Indeed"
+      },
+      "explanation": {
+        "hanzi": "“确实”是副词，表示说话人肯定某个情况是真的，放在动词或者形容词前面。在对话里，“确实”也可以一个人用，表示同意别人的话。",
+        "english": "确实 means \"really, truly, indeed\". It confirms that something is true, often something the other person said or that you hadn't fully believed: 钱确实重要 \"Money really does matter.\" It goes before the verb or adjective. On its own, 确实 (or 确实是这样) is a reply meaning \"That's true / Indeed\". Compare 真: 确实 is calmer and sounds like a considered judgment, not an exclamation."
+      },
+      "examples": [
+        {
+          "hanzi": "你说得对，钱确实很重要。",
+          "pinyin": "Nǐ shuō de duì, qián quèshí hěn zhòngyào.",
+          "english": "You're right, money really is important."
+        },
+        {
+          "hanzi": "这次考试确实很难，很多人都没通过。",
+          "pinyin": "Zhè cì kǎoshì quèshí hěn nán, hěn duō rén dōu méi tōngguò.",
+          "english": "This exam really was hard — lots of people didn't pass."
+        },
+        {
+          "hanzi": "他确实很优秀，大家都喜欢他。",
+          "pinyin": "Tā quèshí hěn yōuxiù, dàjiā dōu xǐhuan tā.",
+          "english": "He truly is outstanding — everyone likes him."
+        },
+        {
+          "hanzi": "A：最近你看起来很累。B：确实，我每天都睡得很晚。",
+          "pinyin": "Zuìjìn nǐ kàn qilai hěn lèi. Quèshí, wǒ měi tiān dōu shuì de hěn wǎn.",
+          "english": "A: You look tired lately. B: I am — I go to bed late every night."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语",
+          "确实",
+          "动词 / 形容词"
+        ],
+        "rows": [
+          [
+            "钱",
+            "确实",
+            "很重要"
+          ],
+          [
+            "这次考试",
+            "确实",
+            "很难"
+          ],
+          [
+            "他",
+            "确实",
+            "很优秀"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_10_g_zaikanlai",
+      "number": 3,
+      "title": {
+        "hanzi": "在……看来",
+        "english": "在……看来: In Someone's View"
+      },
+      "explanation": {
+        "hanzi": "“在……看来”中间放一个人或者一些人，意思是“这个人（这些人）觉得”，用来说明下面是谁的看法。常常放在句子开头。",
+        "english": "在 + person + 看来 means \"in (someone's) view, as (someone) sees it\". It introduces an opinion and says whose opinion it is: 在我看来，方向最重要 \"As I see it, direction is what matters most.\" Put it at the start of the sentence, followed by a comma. The person can be anyone: 在我看来, 在老师看来, 在很多人看来, 在孩子们看来."
+      },
+      "examples": [
+        {
+          "hanzi": "在我看来，幸福的关键是做自己喜欢的事。",
+          "pinyin": "Zài wǒ kànlái, xìngfú de guānjiàn shì zuò zìjǐ xǐhuan de shì.",
+          "english": "As I see it, the key to happiness is doing what you love."
+        },
+        {
+          "hanzi": "在爸爸妈妈看来，找一个好工作比读硕士更重要。",
+          "pinyin": "Zài bàba māma kànlái, zhǎo yí ge hǎo gōngzuò bǐ dú shuòshì gèng zhòngyào.",
+          "english": "In my parents' eyes, finding a good job matters more than doing a master's."
+        },
+        {
+          "hanzi": "在孩子们看来，有糖吃就是幸福。",
+          "pinyin": "Zài háizimen kànlái, yǒu táng chī jiù shì xìngfú.",
+          "english": "To children, having sweets to eat is happiness."
+        },
+        {
+          "hanzi": "在很多人看来，经济条件好的地方生活更舒服。",
+          "pinyin": "Zài hěn duō rén kànlái, jīngjì tiáojiàn hǎo de dìfang shēnghuó gèng shūfu.",
+          "english": "Many people think life is more comfortable where economic conditions are good."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "在",
+          "人 Person",
+          "看来，",
+          "看法 Opinion"
+        ],
+        "rows": [
+          [
+            "在",
+            "我",
+            "看来，",
+            "方向最重要"
+          ],
+          [
+            "在",
+            "爸爸妈妈",
+            "看来，",
+            "工作更重要"
+          ],
+          [
+            "在",
+            "孩子们",
+            "看来，",
+            "有糖吃就是幸福"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_10_g_youyu",
+      "number": 4,
+      "title": {
+        "hanzi": "由于",
+        "english": "由于: Because Of, Due To"
+      },
+      "explanation": {
+        "hanzi": "“由于”是连词，也可以是介词，表示原因，意思跟“因为”差不多，可是比较正式，多用在书面语里。后面的句子常常用“所以、因此”。",
+        "english": "由于 means \"because, due to\". It gives the reason and works like 因为, but it is more formal and is common in writing, news and announcements. It can take a clause (由于我从小喜欢外语，……) or just a noun phrase (由于天气的原因，……). The result clause often begins with 所以 or 因此. Unlike 因为, 由于 normally comes first — the reason before the result."
+      },
+      "examples": [
+        {
+          "hanzi": "由于下大雨，今天的比赛不举行了。",
+          "pinyin": "Yóuyú xià dà yǔ, jīntiān de bǐsài bù jǔxíng le.",
+          "english": "Due to heavy rain, today's match has been cancelled."
+        },
+        {
+          "hanzi": "由于他的成绩很优秀，学校让他去读硕士。",
+          "pinyin": "Yóuyú tā de chéngjì hěn yōuxiù, xuéxiào ràng tā qù dú shuòshì.",
+          "english": "Because his grades were excellent, the university let him do a master's."
+        },
+        {
+          "hanzi": "由于经济发展得很快，这儿的生活条件越来越好。",
+          "pinyin": "Yóuyú jīngjì fāzhǎn de hěn kuài, zhèr de shēnghuó tiáojiàn yuè lái yuè hǎo.",
+          "english": "Because the economy has grown fast, living conditions here keep getting better."
+        },
+        {
+          "hanzi": "由于路上堵车，因此我们迟到了半个小时。",
+          "pinyin": "Yóuyú lù shang dǔ chē, yīncǐ wǒmen chídàole bàn ge xiǎoshí.",
+          "english": "Because of a traffic jam on the way, we were half an hour late."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "由于 + 原因 Reason",
+          "（所以 / 因此）+ 结果 Result"
+        ],
+        "rows": [
+          [
+            "由于下大雨",
+            "今天的比赛不举行了"
+          ],
+          [
+            "由于他的成绩很优秀",
+            "学校让他去读硕士"
+          ],
+          [
+            "由于路上堵车",
+            "因此我们迟到了"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_10_g_biru",
+      "number": 5,
+      "title": {
+        "hanzi": "比如",
+        "english": "比如: For Example"
+      },
+      "explanation": {
+        "hanzi": "“比如”用来举例子，后面说一个或者几个例子。举了几个例子以后，可以用“等”表示还有别的。",
+        "english": "比如 means \"for example, such as\". It introduces one or more examples of what was just mentioned: 我喜欢运动，比如游泳、跑步 \"I like sport — swimming and running, for example.\" After a list you can add 等 (or 等等) to mean \"and so on\". 比如 can also start a sentence: 比如说，…… \"For instance, …\". It works like 例如 (HSK 4, Lesson 6) but is more conversational."
+      },
+      "examples": [
+        {
+          "hanzi": "我喜欢很多运动，比如游泳、跑步、打网球等。",
+          "pinyin": "Wǒ xǐhuan hěn duō yùndòng, bǐrú yóu yǒng, pǎo bù, dǎ wǎngqiú děng.",
+          "english": "I like lots of sports — swimming, running, tennis and so on."
+        },
+        {
+          "hanzi": "孩子们的幸福很简单，比如有糖吃、不用写作业。",
+          "pinyin": "Háizimen de xìngfú hěn jiǎndān, bǐrú yǒu táng chī, bú yòng xiě zuòyè.",
+          "english": "Children's happiness is simple — having sweets, not having homework, for instance."
+        },
+        {
+          "hanzi": "有些职业需要很好的外语，比如翻译。",
+          "pinyin": "Yǒuxiē zhíyè xūyào hěn hǎo de wàiyǔ, bǐrú fānyì.",
+          "english": "Some professions need excellent foreign languages — interpreting, for example."
+        },
+        {
+          "hanzi": "学汉语有很多好办法，比如说，每天写日记。",
+          "pinyin": "Xué Hànyǔ yǒu hěn duō hǎo bànfǎ, bǐrú shuō, měi tiān xiě rìjì.",
+          "english": "There are many good ways to learn Chinese — for instance, keeping a diary every day."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "说一件事 Statement",
+          "比如",
+          "例子 Examples",
+          "（等）"
+        ],
+        "rows": [
+          [
+            "我喜欢很多运动",
+            "比如",
+            "游泳、跑步、打网球",
+            "等"
+          ],
+          [
+            "孩子们的幸福很简单",
+            "比如",
+            "有糖吃、不用写作业",
+            ""
+          ],
+          [
+            "学汉语有很多好办法",
+            "比如",
+            "每天写日记",
+            ""
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文1—4。",
+        "english": "In pairs, read Texts 1–4 aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据课文回答问题。",
+        "english": "Answer the questions about the texts."
+      },
+      "items": [
+        {
+          "hanzi": "小美礼拜天想做什么？安娜为什么那么兴奋？",
+          "pinyin": "Xiǎoměi lǐbàitiān xiǎng zuò shénme? Ānnà wèi shénme nàme xīngfèn?",
+          "english": "What does Xiaomei want to do on Sunday? Why is Anna so excited?"
+        },
+        {
+          "hanzi": "刘老师觉得什么最重要？她给了王明什么建议？",
+          "pinyin": "Liú lǎoshī juéde shénme zuì zhòngyào? Tā gěile Wáng Míng shénme jiànyì?",
+          "english": "What does Ms. Liu think matters most? What advice does she give Wang Ming?"
+        },
+        {
+          "hanzi": "孩子们觉得什么是幸福？王明姐姐的儿子写了什么？",
+          "pinyin": "Háizimen juéde shénme shì xìngfú? Wáng Míng jiějie de érzi xiěle shénme?",
+          "english": "What do the children think happiness is? What did Wang Ming's nephew write?"
+        },
+        {
+          "hanzi": "经济发展得越快，人就越幸福吗？",
+          "pinyin": "Jīngjì fāzhǎn de yuè kuài, rén jiù yuè xìngfú ma?",
+          "english": "Does a faster-growing economy make people happier?"
+        },
+        {
+          "hanzi": "在安娜看来，幸福的关键是什么？",
+          "pinyin": "Zài Ānnà kànlái, xìngfú de guānjiàn shì shénme?",
+          "english": "In Anna's view, what is the key to happiness?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用“不过、确实、看来、由于、比如、建议”填空。",
+        "english": "Fill in the blanks with 不过, 确实, 看来, 由于, 比如 or 建议."
+      },
+      "items": [
+        {
+          "hanzi": "这家饭馆的菜很好吃，____有点儿贵。",
+          "english": "The food at this restaurant is delicious, though a bit pricey.",
+          "blank": "不过"
+        },
+        {
+          "hanzi": "你说得对，这个问题____很难。",
+          "english": "You're right, this question really is hard.",
+          "blank": "确实"
+        },
+        {
+          "hanzi": "在我____，健康比钱更重要。",
+          "english": "In my view, health matters more than money.",
+          "blank": "看来"
+        },
+        {
+          "hanzi": "____天气不好，飞机晚到了两个小时。",
+          "english": "Due to bad weather, the plane arrived two hours late.",
+          "blank": "由于"
+        },
+        {
+          "hanzi": "我喜欢吃水果，____苹果、西瓜等。",
+          "english": "I like fruit — apples, watermelon and so on.",
+          "blank": "比如"
+        },
+        {
+          "hanzi": "谢谢你的____，我会好好儿想想。",
+          "english": "Thanks for your advice — I'll think it over carefully.",
+          "blank": "建议"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question or comment with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "这个礼拜天你有空儿吗？ — 有，不过我想在家多睡一会儿。",
+          "pinyin": "Zhège lǐbàitiān nǐ yǒu kòngr ma? — Yǒu, búguò wǒ xiǎng zài jiā duō shuì yíhuìr.",
+          "english": "Are you free this Sunday? — Yes, but I'd like to sleep in at home a bit."
+        },
+        {
+          "hanzi": "毕业以后你想做什么职业？ — 我想当一名翻译。",
+          "pinyin": "Bì yè yǐhòu nǐ xiǎng zuò shénme zhíyè? — Wǒ xiǎng dāng yì míng fānyì.",
+          "english": "What job do you want after graduating? — I'd like to be an interpreter."
+        },
+        {
+          "hanzi": "你觉得钱重要吗？ — 确实重要，但不是最重要的。",
+          "pinyin": "Nǐ juéde qián zhòngyào ma? — Quèshí zhòngyào, dàn bú shì zuì zhòngyào de.",
+          "english": "Do you think money is important? — It really is, but it isn't the most important thing."
+        },
+        {
+          "hanzi": "孩子们觉得什么是幸福？ — 很简单，比如有糖吃。",
+          "pinyin": "Háizimen juéde shénme shì xìngfú? — Hěn jiǎndān, bǐrú yǒu táng chī.",
+          "english": "What do children think happiness is? — Something simple, like having sweets."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "说一说你自己。",
+        "english": "Talk about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "礼拜天有空儿的时候，你喜欢做什么？",
+          "pinyin": "Lǐbàitiān yǒu kòngr de shíhou, nǐ xǐhuan zuò shénme?",
+          "english": "What do you like to do when you're free on a Sunday?"
+        },
+        {
+          "hanzi": "你将来想做什么职业？为什么？",
+          "pinyin": "Nǐ jiānglái xiǎng zuò shénme zhíyè? Wèi shénme?",
+          "english": "What profession would you like in the future? Why?"
+        },
+        {
+          "hanzi": "在你看来，幸福的标准是什么？",
+          "pinyin": "Zài nǐ kànlái, xìngfú de biāozhǔn shì shénme?",
+          "english": "In your view, what is the standard of happiness?"
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk4_10_c_mi",
+        "hanzi": "米",
+        "pinyin": "mǐ",
+        "meaning": "rice; metre",
+        "etymology": "Grains of rice scattered around the cross-shaped stalk of the plant. Rice is the most basic food in southern China, so 米 shows up in characters about grain and food made from it — 糖 (sugar, first made from grain), 精 (refined). Because its sound is mǐ, it is also used for the metre: 一百米 (100 metres).",
+        "strokeCount": 6
+      },
+      {
+        "id": "hsk4_10_c_mu",
+        "hanzi": "母",
+        "pinyin": "mǔ",
+        "meaning": "mother",
+        "etymology": "The character 女 (woman) with two dots added on the chest — a woman nursing her baby. It means \"mother\" in 母亲 and in the saying 失败是成功之母 (failure is the mother of success), and \"female\" for animals.",
+        "strokeCount": 5
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "米",
+        "pinyin": "mǐ zì páng",
+        "english": "rice (related to grain and food)",
+        "examples": [
+          "糖 táng (sugar, sweets)",
+          "精 jīng (refined; 精彩 wonderful)",
+          "粉 fěn (powder)",
+          "粮 liáng (grain)"
+        ]
+      },
+      {
+        "hanzi": "穴",
+        "pinyin": "xué bǎo gài",
+        "english": "cave (related to holes and empty spaces)",
+        "examples": [
+          "穷 qióng (poor)",
+          "空 kōng / kòng (empty; 空儿 free time)",
+          "穿 chuān (to wear; to go through)",
+          "窗 chuāng (window)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，谈谈什么是幸福。",
+      "english": "In pairs, talk about what happiness means."
+    },
+    "activities": [
+      "Drag them out!: one partner wants to stay in bed (困, 躺) on 礼拜天; the other is 兴奋 about a plan and pulls (拉) them out. Agree on a time with 不过.",
+      "Career advice: one partner is about to graduate and can't choose between a 硕士 and a job; the other gives a 建议 starting with 在我看来.",
+      "Happiness list: each write five things that make you happy, then share them with 比如……等. Find one thing you both wrote.",
+      "Money debate: one partner argues money brings happiness, the other argues it doesn't. Use 由于, 确实 and 经济条件, and give a real example."
+    ]
+  },
+  "saying": {
+    "hanzi": "家和万事兴",
+    "pinyin": "Jiā hé wàn shì xīng",
+    "english": "When the family lives in harmony, everything prospers.",
+    "meaning": "A family that gets along — where people listen to each other and don't hold grudges — will do well in everything else too. You'll see it written in calligraphy on living-room walls and hear it from grandparents breaking up an argument. It sums up a very common Chinese answer to the question of this lesson: happiness starts at home."
+  },
+  "culture": {
+    "title": {
+      "hanzi": "知足常乐",
+      "english": "Contentment brings lasting happiness"
+    },
+    "body": "知足常乐 (zhī zú cháng lè) is four characters that pack a whole attitude to life: 知 \"to know\", 足 \"enough\", 常 \"always\", 乐 \"happy\". Whoever knows when they have enough will always be happy. The idea goes back more than two thousand years to the Daoist classic 道德经 (Dàodéjīng), which warns that no misfortune is greater than not knowing when to stop wanting more.\n\nIn everyday Chinese the phrase is much less solemn. A grandmother who grows vegetables on her balcony and says her life is perfect will be described as 知足常乐. Friends say it to each other when someone complains that a classmate earns more, has a bigger flat or a newer phone: there will always be someone richer, so compare yourself with yesterday, not with your neighbour.\n\nThe idea is not about giving up. Chinese culture values hard work and ambition just as much — think of the stories of students studying through the night for the 高考. 知足 is about how you feel once you've done your best: grateful for what you have instead of anxious about what you don't.\n\nToday, as China's economy has grown and living standards have risen, the phrase has become a popular answer to a modern question: if people have more than ever, why don't they always feel happier? Surveys around the world find the same thing the phrase says — once your basic needs are met, happiness depends less on what you own and more on relationships, health and a sense of meaning."
+  }
+}

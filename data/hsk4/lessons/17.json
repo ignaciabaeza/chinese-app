@@ -1,0 +1,1093 @@
+{
+  "id": "hsk4-17",
+  "level": 4,
+  "number": 17,
+  "title": {
+    "hanzi": "人与自然",
+    "pinyin": "Rén yǔ zìrán",
+    "english": "Humans and nature"
+  },
+  "theme": "Nature",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "放暑假了",
+        "pinyin": "fàng shǔjià le",
+        "english": "summer vacation has started"
+      },
+      {
+        "hanzi": "去一趟海边",
+        "pinyin": "qù yí tàng hǎibiān",
+        "english": "to make a trip to the seaside"
+      },
+      {
+        "hanzi": "凉快的地方",
+        "pinyin": "liángkuai de dìfang",
+        "english": "a cool place"
+      },
+      {
+        "hanzi": "活泼的熊猫",
+        "pinyin": "huópō de xióngmāo",
+        "english": "a lively panda"
+      },
+      {
+        "hanzi": "在入口排队",
+        "pinyin": "zài rùkǒu pái duì",
+        "english": "to queue at the entrance"
+      },
+      {
+        "hanzi": "森林里的空气",
+        "pinyin": "sēnlín li de kōngqì",
+        "english": "the air in the forest"
+      },
+      {
+        "hanzi": "天上的云",
+        "pinyin": "tiān shang de yún",
+        "english": "the clouds in the sky"
+      },
+      {
+        "hanzi": "保护海洋",
+        "pinyin": "bǎohù hǎiyáng",
+        "english": "to protect the ocean"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "暑假的打算",
+        "english": "Summer vacation plans"
+      },
+      "audioRef": "17-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，下个月就放暑假了，你打算干什么？",
+          "pinyin": "Wáng Míng, xià ge yuè jiù fàng shǔjià le, nǐ dǎsuàn gàn shénme?",
+          "english": "Wang Ming, summer vacation starts next month. What are you planning to do?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我想去一趟海边。这儿夏天太热了，海边凉快多了。",
+          "pinyin": "Wǒ xiǎng qù yí tàng hǎibiān. Zhèr xiàtiān tài rè le, hǎibiān liángkuai duō le.",
+          "english": "I want to make a trip to the seaside. It's too hot here in summer; it's much cooler by the sea."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "去海边干什么？就是游泳吗？",
+          "pinyin": "Qù hǎibiān gàn shénme? Jiù shì yóu yǒng ma?",
+          "english": "And what will you do there? Just swim?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "不只是游泳。我还想去看看海洋馆，我从小就对海洋特别感兴趣。马克，你呢？",
+          "pinyin": "Bù zhǐ shì yóu yǒng. Wǒ hái xiǎng qù kànkan hǎiyángguǎn, wǒ cóng xiǎo jiù duì hǎiyáng tèbié gǎn xìngqù. Mǎkè, nǐ ne?",
+          "english": "Not just swimming. I also want to visit the aquarium; I've been fascinated by the ocean since I was little. What about you, Mark?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我得回国一趟，我妈妈让我回去看看。",
+          "pinyin": "Wǒ děi huí guó yí tàng, wǒ māma ràng wǒ huíqu kànkan.",
+          "english": "I have to make a trip home. My mum wants me to come back for a visit."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "你老家夏天热吗？",
+          "pinyin": "Nǐ lǎojiā xiàtiān rè ma?",
+          "english": "Is it hot in summer where you're from?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "不热，夏天很凉快。不过冬天倒比这儿暖和，很少下雪。",
+          "pinyin": "Bú rè, xiàtiān hěn liángkuai. Búguò dōngtiān dào bǐ zhèr nuǎnhuo, hěn shǎo xià xuě.",
+          "english": "No, the summers are cool. The winters, though, are actually warmer than here. It hardly ever snows."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "真好！那你回来以后，给我讲讲你老家的事吧。",
+          "pinyin": "Zhēn hǎo! Nà nǐ huílai yǐhòu, gěi wǒ jiǎngjiang nǐ lǎojiā de shì ba.",
+          "english": "Lucky you! Tell me all about your hometown when you get back, then."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_17_fangshujia",
+          "hanzi": "放暑假",
+          "pinyin": "fàng shǔjià",
+          "pos": "phrase",
+          "english": "to be on summer vacation"
+        },
+        {
+          "id": "hsk4_17_gan",
+          "hanzi": "干",
+          "pinyin": "gàn",
+          "pos": "v.",
+          "english": "to do, to act"
+        },
+        {
+          "id": "hsk4_17_tang",
+          "hanzi": "趟",
+          "pinyin": "tàng",
+          "pos": "m.",
+          "english": "(used for a round trip) time"
+        },
+        {
+          "id": "hsk4_17_haiyang",
+          "hanzi": "海洋",
+          "pinyin": "hǎiyáng",
+          "pos": "n.",
+          "english": "sea, ocean"
+        },
+        {
+          "id": "hsk4_17_liangkuai",
+          "hanzi": "凉快",
+          "pinyin": "liángkuai",
+          "pos": "adj.",
+          "english": "pleasantly cool"
+        },
+        {
+          "id": "hsk4_17_nuanhuo",
+          "hanzi": "暖和",
+          "pinyin": "nuǎnhuo",
+          "pos": "adj.",
+          "english": "warm"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_17_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        },
+        {
+          "id": "hsk4_17_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "在动物园",
+        "english": "At the zoo"
+      },
+      "audioRef": "17-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "小美，你看，入口那儿排队的人真多！",
+          "pinyin": "Xiǎoměi, nǐ kàn, rùkǒu nàr pái duì de rén zhēn duō!",
+          "english": "Xiaomei, look how many people are queuing at the entrance!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "今天是周末，很多人带孩子来动物园。没办法，我们也排队吧。",
+          "pinyin": "Jīntiān shì zhōumò, hěn duō rén dài háizi lái dòngwùyuán. Méi bànfǎ, wǒmen yě pái duì ba.",
+          "english": "It's the weekend, so lots of people bring their kids to the zoo. Nothing for it, let's join the queue."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "快看，老虎！它的毛真漂亮，颜色这么亮。",
+          "pinyin": "Kuài kàn, lǎohǔ! Tā de máo zhēn piàoliang, yánsè zhème liàng.",
+          "english": "Look, a tiger! Its fur is gorgeous, such bright colours."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "安娜，你别站得太近。它看起来很安静，可是你别忘了，它是老虎！",
+          "pinyin": "Ānnà, nǐ bié zhàn de tài jìn. Tā kàn qilai hěn ānjìng, kěshì nǐ bié wàng le, tā shì lǎohǔ!",
+          "english": "Don't stand so close, Anna. It looks calm, but don't forget it's a tiger!"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "放心吧。你看那边的小熊猫，多活泼啊，一直在树上爬来爬去。",
+          "pinyin": "Fàng xīn ba. Nǐ kàn nàbiān de xiǎo xióngmāo, duō huópō a, yìzhí zài shù shang pá lái pá qù.",
+          "english": "Relax. Look at the young pandas over there. So lively, climbing all over the tree."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "真可爱！真想抱一抱它们。",
+          "pinyin": "Zhēn kě'ài! Zhēn xiǎng bào yi bào tāmen.",
+          "english": "So cute! I'd love to give them a hug."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "抱是不可能的，不过可以照张照片。来，我给你照一张。",
+          "pinyin": "Bào shì bù kěnéng de, búguò kěyǐ zhào zhāng zhàopiàn. Lái, wǒ gěi nǐ zhào yì zhāng.",
+          "english": "A hug is out of the question, but you can take a photo. Come on, I'll take one of you."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好！别忘了把熊猫也照进去啊。",
+          "pinyin": "Hǎo! Bié wàngle bǎ xióngmāo yě zhào jinqu a.",
+          "english": "OK! Make sure you get the pandas in the shot too."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_17_paidui",
+          "hanzi": "排队",
+          "pinyin": "pái duì",
+          "pos": "v.",
+          "english": "to form a line, to line up"
+        },
+        {
+          "id": "hsk4_17_laohu",
+          "hanzi": "老虎",
+          "pinyin": "lǎohǔ",
+          "pos": "n.",
+          "english": "tiger"
+        },
+        {
+          "id": "hsk4_17_mao",
+          "hanzi": "毛",
+          "pinyin": "máo",
+          "pos": "n.",
+          "english": "hair, fur"
+        },
+        {
+          "id": "hsk4_17_huopo",
+          "hanzi": "活泼",
+          "pinyin": "huópō",
+          "pos": "adj.",
+          "english": "lively, vivacious"
+        },
+        {
+          "id": "hsk4_17_bao",
+          "hanzi": "抱",
+          "pinyin": "bào",
+          "pos": "v.",
+          "english": "to hold in the arms, to hug"
+        },
+        {
+          "id": "hsk4_17_zhao",
+          "hanzi": "照",
+          "pinyin": "zhào",
+          "pos": "v.",
+          "english": "to take a picture, to photograph"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_17_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        },
+        {
+          "id": "hsk4_17_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "在森林里",
+        "english": "In the forest"
+      },
+      "audioRef": "17-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，我们已经走了多远了？我有点儿累了。",
+          "pinyin": "Wáng Míng, wǒmen yǐjīng zǒule duō yuǎn le? Wǒ yǒudiǎnr lèi le.",
+          "english": "Wang Ming, how far have we walked? I'm getting a bit tired."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "差不多八公里了，还剩两公里。再坚持一下！",
+          "pinyin": "Chàbuduō bā gōnglǐ le, hái shèng liǎng gōnglǐ. Zài jiānchí yíxià!",
+          "english": "About eight kilometres. Two to go. Hang in there!"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好吧。这个森林真大，空气也特别新鲜。",
+          "pinyin": "Hǎo ba. Zhège sēnlín zhēn dà, kōngqì yě tèbié xīnxiān.",
+          "english": "All right. This forest is huge, and the air is so fresh."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "你看天上的云，白白的，像不像一只小狗？",
+          "pinyin": "Nǐ kàn tiān shang de yún, báibái de, xiàng bu xiàng yì zhī xiǎo gǒu?",
+          "english": "Look at the clouds in the sky, so white. Doesn't that one look like a puppy?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "真像！你再看这条河，水干净得能看到河底。",
+          "pinyin": "Zhēn xiàng! Nǐ zài kàn zhè tiáo hé, shuǐ gānjìng de néng kàndào hédǐ.",
+          "english": "It really does! And look at this river: the water's so clear you can see the bottom."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我小时候常常梦到这样的地方，没想到真的有。",
+          "pinyin": "Wǒ xiǎoshíhou chángcháng mèngdào zhèyàng de dìfang, méi xiǎngdào zhēn de yǒu.",
+          "english": "When I was little I often dreamed of places like this. I never thought they really existed."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "在这儿走一走，就像做了一个美丽的梦。",
+          "pinyin": "Zài zhèr zǒu yi zǒu, jiù xiàng zuòle yí ge měilì de mèng.",
+          "english": "Walking here is like having a beautiful dream."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_17_gongli",
+          "hanzi": "公里",
+          "pinyin": "gōnglǐ",
+          "pos": "m.",
+          "english": "kilometer"
+        },
+        {
+          "id": "hsk4_17_sheng",
+          "hanzi": "剩",
+          "pinyin": "shèng",
+          "pos": "v.",
+          "english": "to be left over, to remain"
+        },
+        {
+          "id": "hsk4_17_senlin",
+          "hanzi": "森林",
+          "pinyin": "sēnlín",
+          "pos": "n.",
+          "english": "forest"
+        },
+        {
+          "id": "hsk4_17_yun",
+          "hanzi": "云",
+          "pinyin": "yún",
+          "pos": "n.",
+          "english": "cloud"
+        },
+        {
+          "id": "hsk4_17_di",
+          "hanzi": "底",
+          "pinyin": "dǐ",
+          "pos": "n.",
+          "english": "bottom, base"
+        },
+        {
+          "id": "hsk4_17_meng",
+          "hanzi": "梦",
+          "pinyin": "mèng",
+          "pos": "n.",
+          "english": "dream"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "广播里的老虎",
+        "english": "Tigers on the radio"
+      },
+      "audioRef": "17-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "刘老师，您在听什么呢？",
+          "pinyin": "Liú lǎoshī, nín zài tīng shénme ne?",
+          "english": "Ms. Liu, what are you listening to?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "一个关于动物的广播节目。里面说，森林里的动物之间竞争也很厉害。",
+          "pinyin": "Yí ge guānyú dòngwù de guǎngbō jiémù. Lǐmiàn shuō, sēnlín li de dòngwù zhījiān jìngzhēng yě hěn lìhai.",
+          "english": "A radio programme about animals. It says competition between animals in the forest is fierce too."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "跟我们人的社会一样啊。",
+          "pinyin": "Gēn wǒmen rén de shèhuì yíyàng a.",
+          "english": "Just like human society."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是啊。节目里还说，以前有人为了老虎的毛而伤害它们，所以老虎越来越少了。",
+          "pinyin": "Shì a. Jiémù li hái shuō, yǐqián yǒu rén wèile lǎohǔ de máo ér shānghài tāmen, suǒyǐ lǎohǔ yuè lái yuè shǎo le.",
+          "english": "Yes. The programme also said people used to hurt tigers for their fur, so there were fewer and fewer of them."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "听了真让人难受。",
+          "pinyin": "Tīngle zhēn ràng rén nánshòu.",
+          "english": "That's really upsetting to hear."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "不过，现在很多国家都有严格的规定，保护老虎。",
+          "pinyin": "Búguò, xiànzài hěn duō guójiā dōu yǒu yángé de guīdìng, bǎohù lǎohǔ.",
+          "english": "But now many countries have strict rules to protect tigers."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那老虎的数量增加了吗？",
+          "pinyin": "Nà lǎohǔ de shùliàng zēngjiā le ma?",
+          "english": "So has the number of tigers gone up?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "增加了一些，可是仍然很少。保护它们，我们还有很多事要干。",
+          "pinyin": "Zēngjiāle yìxiē, kěshì réngrán hěn shǎo. Bǎohù tāmen, wǒmen hái yǒu hěn duō shì yào gàn.",
+          "english": "A little, but there are still very few. We still have a lot to do to protect them."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_17_guangbo",
+          "hanzi": "广播",
+          "pinyin": "guǎngbō",
+          "pos": "n.",
+          "english": "broadcast, radio program"
+        },
+        {
+          "id": "hsk4_17_jingzheng",
+          "hanzi": "竞争",
+          "pinyin": "jìngzhēng",
+          "pos": "v.",
+          "english": "to compete"
+        },
+        {
+          "id": "hsk4_17_shehui",
+          "hanzi": "社会",
+          "pinyin": "shèhuì",
+          "pos": "n.",
+          "english": "society"
+        },
+        {
+          "id": "hsk4_17_nanshou",
+          "hanzi": "难受",
+          "pinyin": "nánshòu",
+          "pos": "adj.",
+          "english": "sad, unhappy"
+        },
+        {
+          "id": "hsk4_17_yange",
+          "hanzi": "严格",
+          "pinyin": "yángé",
+          "pos": "adj.",
+          "english": "strict, rigorous"
+        },
+        {
+          "id": "hsk4_17_rengran",
+          "hanzi": "仍然",
+          "pinyin": "réngrán",
+          "pos": "adv.",
+          "english": "still, yet"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_17_pn_liulaoshi",
+          "hanzi": "刘老师",
+          "pinyin": "Liú lǎoshī",
+          "english": "Ms. Liu (teacher)"
+        }
+      ]
+    },
+    {
+      "situationNumber": 5,
+      "title": {
+        "hanzi": "安娜的博客：海洋馆里的一天",
+        "english": "Anna's blog: a day at the aquarium"
+      },
+      "audioRef": "17-5",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "上个周末，我和小美去了海洋馆。入口那儿特别热闹，很多孩子在排队，又说又笑。",
+          "pinyin": "Shàng ge zhōumò, wǒ hé Xiǎoměi qùle hǎiyángguǎn. Rùkǒu nàr tèbié rènao, hěn duō háizi zài pái duì, yòu shuō yòu xiào.",
+          "english": "Last weekend Xiaomei and I went to the aquarium. It was really busy at the entrance: lots of children were queuing, chatting and laughing."
+        },
+        {
+          "speaker": "",
+          "hanzi": "海洋馆里的鱼是按照它们生活的地方排列的：先是河里的鱼，然后是海里的鱼。",
+          "pinyin": "Hǎiyángguǎn li de yú shì ànzhào tāmen shēnghuó de dìfang páiliè de: xiān shì hé li de yú, ránhòu shì hǎi li de yú.",
+          "english": "The fish in the aquarium are arranged by where they live: first the river fish, then the sea fish."
+        },
+        {
+          "speaker": "",
+          "hanzi": "最热闹的是美人鱼表演。一个女孩儿穿着美人鱼的衣服，在水里游得跟真的鱼一样。孩子们高兴得叫了起来。",
+          "pinyin": "Zuì rènao de shì měirényú biǎoyǎn. Yí ge nǚháir chuānzhe měirényú de yīfu, zài shuǐ li yóu de gēn zhēn de yú yíyàng. Háizimen gāoxìng de jiàole qilai.",
+          "english": "The liveliest part was the mermaid show. A girl dressed as a mermaid swam just like a real fish. The children shouted with delight."
+        },
+        {
+          "speaker": "",
+          "hanzi": "我本来以为海洋馆是给孩子们玩儿的，没想到我倒比孩子们还兴奋。",
+          "pinyin": "Wǒ běnlái yǐwéi hǎiyángguǎn shì gěi háizimen wánr de, méi xiǎngdào wǒ dào bǐ háizimen hái xīngfèn.",
+          "english": "I'd thought the aquarium was just for kids. I never expected to end up even more excited than they were."
+        },
+        {
+          "speaker": "",
+          "hanzi": "可是，离开的时候，我看到了一段介绍：每年都有很多塑料袋被扔进海洋里，很多鱼因为这个死了。",
+          "pinyin": "Kěshì, líkāi de shíhou, wǒ kàndàole yí duàn jièshào: měi nián dōu yǒu hěn duō sùliàodài bèi rēngjìn hǎiyáng li, hěn duō yú yīnwèi zhège sǐ le.",
+          "english": "But as we were leaving, I read a notice: every year lots of plastic bags are thrown into the sea, and many fish die because of them."
+        },
+        {
+          "speaker": "",
+          "hanzi": "回到家以后，我仍然在想这件事。海洋是大家的，保护海洋，就是保护我们自己。",
+          "pinyin": "Huídào jiā yǐhòu, wǒ réngrán zài xiǎng zhè jiàn shì. Hǎiyáng shì dàjiā de, bǎohù hǎiyáng, jiù shì bǎohù wǒmen zìjǐ.",
+          "english": "Back home, I'm still thinking about it. The ocean belongs to all of us. Protecting it means protecting ourselves."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_17_rukou",
+          "hanzi": "入口",
+          "pinyin": "rùkǒu",
+          "pos": "n.",
+          "english": "entrance"
+        },
+        {
+          "id": "hsk4_17_renao",
+          "hanzi": "热闹",
+          "pinyin": "rènao",
+          "pos": "adj.",
+          "english": "busy, bustling"
+        },
+        {
+          "id": "hsk4_17_pailie",
+          "hanzi": "排列",
+          "pinyin": "páiliè",
+          "pos": "v.",
+          "english": "to put in order, to arrange"
+        },
+        {
+          "id": "hsk4_17_meirenyu",
+          "hanzi": "美人鱼",
+          "pinyin": "měirényú",
+          "pos": "n.",
+          "english": "mermaid"
+        },
+        {
+          "id": "hsk4_17_dao",
+          "hanzi": "倒",
+          "pinyin": "dào",
+          "pos": "adv.",
+          "english": "(used to indicate contrast) yet, actually"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk4_17_g_dao",
+      "number": 1,
+      "title": {
+        "hanzi": "倒",
+        "english": "倒: Contrary to Expectation"
+      },
+      "explanation": {
+        "hanzi": "“倒”是副词，放在动词或者形容词前面，表示事情跟一般的想法或者跟前面说的情况不一样，有“没想到”的意思。“你说得倒容易”这样的句子，表示说话人不同意对方的看法。",
+        "english": "倒 (dào) is an adverb meaning roughly \"actually, on the contrary\". It marks something that runs against what you'd expect, or against what was just said: 冬天倒比这儿暖和 \"the winters, though, are actually warmer than here.\" It always sits right before the verb or adjective, after the subject. A common spoken use is 你说得倒容易 \"that's easy for you to say\", which politely disagrees. Don't confuse it with the verb 倒 dào \"to pour\" or dǎo \"to fall over\"."
+      },
+      "examples": [
+        {
+          "hanzi": "他是南方人，倒不怕冷。",
+          "pinyin": "Tā shì nánfāng rén, dào bú pà lěng.",
+          "english": "He's a southerner, yet he doesn't mind the cold."
+        },
+        {
+          "hanzi": "这个地方不大，人倒很多。",
+          "pinyin": "Zhège dìfang bú dà, rén dào hěn duō.",
+          "english": "This place isn't big, but there are actually lots of people."
+        },
+        {
+          "hanzi": "我是来看熊猫的，没想到老虎倒更有意思。",
+          "pinyin": "Wǒ shì lái kàn xióngmāo de, méi xiǎngdào lǎohǔ dào gèng yǒu yìsi.",
+          "english": "I came to see the pandas, but the tigers turned out to be more interesting."
+        },
+        {
+          "hanzi": "你说得倒容易，你来试试！",
+          "pinyin": "Nǐ shuō de dào róngyì, nǐ lái shìshi!",
+          "english": "That's easy for you to say. You try it!"
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语",
+          "倒",
+          "动词 / 形容词（跟想的不一样）"
+        ],
+        "rows": [
+          [
+            "冬天",
+            "倒",
+            "比这儿暖和"
+          ],
+          [
+            "人",
+            "倒",
+            "很多"
+          ],
+          [
+            "老虎",
+            "倒",
+            "更有意思"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_17_g_gan",
+      "number": 2,
+      "title": {
+        "hanzi": "干",
+        "english": "干: To Do, To Work"
+      },
+      "explanation": {
+        "hanzi": "“干”是动词，意思跟“做”差不多，口语里用得很多，比如“干什么”“干活儿”“干得不错”。注意：“干净”的“干”读gān，意思不一样。",
+        "english": "干 (gàn) is a verb meaning \"to do, to work\". It's the everyday, spoken twin of 做: 你打算干什么？ = 你打算做什么？ It's especially common in 干什么 (what are you doing / what for), 干活儿 (to do work, physical work), and with a complement: 干得不错 \"well done\". 做 is still the word for making things (做饭, 做蛋糕). Careful: the same character read gān means \"dry\", as in 干净 (clean)."
+      },
+      "examples": [
+        {
+          "hanzi": "你明天下午打算干什么？",
+          "pinyin": "Nǐ míngtiān xiàwǔ dǎsuàn gàn shénme?",
+          "english": "What are you planning to do tomorrow afternoon?"
+        },
+        {
+          "hanzi": "他干了一天的活儿，累得不想说话。",
+          "pinyin": "Tā gànle yì tiān de huór, lèi de bù xiǎng shuō huà.",
+          "english": "He worked all day and is too tired to talk."
+        },
+        {
+          "hanzi": "这件事你干得不错！",
+          "pinyin": "Zhè jiàn shì nǐ gàn de búcuò!",
+          "english": "You did a great job on this!"
+        },
+        {
+          "hanzi": "保护动物，我们还有很多事要干。",
+          "pinyin": "Bǎohù dòngwù, wǒmen hái yǒu hěn duō shì yào gàn.",
+          "english": "There's still a lot we need to do to protect animals."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语",
+          "干",
+          "宾语 / 补语"
+        ],
+        "rows": [
+          [
+            "你",
+            "干",
+            "什么"
+          ],
+          [
+            "他",
+            "干了",
+            "一天的活儿"
+          ],
+          [
+            "你",
+            "干得",
+            "不错"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_17_g_tang",
+      "number": 3,
+      "title": {
+        "hanzi": "趟",
+        "english": "趟: Measure Word for Trips"
+      },
+      "explanation": {
+        "hanzi": "“趟”是量词，用在“去、来、回、跑”等动词后面，表示走一次来回。地方可以放在“一趟”后面，也可以放在“一趟”前面：“去一趟银行”“去银行一趟”。",
+        "english": "趟 (tàng) counts trips: one 趟 is going somewhere and coming back. It follows verbs of movement (去, 来, 回, 跑) as 数词 + 趟. The place can come after it (去一趟银行) or before it (去银行一趟); both are fine. Compare 次: 次 counts any time something happens, while 趟 is only for journeys, so 我看了三次 (I watched it three times) can't use 趟."
+      },
+      "examples": [
+        {
+          "hanzi": "我得去一趟银行。",
+          "pinyin": "Wǒ děi qù yí tàng yínháng.",
+          "english": "I need to make a trip to the bank."
+        },
+        {
+          "hanzi": "放暑假的时候，我回了一趟老家。",
+          "pinyin": "Fàng shǔjià de shíhou, wǒ huíle yí tàng lǎojiā.",
+          "english": "During the summer vacation I went back to my hometown."
+        },
+        {
+          "hanzi": "这个周末你能来我家一趟吗？",
+          "pinyin": "Zhège zhōumò nǐ néng lái wǒ jiā yí tàng ma?",
+          "english": "Can you come over to my place this weekend?"
+        },
+        {
+          "hanzi": "为了这件事，他已经跑了三趟了。",
+          "pinyin": "Wèile zhè jiàn shì, tā yǐjīng pǎole sān tàng le.",
+          "english": "He's already made three trips over this."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "动词",
+          "（地方）",
+          "数词 + 趟",
+          "（地方）"
+        ],
+        "rows": [
+          [
+            "去",
+            "",
+            "一趟",
+            "银行"
+          ],
+          [
+            "回了",
+            "",
+            "一趟",
+            "老家"
+          ],
+          [
+            "来",
+            "我家",
+            "一趟",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_17_g_weileer",
+      "number": 4,
+      "title": {
+        "hanzi": "为了……而……",
+        "english": "为了……而……: For the Sake of … (Do Something)"
+      },
+      "explanation": {
+        "hanzi": "“为了……而……”表示目的：“为了”后面是目的，“而”后面是为这个目的做的事。这个格式比较正式，书面语里用得比较多。",
+        "english": "为了 A 而 B means \"to do B for the sake of A\": 为了 introduces the purpose, 而 links it to the action. It's the more formal, written cousin of plain 为了 A，B, and keeps everything in one tight clause: 有人为了老虎的毛而伤害它们 \"people hurt tigers for their fur.\" The subject goes before 为了 (or before 而). It's often used to judge whether a reason is good enough: 不应该为了方便而…… \"shouldn't … just for convenience.\""
+      },
+      "examples": [
+        {
+          "hanzi": "很多人为了工作而离开了老家。",
+          "pinyin": "Hěn duō rén wèile gōngzuò ér líkāile lǎojiā.",
+          "english": "Many people have left their hometowns for work."
+        },
+        {
+          "hanzi": "以前有人为了老虎的毛而伤害它们。",
+          "pinyin": "Yǐqián yǒu rén wèile lǎohǔ de máo ér shānghài tāmen.",
+          "english": "In the past people hurt tigers for their fur."
+        },
+        {
+          "hanzi": "他为了保护森林而做了很多工作。",
+          "pinyin": "Tā wèile bǎohù sēnlín ér zuòle hěn duō gōngzuò.",
+          "english": "He did a great deal of work to protect the forests."
+        },
+        {
+          "hanzi": "我们不应该为了方便而使用塑料袋。",
+          "pinyin": "Wǒmen bù yīnggāi wèile fāngbiàn ér shǐyòng sùliàodài.",
+          "english": "We shouldn't use plastic bags just for convenience."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "为了",
+          "目的",
+          "而",
+          "做的事"
+        ],
+        "rows": [
+          [
+            "为了",
+            "工作",
+            "而",
+            "离开了老家"
+          ],
+          [
+            "为了",
+            "老虎的毛",
+            "而",
+            "伤害它们"
+          ],
+          [
+            "为了",
+            "方便",
+            "而",
+            "使用塑料袋"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_17_g_rengran",
+      "number": 5,
+      "title": {
+        "hanzi": "仍然",
+        "english": "仍然: Still, As Before"
+      },
+      "explanation": {
+        "hanzi": "“仍然”是副词，表示情况没有变化，还跟以前一样；或者变了以后又回到原来的样子。意思跟“还”差不多，可是更正式。常常跟“虽然、可是、但是”一起用。",
+        "english": "仍然 (réngrán) means \"still, as before\": something hasn't changed even though time has passed or something should have changed it. It's a more formal 还, and often comes in the second half of a contrast with 虽然 / 可是 / 但是: 增加了一些，可是仍然很少 \"it's gone up a bit, but it's still very low.\" Like other adverbs it goes before the verb or adjective."
+      },
+      "examples": [
+        {
+          "hanzi": "已经十点了，他仍然在工作。",
+          "pinyin": "Yǐjīng shí diǎn le, tā réngrán zài gōngzuò.",
+          "english": "It's ten o'clock and he's still working."
+        },
+        {
+          "hanzi": "老虎的数量增加了一些，可是仍然很少。",
+          "pinyin": "Lǎohǔ de shùliàng zēngjiāle yìxiē, kěshì réngrán hěn shǎo.",
+          "english": "The number of tigers has risen a little, but it's still very low."
+        },
+        {
+          "hanzi": "虽然下着大雨，比赛仍然继续进行。",
+          "pinyin": "Suīrán xiàzhe dà yǔ, bǐsài réngrán jìxù jìnxíng.",
+          "english": "Although it was pouring, the match went on."
+        },
+        {
+          "hanzi": "十年过去了，这个森林仍然跟以前一样美。",
+          "pinyin": "Shí nián guòqu le, zhège sēnlín réngrán gēn yǐqián yíyàng měi.",
+          "english": "Ten years have gone by, and the forest is as beautiful as ever."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "（虽然 / 已经）……",
+          "主语",
+          "仍然",
+          "动词 / 形容词"
+        ],
+        "rows": [
+          [
+            "已经十点了",
+            "他",
+            "仍然",
+            "在工作"
+          ],
+          [
+            "虽然下着大雨",
+            "比赛",
+            "仍然",
+            "继续进行"
+          ],
+          [
+            "十年过去了",
+            "森林",
+            "仍然",
+            "很美"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文1—4。",
+        "english": "In pairs, read Texts 1–4 aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据课文回答问题。",
+        "english": "Answer the questions about the texts."
+      },
+      "items": [
+        {
+          "hanzi": "王明放暑假的时候想去哪儿？为什么？",
+          "pinyin": "Wáng Míng fàng shǔjià de shíhou xiǎng qù nǎr? Wèi shénme?",
+          "english": "Where does Wang Ming want to go during the summer vacation? Why?"
+        },
+        {
+          "hanzi": "马克老家的夏天和冬天怎么样？",
+          "pinyin": "Mǎkè lǎojiā de xiàtiān hé dōngtiān zěnmeyàng?",
+          "english": "What are summers and winters like in Mark's hometown?"
+        },
+        {
+          "hanzi": "小美想对熊猫做什么？安娜怎么说？",
+          "pinyin": "Xiǎoměi xiǎng duì xióngmāo zuò shénme? Ānnà zěnme shuō?",
+          "english": "What does Xiaomei want to do with the pandas? What does Anna say?"
+        },
+        {
+          "hanzi": "安娜和王明在森林里看到了什么？",
+          "pinyin": "Ānnà hé Wáng Míng zài sēnlín li kàndàole shénme?",
+          "english": "What did Anna and Wang Ming see in the forest?"
+        },
+        {
+          "hanzi": "老虎为什么越来越少？现在怎么样了？",
+          "pinyin": "Lǎohǔ wèi shénme yuè lái yuè shǎo? Xiànzài zěnmeyàng le?",
+          "english": "Why were there fewer and fewer tigers? How are things now?"
+        },
+        {
+          "hanzi": "离开海洋馆的时候，安娜看到了什么？",
+          "pinyin": "Líkāi hǎiyángguǎn de shíhou, Ānnà kàndàole shénme?",
+          "english": "What did Anna read as she left the aquarium?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用“倒、干、趟、而、仍然、剩”填空。",
+        "english": "Fill in the blanks with 倒, 干, 趟, 而, 仍然 or 剩."
+      },
+      "items": [
+        {
+          "hanzi": "这个周末你打算____什么？",
+          "english": "What are you planning to do this weekend?",
+          "blank": "干"
+        },
+        {
+          "hanzi": "我下午得去一____银行。",
+          "english": "I need to make a trip to the bank this afternoon.",
+          "blank": "趟"
+        },
+        {
+          "hanzi": "他是北方人，____不怕热。",
+          "english": "He's from the north, yet he doesn't mind the heat.",
+          "blank": "倒"
+        },
+        {
+          "hanzi": "很多年轻人为了理想____离开了家。",
+          "english": "Many young people have left home to follow their dreams.",
+          "blank": "而"
+        },
+        {
+          "hanzi": "雨已经停了，可是天气____很冷。",
+          "english": "The rain has stopped, but it's still cold.",
+          "blank": "仍然"
+        },
+        {
+          "hanzi": "蛋糕只____一块了，给你吧。",
+          "english": "There's only one piece of cake left. You have it.",
+          "blank": "剩"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question or comment with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "放暑假的时候你打算干什么？ — 我想去一趟海边。",
+          "pinyin": "Fàng shǔjià de shíhou nǐ dǎsuàn gàn shénme? — Wǒ xiǎng qù yí tàng hǎibiān.",
+          "english": "What are you planning to do during the summer vacation? — I want to make a trip to the seaside."
+        },
+        {
+          "hanzi": "今天外面热不热？ — 不热，倒很凉快。",
+          "pinyin": "Jīntiān wàimiàn rè bu rè? — Bú rè, dào hěn liángkuai.",
+          "english": "Is it hot outside today? — No, it's actually nice and cool."
+        },
+        {
+          "hanzi": "我们还要走多远？ — 还剩三公里，再坚持一下。",
+          "pinyin": "Wǒmen hái yào zǒu duō yuǎn? — Hái shèng sān gōnglǐ, zài jiānchí yíxià.",
+          "english": "How much further do we have to walk? — Three more kilometres. Hang in there."
+        },
+        {
+          "hanzi": "这个问题解决了吗？ — 还没有，问题仍然很多。",
+          "pinyin": "Zhège wèntí jiějué le ma? — Hái méiyǒu, wèntí réngrán hěn duō.",
+          "english": "Has this been sorted out? — Not yet, there are still lots of problems."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "说一说你自己。",
+        "english": "Talk about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "放暑假的时候，你喜欢干什么？",
+          "pinyin": "Fàng shǔjià de shíhou, nǐ xǐhuan gàn shénme?",
+          "english": "What do you like to do during the summer vacation?"
+        },
+        {
+          "hanzi": "你去过森林或者海边吗？那儿怎么样？",
+          "pinyin": "Nǐ qùguo sēnlín huòzhě hǎibiān ma? Nàr zěnmeyàng?",
+          "english": "Have you been to a forest or the seaside? What was it like?"
+        },
+        {
+          "hanzi": "为了保护自然，你在生活中能干些什么？",
+          "pinyin": "Wèile bǎohù zìrán, nǐ zài shēnghuó zhōng néng gàn xiē shénme?",
+          "english": "What can you do in your daily life to protect nature?"
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk4_17_c_yun",
+        "hanzi": "云",
+        "pinyin": "yún",
+        "meaning": "cloud",
+        "etymology": "Two strokes for the sky, with a curl of vapour rising underneath. In traditional writing the rain radical 雨 was later added on top (雲), but simplified Chinese went back to the old, plain form. You'll see it in 白云 (white clouds) and 多云 (cloudy) in weather reports.",
+        "strokeCount": 4
+      },
+      {
+        "id": "hsk4_17_c_mao",
+        "hanzi": "毛",
+        "pinyin": "máo",
+        "meaning": "hair, fur, feather; ten cents",
+        "etymology": "A drawing of a feather or a tuft of hair: one curved shaft with fibres branching off it. It means body hair and animal fur (老虎的毛), and is the radical of 毯 (blanket). In spoken Chinese 毛 is also the money unit worth ten cents (= 角), and it is a common surname.",
+        "strokeCount": 4
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "木",
+        "pinyin": "mù zì páng",
+        "english": "tree (related to trees, wood and wooden things)",
+        "examples": [
+          "森 sēn (forest; three trees together)",
+          "林 lín (woods; two trees)",
+          "树 shù (tree)",
+          "桌 zhuō (table)"
+        ]
+      },
+      {
+        "hanzi": "雨",
+        "pinyin": "yǔ zì tóu",
+        "english": "rain (related to weather)",
+        "examples": [
+          "雪 xuě (snow)",
+          "零 líng (zero; first meant falling raindrops)",
+          "需 xū (to need; 需要)",
+          "雷 léi (thunder)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，谈谈人和自然。",
+      "english": "In pairs, talk about people and nature."
+    },
+    "activities": [
+      "Summer plans: ask your partner what they'll 干 when they 放暑假. Each of you must plan to 去一趟 somewhere and explain why it's 凉快 or 暖和 there.",
+      "At the zoo: one partner raves about one animal (老虎, 熊猫…); the other keeps answering with 倒: the animal you didn't expect to like turns out to be the best one.",
+      "The long walk: one partner is tired; the other keeps them going by saying how many 公里 are 剩 and describing what they can see (森林, 云, 河底).",
+      "Radio report: prepare a one-minute 广播 about an animal that is becoming rare. Use 为了……而…… and 仍然, and suggest one thing people can 干 to help."
+    ]
+  },
+  "saying": {
+    "hanzi": "靠山吃山，靠水吃水",
+    "pinyin": "Kào shān chī shān, kào shuǐ chī shuǐ",
+    "english": "Live by the mountains, live off the mountains; live by the water, live off the water.",
+    "meaning": "People make their living from what nature puts around them: mountain villages farm, gather and hunt; fishing towns live off the sea. Today it's often quoted with a second thought attached, the one this lesson ends on: if you live off the mountains and the water, you also have to look after them, or there will be nothing left to live on."
+  }
+}

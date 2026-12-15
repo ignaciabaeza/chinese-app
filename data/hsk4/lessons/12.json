@@ -1,0 +1,1016 @@
+{
+  "id": "hsk4-12",
+  "level": 4,
+  "number": 12,
+  "title": {
+    "hanzi": "用心发现世界",
+    "pinyin": "Yòng xīn fāxiàn shìjiè",
+    "english": "Discover the world with your heart"
+  },
+  "theme": "Curiosity",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "一勺子盐",
+        "pinyin": "yì sháozi yán",
+        "english": "a spoonful of salt"
+      },
+      {
+        "hanzi": "仔细看看",
+        "pinyin": "zǐxì kànkan",
+        "english": "to look carefully"
+      },
+      {
+        "hanzi": "详细地解释",
+        "pinyin": "xiángxì de jiěshì",
+        "english": "to explain in detail"
+      },
+      {
+        "hanzi": "学校的规定",
+        "pinyin": "xuéxiào de guīdìng",
+        "english": "school rules"
+      },
+      {
+        "hanzi": "提意见",
+        "pinyin": "tí yìjiàn",
+        "english": "to make a suggestion"
+      },
+      {
+        "hanzi": "保护环境",
+        "pinyin": "bǎohù huánjìng",
+        "english": "to protect the environment"
+      },
+      {
+        "hanzi": "节约用水",
+        "pinyin": "jiéyuē yòng shuǐ",
+        "english": "to save water"
+      },
+      {
+        "hanzi": "学习一门语言",
+        "pinyin": "xuéxí yì mén yǔyán",
+        "english": "to learn a language"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "糖还是盐",
+        "english": "Sugar or salt?"
+      },
+      "audioRef": "12-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，你做的这个菜怎么这么甜？",
+          "pinyin": "Ānnà, nǐ zuò de zhège cài zěnme zhème tián?",
+          "english": "Anna, why is this dish you made so sweet?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "不会吧？我用勺子放了两次盐啊。",
+          "pinyin": "Bú huì ba? Wǒ yòng sháozi fàngle liǎng cì yán a.",
+          "english": "No way! I put in two spoonfuls of salt."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你仔细看看，这是糖，不是盐！",
+          "pinyin": "Nǐ zǐxì kànkan, zhè shì táng, bú shì yán!",
+          "english": "Look carefully — this is sugar, not salt!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "啊？它们看起来完全一样。我连尝都没尝，就直接放进去了。",
+          "pinyin": "À? Tāmen kàn qilai wánquán yíyàng. Wǒ lián cháng dōu méi cháng, jiù zhíjiē fàng jinqu le.",
+          "english": "What? They look exactly the same. I didn't even taste it — I just put it straight in."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "原来是一个误会！我还以为你喜欢吃甜的呢。",
+          "pinyin": "Yuánlái shì yí ge wùhuì! Wǒ hái yǐwéi nǐ xǐhuan chī tián de ne.",
+          "english": "So it was a mix-up! I thought you just liked sweet food."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "真可惜，做了一个小时，现在没法吃了。",
+          "pinyin": "Zhēn kěxī, zuòle yí ge xiǎoshí, xiànzài méi fǎ chī le.",
+          "english": "What a shame — an hour's cooking, and now we can't eat it."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "没关系，我们再做一次。这次我在旁边看着你。",
+          "pinyin": "Méi guānxi, wǒmen zài zuò yí cì. Zhè cì wǒ zài pángbiān kànzhe nǐ.",
+          "english": "Never mind, let's make it again. This time I'll watch you."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好。以后放东西以前，我一定先仔细看清楚。",
+          "pinyin": "Hǎo. Yǐhòu fàng dōngxi yǐqián, wǒ yídìng xiān zǐxì kàn qīngchu.",
+          "english": "OK. From now on I'll take a careful look before I put anything in."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_12_shaozi",
+          "hanzi": "勺子",
+          "pinyin": "sháozi",
+          "pos": "n.",
+          "english": "spoon"
+        },
+        {
+          "id": "hsk4_12_yan",
+          "hanzi": "盐",
+          "pinyin": "yán",
+          "pos": "n.",
+          "english": "salt"
+        },
+        {
+          "id": "hsk4_12_zixi",
+          "hanzi": "仔细",
+          "pinyin": "zǐxì",
+          "pos": "adj.",
+          "english": "careful, meticulous"
+        },
+        {
+          "id": "hsk4_12_zhijie",
+          "hanzi": "直接",
+          "pinyin": "zhíjiē",
+          "pos": "adj.",
+          "english": "direct, straight"
+        },
+        {
+          "id": "hsk4_12_wuhui",
+          "hanzi": "误会",
+          "pinyin": "wùhuì",
+          "pos": "n.",
+          "english": "misunderstanding; to misunderstand"
+        },
+        {
+          "id": "hsk4_12_kexi",
+          "hanzi": "可惜",
+          "pinyin": "kěxī",
+          "pos": "adj.",
+          "english": "pitiful, regretful; what a shame"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_12_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "期末报告",
+        "english": "The end-of-term report"
+      },
+      "audioRef": "12-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "刘老师，这个学期的报告有什么要求？",
+          "pinyin": "Liú lǎoshī, zhège xuéqī de bàogào yǒu shénme yāoqiú?",
+          "english": "Ms. Liu, what are the requirements for this term's report?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "学校规定，每个学生都要写一篇报告，并且要在期末以前交。",
+          "pinyin": "Xuéxiào guīdìng, měi ge xuésheng dōu yào xiě yì piān bàogào, bìngqiě yào zài qīmò yǐqián jiāo.",
+          "english": "The school's rule is that every student writes a report and hands it in before the end of term."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "报告写什么呢？您能详细解释一下吗？",
+          "pinyin": "Bàogào xiě shénme ne? Nín néng xiángxì jiěshì yíxià ma?",
+          "english": "What should the report be about? Could you explain in detail?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "你们的任务是调查一个中国城市，介绍那儿的生活和文化。",
+          "pinyin": "Nǐmen de rènwu shì diàochá yí ge Zhōngguó chéngshì, jièshào nàr de shēnghuó hé wénhuà.",
+          "english": "Your task is to research a Chinese city and describe life and culture there."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "全部都要用汉语写吗？",
+          "pinyin": "Quánbù dōu yào yòng Hànyǔ xiě ma?",
+          "english": "Does all of it have to be written in Chinese?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "对，全部用汉语。并且，写完以后，每个人还要给大家讲一讲。",
+          "pinyin": "Duì, quánbù yòng Hànyǔ. Bìngqiě, xiěwán yǐhòu, měi ge rén hái yào gěi dàjiā jiǎng yi jiǎng.",
+          "english": "Yes, all in Chinese. And after you've written it, everyone will present it to the class."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我的汉语不太好，再努力也写不好吧？",
+          "pinyin": "Wǒ de Hànyǔ bú tài hǎo, zài nǔlì yě xiě bu hǎo ba?",
+          "english": "My Chinese isn't very good. However hard I try, I won't write it well, will I?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "别这么想，马克。你交的作业我篇篇都看过，你的进步很大。",
+          "pinyin": "Bié zhème xiǎng, Mǎkè. Nǐ jiāo de zuòyè wǒ piānpiān dōu kànguo, nǐ de jìnbù hěn dà.",
+          "english": "Don't think like that, Mark. I've read every single piece of homework you've handed in — you've improved a lot."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "谢谢老师！我一定好好儿准备。",
+          "pinyin": "Xièxie lǎoshī! Wǒ yídìng hǎohāor zhǔnbèi.",
+          "english": "Thank you! I'll prepare properly."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_12_guiding",
+          "hanzi": "规定",
+          "pinyin": "guīdìng",
+          "pos": "n.",
+          "english": "rule, regulation; to stipulate"
+        },
+        {
+          "id": "hsk4_12_bingqie",
+          "hanzi": "并且",
+          "pinyin": "bìngqiě",
+          "pos": "conj.",
+          "english": "and, moreover"
+        },
+        {
+          "id": "hsk4_12_xiangxi",
+          "hanzi": "详细",
+          "pinyin": "xiángxì",
+          "pos": "adj.",
+          "english": "detailed"
+        },
+        {
+          "id": "hsk4_12_jieshi",
+          "hanzi": "解释",
+          "pinyin": "jiěshì",
+          "pos": "v.",
+          "english": "to explain"
+        },
+        {
+          "id": "hsk4_12_renwu",
+          "hanzi": "任务",
+          "pinyin": "rènwu",
+          "pos": "n.",
+          "english": "task, mission"
+        },
+        {
+          "id": "hsk4_12_quanbu",
+          "hanzi": "全部",
+          "pinyin": "quánbù",
+          "pos": "n.",
+          "english": "all, whole"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_12_pn_liulaoshi",
+          "hanzi": "刘老师",
+          "pinyin": "Liú lǎoshī",
+          "english": "Ms. Liu (teacher)"
+        },
+        {
+          "id": "hsk4_12_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "孩子能不能用手机",
+        "english": "Should kids use phones?"
+      },
+      "audioRef": "12-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "小美，你今天怎么不太高兴？",
+          "pinyin": "Xiǎoměi, nǐ jīntiān zěnme bú tài gāoxìng?",
+          "english": "Xiaomei, why are you a bit down today?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "对于孩子使用手机的问题，我跟我姐姐的意见完全不一样。",
+          "pinyin": "Duìyú háizi shǐyòng shǒujī de wèntí, wǒ gēn wǒ jiějie de yìjiàn wánquán bù yíyàng.",
+          "english": "My sister and I completely disagree about kids using phones."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你姐姐是怎么想的？",
+          "pinyin": "Nǐ jiějie shì zěnme xiǎng de?",
+          "english": "What does your sister think?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "她觉得手机对孩子没有一点儿好处，所以一点儿都不让她儿子用。",
+          "pinyin": "Tā juéde shǒujī duì háizi méiyǒu yìdiǎnr hǎochu, suǒyǐ yìdiǎnr dōu bú ràng tā érzi yòng.",
+          "english": "She thinks phones do kids no good at all, so she won't let her son use one even a little."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那你呢？",
+          "pinyin": "Nà nǐ ne?",
+          "english": "And you?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我的看法正好相反。手机上有很多有用的东西，孩子能学到不少。",
+          "pinyin": "Wǒ de kànfǎ zhènghǎo xiāngfǎn. Shǒujī shang yǒu hěn duō yǒuyòng de dōngxi, háizi néng xuédào bù shǎo.",
+          "english": "I think exactly the opposite. There's lots of useful stuff on phones, and kids can learn quite a bit."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "教育孩子是一件很复杂的事。也许你们可以坐下来好好儿商量一下。",
+          "pinyin": "Jiàoyù háizi shì yí jiàn hěn fùzá de shì. Yěxǔ nǐmen kěyǐ zuò xialai hǎohāor shāngliang yíxià.",
+          "english": "Bringing up children is complicated. Maybe you two could sit down and talk it over properly."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "你说得对。比如每天让他用半个小时，再多也不行。也许姐姐会同意。",
+          "pinyin": "Nǐ shuō de duì. Bǐrú měi tiān ràng tā yòng bàn ge xiǎoshí, zài duō yě bù xíng. Yěxǔ jiějie huì tóngyì.",
+          "english": "You're right. For example, he could use it half an hour a day and not a minute more. Maybe my sister would agree to that."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_12_duiyu",
+          "hanzi": "对于",
+          "pinyin": "duìyú",
+          "pos": "prep.",
+          "english": "for, to, with regard to"
+        },
+        {
+          "id": "hsk4_12_shiyong",
+          "hanzi": "使用",
+          "pinyin": "shǐyòng",
+          "pos": "v.",
+          "english": "to use"
+        },
+        {
+          "id": "hsk4_12_yijian",
+          "hanzi": "意见",
+          "pinyin": "yìjiàn",
+          "pos": "n.",
+          "english": "opinion, suggestion"
+        },
+        {
+          "id": "hsk4_12_xiangfan",
+          "hanzi": "相反",
+          "pinyin": "xiāngfǎn",
+          "pos": "conj.",
+          "english": "on the contrary; opposite"
+        },
+        {
+          "id": "hsk4_12_jiaoyu",
+          "hanzi": "教育",
+          "pinyin": "jiàoyù",
+          "pos": "v.",
+          "english": "to educate; education"
+        },
+        {
+          "id": "hsk4_12_yexu",
+          "hanzi": "也许",
+          "pinyin": "yěxǔ",
+          "pos": "adv.",
+          "english": "maybe, perhaps"
+        },
+        {
+          "id": "hsk4_12_shangliang",
+          "hanzi": "商量",
+          "pinyin": "shāngliang",
+          "pos": "v.",
+          "english": "to discuss, to consult"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_12_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "公园里的叶子",
+        "english": "Leaves in the park"
+      },
+      "audioRef": "12-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，明天上完第一节课，你有空儿吗？",
+          "pinyin": "Wáng Míng, míngtiān shàngwán dì yī jié kè, nǐ yǒu kòngr ma?",
+          "english": "Wang Ming, are you free tomorrow after the first class?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "有啊，什么事？",
+          "pinyin": "Yǒu a, shénme shì?",
+          "english": "Yes, what's up?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "学校旁边的公园要找人帮忙，把地上的叶子都扫起来。",
+          "pinyin": "Xuéxiào pángbiān de gōngyuán yào zhǎo rén bāng máng, bǎ dì shang de yèzi dōu sǎo qilai.",
+          "english": "The park next to school is looking for people to help sweep up the leaves on the ground."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "这么多叶子，要很多力气吧？",
+          "pinyin": "Zhème duō yèzi, yào hěn duō lìqi ba?",
+          "english": "All those leaves — that'll take a lot of effort, won't it?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "还好，我们人多。公园里的人都很友好，还为大家准备了面包和水。",
+          "pinyin": "Hái hǎo, wǒmen rén duō. Gōngyuán li de rén dōu hěn yǒuhǎo, hái wèi dàjiā zhǔnbèile miànbāo hé shuǐ.",
+          "english": "It's not too bad — there are lots of us. The park staff are really friendly, and they've got bread and water ready for everyone."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "那些叶子扫起来以后放到哪儿呢？",
+          "pinyin": "Nàxiē yèzi sǎo qilai yǐhòu fàngdào nǎr ne?",
+          "english": "Where do the leaves go once they're swept up?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "放在树下面。这样可以保护树，并且能节约用水。",
+          "pinyin": "Fàng zài shù xiàmiàn. Zhèyàng kěyǐ bǎohù shù, bìngqiě néng jiéyuē yòng shuǐ.",
+          "english": "Under the trees. That protects the trees and saves water too."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "原来叶子还有这么多用处！好，明天我跟你一起去。",
+          "pinyin": "Yuánlái yèzi hái yǒu zhème duō yòngchu! Hǎo, míngtiān wǒ gēn nǐ yìqǐ qù.",
+          "english": "Who knew leaves were so useful! OK, I'll come with you tomorrow."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_12_jie",
+          "hanzi": "节",
+          "pinyin": "jié",
+          "pos": "m.",
+          "english": "section, length; (measure word for classes) period"
+        },
+        {
+          "id": "hsk4_12_yezi",
+          "hanzi": "叶子",
+          "pinyin": "yèzi",
+          "pos": "n.",
+          "english": "leaf"
+        },
+        {
+          "id": "hsk4_12_liqi",
+          "hanzi": "力气",
+          "pinyin": "lìqi",
+          "pos": "n.",
+          "english": "physical strength, effort"
+        },
+        {
+          "id": "hsk4_12_youhao",
+          "hanzi": "友好",
+          "pinyin": "yǒuhǎo",
+          "pos": "adj.",
+          "english": "friendly"
+        },
+        {
+          "id": "hsk4_12_baohu",
+          "hanzi": "保护",
+          "pinyin": "bǎohù",
+          "pos": "v.",
+          "english": "to protect"
+        },
+        {
+          "id": "hsk4_12_jieyue",
+          "hanzi": "节约",
+          "pinyin": "jiéyuē",
+          "pos": "v.",
+          "english": "to economize, to save"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_12_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 5,
+      "title": {
+        "hanzi": "安娜的博客：学语言的方法",
+        "english": "Anna's blog: how to learn a language"
+      },
+      "audioRef": "12-5",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "刚开始学汉语的时候，我的方法很死：每天记二十个生词，把课文读三次，别的什么都不做。",
+          "pinyin": "Gāng kāishǐ xué Hànyǔ de shíhou, wǒ de fāngfǎ hěn sǐ: měi tiān jì èrshí ge shēngcí, bǎ kèwén dú sān cì, bié de shénme dōu bú zuò.",
+          "english": "When I first started learning Chinese, my method was very rigid: memorise twenty new words a day, read the text three times, and do nothing else."
+        },
+        {
+          "speaker": "",
+          "hanzi": "这样学了半年，我认识了不少字，可是还是无法跟中国人直接聊天。",
+          "pinyin": "Zhèyàng xuéle bàn nián, wǒ rènshile bù shǎo zì, kěshì háishi wúfǎ gēn Zhōngguórén zhíjiē liáo tiān.",
+          "english": "After half a year of this, I knew quite a few characters, but I still couldn't chat with Chinese people directly."
+        },
+        {
+          "speaker": "",
+          "hanzi": "后来，一件小事引起了我的注意：楼下的一个小朋友，从来不看书，可是汉语说得比我好多了！",
+          "pinyin": "Hòulái, yí jiàn xiǎo shì yǐnqǐle wǒ de zhùyì: lóu xià de yí ge xiǎopéngyǒu, cónglái bú kàn shū, kěshì Hànyǔ shuō de bǐ wǒ hǎo duō le!",
+          "english": "Then something small caught my attention: a little kid downstairs who never reads books speaks Chinese far better than me!"
+        },
+        {
+          "speaker": "",
+          "hanzi": "我这才明白：语言是用来交流的。多听多说的作用，比死记生词大得多。方法不对，学得再久也无用。",
+          "pinyin": "Wǒ zhè cái míngbai: yǔyán shì yònglái jiāoliú de. Duō tīng duō shuō de zuòyòng, bǐ sǐ jì shēngcí dà de duō. Fāngfǎ bú duì, xué de zài jiǔ yě wú yòng.",
+          "english": "Only then did I understand: language is for communicating. Listening and speaking a lot does far more than memorising words by rote. With the wrong method, it's no use however long you study."
+        },
+        {
+          "speaker": "",
+          "hanzi": "现在我每天都找中国朋友聊天，进步特别快。我想，只要方法对了，学习就能事半功倍，也能更快地达到自己的目标。",
+          "pinyin": "Xiànzài wǒ měi tiān dōu zhǎo Zhōngguó péngyou liáo tiān, jìnbù tèbié kuài. Wǒ xiǎng, zhǐyào fāngfǎ duì le, xuéxí jiù néng shì bàn gōng bèi, yě néng gèng kuài de dádào zìjǐ de mùbiāo.",
+          "english": "Now I chat with Chinese friends every day, and I'm improving really fast. I think that with the right method you get twice the result for half the effort, and reach your goals sooner."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_12_si",
+          "hanzi": "死",
+          "pinyin": "sǐ",
+          "pos": "adj.",
+          "english": "rigid, inflexible; (v.) to die"
+        },
+        {
+          "id": "hsk4_12_wufa",
+          "hanzi": "无法",
+          "pinyin": "wúfǎ",
+          "pos": "v.",
+          "english": "cannot, to be unable (to do sth.)"
+        },
+        {
+          "id": "hsk4_12_yinqi",
+          "hanzi": "引起",
+          "pinyin": "yǐnqǐ",
+          "pos": "v.",
+          "english": "to cause, to lead to; to attract (attention)"
+        },
+        {
+          "id": "hsk4_12_yuyan",
+          "hanzi": "语言",
+          "pinyin": "yǔyán",
+          "pos": "n.",
+          "english": "language"
+        },
+        {
+          "id": "hsk4_12_zuoyong",
+          "hanzi": "作用",
+          "pinyin": "zuòyòng",
+          "pos": "n.",
+          "english": "function, effect"
+        },
+        {
+          "id": "hsk4_12_wu",
+          "hanzi": "无",
+          "pinyin": "wú",
+          "pos": "v.",
+          "english": "not to have, to be without"
+        },
+        {
+          "id": "hsk4_12_shibangongbei",
+          "hanzi": "事半功倍",
+          "pinyin": "shì bàn gōng bèi",
+          "pos": "phrase",
+          "english": "to achieve twice the result with half the effort"
+        },
+        {
+          "id": "hsk4_12_dadao",
+          "hanzi": "达到",
+          "pinyin": "dádào",
+          "pos": "v.",
+          "english": "to reach, to attain"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk4_12_g_bingqie",
+      "number": 1,
+      "title": {
+        "hanzi": "并且",
+        "english": "并且: And, Moreover"
+      },
+      "explanation": {
+        "hanzi": "“并且”是连词，表示后面的动作或情况是在前面的基础上再加上的。可以连接两个动词或形容词，也可以用在后一个句子的开头。",
+        "english": "并且 means \"and (also), moreover\". It adds a second action or point on top of the first. It can join two verbs or adjectives — 他会说并且会写 \"he can speak and write it\" — or start a second clause: 要写一篇报告，并且要在期末以前交 \"you must write a report, and hand it in before the end of term\". Unlike 和, which joins nouns, 并且 joins verbs, adjectives and clauses. It's a bit more formal than 而且; 还 or 也 often follows it."
+      },
+      "examples": [
+        {
+          "hanzi": "每个学生都要写一篇报告，并且要在期末以前交。",
+          "pinyin": "Měi ge xuésheng dōu yào xiě yì piān bàogào, bìngqiě yào zài qīmò yǐqián jiāo.",
+          "english": "Every student has to write a report and hand it in before the end of term."
+        },
+        {
+          "hanzi": "他同意了我的意见，并且帮我解释给大家听。",
+          "pinyin": "Tā tóngyìle wǒ de yìjiàn, bìngqiě bāng wǒ jiěshì gěi dàjiā tīng.",
+          "english": "He agreed with my suggestion, and explained it to everyone for me too."
+        },
+        {
+          "hanzi": "这个方法很简单，并且十分有用。",
+          "pinyin": "Zhège fāngfǎ hěn jiǎndān, bìngqiě shífēn yǒuyòng.",
+          "english": "This method is simple, and very useful too."
+        },
+        {
+          "hanzi": "她会说汉语，并且说得很流利。",
+          "pinyin": "Tā huì shuō Hànyǔ, bìngqiě shuō de hěn liúlì.",
+          "english": "She speaks Chinese — and fluently, too."
+        }
+      ],
+      "patternTable": {
+        "columns": ["第一个动作/情况 First point", "并且", "再加上的 Added point"],
+        "rows": [
+          ["要写一篇报告", "并且", "要在期末以前交"],
+          ["他同意了我的意见", "并且", "帮我解释给大家听"],
+          ["她会说汉语", "并且", "说得很流利"]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_12_g_zaiye",
+      "number": 2,
+      "title": {
+        "hanzi": "再……也……",
+        "english": "再……也……: No Matter How…"
+      },
+      "explanation": {
+        "hanzi": "“再 + 形容词/动词 + 也……”表示无论程度多高，结果都不会变。意思跟“无论多……都……”差不多，但是更口语。",
+        "english": "再 + adjective/verb + 也…… means \"no matter how…, still…\": however far the first part goes, the result stays the same. 再忙也要吃饭 \"However busy you are, you still have to eat\"; 方法不对，学得再久也无用 \"With the wrong method, it's no use however long you study\". It's the spoken, compact version of 无论多……都…… from Lesson 11. Note that 再 here isn't \"again\" — it means \"even more\"."
+      },
+      "examples": [
+        {
+          "hanzi": "工作再忙，也要按时吃饭。",
+          "pinyin": "Gōngzuò zài máng, yě yào ànshí chī fàn.",
+          "english": "However busy work is, you should still eat on time."
+        },
+        {
+          "hanzi": "这个菜再好吃，我也吃不下了。",
+          "pinyin": "Zhège cài zài hǎochī, wǒ yě chī bu xià le.",
+          "english": "No matter how tasty this dish is, I can't eat any more."
+        },
+        {
+          "hanzi": "方法不对，学得再久也无用。",
+          "pinyin": "Fāngfǎ bú duì, xué de zài jiǔ yě wú yòng.",
+          "english": "With the wrong method, it's no use however long you study."
+        },
+        {
+          "hanzi": "你再解释，他也不会相信的。",
+          "pinyin": "Nǐ zài jiěshì, tā yě bú huì xiāngxìn de.",
+          "english": "However much you explain, he won't believe you."
+        }
+      ],
+      "patternTable": {
+        "columns": ["（主语）再 + 形容词/动词", "（主语）也 + 结果"],
+        "rows": [
+          ["工作再忙", "也要按时吃饭"],
+          ["这个菜再好吃", "我也吃不下了"],
+          ["学得再久", "也无用"]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_12_g_duiyu",
+      "number": 3,
+      "title": {
+        "hanzi": "对于",
+        "english": "对于: With Regard To"
+      },
+      "explanation": {
+        "hanzi": "“对于”是介词，引出说话的对象或者要说的问题，意思是“说到……的时候”。“对于……”可以放在主语前面，也可以放在主语后面。能用“对于”的地方一般都能用“对”，但是能用“对”的地方不一定能用“对于”。",
+        "english": "对于 means \"as for, with regard to\": it introduces the topic or the thing you have an opinion about. 对于这个问题，我的意见跟你不一样 \"On this question, I disagree with you\". The 对于 phrase can come before or after the subject. Wherever 对于 works, 对 works too, but not the other way round: 对 can mean \"towards (a person)\" — 他对我很友好 \"He's friendly to me\" — and 对于 can't."
+      },
+      "examples": [
+        {
+          "hanzi": "对于孩子使用手机的问题，我跟我姐姐的意见不一样。",
+          "pinyin": "Duìyú háizi shǐyòng shǒujī de wèntí, wǒ gēn wǒ jiějie de yìjiàn bù yíyàng.",
+          "english": "My sister and I disagree on the question of children using phones."
+        },
+        {
+          "hanzi": "对于学校的新规定，大家有什么意见？",
+          "pinyin": "Duìyú xuéxiào de xīn guīdìng, dàjiā yǒu shénme yìjiàn?",
+          "english": "What does everyone think of the school's new rule?"
+        },
+        {
+          "hanzi": "对于刚来中国的人来说，这个城市有点儿复杂。",
+          "pinyin": "Duìyú gāng lái Zhōngguó de rén lái shuō, zhège chéngshì yǒudiǎnr fùzá.",
+          "english": "For people who've just arrived in China, this city is a bit confusing."
+        },
+        {
+          "hanzi": "我对于这件事的看法跟你相反。",
+          "pinyin": "Wǒ duìyú zhè jiàn shì de kànfǎ gēn nǐ xiāngfǎn.",
+          "english": "My view of this matter is the opposite of yours."
+        }
+      ],
+      "patternTable": {
+        "columns": ["对于 + 对象/问题 Topic", "看法 / 说明 Comment"],
+        "rows": [
+          ["对于孩子使用手机的问题", "我跟姐姐的意见不一样"],
+          ["对于学校的新规定", "大家有什么意见？"],
+          ["对于刚来中国的人来说", "这个城市有点儿复杂"]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_12_g_liangcichongdie",
+      "number": 4,
+      "title": {
+        "hanzi": "名量词重叠",
+        "english": "Reduplicated Measure Words: Every Single One"
+      },
+      "explanation": {
+        "hanzi": "一些名量词可以重叠，比如“个个、本本、件件、篇篇、张张、条条”，意思是“每一个、每一本……”，强调没有一个是例外。重叠的量词常常作主语，后面多用“都”。",
+        "english": "Many measure words can be doubled to mean \"every single one\": 个个 every one, 篇篇 every article, 本本 every book, 件件 every item, 张张 every sheet. The doubled measure word usually comes before the verb and is followed by 都: 同学们个个都很努力 \"The students are all, every one of them, hard-working\"; 你的作业我篇篇都看过 \"I've read every piece of your homework\". The noun it counts is usually mentioned first or clear from context. Compare 每 + measure word, which is plainer: 每个人, 每本书."
+      },
+      "examples": [
+        {
+          "hanzi": "你交的作业，我篇篇都看过。",
+          "pinyin": "Nǐ jiāo de zuòyè, wǒ piānpiān dōu kànguo.",
+          "english": "I've read every single piece of homework you've handed in."
+        },
+        {
+          "hanzi": "我们班的同学个个都很友好。",
+          "pinyin": "Wǒmen bān de tóngxué gègè dōu hěn yǒuhǎo.",
+          "english": "Every one of my classmates is really friendly."
+        },
+        {
+          "hanzi": "他买的杂志，本本都很有意思。",
+          "pinyin": "Tā mǎi de zázhì, běnběn dōu hěn yǒu yìsi.",
+          "english": "Every single magazine he buys is interesting."
+        },
+        {
+          "hanzi": "这些照片张张都照得很好。",
+          "pinyin": "Zhèxiē zhàopiàn zhāngzhāng dōu zhào de hěn hǎo.",
+          "english": "Every one of these photos is well taken."
+        }
+      ],
+      "patternTable": {
+        "columns": ["名词 Noun (topic)", "量词重叠 Doubled measure word", "都 + 说明"],
+        "rows": [
+          ["你交的作业", "篇篇", "都看过"],
+          ["我们班的同学", "个个", "都很友好"],
+          ["这些照片", "张张", "都照得很好"]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_12_g_xiangfan",
+      "number": 5,
+      "title": {
+        "hanzi": "相反",
+        "english": "相反: On the Contrary"
+      },
+      "explanation": {
+        "hanzi": "“相反”可以作形容词，表示两个东西正好不一样，常说“A跟B相反”；也可以作连词，用在后一个句子的开头，表示后面说的跟前面说的或者想的正好不一样。",
+        "english": "相反 has two uses. As an adjective it means \"opposite\": 我的看法正好相反 \"My view is exactly the opposite\"; A跟B相反 \"A is the opposite of B\". As a conjunction it starts a clause and means \"on the contrary\": the second clause corrects or reverses what was said or expected before it — 他没有放弃，相反，他更努力了 \"He didn't give up; on the contrary, he worked even harder\". The first clause is usually negative."
+      },
+      "examples": [
+        {
+          "hanzi": "我的看法跟我姐姐正好相反。",
+          "pinyin": "Wǒ de kànfǎ gēn wǒ jiějie zhènghǎo xiāngfǎn.",
+          "english": "My opinion is exactly the opposite of my sister's."
+        },
+        {
+          "hanzi": "失败以后，他没有放弃。相反，他比以前更努力了。",
+          "pinyin": "Shībài yǐhòu, tā méiyǒu fàngqì. Xiāngfǎn, tā bǐ yǐqián gèng nǔlì le.",
+          "english": "After failing, he didn't give up. On the contrary, he worked even harder than before."
+        },
+        {
+          "hanzi": "手机对孩子不一定没有好处。相反，有的时候作用很大。",
+          "pinyin": "Shǒujī duì háizi bù yídìng méiyǒu hǎochu. Xiāngfǎn, yǒu de shíhou zuòyòng hěn dà.",
+          "english": "Phones aren't necessarily bad for kids. On the contrary, sometimes they're very useful."
+        }
+      ],
+      "patternTable": {
+        "columns": ["前面的说法 First statement (often negative)", "相反", "真实的情况 What's actually true"],
+        "rows": [
+          ["他没有放弃", "相反", "他更努力了"],
+          ["手机对孩子不一定没有好处", "相反", "有的时候作用很大"]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文1—4。",
+        "english": "In pairs, read Texts 1–4 aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据课文回答问题。",
+        "english": "Answer the questions about the texts."
+      },
+      "items": [
+        {
+          "hanzi": "安娜做的菜为什么这么甜？",
+          "pinyin": "Ānnà zuò de cài wèi shénme zhème tián?",
+          "english": "Why was the dish Anna made so sweet?"
+        },
+        {
+          "hanzi": "这个学期的报告有什么规定？",
+          "pinyin": "Zhège xuéqī de bàogào yǒu shénme guīdìng?",
+          "english": "What are the rules for this term's report?"
+        },
+        {
+          "hanzi": "对于孩子使用手机，小美和她姐姐的意见有什么不同？",
+          "pinyin": "Duìyú háizi shǐyòng shǒujī, Xiǎoměi hé tā jiějie de yìjiàn yǒu shénme bù tóng?",
+          "english": "How do Xiaomei and her sister disagree about children using phones?"
+        },
+        {
+          "hanzi": "公园为什么要把叶子放在树下面？",
+          "pinyin": "Gōngyuán wèi shénme yào bǎ yèzi fàng zài shù xiàmiàn?",
+          "english": "Why does the park put the leaves under the trees?"
+        },
+        {
+          "hanzi": "安娜以前学汉语的方法有什么问题？",
+          "pinyin": "Ānnà yǐqián xué Hànyǔ de fāngfǎ yǒu shénme wèntí?",
+          "english": "What was wrong with the way Anna used to study Chinese?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用“并且、再、对于、个个、相反、仔细”填空。",
+        "english": "Fill in the blanks with 并且, 再, 对于, 个个, 相反 or 仔细."
+      },
+      "items": [
+        {
+          "hanzi": "他每天都运动，____从来不吃太甜的东西。",
+          "english": "He exercises every day, and never eats anything too sweet.",
+          "blank": "并且"
+        },
+        {
+          "hanzi": "这件衣服____便宜，我也不买，因为颜色不好看。",
+          "english": "However cheap this piece of clothing is, I won't buy it — the colour isn't nice.",
+          "blank": "再"
+        },
+        {
+          "hanzi": "____这次的任务，你们有什么意见？",
+          "english": "What do you all think about this task?",
+          "blank": "对于"
+        },
+        {
+          "hanzi": "我们班的同学____都会说两门语言。",
+          "english": "Every one of my classmates can speak two languages.",
+          "blank": "个个"
+        },
+        {
+          "hanzi": "考试没考好，他并不难过。____，他觉得自己学到了很多。",
+          "english": "He didn't do well in the exam, but he isn't upset. On the contrary, he feels he learned a lot.",
+          "blank": "相反"
+        },
+        {
+          "hanzi": "做完作业以后，要再____检查一下。",
+          "english": "After finishing your homework, check it carefully once more.",
+          "blank": "仔细"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question or comment with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "这个菜怎么一点儿味道都没有？ — 对不起，我忘了放盐。",
+          "pinyin": "Zhège cài zěnme yìdiǎnr wèidao dōu méiyǒu? — Duìbuqǐ, wǒ wàngle fàng yán.",
+          "english": "Why does this dish taste of nothing? — Sorry, I forgot to put the salt in."
+        },
+        {
+          "hanzi": "这个规定是什么意思？ — 我也不清楚，我们去请老师详细解释一下吧。",
+          "pinyin": "Zhège guīdìng shì shénme yìsi? — Wǒ yě bù qīngchu, wǒmen qù qǐng lǎoshī xiángxì jiěshì yíxià ba.",
+          "english": "What does this rule mean? — I'm not sure either. Let's ask the teacher to explain it in detail."
+        },
+        {
+          "hanzi": "你下午第几节有课？ — 第三节。",
+          "pinyin": "Nǐ xiàwǔ dì jǐ jié yǒu kè? — Dì sān jié.",
+          "english": "Which period do you have class this afternoon? — Third period."
+        },
+        {
+          "hanzi": "我们周末去哪儿玩儿？ — 我也没主意，我们商量一下吧。",
+          "pinyin": "Wǒmen zhōumò qù nǎr wánr? — Wǒ yě méi zhǔyi, wǒmen shāngliang yíxià ba.",
+          "english": "Where shall we go at the weekend? — I've no idea either — let's talk it over."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "说一说你自己。",
+        "english": "Talk about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "对于孩子使用手机，你有什么看法？",
+          "pinyin": "Duìyú háizi shǐyòng shǒujī, nǐ yǒu shénme kànfǎ?",
+          "english": "What's your view on children using phones?"
+        },
+        {
+          "hanzi": "你有过什么好笑的误会？",
+          "pinyin": "Nǐ yǒuguo shénme hǎoxiào de wùhuì?",
+          "english": "Have you ever had a funny misunderstanding?"
+        },
+        {
+          "hanzi": "你觉得学语言最好的方法是什么？",
+          "pinyin": "Nǐ juéde xué yǔyán zuì hǎo de fāngfǎ shì shénme?",
+          "english": "What do you think is the best way to learn a language?"
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk4_12_c_yan",
+        "hanzi": "言",
+        "pinyin": "yán",
+        "meaning": "speech, words",
+        "etymology": "A mouth 口 at the bottom with lines coming out of it — words leaving the mouth. It means \"speech\" in 语言 (language). On the left side of a character it is written in the short form 讠, the speech radical of 说, 话, 语 and 误 (误会, a misunderstanding — words gone wrong).",
+        "strokeCount": 7
+      },
+      {
+        "id": "hsk4_12_c_yong",
+        "hanzi": "用",
+        "pinyin": "yòng",
+        "meaning": "to use",
+        "etymology": "The ancient form looks like a wooden bucket or a fenced container — something you put to use every day. It means \"to use\" in 使用 and \"use, function\" in 作用 and 有用. Two of its strokes run all the way down, like the staves of a bucket.",
+        "strokeCount": 5
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "皿",
+        "pinyin": "mǐn zì dǐ",
+        "english": "dish, vessel (related to containers)",
+        "examples": ["盐 yán (salt — kept in a dish)", "盘 pán (plate)", "盒 hé (box)", "盖 gài (lid, to cover)"]
+      },
+      {
+        "hanzi": "纟",
+        "pinyin": "jiǎo sī páng",
+        "english": "silk thread (related to thread, cloth and fine things)",
+        "examples": ["细 xì (thin, fine; 仔细 careful)", "约 yuē (to bind, to arrange; 节约 to save)", "红 hóng (red — first said of dyed silk)", "给 gěi (to give)"]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，谈谈误会、意见和学习方法。",
+      "english": "In pairs, talk about misunderstandings, opinions and learning methods."
+    },
+    "activities": [
+      "Funny mix-up: tell your partner about a 误会 you had (sugar for salt, the wrong bus, the wrong word). Your partner reacts with 真可惜 or 原来是这样.",
+      "Agree or disagree: take turns giving an opinion with 对于……; your partner answers either with 并且 (adding a point) or with 相反 (disagreeing).",
+      "Class rules: invent three new 规定 for your class and explain them in detail (详细地解释). Your partner says whether they'd follow them, using 再……也…….",
+      "Every single one: describe your classmates, books or photos with doubled measure words (个个, 本本, 张张都……)."
+    ]
+  },
+  "saying": {
+    "hanzi": "处处留心皆学问",
+    "pinyin": "Chùchù liú xīn jiē xuéwen",
+    "english": "Pay attention everywhere, and everything is learning.",
+    "meaning": "If you keep your eyes and heart open, every place and every small event can teach you something — a kitchen mistake, a child chatting downstairs, leaves swept under a tree. People quote it to encourage curiosity and to remind students that knowledge isn't only found in books. Note the doubled 处处 \"every place\", the same pattern as 个个 and 篇篇 in this lesson."
+  }
+}

@@ -1,0 +1,748 @@
+{
+  "id": "hsk3-16",
+  "level": 3,
+  "number": 16,
+  "title": {
+    "hanzi": "累得不想说话",
+    "pinyin": "Lèi de bù xiǎng shuōhuà",
+    "english": "Too tired to talk"
+  },
+  "theme": "Health & Routine",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "大城市",
+        "pinyin": "dà chéngshì",
+        "english": "a big city"
+      },
+      {
+        "hanzi": "一双皮鞋",
+        "pinyin": "yì shuāng píxié",
+        "english": "a pair of leather shoes"
+      },
+      {
+        "hanzi": "红色的帽子",
+        "pinyin": "hóngsè de màozi",
+        "english": "a red hat"
+      },
+      {
+        "hanzi": "长得很可爱",
+        "pinyin": "zhǎng de hěn kě'ài",
+        "english": "to look really cute"
+      },
+      {
+        "hanzi": "一米七",
+        "pinyin": "yì mǐ qī",
+        "english": "1.7 metres"
+      },
+      {
+        "hanzi": "五十公斤",
+        "pinyin": "wǔshí gōngjīn",
+        "english": "50 kilograms"
+      },
+      {
+        "hanzi": "检查身体",
+        "pinyin": "jiǎnchá shēntǐ",
+        "english": "to have a medical check-up"
+      },
+      {
+        "hanzi": "早上刷牙",
+        "pinyin": "zǎoshang shuā yá",
+        "english": "to brush one's teeth in the morning"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "下班以后",
+        "english": "After work"
+      },
+      "audioRef": "16-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，你今天怎么不说话？",
+          "pinyin": "Wáng Míng, nǐ jīntiān zěnme bù shuō huà?",
+          "english": "Wang Ming, why are you so quiet today?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "最近工作太多了。我每天忙得没时间吃饭，下了班就一句话也不想说。",
+          "pinyin": "Zuìjìn gōngzuò tài duō le. Wǒ měi tiān máng de méi shíjiān chī fàn, xiàle bān jiù yí jù huà yě bù xiǎng shuō.",
+          "english": "There's been too much work lately. Every day I'm so busy I don't have time to eat, and after work I don't want to say a single word."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你们公司的人每天都工作到这么晚吗？",
+          "pinyin": "Nǐmen gōngsī de rén měi tiān dōu gōngzuò dào zhème wǎn ma?",
+          "english": "Does everyone at your company work this late every day?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "别人都走了，我还在工作。我认为工作一定要完成得最好。",
+          "pinyin": "Biérén dōu zǒu le, wǒ hái zài gōngzuò. Wǒ rènwéi gōngzuò yídìng yào wánchéng de zuì hǎo.",
+          "english": "Everyone else has gone home and I'm still working. I think work has to be done as well as possible."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "可是身体也很重要啊。如果你身体不舒服的话，就早点儿回家休息吧。",
+          "pinyin": "Kěshì shēntǐ yě hěn zhòngyào a. Rúguǒ nǐ shēntǐ bù shūfu dehuà, jiù zǎo diǎnr huí jiā xiūxi ba.",
+          "english": "But your health matters too. If you don't feel well, go home early and rest."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "你说得对。我跟经理的关系不错，明天我跟他说说。",
+          "pinyin": "Nǐ shuō de duì. Wǒ gēn jīnglǐ de guānxi búcuò, míngtiān wǒ gēn tā shuōshuo.",
+          "english": "You're right. I get on well with my manager. I'll have a word with him tomorrow."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_16_bieren",
+          "hanzi": "别人",
+          "pinyin": "biérén",
+          "pos": "n.",
+          "english": "other people"
+        },
+        {
+          "id": "hsk3_16_renwei",
+          "hanzi": "认为",
+          "pinyin": "rènwéi",
+          "pos": "v.",
+          "english": "to think, to believe"
+        },
+        {
+          "id": "hsk3_16_ruguo",
+          "hanzi": "如果",
+          "pinyin": "rúguǒ",
+          "pos": "conj.",
+          "english": "if"
+        },
+        {
+          "id": "hsk3_16_guanxi",
+          "hanzi": "关系",
+          "pinyin": "guānxi",
+          "pos": "n.",
+          "english": "relationship"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_16_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "姐姐的女儿",
+        "english": "My sister's little girl"
+      },
+      "audioRef": "16-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "小美，这个孩子是谁？长得真可爱！",
+          "pinyin": "Xiǎoměi, zhège háizi shì shéi? Zhǎng de zhēn kě'ài!",
+          "english": "Xiaomei, who's this child? She's so cute!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是我姐姐的女儿，今年三岁了。",
+          "pinyin": "Shì wǒ jiějie de nǚ'ér, jīnnián sān suì le.",
+          "english": "She's my older sister's daughter. She's three this year."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你看她的鼻子小小的，眼睛大大的，头发黑黑的。",
+          "pinyin": "Nǐ kàn tā de bízi xiǎoxiǎo de, yǎnjing dàdà de, tóufa hēihēi de.",
+          "english": "Look at her — a tiny little nose, big eyes and lovely black hair."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "她长得很快，现在快一米了。",
+          "pinyin": "Tā zhǎng de hěn kuài, xiànzài kuài yì mǐ le.",
+          "english": "She's growing fast. She's nearly a metre tall now."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "多重？",
+          "pinyin": "Duō zhòng?",
+          "english": "How heavy is she?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "十五公斤。她每天吃得多，睡得好，所以长得这么快。",
+          "pinyin": "Shíwǔ gōngjīn. Tā měi tiān chī de duō, shuì de hǎo, suǒyǐ zhǎng de zhème kuài.",
+          "english": "Fifteen kilos. She eats a lot and sleeps well every day — that's why she's growing so fast."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_16_zhang",
+          "hanzi": "长",
+          "pinyin": "zhǎng",
+          "pos": "v.",
+          "english": "to grow"
+        },
+        {
+          "id": "hsk3_16_keai",
+          "hanzi": "可爱",
+          "pinyin": "kě'ài",
+          "pos": "adj.",
+          "english": "cute, lovely"
+        },
+        {
+          "id": "hsk3_16_bizi",
+          "hanzi": "鼻子",
+          "pinyin": "bízi",
+          "pos": "n.",
+          "english": "nose"
+        },
+        {
+          "id": "hsk3_16_toufa",
+          "hanzi": "头发",
+          "pinyin": "tóufa",
+          "pos": "n.",
+          "english": "hair (on the head)"
+        },
+        {
+          "id": "hsk3_16_mi",
+          "hanzi": "米",
+          "pinyin": "mǐ",
+          "pos": "m.",
+          "english": "meter"
+        },
+        {
+          "id": "hsk3_16_gongjin",
+          "hanzi": "公斤",
+          "pinyin": "gōngjīn",
+          "pos": "m.",
+          "english": "kilogram"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_16_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "买皮鞋",
+        "english": "Buying leather shoes"
+      },
+      "audioRef": "16-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "马克，你要买什么？",
+          "pinyin": "Mǎkè, nǐ yào mǎi shénme?",
+          "english": "Mark, what are you looking for?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "明天我要去别的城市参加一个会议，想买一双皮鞋。",
+          "pinyin": "Míngtiān wǒ yào qù bié de chéngshì cānjiā yí ge huìyì, xiǎng mǎi yì shuāng píxié.",
+          "english": "Tomorrow I'm going to another city for a meeting, so I want to buy a pair of leather shoes."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这双黑色的怎么样？",
+          "pinyin": "Zhè shuāng hēisè de zěnmeyàng?",
+          "english": "How about this black pair?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "不错，我穿一下……有点儿小，有没有大一点儿的？",
+          "pinyin": "Búcuò, wǒ chuān yíxià…… yǒudiǎnr xiǎo, yǒu méiyǒu dà yìdiǎnr de?",
+          "english": "Not bad, let me try them on… They're a bit small. Have you got a bigger size?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "有，这双大一点儿。那个城市现在很冷，你还要买个帽子吗？",
+          "pinyin": "Yǒu, zhè shuāng dà yìdiǎnr. Nàge chéngshì xiànzài hěn lěng, nǐ hái yào mǎi ge màozi ma?",
+          "english": "Yes, this pair is bigger. It's cold in that city right now — do you want a hat as well?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "要！那儿风很大，没有帽子可不行。",
+          "pinyin": "Yào! Nàr fēng hěn dà, méiyǒu màozi kě bù xíng.",
+          "english": "Yes! It's really windy there — I can't go without a hat."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_16_chengshi",
+          "hanzi": "城市",
+          "pinyin": "chéngshì",
+          "pos": "n.",
+          "english": "city"
+        },
+        {
+          "id": "hsk3_16_pixie",
+          "hanzi": "皮鞋",
+          "pinyin": "píxié",
+          "pos": "n.",
+          "english": "leather shoes"
+        },
+        {
+          "id": "hsk3_16_maozi",
+          "hanzi": "帽子",
+          "pinyin": "màozi",
+          "pos": "n.",
+          "english": "hat, cap"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_16_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "王明去医院",
+        "english": "Wang Ming sees a doctor"
+      },
+      "audioRef": "16-4",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "这几个月，我忙得没有时间休息，每天晚上十二点以后才睡觉。",
+          "pinyin": "Zhè jǐ ge yuè, wǒ máng de méiyǒu shíjiān xiūxi, měi tiān wǎnshang shí'èr diǎn yǐhòu cái shuì jiào.",
+          "english": "These past few months I've been so busy I've had no time to rest. Every night I only go to bed after midnight."
+        },
+        {
+          "speaker": "",
+          "hanzi": "今天早上起床刷牙的时候，我觉得头很疼。",
+          "pinyin": "Jīntiān zǎoshang qǐ chuáng shuā yá de shíhou, wǒ juéde tóu hěn téng.",
+          "english": "This morning, when I got up and brushed my teeth, I had a bad headache."
+        },
+        {
+          "speaker": "",
+          "hanzi": "下午我去医院检查了一下身体。",
+          "pinyin": "Xiàwǔ wǒ qù yīyuàn jiǎnchále yíxià shēntǐ.",
+          "english": "In the afternoon I went to the hospital for a check-up."
+        },
+        {
+          "speaker": "",
+          "hanzi": "医生说我没有什么大问题，就是休息得太少了。",
+          "pinyin": "Yīshēng shuō wǒ méiyǒu shénme dà wèntí, jiùshì xiūxi de tài shǎo le.",
+          "english": "The doctor said there's nothing seriously wrong — I'm just not resting enough."
+        },
+        {
+          "speaker": "",
+          "hanzi": "他说，如果我每天早一点儿睡觉，多运动，很快就会好起来。",
+          "pinyin": "Tā shuō, rúguǒ wǒ měi tiān zǎo yìdiǎnr shuì jiào, duō yùndòng, hěn kuài jiù huì hǎo qilai.",
+          "english": "He said that if I go to bed a bit earlier every day and exercise more, I'll soon feel better."
+        },
+        {
+          "speaker": "",
+          "hanzi": "从明天开始，我下了班就回家，十一点以前睡觉。",
+          "pinyin": "Cóng míngtiān kāishǐ, wǒ xiàle bān jiù huí jiā, shíyī diǎn yǐqián shuì jiào.",
+          "english": "From tomorrow, I'm going straight home after work and going to bed before eleven."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_16_shuaya",
+          "hanzi": "刷牙",
+          "pinyin": "shuā yá",
+          "pos": "v.",
+          "english": "to brush one's teeth"
+        },
+        {
+          "id": "hsk3_16_jiancha",
+          "hanzi": "检查",
+          "pinyin": "jiǎnchá",
+          "pos": "v.",
+          "english": "to check, to examine"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk3_16_g_ruguo",
+      "number": 1,
+      "title": {
+        "hanzi": "如果……（的话），（S）就……",
+        "english": "If…, then…: 如果……(的话)，(S)就……"
+      },
+      "explanation": {
+        "hanzi": "\"如果\"后面说一个可能出现的情况，后一句说有了这个情况以后会怎么样。前一句最后可以加\"的话\"。后一句常用\"就\"，\"就\"放在主语后面。",
+        "english": "如果 means \"if\": the first clause sets up a possible situation, the second says what follows from it. You can close the if-clause with 的话 (如果你不舒服的话), and in speech you can even drop 如果 and keep only 的话 (你喜欢的话……). The result clause usually has 就, and 就 goes after the subject: 如果下雨，我们就不去了 — not 就我们不去了."
+      },
+      "examples": [
+        {
+          "hanzi": "如果明天下雨，我们就不去爬山了。",
+          "pinyin": "Rúguǒ míngtiān xià yǔ, wǒmen jiù bú qù pá shān le.",
+          "english": "If it rains tomorrow, we won't go hiking."
+        },
+        {
+          "hanzi": "如果你身体不舒服的话，就早点儿休息吧。",
+          "pinyin": "Rúguǒ nǐ shēntǐ bù shūfu dehuà, jiù zǎo diǎnr xiūxi ba.",
+          "english": "If you don't feel well, get some rest early."
+        },
+        {
+          "hanzi": "如果有问题，你就给我打电话。",
+          "pinyin": "Rúguǒ yǒu wèntí, nǐ jiù gěi wǒ dǎ diànhuà.",
+          "english": "If there's a problem, just give me a call."
+        },
+        {
+          "hanzi": "你喜欢的话，这个帽子就送给你。",
+          "pinyin": "Nǐ xǐhuan dehuà, zhège màozi jiù sòng gěi nǐ.",
+          "english": "If you like it, the hat is yours."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "如果……(的话)",
+          "主语 Subject",
+          "就 + 结果 Result"
+        ],
+        "rows": [
+          [
+            "如果明天下雨",
+            "我们",
+            "就不去了"
+          ],
+          [
+            "如果你不舒服的话",
+            "（你）",
+            "就早点儿休息"
+          ],
+          [
+            "你喜欢的话",
+            "这个帽子",
+            "就送给你"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_16_g_de_complex",
+      "number": 2,
+      "title": {
+        "hanzi": "复杂的状态补语",
+        "english": "Complex Complements of State: Adj / V + 得 + a Whole Phrase"
+      },
+      "explanation": {
+        "hanzi": "\"得\"后面不只可以用一个形容词，也可以用一个短语或者一个句子。这样说可以让人看到程度有多高，或者带来了什么样的结果。",
+        "english": "You already know V + 得 + adjective (他跑得很快). After 得 you can also put a whole phrase or even a clause, which shows how extreme something is by describing what it leads to: 忙得没时间吃饭 \"so busy there's no time to eat\", 累得不想说话 \"too tired to talk\", 高兴得跳了起来 \"so happy she jumped up\". The part before 得 is usually an adjective or a verb of feeling; the part after paints the picture. When the result has its own subject, it comes right after 得: 冷得我不想出门 \"so cold I don't want to go out\"."
+      },
+      "examples": [
+        {
+          "hanzi": "他最近忙得没有时间吃饭。",
+          "pinyin": "Tā zuìjìn máng de méiyǒu shíjiān chī fàn.",
+          "english": "He's been so busy lately he has no time to eat."
+        },
+        {
+          "hanzi": "听到这个新闻，她高兴得跳了起来。",
+          "pinyin": "Tīngdào zhège xīnwén, tā gāoxìng de tiàole qilai.",
+          "english": "When she heard the news, she jumped for joy."
+        },
+        {
+          "hanzi": "外面冷得我不想出门。",
+          "pinyin": "Wàimian lěng de wǒ bù xiǎng chū mén.",
+          "english": "It's so cold outside I don't want to go out."
+        },
+        {
+          "hanzi": "孩子笑得说不出话来。",
+          "pinyin": "Háizi xiào de shuō bu chū huà lai.",
+          "english": "The child laughed so hard she couldn't speak."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "形容词 / 动词 + 得",
+          "补语 Complement"
+        ],
+        "rows": [
+          [
+            "他",
+            "忙得",
+            "没有时间吃饭"
+          ],
+          [
+            "她",
+            "高兴得",
+            "跳了起来"
+          ],
+          [
+            "外面",
+            "冷得",
+            "我不想出门"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_16_g_aa",
+      "number": 3,
+      "title": {
+        "hanzi": "单音节形容词重叠：AA的",
+        "english": "Doubled Adjectives: AA的"
+      },
+      "explanation": {
+        "hanzi": "一个字的形容词可以重叠，说成\"AA的\"，用来说人或者东西的样子，有\"很\"的意思，说起来很生动，常常带着喜欢的感情。重叠以后前面不能再用\"很\"。",
+        "english": "A one-syllable adjective can be doubled and followed by 的 to paint a vivid picture of how someone or something looks: 小小的鼻子 \"a tiny little nose\", 红红的苹果 \"nice red apples\". The doubling already means \"very\", so don't add 很 (not 很红红的). It often sounds warm and affectionate, which is why you hear it so much about children, food and pretty things. It can come before a noun (大大的眼睛) or at the end of the sentence as the description (她的眼睛大大的)."
+      },
+      "examples": [
+        {
+          "hanzi": "她的鼻子小小的，真可爱。",
+          "pinyin": "Tā de bízi xiǎoxiǎo de, zhēn kě'ài.",
+          "english": "She has a tiny little nose — so cute."
+        },
+        {
+          "hanzi": "我喜欢她长长的头发。",
+          "pinyin": "Wǒ xǐhuan tā chángcháng de tóufa.",
+          "english": "I love her long hair."
+        },
+        {
+          "hanzi": "这些苹果红红的，一定很甜。",
+          "pinyin": "Zhèxiē píngguǒ hónghóng de, yídìng hěn tián.",
+          "english": "These apples are so red — they must be sweet."
+        },
+        {
+          "hanzi": "孩子的手热热的，是不是发烧了？",
+          "pinyin": "Háizi de shǒu rèrè de, shì bu shì fā shāo le?",
+          "english": "The child's hands are really hot — has she got a fever?"
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "A",
+          "AA的",
+          "例子 Example"
+        ],
+        "rows": [
+          [
+            "小",
+            "小小的",
+            "小小的鼻子"
+          ],
+          [
+            "红",
+            "红红的",
+            "苹果红红的"
+          ],
+          [
+            "长",
+            "长长的",
+            "长长的头发"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据你的情况回答问题。",
+        "english": "Answer the questions about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你住在哪个城市？那个城市怎么样？",
+          "pinyin": "Nǐ zhù zài nǎge chéngshì? Nàge chéngshì zěnmeyàng?",
+          "english": "Which city do you live in? What's it like?"
+        },
+        {
+          "hanzi": "你最近忙不忙？忙的时候你几点睡觉？",
+          "pinyin": "Nǐ zuìjìn máng bu máng? Máng de shíhou nǐ jǐ diǎn shuì jiào?",
+          "english": "Have you been busy lately? When you're busy, what time do you go to bed?"
+        },
+        {
+          "hanzi": "你每天什么时候刷牙？",
+          "pinyin": "Nǐ měi tiān shénme shíhou shuā yá?",
+          "english": "When do you brush your teeth every day?"
+        },
+        {
+          "hanzi": "如果明天不上课，你想做什么？",
+          "pinyin": "Rúguǒ míngtiān bú shàng kè, nǐ xiǎng zuò shénme?",
+          "english": "If there were no class tomorrow, what would you like to do?"
+        },
+        {
+          "hanzi": "你多长时间检查一次身体？",
+          "pinyin": "Nǐ duō cháng shíjiān jiǎnchá yí cì shēntǐ?",
+          "english": "How often do you have a medical check-up?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"如果、认为、关系、可爱、别人、检查\"填空。",
+        "english": "Fill in the blanks with 如果, 认为, 关系, 可爱, 别人 or 检查."
+      },
+      "items": [
+        {
+          "hanzi": "____明天天气好，我们就去公园。",
+          "english": "If the weather's nice tomorrow, we'll go to the park.",
+          "blank": "如果"
+        },
+        {
+          "hanzi": "我____他说得很对。",
+          "english": "I think he's quite right.",
+          "blank": "认为"
+        },
+        {
+          "hanzi": "她跟同学的____很好。",
+          "english": "She gets on very well with her classmates.",
+          "blank": "关系"
+        },
+        {
+          "hanzi": "这个孩子长得真____！",
+          "english": "This child is so cute!",
+          "blank": "可爱"
+        },
+        {
+          "hanzi": "不要只想自己，也要想想____。",
+          "english": "Don't just think about yourself — think about other people too.",
+          "blank": "别人"
+        },
+        {
+          "hanzi": "写完作业以后，你再____一下。",
+          "english": "When you've finished your homework, check it over.",
+          "blank": "检查"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "你怎么不说话？ — 我忙了一天，一句话也不想说。",
+          "pinyin": "Nǐ zěnme bù shuō huà? — Wǒ mángle yì tiān, yí jù huà yě bù xiǎng shuō.",
+          "english": "Why aren't you talking? — I've been busy all day; I don't want to say a word."
+        },
+        {
+          "hanzi": "她女儿长得怎么样？ — 眼睛大大的，很可爱。",
+          "pinyin": "Tā nǚ'ér zhǎng de zěnmeyàng? — Yǎnjing dàdà de, hěn kě'ài.",
+          "english": "What does her daughter look like? — She's got big eyes. Very cute."
+        },
+        {
+          "hanzi": "你多高？ — 一米七五。",
+          "pinyin": "Nǐ duō gāo? — Yì mǐ qī wǔ.",
+          "english": "How tall are you? — 1.75 metres."
+        },
+        {
+          "hanzi": "明天下雨的话，你还去吗？ — 下雨的话，我就不去了。",
+          "pinyin": "Míngtiān xià yǔ dehuà, nǐ hái qù ma? — Xià yǔ dehuà, wǒ jiù bú qù le.",
+          "english": "If it rains tomorrow, are you still going? — If it rains, I won't go."
+        },
+        {
+          "hanzi": "你的帽子真漂亮！在哪儿买的？ — 在学校旁边的商店。",
+          "pinyin": "Nǐ de màozi zhēn piàoliang! Zài nǎr mǎi de? — Zài xuéxiào pángbiān de shāngdiàn.",
+          "english": "Your hat's lovely! Where did you buy it? — At the shop next to the school."
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk3_16_c_zi",
+        "hanzi": "自",
+        "pinyin": "zì",
+        "meaning": "self; originally \"nose\"",
+        "etymology": "An early picture of a nose seen from the front. When Chinese people mean \"me\", they point to their nose, so the character came to mean \"self\" (自己). To write \"nose\" again, a sound part was added underneath: 鼻 (鼻子) still has 自 on top.",
+        "strokeCount": 6
+      },
+      {
+        "id": "hsk3_16_c_mi",
+        "hanzi": "米",
+        "pinyin": "mǐ",
+        "meaning": "rice; metre",
+        "etymology": "Grains of rice scattered around a cross-shaped stalk. Its sound mǐ was also borrowed for the French mètre, so 米 is the metre too: 一米七 \"1.7 m\". As a component it appears in grain and food words such as 粉 (flour) and 糖 (sugar).",
+        "strokeCount": 6
+      },
+      {
+        "id": "hsk3_16_c_pi",
+        "hanzi": "皮",
+        "pinyin": "pí",
+        "meaning": "skin, leather",
+        "etymology": "A hand (又, at the lower right) pulling the hide off an animal. It means skin and leather, and the outer layer of things: 皮鞋 (leather shoes), 香蕉皮 (banana peel).",
+        "strokeCount": 5
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "巾",
+        "pinyin": "jīn zì páng",
+        "english": "cloth, towel (related to fabric and things made of it)",
+        "examples": [
+          "帽 mào (hat; 帽子)",
+          "带 dài (belt; to bring)",
+          "常 cháng (often)",
+          "市 shì (market; 城市 city)"
+        ]
+      },
+      {
+        "hanzi": "土",
+        "pinyin": "tí tǔ páng",
+        "english": "earth (on the left it is written 土 with a rising last stroke; related to soil, places and buildings)",
+        "examples": [
+          "城 chéng (city wall; 城市 city)",
+          "地 dì (ground, place)",
+          "块 kuài (lump; yuan)",
+          "场 chǎng (open ground; 机场 airport)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，说说人的样子和每天的生活。",
+      "english": "In pairs, describe how people look and talk about daily routines."
+    },
+    "activities": [
+      "Who is it?: describe a classmate or a famous person with AA的 (头发长长的、眼睛大大的), height (一米……) and weight (……公斤). The others guess who it is.",
+      "So … that …: finish the sentence in as many ways as you can — 我忙得……, 我高兴得……, 外面冷得…… — and act each one out for your partner.",
+      "If … chain: take turns building a chain with 如果……就……: 如果明天不上课，我就去……；如果去……，我就……",
+      "Check-up: one partner is a doctor, the other a worn-out office worker. The doctor asks about sleep, food, brushing teeth and exercise (我给你检查一下), then gives advice with 如果……就……."
+    ]
+  },
+  "saying": {
+    "hanzi": "身体是革命的本钱",
+    "pinyin": "Shēntǐ shì gémìng de běnqián",
+    "english": "Your body is the capital of the revolution.",
+    "meaning": "It began as a political slogan in the mid-twentieth century, but today it simply means \"your health is what everything else is built on\". Parents say it to children who study until midnight, and friends say it to friends who keep working overtime: without a healthy body you can't do anything else, so eat, sleep and rest properly. It's usually said with a smile, but the advice is meant seriously."
+  }
+}

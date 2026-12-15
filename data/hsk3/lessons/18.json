@@ -1,0 +1,754 @@
+{
+  "id": "hsk3-18",
+  "level": 3,
+  "number": 18,
+  "title": {
+    "hanzi": "关于熊猫的故事",
+    "pinyin": "Guānyú xióngmāo de gùshi",
+    "english": "A story about pandas"
+  },
+  "theme": "Animals & Nature",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "动物园",
+        "pinyin": "dòngwùyuán",
+        "english": "zoo"
+      },
+      {
+        "hanzi": "一只熊猫",
+        "pinyin": "yì zhī xióngmāo",
+        "english": "a panda"
+      },
+      {
+        "hanzi": "很有名",
+        "pinyin": "hěn yǒumíng",
+        "english": "very famous"
+      },
+      {
+        "hanzi": "关于熊猫的书",
+        "pinyin": "guānyú xióngmāo de shū",
+        "english": "a book about pandas"
+      },
+      {
+        "hanzi": "一万",
+        "pinyin": "yíwàn",
+        "english": "ten thousand"
+      },
+      {
+        "hanzi": "小狗的嘴",
+        "pinyin": "xiǎo gǒu de zuǐ",
+        "english": "the puppy's mouth"
+      },
+      {
+        "hanzi": "我同意",
+        "pinyin": "wǒ tóngyì",
+        "english": "I agree"
+      },
+      {
+        "hanzi": "很奇怪",
+        "pinyin": "hěn qíguài",
+        "english": "very strange"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "在动物园",
+        "english": "At the zoo"
+      },
+      "audioRef": "18-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，这个动物园很有名。你看，那边有两只熊猫！",
+          "pinyin": "Ānnà, zhège dòngwùyuán hěn yǒumíng. Nǐ kàn, nàbiān yǒu liǎng zhī xióngmāo!",
+          "english": "Anna, this zoo is famous. Look, there are two pandas over there!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "王明，它们真可爱！它们在做什么呢？",
+          "pinyin": "Wáng Míng, tāmen zhēn kě'ài! Tāmen zài zuò shénme ne?",
+          "english": "Wang Ming, they're so cute! What are they doing?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "大的在睡觉，小的在吃东西。",
+          "pinyin": "Dà de zài shuì jiào, xiǎo de zài chī dōngxi.",
+          "english": "The big one is sleeping and the little one is eating."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "你看那只小的，嘴上都是吃的，像个孩子一样。",
+          "pinyin": "Nǐ kàn nà zhī xiǎo de, zuǐ shang dōu shì chī de, xiàng ge háizi yíyàng.",
+          "english": "Look at the little one — its mouth is covered in food, just like a child."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "熊猫是很多人最喜欢的动物。",
+          "pinyin": "Xióngmāo shì hěn duō rén zuì xǐhuan de dòngwù.",
+          "english": "Pandas are lots of people's favorite animal."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我以前很少有机会看到熊猫。以后只要有时间，我就来这儿！",
+          "pinyin": "Wǒ yǐqián hěn shǎo yǒu jīhuì kàndào xióngmāo. Yǐhòu zhǐyào yǒu shíjiān, wǒ jiù lái zhèr!",
+          "english": "I rarely had the chance to see pandas before. From now on, as long as I have time, I'll come here!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_18_dongwu",
+          "hanzi": "动物",
+          "pinyin": "dòngwù",
+          "pos": "n.",
+          "english": "animal"
+        },
+        {
+          "id": "hsk3_18_youming",
+          "hanzi": "有名",
+          "pinyin": "yǒumíng",
+          "pos": "adj.",
+          "english": "famous"
+        },
+        {
+          "id": "hsk3_18_zhi",
+          "hanzi": "只",
+          "pinyin": "zhī",
+          "pos": "m.",
+          "english": "used for certain animals"
+        },
+        {
+          "id": "hsk3_18_zui",
+          "hanzi": "嘴",
+          "pinyin": "zuǐ",
+          "pos": "n.",
+          "english": "mouth"
+        },
+        {
+          "id": "hsk3_18_jihui",
+          "hanzi": "机会",
+          "pinyin": "jīhuì",
+          "pos": "n.",
+          "english": "opportunity, chance"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_18_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        },
+        {
+          "id": "hsk3_18_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "一本关于熊猫的书",
+        "english": "A book about pandas"
+      },
+      "audioRef": "18-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "小美，你在看什么书？",
+          "pinyin": "Xiǎoměi, nǐ zài kàn shénme shū?",
+          "english": "Xiaomei, what are you reading?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "一本关于熊猫的书。马克，你知道吗？熊猫是一种很特别的动物，只生活在我们国家。",
+          "pinyin": "Yì běn guānyú xióngmāo de shū. Mǎkè, nǐ zhīdào ma? Xióngmāo shì yì zhǒng hěn tèbié de dòngwù, zhǐ shēnghuó zài wǒmen guójiā.",
+          "english": "A book about pandas. Did you know, Mark? Pandas are a very special kind of animal — they only live in our country."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "现在一共有多少只熊猫？",
+          "pinyin": "Xiànzài yígòng yǒu duōshao zhī xióngmāo?",
+          "english": "How many pandas are there altogether now?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "书上说，山里的熊猫有一千多只。可是每年来看熊猫的人有好几百万！",
+          "pinyin": "Shū shang shuō, shān li de xióngmāo yǒu yìqiān duō zhī. Kěshì měi nián lái kàn xióngmāo de rén yǒu hǎo jǐ bǎi wàn!",
+          "english": "The book says there are a little over a thousand pandas in the mountains. But several million people come to see pandas every year!"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "熊猫有什么特点？",
+          "pinyin": "Xióngmāo yǒu shénme tèdiǎn?",
+          "english": "What are pandas like? What's special about them?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "它们一天差不多有一半的时间在吃东西，别的时间都在睡觉。",
+          "pinyin": "Tāmen yì tiān chàbuduō yǒu yíbàn de shíjiān zài chī dōngxi, bié de shíjiān dōu zài shuì jiào.",
+          "english": "They spend about half of every day eating, and the rest of the time sleeping."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这样的生活真舒服！我也想当熊猫。",
+          "pinyin": "Zhèyàng de shēnghuó zhēn shūfu! Wǒ yě xiǎng dāng xióngmāo.",
+          "english": "What a comfortable life! I want to be a panda too."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_18_guanyu",
+          "hanzi": "关于",
+          "pinyin": "guānyú",
+          "pos": "prep.",
+          "english": "about, regarding"
+        },
+        {
+          "id": "hsk3_18_zhong",
+          "hanzi": "种",
+          "pinyin": "zhǒng",
+          "pos": "m.",
+          "english": "kind, type"
+        },
+        {
+          "id": "hsk3_18_guojia",
+          "hanzi": "国家",
+          "pinyin": "guójiā",
+          "pos": "n.",
+          "english": "country, nation"
+        },
+        {
+          "id": "hsk3_18_wan",
+          "hanzi": "万",
+          "pinyin": "wàn",
+          "pos": "num.",
+          "english": "ten thousand"
+        },
+        {
+          "id": "hsk3_18_tedian",
+          "hanzi": "特点",
+          "pinyin": "tèdiǎn",
+          "pos": "n.",
+          "english": "feature, characteristic"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_18_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        },
+        {
+          "id": "hsk3_18_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "上课",
+        "english": "In class"
+      },
+      "audioRef": "18-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "今天我们学习\"不但……而且……\"。马克，你能用它说一个句子吗？",
+          "pinyin": "Jīntiān wǒmen xuéxí \"búdàn……érqiě……\". Mǎkè, nǐ néng yòng tā shuō yí ge jùzi ma?",
+          "english": "Today we're learning 不但……而且……. Mark, can you make a sentence with it?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "刘老师，熊猫不但很可爱，而且很聪明。",
+          "pinyin": "Liú lǎoshī, xióngmāo búdàn hěn kě'ài, érqiě hěn cōngming.",
+          "english": "Teacher Liu: pandas are not only cute, but also clever."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "很好！你怎么知道熊猫很聪明？",
+          "pinyin": "Hěn hǎo! Nǐ zěnme zhīdào xióngmāo hěn cōngming?",
+          "english": "Very good! How do you know pandas are clever?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我昨天看了一段关于熊猫的节目。一只熊猫自己把门打开了！",
+          "pinyin": "Wǒ zuótiān kànle yí duàn guānyú xióngmāo de jiémù. Yì zhī xióngmāo zìjǐ bǎ mén dǎkāi le!",
+          "english": "Yesterday I watched a clip of a programme about pandas. A panda opened a door all by itself!"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "真的吗？我不太相信。",
+          "pinyin": "Zhēn de ma? Wǒ bú tài xiāngxìn.",
+          "english": "Really? I don't quite believe it."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是真的！它慢慢地走到门口，用手开了门，然后高兴地走了出去。",
+          "pinyin": "Shì zhēn de! Tā mànmàn de zǒudào ménkǒu, yòng shǒu kāile mén, ránhòu gāoxìng de zǒule chūqu.",
+          "english": "It's true! It walked slowly to the door, opened it with its paw, and then happily walked out."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "看来熊猫不但聪明，而且很有办法！",
+          "pinyin": "Kànlái xióngmāo búdàn cōngming, érqiě hěn yǒu bànfǎ!",
+          "english": "So pandas are not only clever, they're resourceful too!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_18_budan_erqie",
+          "hanzi": "不但……而且……",
+          "pinyin": "búdàn…érqiě…",
+          "pos": "conj.",
+          "english": "not only… but also…"
+        },
+        {
+          "id": "hsk3_18_duan",
+          "hanzi": "段",
+          "pinyin": "duàn",
+          "pos": "m.",
+          "english": "used for sections or periods"
+        },
+        {
+          "id": "hsk3_18_xiangxin",
+          "hanzi": "相信",
+          "pinyin": "xiāngxìn",
+          "pos": "v.",
+          "english": "to believe, to trust"
+        },
+        {
+          "id": "hsk3_18_de",
+          "hanzi": "地",
+          "pinyin": "de",
+          "pos": "part.",
+          "english": "links an adverbial to the verb it modifies"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_18_pn_liulaoshi",
+          "hanzi": "刘老师",
+          "pinyin": "Liú lǎoshī",
+          "english": "Teacher Liu"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "王明的日记：他们同意了",
+        "english": "Wang Ming's diary: they said yes"
+      },
+      "audioRef": "18-4",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "我从小就喜欢动物，最喜欢的是熊猫。",
+          "pinyin": "Wǒ cóng xiǎo jiù xǐhuan dòngwù, zuì xǐhuan de shì xióngmāo.",
+          "english": "I've loved animals since I was little, and my favorite is the panda."
+        },
+        {
+          "speaker": "",
+          "hanzi": "上个星期，动物园要找几个人周末去帮忙照顾熊猫。我觉得这是一个很好的机会。",
+          "pinyin": "Shàng ge xīngqī, dòngwùyuán yào zhǎo jǐ ge rén zhōumò qù bāngmáng zhàogù xióngmāo. Wǒ juéde zhè shì yí ge hěn hǎo de jīhuì.",
+          "english": "Last week the zoo was looking for a few people to help look after the pandas at weekends. I thought it was a great opportunity."
+        },
+        {
+          "speaker": "",
+          "hanzi": "可是爸爸妈妈不同意，他们认为我应该在家好好学习。",
+          "pinyin": "Kěshì bàba māma bù tóngyì, tāmen rènwéi wǒ yīnggāi zài jiā hǎohǎo xuéxí.",
+          "english": "But Mom and Dad didn't agree. They thought I should stay home and study hard."
+        },
+        {
+          "speaker": "",
+          "hanzi": "我向他们说了我的想法：只要我不影响学习，周末就可以去。",
+          "pinyin": "Wǒ xiàng tāmen shuōle wǒ de xiǎngfǎ: zhǐyào wǒ bù yǐngxiǎng xuéxí, zhōumò jiù kěyǐ qù.",
+          "english": "I explained my idea to them: as long as it doesn't affect my studies, I can go at weekends."
+        },
+        {
+          "speaker": "",
+          "hanzi": "奇怪的是，他们听了以后一句话也没说。可是我相信，他们最后会同意的。",
+          "pinyin": "Qíguài de shì, tāmen tīngle yǐhòu yí jù huà yě méi shuō. Kěshì wǒ xiāngxìn, tāmen zuìhòu huì tóngyì de.",
+          "english": "The strange thing was, after they heard it they didn't say a word. But I believed they would agree in the end."
+        },
+        {
+          "speaker": "",
+          "hanzi": "今天早上，妈妈笑着对我说：\"去吧，我们同意了！\"",
+          "pinyin": "Jīntiān zǎoshang, māma xiàozhe duì wǒ shuō: \"Qù ba, wǒmen tóngyì le!\"",
+          "english": "This morning Mom smiled and said to me, \"Go on, we agree!\""
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_18_xiang",
+          "hanzi": "向",
+          "pinyin": "xiàng",
+          "pos": "prep.",
+          "english": "towards; to (someone)"
+        },
+        {
+          "id": "hsk3_18_tongyi",
+          "hanzi": "同意",
+          "pinyin": "tóngyì",
+          "pos": "v.",
+          "english": "to agree"
+        },
+        {
+          "id": "hsk3_18_qiguai",
+          "hanzi": "奇怪",
+          "pinyin": "qíguài",
+          "pos": "adj.",
+          "english": "strange, odd"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk3_18_g_zhiyao_jiu",
+      "number": 1,
+      "title": {
+        "hanzi": "只要……就……",
+        "english": "As Long As …, Then …: 只要……就……"
+      },
+      "explanation": {
+        "hanzi": "\"只要\"后面说一个条件，\"就\"后面说结果：有了这个条件，就一定会有这个结果，不需要别的条件。\"只要\"可以放在主语前面，也可以放在主语后面；\"就\"要放在后一个小句的主语后面、动词前面。",
+        "english": "只要 introduces a condition that is enough on its own; 就 introduces the result that follows. The idea is \"this one thing is all it takes\": 只要有时间，我就来 \"as long as I have time, I'll come\". 只要 can go before or after the subject of the first clause, but 就 always sits right before the verb of the second clause, after its subject: 只要你同意，我们就去 (not *就我们去). Think of it as a low bar: meet it and the result follows."
+      },
+      "examples": [
+        {
+          "hanzi": "只要有时间，我就来看熊猫。",
+          "pinyin": "Zhǐyào yǒu shíjiān, wǒ jiù lái kàn xióngmāo.",
+          "english": "As long as I have time, I'll come and see the pandas."
+        },
+        {
+          "hanzi": "只要你同意，我们明天就去。",
+          "pinyin": "Zhǐyào nǐ tóngyì, wǒmen míngtiān jiù qù.",
+          "english": "As long as you agree, we'll go tomorrow."
+        },
+        {
+          "hanzi": "只要天气好，我们就去公园走走。",
+          "pinyin": "Zhǐyào tiānqì hǎo, wǒmen jiù qù gōngyuán zǒuzou.",
+          "english": "As long as the weather's good, we'll go for a walk in the park."
+        },
+        {
+          "hanzi": "你只要每天练习，汉语就会越来越好。",
+          "pinyin": "Nǐ zhǐyào měi tiān liànxí, Hànyǔ jiù huì yuè lái yuè hǎo.",
+          "english": "As long as you practise every day, your Chinese will keep getting better."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "只要",
+          "条件 Condition",
+          "(主语)",
+          "就",
+          "结果 Result"
+        ],
+        "rows": [
+          [
+            "只要",
+            "有时间",
+            "我",
+            "就",
+            "来看熊猫"
+          ],
+          [
+            "只要",
+            "你同意",
+            "我们",
+            "就",
+            "去"
+          ],
+          [
+            "只要",
+            "天气好",
+            "我们",
+            "就",
+            "去公园"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_18_g_guanyu",
+      "number": 2,
+      "title": {
+        "hanzi": "介词\"关于\"",
+        "english": "The Preposition 关于 \"About\""
+      },
+      "explanation": {
+        "hanzi": "\"关于\"后面是一个名词或者一件事，说明话题是什么。\"关于……\"常常和\"的\"一起放在名词前面，比如\"关于熊猫的书\"；也可以放在句子最前面，比如\"关于这件事，我们明天再说\"。\"关于……\"不能放在主语后面。",
+        "english": "关于 means \"about, on the subject of\" and introduces a topic. It is used in two ways. (1) With 的 before a noun, to say what something is about: 关于熊猫的书 \"a book about pandas\", 关于中国历史的节目 \"a programme on Chinese history\". (2) At the very start of a sentence, to announce the topic: 关于这个问题，我们明天再说 \"As for this question, let's talk about it tomorrow\". Unlike 对, a 关于 phrase never comes after the subject: say 关于这件事，我不知道, not *我关于这件事不知道."
+      },
+      "examples": [
+        {
+          "hanzi": "这是一本关于熊猫的书。",
+          "pinyin": "Zhè shì yì běn guānyú xióngmāo de shū.",
+          "english": "This is a book about pandas."
+        },
+        {
+          "hanzi": "我看了一个关于中国历史的节目。",
+          "pinyin": "Wǒ kànle yí ge guānyú Zhōngguó lìshǐ de jiémù.",
+          "english": "I watched a programme about Chinese history."
+        },
+        {
+          "hanzi": "关于这个问题，我们明天再说吧。",
+          "pinyin": "Guānyú zhège wèntí, wǒmen míngtiān zài shuō ba.",
+          "english": "As for this question, let's talk about it tomorrow."
+        },
+        {
+          "hanzi": "关于去哪儿旅游，大家的想法不一样。",
+          "pinyin": "Guānyú qù nǎr lǚyóu, dàjiā de xiǎngfǎ bù yíyàng.",
+          "english": "When it comes to where to travel, everyone has a different idea."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "关于＋话题 Topic",
+          "的",
+          "名词 Noun / 句子 Sentence"
+        ],
+        "rows": [
+          [
+            "关于熊猫",
+            "的",
+            "书"
+          ],
+          [
+            "关于中国历史",
+            "的",
+            "节目"
+          ],
+          [
+            "关于这个问题，",
+            "",
+            "我们明天再说"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据你的情况回答问题。",
+        "english": "Answer the questions about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你最喜欢什么动物？为什么？",
+          "pinyin": "Nǐ zuì xǐhuan shénme dòngwù? Wèi shénme?",
+          "english": "What's your favorite animal? Why?"
+        },
+        {
+          "hanzi": "你们国家有什么有名的动物？",
+          "pinyin": "Nǐmen guójiā yǒu shénme yǒumíng de dòngwù?",
+          "english": "What famous animals does your country have?"
+        },
+        {
+          "hanzi": "你看过关于动物的节目吗？",
+          "pinyin": "Nǐ kànguo guānyú dòngwù de jiémù ma?",
+          "english": "Have you ever watched a programme about animals?"
+        },
+        {
+          "hanzi": "只要有时间，你就会做什么？",
+          "pinyin": "Zhǐyào yǒu shíjiān, nǐ jiù huì zuò shénme?",
+          "english": "What do you always do as long as you have time?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"有名、相信、机会、奇怪、关于、向\"填空。",
+        "english": "Fill in the blanks with 有名, 相信, 机会, 奇怪, 关于 or 向."
+      },
+      "items": [
+        {
+          "hanzi": "这家饭馆很____，很多人来这儿吃饭。",
+          "english": "This restaurant is famous; lots of people come here to eat.",
+          "blank": "有名"
+        },
+        {
+          "hanzi": "他说的话，我不太____。",
+          "english": "I don't really believe what he said.",
+          "blank": "相信"
+        },
+        {
+          "hanzi": "我很想去中国留学，希望能有这个____。",
+          "english": "I'd love to study in China and hope I get the chance.",
+          "blank": "机会"
+        },
+        {
+          "hanzi": "他每天都来，今天没来上课，真____。",
+          "english": "He comes every day, so it's strange that he wasn't in class today.",
+          "blank": "奇怪"
+        },
+        {
+          "hanzi": "我想买一本____中国历史的书。",
+          "english": "I want to buy a book about Chinese history.",
+          "blank": "关于"
+        },
+        {
+          "hanzi": "他笑着____我走过来。",
+          "english": "He walked towards me with a smile.",
+          "blank": "向"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "你同意吗？ — 同意，就这样吧。",
+          "pinyin": "Nǐ tóngyì ma? — Tóngyì, jiù zhèyàng ba.",
+          "english": "Do you agree? — Yes, let's do it that way."
+        },
+        {
+          "hanzi": "熊猫有什么特点？ — 它们很喜欢睡觉。",
+          "pinyin": "Xióngmāo yǒu shénme tèdiǎn? — Tāmen hěn xǐhuan shuì jiào.",
+          "english": "What's special about pandas? — They love sleeping."
+        },
+        {
+          "hanzi": "你什么时候来看我？ — 只要有时间，我就去。",
+          "pinyin": "Nǐ shénme shíhou lái kàn wǒ? — Zhǐyào yǒu shíjiān, wǒ jiù qù.",
+          "english": "When will you come and see me? — As soon as I have time, I'll come."
+        },
+        {
+          "hanzi": "这是什么书？ — 一本关于动物的书。",
+          "pinyin": "Zhè shì shénme shū? — Yì běn guānyú dòngwù de shū.",
+          "english": "What book is this? — A book about animals."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"不但、而且、只要、就\"填空。",
+        "english": "Fill in the blanks with 不但, 而且, 只要 or 就."
+      },
+      "items": [
+        {
+          "hanzi": "这个动物园不但很大，____动物也很多。",
+          "english": "This zoo is not only big, it also has lots of animals.",
+          "blank": "而且"
+        },
+        {
+          "hanzi": "____你相信我，我就能做好。",
+          "english": "As long as you trust me, I can do it well.",
+          "blank": "只要"
+        },
+        {
+          "hanzi": "他____会说汉语，而且会写很多汉字。",
+          "english": "He can not only speak Chinese, he can also write lots of characters.",
+          "blank": "不但"
+        },
+        {
+          "hanzi": "只要不下雨，我们____去爬山。",
+          "english": "As long as it doesn't rain, we'll go hiking.",
+          "blank": "就"
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk3_18_c_quan",
+        "hanzi": "犬",
+        "pinyin": "quǎn",
+        "meaning": "dog",
+        "etymology": "An old drawing of a dog standing on its hind legs, with its tail curled up; the dot is what is left of an ear. On the left of a character it becomes 犭 and points to animals: 猫 (cat; 熊猫 panda) and 狗 (dog).",
+        "strokeCount": 4
+      },
+      {
+        "id": "hsk3_18_c_niu",
+        "hanzi": "牛",
+        "pinyin": "niú",
+        "meaning": "ox, cow",
+        "etymology": "The head of an ox seen from the front, with two horns curving up. Oxen were the most important farm animals, so 牛 on the left (narrowed to 牜) appears in 物 (thing; 动物 animal) and 特 (special).",
+        "strokeCount": 4
+      },
+      {
+        "id": "hsk3_18_c_er",
+        "hanzi": "而",
+        "pinyin": "ér",
+        "meaning": "and, but (a linking word)",
+        "etymology": "The oldest form showed a beard hanging under a chin. The word for \"beard\" sounded like a common linking word, so the character was borrowed for that, and the old meaning was forgotten. Today it appears in 而且 (moreover).",
+        "strokeCount": 6
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "牜",
+        "pinyin": "niú zì páng",
+        "english": "ox (on the left; related to animals and things)",
+        "examples": [
+          "物 wù (thing; 动物 animal)",
+          "特 tè (special; 特点 feature)"
+        ]
+      },
+      {
+        "hanzi": "口",
+        "pinyin": "kǒu zì páng",
+        "english": "mouth (on the left; related to eating, speaking and sounds)",
+        "examples": [
+          "嘴 zuǐ (mouth)",
+          "吃 chī (to eat)",
+          "喝 hē (to drink)",
+          "叫 jiào (to call)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，说说你喜欢的动物。",
+      "english": "In pairs, talk about animals you like."
+    },
+    "activities": [
+      "Animal guessing game: describe an animal's 特点 (its mouth, size, what it eats) without saying its name. Your partner guesses which 动物 it is.",
+      "Not only… but also…: take turns praising a person, a city or an animal with 不但……而且…… (熊猫不但可爱，而且很聪明). Each sentence must add a new idea.",
+      "Making a deal: one partner wants to do something (keep a pet, travel, take a weekend job); the other sets conditions with 只要……就…… until you both say 我同意.",
+      "Book club: tell your partner about a book or programme you liked, starting with 这是一本关于……的书. Your partner says whether they 相信 the story and why."
+    ]
+  },
+  "saying": {
+    "hanzi": "画蛇添足",
+    "pinyin": "Huà shé tiān zú",
+    "english": "Drawing a snake and adding feet.",
+    "meaning": "An old story tells of a drawing race: the first person to finish a snake would win a jug of wine. One man finished early and, feeling proud, started adding feet to his snake. While he was busy, someone else finished — and since snakes have no feet, the wine went to the other man. The saying describes ruining something that was already good by doing too much, and is used to warn someone that an extra step is unnecessary."
+  }
+}

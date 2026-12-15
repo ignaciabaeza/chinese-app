@@ -1,0 +1,993 @@
+{
+  "id": "hsk4-11",
+  "level": 4,
+  "number": 11,
+  "title": {
+    "hanzi": "读书好，读好书，好读书",
+    "pinyin": "Dú shū hǎo, dú hǎo shū, hào dú shū",
+    "english": "Reading is good; read good books, love reading"
+  },
+  "theme": "Reading",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "看杂志",
+        "pinyin": "kàn zázhì",
+        "english": "to read a magazine"
+      },
+      {
+        "hanzi": "一篇文章",
+        "pinyin": "yì piān wénzhāng",
+        "english": "an article"
+      },
+      {
+        "hanzi": "说得很流利",
+        "pinyin": "shuō de hěn liúlì",
+        "english": "to speak fluently"
+      },
+      {
+        "hanzi": "阅读习惯",
+        "pinyin": "yuèdú xíguàn",
+        "english": "reading habits"
+      },
+      {
+        "hanzi": "著名的作家",
+        "pinyin": "zhùmíng de zuòjiā",
+        "english": "a famous writer"
+      },
+      {
+        "hanzi": "用词语填空",
+        "pinyin": "yòng cíyǔ tián kòng",
+        "english": "to fill in the blanks with words"
+      },
+      {
+        "hanzi": "第十页",
+        "pinyin": "dì shí yè",
+        "english": "page ten"
+      },
+      {
+        "hanzi": "在客厅里看书",
+        "pinyin": "zài kètīng li kàn shū",
+        "english": "to read in the living room"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "语法作业",
+        "english": "Grammar homework"
+      },
+      "audioRef": "11-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，你能帮我看看这个作业吗？我做了一个小时，连一半都没做完。",
+          "pinyin": "Ānnà, nǐ néng bāng wǒ kànkan zhège zuòyè ma? Wǒ zuòle yí ge xiǎoshí, lián yíbàn dōu méi zuòwán.",
+          "english": "Anna, could you look at this homework for me? I've been at it for an hour and haven't even finished half."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "马克，别着急。是什么作业？",
+          "pinyin": "Mǎkè, bié zháojí. Shì shénme zuòyè?",
+          "english": "Don't panic, Mark. What homework is it?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "第一个练习是用这些词语填空，第二个练习是把词语排成句子。",
+          "pinyin": "Dì yī ge liànxí shì yòng zhèxiē cíyǔ tián kòng, dì èr ge liànxí shì bǎ cíyǔ páichéng jùzi.",
+          "english": "The first exercise is filling in the blanks with these words, and the second is putting words in order to make sentences."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "填空不难。你先读懂句子的意思，再想想用哪个词语最准确。",
+          "pinyin": "Tián kòng bù nán. Nǐ xiān dúdǒng jùzi de yìsi, zài xiǎngxiang yòng nǎge cíyǔ zuì zhǔnquè.",
+          "english": "Filling in blanks isn't hard. First understand what the sentence means, then think about which word fits most precisely."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "可是有几个词语我不认识，只能猜。",
+          "pinyin": "Kěshì yǒu jǐ ge cíyǔ wǒ bú rènshi, zhǐ néng cāi.",
+          "english": "But there are a few words I don't know, so I can only guess."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "猜也是一个好办法。你可以根据前后的句子猜意思，然后再查词典。",
+          "pinyin": "Cāi yě shì yí ge hǎo bànfǎ. Nǐ kěyǐ gēnjù qiánhòu de jùzi cāi yìsi, ránhòu zài chá cídiǎn.",
+          "english": "Guessing is a good method too. You can guess the meaning from the sentences around it, then check the dictionary."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那排顺序呢？这个语法我总是不明白。",
+          "pinyin": "Nà pái shùnxù ne? Zhège yǔfǎ wǒ zǒngshì bù míngbai.",
+          "english": "What about putting words in order? I can never get this grammar straight."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "你先找到“谁”和“做什么”，再放别的词语，顺序就清楚了。",
+          "pinyin": "Nǐ xiān zhǎodào “shéi” hé “zuò shénme”, zài fàng bié de cíyǔ, shùnxù jiù qīngchu le.",
+          "english": "First find \"who\" and \"does what\", then put the other words in, and the order becomes clear."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "原来是这样！谢谢你，这次我一定能做对。",
+          "pinyin": "Yuánlái shì zhèyàng! Xièxie nǐ, zhè cì wǒ yídìng néng zuòduì.",
+          "english": "So that's how it works! Thanks — this time I'll definitely get it right."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_11_tiankong",
+          "hanzi": "填空",
+          "pinyin": "tián kòng",
+          "pos": "v.",
+          "english": "to fill in a blank"
+        },
+        {
+          "id": "hsk4_11_ciyu",
+          "hanzi": "词语",
+          "pinyin": "cíyǔ",
+          "pos": "n.",
+          "english": "word, expression"
+        },
+        {
+          "id": "hsk4_11_zhunque",
+          "hanzi": "准确",
+          "pinyin": "zhǔnquè",
+          "pos": "adj.",
+          "english": "accurate, precise"
+        },
+        {
+          "id": "hsk4_11_cai",
+          "hanzi": "猜",
+          "pinyin": "cāi",
+          "pos": "v.",
+          "english": "to guess"
+        },
+        {
+          "id": "hsk4_11_shunxu",
+          "hanzi": "顺序",
+          "pinyin": "shùnxù",
+          "pos": "n.",
+          "english": "order, sequence"
+        },
+        {
+          "id": "hsk4_11_yufa",
+          "hanzi": "语法",
+          "pinyin": "yǔfǎ",
+          "pos": "n.",
+          "english": "grammar"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_11_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        },
+        {
+          "id": "hsk4_11_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "客厅里的杂志",
+        "english": "The magazines in the living room"
+      },
+      "audioRef": "11-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，你家客厅里怎么有这么多杂志？",
+          "pinyin": "Wáng Míng, nǐ jiā kètīng li zěnme yǒu zhème duō zázhì?",
+          "english": "Wang Ming, why are there so many magazines in your living room?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "都是我爸爸的。他特别爱看杂志，每个月都要买好几本。",
+          "pinyin": "Dōu shì wǒ bàba de. Tā tèbié ài kàn zázhì, měi ge yuè dōu yào mǎi hǎo jǐ běn.",
+          "english": "They're all my dad's. He loves magazines and buys quite a few every month."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这本旅游杂志看起来很有意思。",
+          "pinyin": "Zhè běn lǚyóu zázhì kàn qilai hěn yǒu yìsi.",
+          "english": "This travel magazine looks interesting."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "这本里有一篇文章特别精彩，写的是一个人骑自行车走了半个中国。",
+          "pinyin": "Zhè běn li yǒu yì piān wénzhāng tèbié jīngcǎi, xiě de shì yí ge rén qí zìxíngchē zǒule bàn ge Zhōngguó.",
+          "english": "There's a brilliant article in this one about a man who rode his bike across half of China."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "在第几页？我想看看。",
+          "pinyin": "Zài dì jǐ yè? Wǒ xiǎng kànkan.",
+          "english": "What page is it on? I'd like to have a look."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "第三十五页。我昨天晚上看的时候，连饭都忘了吃。",
+          "pinyin": "Dì sānshíwǔ yè. Wǒ zuótiān wǎnshang kàn de shíhou, lián fàn dōu wàngle chī.",
+          "english": "Page thirty-five. When I read it last night, I even forgot to eat."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "有这么精彩吗？那我能借回去看看吗？",
+          "pinyin": "Yǒu zhème jīngcǎi ma? Nà wǒ néng jiè huiqu kànkan ma?",
+          "english": "Is it really that good? Then can I borrow it and take it home?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "当然可以。不过看完了要还给我爸爸，他连一本都不想少。",
+          "pinyin": "Dāngrán kěyǐ. Búguò kànwánle yào huán gěi wǒ bàba, tā lián yì běn dōu bù xiǎng shǎo.",
+          "english": "Of course. But give it back to my dad when you've finished — he doesn't want to lose even one."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_11_keting",
+          "hanzi": "客厅",
+          "pinyin": "kètīng",
+          "pos": "n.",
+          "english": "living room"
+        },
+        {
+          "id": "hsk4_11_zazhi",
+          "hanzi": "杂志",
+          "pinyin": "zázhì",
+          "pos": "n.",
+          "english": "magazine"
+        },
+        {
+          "id": "hsk4_11_wenzhang",
+          "hanzi": "文章",
+          "pinyin": "wénzhāng",
+          "pos": "n.",
+          "english": "essay, article"
+        },
+        {
+          "id": "hsk4_11_jingcai",
+          "hanzi": "精彩",
+          "pinyin": "jīngcǎi",
+          "pos": "adj.",
+          "english": "wonderful, splendid"
+        },
+        {
+          "id": "hsk4_11_ye",
+          "hanzi": "页",
+          "pinyin": "yè",
+          "pos": "m.",
+          "english": "page"
+        },
+        {
+          "id": "hsk4_11_lian",
+          "hanzi": "连",
+          "pinyin": "lián",
+          "pos": "prep.",
+          "english": "even"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_11_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "怎么提高阅读水平",
+        "english": "How to read better"
+      },
+      "audioRef": "11-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "刘老师，我说汉语已经比较流利了，可是阅读还是很慢。",
+          "pinyin": "Liú lǎoshī, wǒ shuō Hànyǔ yǐjīng bǐjiào liúlì le, kěshì yuèdú háishi hěn màn.",
+          "english": "Ms. Liu, I speak Chinese fairly fluently now, but my reading is still very slow."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "安娜，阅读只能通过多读来提高。你平时每天读多长时间？",
+          "pinyin": "Ānnà, yuèdú zhǐ néng tōngguò duō dú lái tígāo. Nǐ píngshí měi tiān dú duō cháng shíjiān?",
+          "english": "Anna, the only way to improve your reading is to read a lot. How long do you usually read each day?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "说实话，只有考试以前才读。",
+          "pinyin": "Shuō shíhuà, zhǐyǒu kǎoshì yǐqián cái dú.",
+          "english": "To be honest, only before exams."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "这可不行。你得养成每天阅读的习惯，否则很难有进步。",
+          "pinyin": "Zhè kě bù xíng. Nǐ děi yǎngchéng měi tiān yuèdú de xíguàn, fǒuzé hěn nán yǒu jìnbù.",
+          "english": "That won't do. You need to get into the habit of reading every day, otherwise it's hard to make progress."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "可是读什么呢？课本太简单，报纸又太复杂了。",
+          "pinyin": "Kěshì dú shénme ne? Kèběn tài jiǎndān, bàozhǐ yòu tài fùzá le.",
+          "english": "But what should I read? The textbook is too easy, and newspapers are too complicated."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "可以先读一些短的故事，觉得容易了，再慢慢增加难度。",
+          "pinyin": "Kěyǐ xiān dú yìxiē duǎn de gùshi, juéde róngyì le, zài mànmàn zēngjiā nándù.",
+          "english": "You could start with some short stories, and when they feel easy, slowly make it harder."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那一天读多少比较好？",
+          "pinyin": "Nà yì tiān dú duōshao bǐjiào hǎo?",
+          "english": "So how much should I read a day?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "开始的时候，每天读十分钟就够了。习惯以后，再增加时间。",
+          "pinyin": "Kāishǐ de shíhou, měi tiān dú shí fēnzhōng jiù gòu le. Xíguàn yǐhòu, zài zēngjiā shíjiān.",
+          "english": "At first, ten minutes a day is enough. Once you're used to it, add more time."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好，我今天晚上就开始！",
+          "pinyin": "Hǎo, wǒ jīntiān wǎnshang jiù kāishǐ!",
+          "english": "OK, I'll start tonight!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_11_liuli",
+          "hanzi": "流利",
+          "pinyin": "liúlì",
+          "pos": "adj.",
+          "english": "fluent"
+        },
+        {
+          "id": "hsk4_11_yuedu",
+          "hanzi": "阅读",
+          "pinyin": "yuèdú",
+          "pos": "v.",
+          "english": "to read"
+        },
+        {
+          "id": "hsk4_11_yangcheng",
+          "hanzi": "养成",
+          "pinyin": "yǎngchéng",
+          "pos": "v.",
+          "english": "to develop, to form (a habit)"
+        },
+        {
+          "id": "hsk4_11_fouze",
+          "hanzi": "否则",
+          "pinyin": "fǒuzé",
+          "pos": "conj.",
+          "english": "or, otherwise"
+        },
+        {
+          "id": "hsk4_11_fuza",
+          "hanzi": "复杂",
+          "pinyin": "fùzá",
+          "pos": "adj.",
+          "english": "complicated"
+        },
+        {
+          "id": "hsk4_11_zengjia",
+          "hanzi": "增加",
+          "pinyin": "zēngjiā",
+          "pos": "v.",
+          "english": "to increase, to add"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_11_pn_liulaoshi",
+          "hanzi": "刘老师",
+          "pinyin": "Liú lǎoshī",
+          "english": "Ms. Liu (teacher)"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "一本著名的小说",
+        "english": "A famous novel"
+      },
+      "audioRef": "11-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "马克，你在看什么书？看得这么认真。",
+          "pinyin": "Mǎkè, nǐ zài kàn shénme shū? Kàn de zhème rènzhēn.",
+          "english": "Mark, what are you reading? You look so absorbed."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "一本很著名的中国小说，是刘老师让我们读的。",
+          "pinyin": "Yì běn hěn zhùmíng de Zhōngguó xiǎoshuō, shì Liú lǎoshī ràng wǒmen dú de.",
+          "english": "A very famous Chinese novel — Ms. Liu asked us to read it."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "内容怎么样？难不难？",
+          "pinyin": "Nèiróng zěnmeyàng? Nán bu nán?",
+          "english": "What's it like? Is it hard?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "有点儿难，可是故事很有意思。我才看了一半，就觉得作家太厉害了。",
+          "pinyin": "Yǒudiǎnr nán, kěshì gùshi hěn yǒu yìsi. Wǒ cái kànle yíbàn, jiù juéde zuòjiā tài lìhai le.",
+          "english": "A bit hard, but the story is fascinating. I'm only halfway through and I already think the author is amazing."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我也看过这本书。不过我的看法跟你不太相同，我觉得它写得太长了。",
+          "pinyin": "Wǒ yě kànguo zhè běn shū. Búguò wǒ de kànfǎ gēn nǐ bú tài xiāngtóng, wǒ juéde tā xiě de tài cháng le.",
+          "english": "I've read it too. But my opinion is a bit different from yours — I think it's too long."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "无论别人怎么说，我都觉得这本书写得很好。",
+          "pinyin": "Wúlùn biérén zěnme shuō, wǒ dōu juéde zhè běn shū xiě de hěn hǎo.",
+          "english": "Whatever anyone else says, I think this book is really well written."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "每个人的看法本来就不一样。",
+          "pinyin": "Měi ge rén de kànfǎ běnlái jiù bù yíyàng.",
+          "english": "Well, everyone's bound to see things differently."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "对。刘老师还说，看完以后要写几句话，表示自己的看法。",
+          "pinyin": "Duì. Liú lǎoshī hái shuō, kànwán yǐhòu yào xiě jǐ jù huà, biǎoshì zìjǐ de kànfǎ.",
+          "english": "Right. Ms. Liu also said that when we finish, we should write a few sentences giving our own opinion."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_11_zhuming",
+          "hanzi": "著名",
+          "pinyin": "zhùmíng",
+          "pos": "adj.",
+          "english": "famous, well-known"
+        },
+        {
+          "id": "hsk4_11_neirong",
+          "hanzi": "内容",
+          "pinyin": "nèiróng",
+          "pos": "n.",
+          "english": "content"
+        },
+        {
+          "id": "hsk4_11_lihai",
+          "hanzi": "厉害",
+          "pinyin": "lìhai",
+          "pos": "adj.",
+          "english": "awesome, impressive; serious"
+        },
+        {
+          "id": "hsk4_11_kanfa",
+          "hanzi": "看法",
+          "pinyin": "kànfǎ",
+          "pos": "n.",
+          "english": "viewpoint, opinion"
+        },
+        {
+          "id": "hsk4_11_xiangtong",
+          "hanzi": "相同",
+          "pinyin": "xiāngtóng",
+          "pos": "adj.",
+          "english": "same"
+        },
+        {
+          "id": "hsk4_11_wulun",
+          "hanzi": "无论",
+          "pinyin": "wúlùn",
+          "pos": "conj.",
+          "english": "regardless of, no matter (what, how, when, etc.)"
+        },
+        {
+          "id": "hsk4_11_biaoshi",
+          "hanzi": "表示",
+          "pinyin": "biǎoshì",
+          "pos": "v.",
+          "english": "to express, to indicate"
+        }
+      ]
+    },
+    {
+      "situationNumber": 5,
+      "title": {
+        "hanzi": "马克的日记：我的第一本中文小说",
+        "english": "Mark's diary: my first Chinese novel"
+      },
+      "audioRef": "11-5",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "来中国以前，我很少读书，觉得读书没什么用。然而，在中国生活了一年以后，我的看法变了。",
+          "pinyin": "Lái Zhōngguó yǐqián, wǒ hěn shǎo dú shū, juéde dú shū méi shénme yòng. Rán'ér, zài Zhōngguó shēnghuóle yì nián yǐhòu, wǒ de kànfǎ biàn le.",
+          "english": "Before I came to China I hardly ever read, and thought reading was pretty pointless. However, after a year of living in China, I changed my mind."
+        },
+        {
+          "speaker": "",
+          "hanzi": "上个月，我开始读我的第一本中文小说。书里差不多三分之一的词语我都不认识，我只好一边读一边查词典。",
+          "pinyin": "Shàng ge yuè, wǒ kāishǐ dú wǒ de dì yī běn Zhōngwén xiǎoshuō. Shū li chàbuduō sān fēn zhī yī de cíyǔ wǒ dōu bú rènshi, wǒ zhǐhǎo yìbiān dú yìbiān chá cídiǎn.",
+          "english": "Last month I started reading my first Chinese novel. I didn't know nearly a third of the words in it, so I had no choice but to look things up in the dictionary as I read."
+        },
+        {
+          "speaker": "",
+          "hanzi": "虽然读得很慢，一天只能读五页，但是我读得很开心。",
+          "pinyin": "Suīrán dú de hěn màn, yì tiān zhǐ néng dú wǔ yè, dànshì wǒ dú de hěn kāixīn.",
+          "english": "Although I read slowly — only five pages a day — I enjoyed it."
+        },
+        {
+          "speaker": "",
+          "hanzi": "读书让我的汉语进步了很多。同时，它也让我更了解中国人的生活和想法。",
+          "pinyin": "Dú shū ràng wǒ de Hànyǔ jìnbùle hěn duō. Tóngshí, tā yě ràng wǒ gèng liǎojiě Zhōngguórén de shēnghuó hé xiǎngfǎ.",
+          "english": "Reading has improved my Chinese a lot. At the same time, it has helped me understand how Chinese people live and think."
+        },
+        {
+          "speaker": "",
+          "hanzi": "有的朋友说，我现在才开始读书，已经太晚了。我觉得，只要你愿意开始，什么时候都来得及。",
+          "pinyin": "Yǒude péngyou shuō, wǒ xiànzài cái kāishǐ dú shū, yǐjīng tài wǎn le. Wǒ juéde, zhǐyào nǐ yuànyì kāishǐ, shénme shíhou dōu láidejí.",
+          "english": "Some friends say it's too late for me to start reading now. I think as long as you're willing to start, it's never too late."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_11_raner",
+          "hanzi": "然而",
+          "pinyin": "rán'ér",
+          "pos": "conj.",
+          "english": "but, however"
+        },
+        {
+          "id": "hsk4_11_zhi",
+          "hanzi": "之",
+          "pinyin": "zhī",
+          "pos": "part.",
+          "english": "(written) connects a modifier and the word it modifies, like 的; in fractions: 三分之一 one third"
+        },
+        {
+          "id": "hsk4_11_zhihao",
+          "hanzi": "只好",
+          "pinyin": "zhǐhǎo",
+          "pos": "adv.",
+          "english": "cannot but, to be forced to"
+        },
+        {
+          "id": "hsk4_11_tongshi",
+          "hanzi": "同时",
+          "pinyin": "tóngshí",
+          "pos": "conj.",
+          "english": "at the same time, meanwhile"
+        },
+        {
+          "id": "hsk4_11_laideji",
+          "hanzi": "来得及",
+          "pinyin": "láidejí",
+          "pos": "v.",
+          "english": "there's still time (to do sth.)"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk4_11_g_lian",
+      "number": 1,
+      "title": {
+        "hanzi": "连……都/也……",
+        "english": "连……都/也……: Even…"
+      },
+      "explanation": {
+        "hanzi": "“连”是介词，后面加上一个最不容易出现的例子，再用“都”或“也”，强调程度很高。格式是“连 + 名词/动词 + 都/也 + ……”，常常用在否定句里。",
+        "english": "连……都/也…… means \"even…\". After 连 you put the most extreme example — the one you'd least expect — and then 都 or 也 before the verb: 他忙得连饭都忘了吃 \"He was so busy he even forgot to eat\". The point is emphasis: if even this is true, everything else surely is. It's very common in negative sentences: 我连一个字都不认识 \"I don't know even one character\". 连 can also stand before the subject: 连老师也不知道 \"Even the teacher doesn't know\"."
+      },
+      "examples": [
+        {
+          "hanzi": "我做了一个小时，连一半都没做完。",
+          "pinyin": "Wǒ zuòle yí ge xiǎoshí, lián yíbàn dōu méi zuòwán.",
+          "english": "I worked for an hour and didn't even finish half."
+        },
+        {
+          "hanzi": "这个问题太难了，连刘老师也想了很久。",
+          "pinyin": "Zhège wèntí tài nán le, lián Liú lǎoshī yě xiǎngle hěn jiǔ.",
+          "english": "This question is so hard that even Ms. Liu had to think for a long time."
+        },
+        {
+          "hanzi": "他看杂志看得连饭都忘了吃。",
+          "pinyin": "Tā kàn zázhì kàn de lián fàn dōu wàngle chī.",
+          "english": "He was so absorbed in the magazine that he even forgot to eat."
+        },
+        {
+          "hanzi": "刚来中国的时候，我连“你好”都不会说。",
+          "pinyin": "Gāng lái Zhōngguó de shíhou, wǒ lián “nǐ hǎo” dōu bú huì shuō.",
+          "english": "When I first came to China, I couldn't even say \"hello\"."
+        }
+      ],
+      "patternTable": {
+        "columns": ["主语 Subject", "连 + 例子 Extreme example", "都/也 + 动词 Verb"],
+        "rows": [
+          ["我", "连一半", "都没做完"],
+          ["他", "连饭", "都忘了吃"],
+          ["这个问题", "连老师", "也不知道"]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_11_g_fouze",
+      "number": 2,
+      "title": {
+        "hanzi": "否则",
+        "english": "否则: Otherwise"
+      },
+      "explanation": {
+        "hanzi": "“否则”是连词，用在后一个句子的开头，意思是“如果不这样”。前一个句子说应该做什么，后一个句子说不这样做会有什么结果。",
+        "english": "否则 means \"otherwise, or else\" — literally \"if not so\". The first clause says what should happen; 否则 starts the second clause, which says what will happen if it doesn't: 你得每天阅读，否则很难进步 \"You need to read every day, otherwise it's hard to improve\". It's a little more formal than 要不然 or 不然, which mean the same thing in speech. The first clause often has 得, 要 or 应该."
+      },
+      "examples": [
+        {
+          "hanzi": "你得养成每天阅读的习惯，否则很难有进步。",
+          "pinyin": "Nǐ děi yǎngchéng měi tiān yuèdú de xíguàn, fǒuzé hěn nán yǒu jìnbù.",
+          "english": "You need to get into the habit of reading every day, otherwise it's hard to improve."
+        },
+        {
+          "hanzi": "我们快走吧，否则就来不及了。",
+          "pinyin": "Wǒmen kuài zǒu ba, fǒuzé jiù lái bu jí le.",
+          "english": "Let's hurry, otherwise we won't make it."
+        },
+        {
+          "hanzi": "做填空以前要先读懂句子，否则很容易填错。",
+          "pinyin": "Zuò tián kòng yǐqián yào xiān dúdǒng jùzi, fǒuzé hěn róngyì tiáncuò.",
+          "english": "Understand the sentence before you fill in the blank, or it's easy to get it wrong."
+        },
+        {
+          "hanzi": "除非明天下雨，否则我们一定去爬山。",
+          "pinyin": "Chúfēi míngtiān xià yǔ, fǒuzé wǒmen yídìng qù pá shān.",
+          "english": "Unless it rains tomorrow, we'll definitely go hiking."
+        }
+      ],
+      "patternTable": {
+        "columns": ["应该做的事 What should happen", "否则", "不好的结果 Consequence"],
+        "rows": [
+          ["你得每天阅读", "否则", "很难进步"],
+          ["我们快走吧", "否则", "就来不及了"],
+          ["要先读懂句子", "否则", "很容易填错"]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_11_g_wulun",
+      "number": 3,
+      "title": {
+        "hanzi": "无论……都/也……",
+        "english": "无论……都/也……: No Matter…"
+      },
+      "explanation": {
+        "hanzi": "“无论”是连词，表示在任何条件下结果都不会变。“无论”后面要有疑问代词（谁、什么、怎么、哪儿）或者“A还是B”这样的选择，后一个句子常用“都”或“也”。",
+        "english": "无论……都/也…… means \"no matter…, still…\": whatever the condition, the result stays the same. The 无论 part must contain an open choice — a question word (谁, 什么, 怎么, 哪儿, 多) or an \"A or B\" (A还是B, 好不好): 无论别人怎么说，我都觉得这本书很好 \"Whatever others say, I still think this book is good\". A plain statement is wrong: ✗无论下雨. It means the same as 不管 (HSK 3) but is a little more formal."
+      },
+      "examples": [
+        {
+          "hanzi": "无论别人怎么说，我都觉得这本书写得很好。",
+          "pinyin": "Wúlùn biérén zěnme shuō, wǒ dōu juéde zhè běn shū xiě de hěn hǎo.",
+          "english": "No matter what others say, I think this book is really well written."
+        },
+        {
+          "hanzi": "无论工作多忙，他每天都读半个小时书。",
+          "pinyin": "Wúlùn gōngzuò duō máng, tā měi tiān dōu dú bàn ge xiǎoshí shū.",
+          "english": "However busy he is at work, he reads for half an hour every day."
+        },
+        {
+          "hanzi": "无论你去哪儿，都要记得给家里打电话。",
+          "pinyin": "Wúlùn nǐ qù nǎr, dōu yào jìde gěi jiā li dǎ diànhuà.",
+          "english": "Wherever you go, remember to call home."
+        },
+        {
+          "hanzi": "无论是小说还是杂志，她都爱看。",
+          "pinyin": "Wúlùn shì xiǎoshuō háishi zázhì, tā dōu ài kàn.",
+          "english": "Whether it's novels or magazines, she loves reading them."
+        }
+      ],
+      "patternTable": {
+        "columns": ["无论 + 疑问词 / A还是B", "（主语）都/也 + 结果"],
+        "rows": [
+          ["无论别人怎么说", "我都觉得这本书很好"],
+          ["无论工作多忙", "他每天都读书"],
+          ["无论是小说还是杂志", "她都爱看"]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_11_g_raner",
+      "number": 4,
+      "title": {
+        "hanzi": "然而",
+        "english": "然而: However"
+      },
+      "explanation": {
+        "hanzi": "“然而”是连词，意思跟“但是、可是”一样，表示转折，后面说的跟前面想的不一样。“然而”比较正式，多用在书面语里。",
+        "english": "然而 means \"however, yet\". Like 但是 and 可是, it introduces something that runs against what came before — often a surprise or a change: 我以前觉得读书没用。然而，来中国以后，我的看法变了 \"I used to think reading was useless. However, after coming to China, I changed my mind\". It's formal and mostly written; in conversation people say 但是 or 可是. 然而 usually starts a new clause or sentence and is often followed by a comma."
+      },
+      "examples": [
+        {
+          "hanzi": "我以前觉得读书没什么用。然而，来中国以后，我的看法变了。",
+          "pinyin": "Wǒ yǐqián juéde dú shū méi shénme yòng. Rán'ér, lái Zhōngguó yǐhòu, wǒ de kànfǎ biàn le.",
+          "english": "I used to think reading was pointless. However, after coming to China, I changed my mind."
+        },
+        {
+          "hanzi": "这篇文章不长，然而内容很复杂。",
+          "pinyin": "Zhè piān wénzhāng bù cháng, rán'ér nèiróng hěn fùzá.",
+          "english": "This article isn't long, yet its content is very complicated."
+        },
+        {
+          "hanzi": "大家都以为他会放弃，然而他坚持下来了。",
+          "pinyin": "Dàjiā dōu yǐwéi tā huì fàngqì, rán'ér tā jiānchí xialai le.",
+          "english": "Everyone thought he would give up; however, he kept going."
+        }
+      ],
+      "patternTable": {
+        "columns": ["前面的情况 First fact", "然而", "相反的情况 Contrast"],
+        "rows": [
+          ["这篇文章不长", "然而", "内容很复杂"],
+          ["大家都以为他会放弃", "然而", "他坚持下来了"]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_11_g_tongshi",
+      "number": 5,
+      "title": {
+        "hanzi": "同时",
+        "english": "同时: At the Same Time"
+      },
+      "explanation": {
+        "hanzi": "“同时”有两个用法：一是名词，表示两件事在同一个时间发生，常说“……的同时”；二是连词，用在后一个句子的开头，表示再加上一个情况，意思跟“并且、而且”差不多。",
+        "english": "同时 has two uses. (1) \"at the same time\" — two things happen together: 他们俩同时到了 \"They both arrived at the same moment\"; 读书的同时 \"while reading\". (2) As a conjunction at the start of a clause, it adds a second, equally important point, a bit like \"meanwhile, also, in addition\": 读书让我的汉语进步了，同时，也让我更了解中国 \"Reading improved my Chinese; at the same time, it helped me understand China better\". In use (2), 也 or 还 often follows."
+      },
+      "examples": [
+        {
+          "hanzi": "读书让我的汉语进步了很多。同时，它也让我更了解中国人的生活。",
+          "pinyin": "Dú shū ràng wǒ de Hànyǔ jìnbùle hěn duō. Tóngshí, tā yě ràng wǒ gèng liǎojiě Zhōngguórén de shēnghuó.",
+          "english": "Reading improved my Chinese a lot. At the same time, it helped me understand Chinese people's lives better."
+        },
+        {
+          "hanzi": "我和王明同时举起了手。",
+          "pinyin": "Wǒ hé Wáng Míng tóngshí jǔqǐle shǒu.",
+          "english": "Wang Ming and I put up our hands at the same time."
+        },
+        {
+          "hanzi": "他是一名老师，同时也是一位著名的作家。",
+          "pinyin": "Tā shì yì míng lǎoshī, tóngshí yě shì yí wèi zhùmíng de zuòjiā.",
+          "english": "He's a teacher, and at the same time a famous writer."
+        },
+        {
+          "hanzi": "在学习语法的同时，也要多练习说。",
+          "pinyin": "Zài xuéxí yǔfǎ de tóngshí, yě yào duō liànxí shuō.",
+          "english": "While you study grammar, you should also practise speaking a lot."
+        }
+      ],
+      "patternTable": {
+        "columns": ["第一件事 First point", "同时", "第二件事 Second point"],
+        "rows": [
+          ["他是一名老师", "同时", "也是一位作家"],
+          ["读书让我的汉语进步了", "同时", "也让我更了解中国"],
+          ["在学习语法的", "同时", "也要多练习说"]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文1—4。",
+        "english": "In pairs, read Texts 1–4 aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据课文回答问题。",
+        "english": "Answer the questions about the texts."
+      },
+      "items": [
+        {
+          "hanzi": "安娜觉得应该怎么做填空？",
+          "pinyin": "Ānnà juéde yīnggāi zěnme zuò tián kòng?",
+          "english": "How does Anna think you should do fill-in-the-blank exercises?"
+        },
+        {
+          "hanzi": "王明家的客厅里为什么有很多杂志？",
+          "pinyin": "Wáng Míng jiā de kètīng li wèi shénme yǒu hěn duō zázhì?",
+          "english": "Why are there so many magazines in Wang Ming's living room?"
+        },
+        {
+          "hanzi": "刘老师建议安娜怎么提高阅读水平？",
+          "pinyin": "Liú lǎoshī jiànyì Ānnà zěnme tígāo yuèdú shuǐpíng?",
+          "english": "How does Ms. Liu suggest Anna improve her reading?"
+        },
+        {
+          "hanzi": "对于那本小说，马克和他的朋友的看法相同吗？",
+          "pinyin": "Duìyú nà běn xiǎoshuō, Mǎkè hé tā de péngyou de kànfǎ xiāngtóng ma?",
+          "english": "Do Mark and his friend have the same opinion of the novel?"
+        },
+        {
+          "hanzi": "马克读第一本中文小说的时候，遇到了什么问题？",
+          "pinyin": "Mǎkè dú dì yī běn Zhōngwén xiǎoshuō de shíhou, yùdàole shénme wèntí?",
+          "english": "What problem did Mark have when reading his first Chinese novel?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用“连、否则、无论、然而、同时、只好”填空。",
+        "english": "Fill in the blanks with 连, 否则, 无论, 然而, 同时 or 只好."
+      },
+      "items": [
+        {
+          "hanzi": "他太累了，____衣服都没换就睡了。",
+          "english": "He was so tired he went to sleep without even changing his clothes.",
+          "blank": "连"
+        },
+        {
+          "hanzi": "上课别迟到，____老师会不高兴的。",
+          "english": "Don't be late for class, otherwise the teacher will be unhappy.",
+          "blank": "否则"
+        },
+        {
+          "hanzi": "____遇到什么困难，她都不放弃。",
+          "english": "Whatever difficulties she meets, she never gives up.",
+          "blank": "无论"
+        },
+        {
+          "hanzi": "大家都觉得这次考试很难，____他考得特别好。",
+          "english": "Everyone found the exam hard; he, however, did especially well.",
+          "blank": "然而"
+        },
+        {
+          "hanzi": "多读文章能增加词语，____也能学到很多语法。",
+          "english": "Reading lots of articles builds your vocabulary, and at the same time teaches you a lot of grammar.",
+          "blank": "同时"
+        },
+        {
+          "hanzi": "图书馆已经关门了，我____回家看书。",
+          "english": "The library had already closed, so I had no choice but to go home and read.",
+          "blank": "只好"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "这个词语是什么意思？ — 我也不知道，我们先猜一猜，再查词典吧。",
+          "pinyin": "Zhège cíyǔ shì shénme yìsi? — Wǒ yě bù zhīdào, wǒmen xiān cāi yi cāi, zài chá cídiǎn ba.",
+          "english": "What does this word mean? — I don't know either. Let's guess first, then look it up."
+        },
+        {
+          "hanzi": "那篇文章在第几页？ — 在第十二页。",
+          "pinyin": "Nà piān wénzhāng zài dì jǐ yè? — Zài dì shí'èr yè.",
+          "english": "What page is that article on? — Page twelve."
+        },
+        {
+          "hanzi": "电影七点开始，现在去还来得及吗？ — 来得及，坐地铁只要二十分钟。",
+          "pinyin": "Diànyǐng qī diǎn kāishǐ, xiànzài qù hái láidejí ma? — Láidejí, zuò dìtiě zhǐ yào èrshí fēnzhōng.",
+          "english": "The film starts at seven — can we still make it if we go now? — Yes, the subway only takes twenty minutes."
+        },
+        {
+          "hanzi": "你对这本小说有什么看法？ — 我觉得内容很精彩，可是有点儿复杂。",
+          "pinyin": "Nǐ duì zhè běn xiǎoshuō yǒu shénme kànfǎ? — Wǒ juéde nèiróng hěn jīngcǎi, kěshì yǒudiǎnr fùzá.",
+          "english": "What do you think of this novel? — I think the content is wonderful, but a bit complicated."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "说一说你自己。",
+        "english": "Talk about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你有每天阅读的习惯吗？你喜欢读什么？",
+          "pinyin": "Nǐ yǒu měi tiān yuèdú de xíguàn ma? Nǐ xǐhuan dú shénme?",
+          "english": "Do you have a habit of reading every day? What do you like to read?"
+        },
+        {
+          "hanzi": "你读过最精彩的一本书是什么？它的内容是什么？",
+          "pinyin": "Nǐ dúguo zuì jīngcǎi de yì běn shū shì shénme? Tā de nèiróng shì shénme?",
+          "english": "What's the most wonderful book you've read? What is it about?"
+        },
+        {
+          "hanzi": "遇到不认识的词语，你一般怎么办？",
+          "pinyin": "Yùdào bú rènshi de cíyǔ, nǐ yìbān zěnme bàn?",
+          "english": "What do you usually do when you come across a word you don't know?"
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk4_11_c_wen",
+        "hanzi": "文",
+        "pinyin": "wén",
+        "meaning": "writing, culture",
+        "etymology": "The oldest form shows a standing person with a pattern drawn on the chest — a tattoo or decoration. From \"pattern, marks\" it came to mean written marks, then writing and culture as a whole: 文章 (article), 中文 (Chinese language), 文化 (culture).",
+        "strokeCount": 4
+      },
+      {
+        "id": "hsk4_11_c_ye",
+        "hanzi": "页",
+        "pinyin": "yè",
+        "meaning": "page; (originally) head",
+        "etymology": "Originally a picture of a person with a big head on top — the character first meant \"head\". The sound yè was later borrowed for \"page\" (a leaf of a book): 第十页 (page ten). Its old meaning lives on as a component in characters about the head and face.",
+        "strokeCount": 6
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "页",
+        "pinyin": "yè zì páng",
+        "english": "head (related to the head, face and things at the top)",
+        "examples": ["顺 shùn (smooth, in order; 顺序 sequence)", "题 tí (topic, question; 问题)", "颜 yán (face, colour; 颜色)", "须 xū (must; 必须)"]
+      },
+      {
+        "hanzi": "⺮",
+        "pinyin": "zhú zì tóu",
+        "english": "bamboo (related to things made of bamboo, like writing slips and brushes)",
+        "examples": ["笔 bǐ (pen, brush)", "第 dì (ordinal prefix: 第一)", "答 dá (to answer)", "篇 piān (measure word for articles)"]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，谈谈阅读的习惯和方法。",
+      "english": "In pairs, talk about reading habits and how to read in Chinese."
+    },
+    "activities": [
+      "Reading survey: ask your partner how often they read, what they read (小说, 杂志, 文章 online) and where (在客厅里, 在地铁上). Report back with 无论……都…….",
+      "Guess the word: one partner says a sentence with an unknown word blanked out; the other guesses (猜) the meaning from the context.",
+      "Book talk: describe a famous book you've read — its 内容, why it's 精彩, and your 看法. Your partner gives a different opinion with 然而 or 可是.",
+      "Habit plan: help your partner build a reading habit (养成习惯). Use 否则 to warn them and 连……都…… to tease them about how little they read now."
+    ]
+  },
+  "saying": {
+    "hanzi": "读万卷书，行万里路",
+    "pinyin": "Dú wàn juàn shū, xíng wàn lǐ lù",
+    "english": "Read ten thousand books, travel ten thousand miles.",
+    "meaning": "Knowledge comes from two places: books and the road. Reading alone makes you clever on paper; travel alone gives you stories without understanding. Together they make you wise. Parents and teachers quote it to encourage both study and seeing the world — and travellers quote it to justify their next trip."
+  }
+}

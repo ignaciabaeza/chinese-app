@@ -1,0 +1,827 @@
+{
+  "id": "hsk3-6",
+  "level": 3,
+  "number": 6,
+  "title": {
+    "hanzi": "眼镜去哪儿了",
+    "pinyin": "Yǎnjìng qù nǎr le",
+    "english": "Where did my glasses go?"
+  },
+  "theme": "Losing Things",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "找不到",
+        "pinyin": "zhǎo bu dào",
+        "english": "can't find"
+      },
+      {
+        "hanzi": "看不清楚",
+        "pinyin": "kàn bu qīngchu",
+        "english": "can't see clearly"
+      },
+      {
+        "hanzi": "听得懂",
+        "pinyin": "tīng de dǒng",
+        "english": "can understand (by listening)"
+      },
+      {
+        "hanzi": "帮忙",
+        "pinyin": "bāng máng",
+        "english": "to help"
+      },
+      {
+        "hanzi": "在公园锻炼",
+        "pinyin": "zài gōngyuán duànliàn",
+        "english": "to exercise in the park"
+      },
+      {
+        "hanzi": "听音乐",
+        "pinyin": "tīng yīnyuè",
+        "english": "to listen to music"
+      },
+      {
+        "hanzi": "聊天儿",
+        "pinyin": "liáo tiānr",
+        "english": "to chat"
+      },
+      {
+        "hanzi": "睡不着",
+        "pinyin": "shuì bu zháo",
+        "english": "can't fall asleep"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "在宿舍",
+        "english": "In the dorm"
+      },
+      "audioRef": "6-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，你能来帮忙吗？我的眼镜突然找不到了！",
+          "pinyin": "Ānnà, nǐ néng lái bāng máng ma? Wǒ de yǎnjìng tūrán zhǎo bu dào le!",
+          "english": "Anna, can you come and help? I suddenly can't find my glasses!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "别着急。你刚才用眼镜做什么了？",
+          "pinyin": "Bié zháojí. Nǐ gāngcái yòng yǎnjìng zuò shénme le?",
+          "english": "Don't panic. What were you doing with them just now?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "刚才我在桌子旁边看书，看完就去睡觉了。",
+          "pinyin": "Gāngcái wǒ zài zhuōzi pángbiān kàn shū, kànwán jiù qù shuì jiào le.",
+          "english": "I was reading at the desk just now, and when I finished I went to lie down."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "桌子上没有。你的书包里呢？",
+          "pinyin": "Zhuōzi shang méiyǒu. Nǐ de shūbāo li ne?",
+          "english": "They're not on the desk. What about your schoolbag?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我还没找。没有眼镜，我什么都看不清楚。",
+          "pinyin": "Wǒ hái méi zhǎo. Méiyǒu yǎnjìng, wǒ shénme dōu kàn bu qīngchu.",
+          "english": "I haven't looked there yet. Without my glasses I can't see anything clearly."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我来看看……在这儿呢！",
+          "pinyin": "Wǒ lái kànkan…… Zài zhèr ne!",
+          "english": "Let me look... Here they are!"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "太好了，谢谢你！",
+          "pinyin": "Tài hǎo le, xièxie nǐ!",
+          "english": "Great, thank you!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_6_yanjing",
+          "hanzi": "眼镜",
+          "pinyin": "yǎnjìng",
+          "pos": "n.",
+          "english": "glasses"
+        },
+        {
+          "id": "hsk3_6_turan",
+          "hanzi": "突然",
+          "pinyin": "tūrán",
+          "pos": "adv.",
+          "english": "suddenly"
+        },
+        {
+          "id": "hsk3_6_qingchu",
+          "hanzi": "清楚",
+          "pinyin": "qīngchu",
+          "pos": "adj.",
+          "english": "clear, distinct"
+        },
+        {
+          "id": "hsk3_6_gangcai",
+          "hanzi": "刚才",
+          "pinyin": "gāngcái",
+          "pos": "n.",
+          "english": "just now"
+        },
+        {
+          "id": "hsk3_6_bangmang",
+          "hanzi": "帮忙",
+          "pinyin": "bāng máng",
+          "pos": "v.",
+          "english": "to help"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_6_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "下课以后",
+        "english": "After class"
+      },
+      "audioRef": "6-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "刘老师，您刚才讲的，我有的地方还不明白。",
+          "pinyin": "Liú lǎoshī, nín gāngcái jiǎng de, wǒ yǒude dìfang hái bù míngbai.",
+          "english": "Ms. Liu, there are some parts of what you explained just now that I still don't understand."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "哪儿不明白？我再讲一次。",
+          "pinyin": "Nǎr bù míngbai? Wǒ zài jiǎng yí cì.",
+          "english": "Which part? I'll explain it again."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "\"看得见\"和\"看不见\"有什么不一样？",
+          "pinyin": "\"Kàn de jiàn\" hé \"kàn bu jiàn\" yǒu shénme bù yíyàng?",
+          "english": "What's the difference between 看得见 and 看不见?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "\"看得见\"是能看见，\"看不见\"是不能看见。现在你听得懂吗？",
+          "pinyin": "\"Kàn de jiàn\" shì néng kànjiàn, \"kàn bu jiàn\" shì bù néng kànjiàn. Xiànzài nǐ tīng de dǒng ma?",
+          "english": "看得见 means you can see it, 看不见 means you can't. Does that make sense now?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "听得懂，我明白了！老师，您讲得特别清楚。",
+          "pinyin": "Tīng de dǒng, wǒ míngbai le! Lǎoshī, nín jiǎng de tèbié qīngchu.",
+          "english": "Yes, I get it now! You explain things really clearly."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "有问题就来问我，别不好意思。",
+          "pinyin": "Yǒu wèntí jiù lái wèn wǒ, bié bù hǎoyìsi.",
+          "english": "If you have a question, just come and ask me. Don't be shy."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_6_jiang",
+          "hanzi": "讲",
+          "pinyin": "jiǎng",
+          "pos": "v.",
+          "english": "to explain, to tell"
+        },
+        {
+          "id": "hsk3_6_mingbai",
+          "hanzi": "明白",
+          "pinyin": "míngbai",
+          "pos": "adj.",
+          "english": "clear, understood"
+        },
+        {
+          "id": "hsk3_6_tebie",
+          "hanzi": "特别",
+          "pinyin": "tèbié",
+          "pos": "adv.",
+          "english": "especially, extraordinarily"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "早上锻炼",
+        "english": "Morning exercise"
+      },
+      "audioRef": "6-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，这么早，你去哪儿？",
+          "pinyin": "Wáng Míng, zhème zǎo, nǐ qù nǎr?",
+          "english": "Wang Ming, where are you off to so early?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "去公园锻炼身体。我每天早上都去。",
+          "pinyin": "Qù gōngyuán duànliàn shēntǐ. Wǒ měi tiān zǎoshang dōu qù.",
+          "english": "To the park to exercise. I go every morning."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "早上公园里人多吗？",
+          "pinyin": "Zǎoshang gōngyuán li rén duō ma?",
+          "english": "Are there many people in the park in the morning?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "很多！有跑步的，有跳舞的，还有一边听音乐一边走路的。",
+          "pinyin": "Hěn duō! Yǒu pǎo bù de, yǒu tiào wǔ de, hái yǒu yìbiān tīng yīnyuè yìbiān zǒu lù de.",
+          "english": "Lots! Some people run, some dance, and some walk while listening to music."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "听起来很有意思，我也想去。",
+          "pinyin": "Tīng qilai hěn yǒu yìsi, wǒ yě xiǎng qù.",
+          "english": "Sounds fun. I'd like to go too."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "明天跟我一起去吧！周末去的人更多。",
+          "pinyin": "Míngtiān gēn wǒ yìqǐ qù ba! Zhōumò qù de rén gèng duō.",
+          "english": "Come with me tomorrow! At the weekend there are even more people."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好！可是我早上起不来，怎么办？",
+          "pinyin": "Hǎo! Kěshì wǒ zǎoshang qǐ bu lái, zěnme bàn?",
+          "english": "OK! But I can't get up in the mornings. What should I do?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "没问题，我给你打电话！",
+          "pinyin": "Méi wèntí, wǒ gěi nǐ dǎ diànhuà!",
+          "english": "No problem, I'll give you a call!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_6_duanlian",
+          "hanzi": "锻炼",
+          "pinyin": "duànliàn",
+          "pos": "v.",
+          "english": "to do physical exercise"
+        },
+        {
+          "id": "hsk3_6_yinyue",
+          "hanzi": "音乐",
+          "pinyin": "yīnyuè",
+          "pos": "n.",
+          "english": "music"
+        },
+        {
+          "id": "hsk3_6_gongyuan",
+          "hanzi": "公园",
+          "pinyin": "gōngyuán",
+          "pos": "n.",
+          "english": "park"
+        },
+        {
+          "id": "hsk3_6_geng",
+          "hanzi": "更",
+          "pinyin": "gèng",
+          "pos": "adv.",
+          "english": "even more"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_6_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "睡不着",
+        "english": "Can't sleep"
+      },
+      "audioRef": "6-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "小美，你怎么还没睡？已经十二点了。",
+          "pinyin": "Xiǎoměi, nǐ zěnme hái méi shuì? Yǐjīng shí'èr diǎn le.",
+          "english": "Xiaomei, why aren't you asleep yet? It's already twelve o'clock."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我睡不着，晚上喝了两杯咖啡。你呢？",
+          "pinyin": "Wǒ shuì bu zháo, wǎnshang hēle liǎng bēi kāfēi. Nǐ ne?",
+          "english": "I can't sleep — I drank two cups of coffee this evening. What about you?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我也睡不着。那我们聊聊天吧。",
+          "pinyin": "Wǒ yě shuì bu zháo. Nà wǒmen liáoliao tiān ba.",
+          "english": "I can't sleep either. Let's have a chat, then."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好啊。马克，你明天几点离开北京？",
+          "pinyin": "Hǎo a. Mǎkè, nǐ míngtiān jǐ diǎn líkāi Běijīng?",
+          "english": "Sure. Mark, what time are you leaving Beijing tomorrow?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "早上八点的飞机，六点就要离开学校。",
+          "pinyin": "Zǎoshang bā diǎn de fēijī, liù diǎn jiù yào líkāi xuéxiào.",
+          "english": "My plane's at eight in the morning, so I have to leave school at six."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "那么早！你快去睡吧。我听听音乐，可能就睡着了。",
+          "pinyin": "Nàme zǎo! Nǐ kuài qù shuì ba. Wǒ tīngting yīnyuè, kěnéng jiù shuìzháo le.",
+          "english": "That early! Go to bed now. I'll listen to some music — maybe then I'll fall asleep."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_6_likai",
+          "hanzi": "离开",
+          "pinyin": "lí kāi",
+          "pos": "v.",
+          "english": "to leave"
+        },
+        {
+          "id": "hsk3_6_liaotian",
+          "hanzi": "聊天",
+          "pinyin": "liáo tiān",
+          "pos": "v.",
+          "english": "to chat (also 聊天儿)"
+        },
+        {
+          "id": "hsk3_6_shuizhao",
+          "hanzi": "睡着",
+          "pinyin": "shuì zháo",
+          "pos": "v.",
+          "english": "to fall asleep"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_6_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        },
+        {
+          "id": "hsk3_6_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk3_6_g_possibility_complement",
+      "number": 1,
+      "title": {
+        "hanzi": "可能补语：V得/不＋结果补语/趋向补语",
+        "english": "Can or Can't: V 得 / V 不 + Complement"
+      },
+      "explanation": {
+        "hanzi": "在动词和结果补语或者趋向补语中间放\"得\"，表示能做到；放\"不\"，表示不能做到。问的时候可以说\"V得……吗？\"或者\"V得……V不……？\"。",
+        "english": "Put 得 between a verb and its result or direction complement and it means \"can (manage to)\": 看得见 \"can see\", 听得懂 \"can understand\", 回得来 \"can get back\". Put 不 there instead and it means \"can't (manage to)\": 找不到 \"can't find\", 看不清楚 \"can't see clearly\", 睡不着 \"can't fall asleep\", 起不来 \"can't get up\". The negative form is far more common in everyday speech. To ask, add 吗 (听得懂吗？) or put both forms together (听得懂听不懂？). Compare 没看见 \"didn't see\" (it didn't happen) with 看不见 \"can't see\" (it's not possible)."
+      },
+      "examples": [
+        {
+          "hanzi": "没有眼镜，我看不清楚。",
+          "pinyin": "Méiyǒu yǎnjìng, wǒ kàn bu qīngchu.",
+          "english": "Without my glasses I can't see clearly."
+        },
+        {
+          "hanzi": "刘老师讲得很慢，我们都听得懂。",
+          "pinyin": "Liú lǎoshī jiǎng de hěn màn, wǒmen dōu tīng de dǒng.",
+          "english": "Ms. Liu speaks slowly, so we can all understand."
+        },
+        {
+          "hanzi": "作业这么多，你今天做得完吗？",
+          "pinyin": "Zuòyè zhème duō, nǐ jīntiān zuò de wán ma?",
+          "english": "With this much homework, can you finish it today?"
+        },
+        {
+          "hanzi": "晚上喝了咖啡，我睡不着。",
+          "pinyin": "Wǎnshang hēle kāfēi, wǒ shuì bu zháo.",
+          "english": "I had coffee this evening, so I can't sleep."
+        },
+        {
+          "hanzi": "我的手机找不到了。",
+          "pinyin": "Wǒ de shǒujī zhǎo bu dào le.",
+          "english": "I can't find my phone."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "动词 Verb",
+          "得 / 不",
+          "补语 Complement"
+        ],
+        "rows": [
+          [
+            "我",
+            "看",
+            "不",
+            "清楚"
+          ],
+          [
+            "我们",
+            "听",
+            "得",
+            "懂"
+          ],
+          [
+            "他",
+            "起",
+            "不",
+            "来"
+          ],
+          [
+            "你",
+            "做",
+            "得",
+            "完吗？"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_6_g_ne_location",
+      "number": 2,
+      "title": {
+        "hanzi": "\"呢\"询问处所：名词＋呢？",
+        "english": "Noun + 呢? — \"Where Is…?\""
+      },
+      "explanation": {
+        "hanzi": "没有上下文的时候，\"名词＋呢？\"常常是问这个人或者东西在哪儿，意思和\"……在哪儿？\"一样。",
+        "english": "When you say just a noun + 呢 out of the blue, it usually means \"where is…?\": 我的眼镜呢？ = 我的眼镜在哪儿？ \"Where are my glasses?\" It's short and natural when you notice something or someone is missing. Careful: if there was a question just before, 名词＋呢 means \"and what about…?\" instead — 我喝茶，你呢？ \"I'll have tea, and you?\" Context tells you which one it is."
+      },
+      "examples": [
+        {
+          "hanzi": "我的眼镜呢？刚才还在桌子上。",
+          "pinyin": "Wǒ de yǎnjìng ne? Gāngcái hái zài zhuōzi shang.",
+          "english": "Where are my glasses? They were on the desk just now."
+        },
+        {
+          "hanzi": "小美呢？她怎么还没来？",
+          "pinyin": "Xiǎoměi ne? Tā zěnme hái méi lái?",
+          "english": "Where's Xiaomei? Why isn't she here yet?"
+        },
+        {
+          "hanzi": "我的手机呢？你看见了吗？",
+          "pinyin": "Wǒ de shǒujī ne? Nǐ kànjiàn le ma?",
+          "english": "Where's my phone? Have you seen it?"
+        },
+        {
+          "hanzi": "桌子上没有。书包里呢？",
+          "pinyin": "Zhuōzi shang méiyǒu. Shūbāo li ne?",
+          "english": "It's not on the desk. What about in the schoolbag?"
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "名词 Noun",
+          "呢？",
+          "= ……在哪儿？"
+        ],
+        "rows": [
+          [
+            "我的眼镜",
+            "呢？",
+            "我的眼镜在哪儿？"
+          ],
+          [
+            "小美",
+            "呢？",
+            "小美在哪儿？"
+          ],
+          [
+            "你的伞",
+            "呢？",
+            "你的伞在哪儿？"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_6_g_gang_gangcai",
+      "number": 3,
+      "title": {
+        "hanzi": "\"刚\"和\"刚才\"",
+        "english": "刚 vs 刚才: \"Just\" and \"Just Now\""
+      },
+      "explanation": {
+        "hanzi": "\"刚\"是副词，放在动词前面，表示事情发生在不久以前；\"不久\"可以是几分钟，也可以是一个月。\"刚才\"是名词，指说话前很短的时间，可以放在主语前面，后面可以用\"不、没\"，也可以说\"刚才的……\"。",
+        "english": "Both mean \"just\", but they behave differently. 刚 is an adverb: it goes right before the verb, and \"recently\" is from the speaker's point of view, so it can be minutes or even months: 他刚来北京一个月 \"he only came to Beijing a month ago\". 刚才 is a time noun meaning \"a moment ago\" — only minutes before speaking. Because it's a noun, 刚才 can go before the subject (刚才你去哪儿了？), can be followed by 不 / 没 (你刚才为什么不说？), and can describe a noun (刚才的问题 \"the question just now\"). 刚 can do none of these."
+      },
+      "examples": [
+        {
+          "hanzi": "我刚到学校，你等我一下。",
+          "pinyin": "Wǒ gāng dào xuéxiào, nǐ děng wǒ yíxià.",
+          "english": "I've only just got to school — wait a moment for me."
+        },
+        {
+          "hanzi": "马克刚来北京一个月。",
+          "pinyin": "Mǎkè gāng lái Běijīng yí ge yuè.",
+          "english": "Mark only came to Beijing a month ago."
+        },
+        {
+          "hanzi": "刚才你去哪儿了？",
+          "pinyin": "Gāngcái nǐ qù nǎr le?",
+          "english": "Where did you go just now?"
+        },
+        {
+          "hanzi": "你刚才为什么不说？",
+          "pinyin": "Nǐ gāngcái wèi shénme bù shuō?",
+          "english": "Why didn't you say so just now?"
+        },
+        {
+          "hanzi": "刚才的问题，你明白了吗？",
+          "pinyin": "Gāngcái de wèntí, nǐ míngbai le ma?",
+          "english": "Did you understand the question just now?"
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "句子 Sentence",
+          "刚",
+          "刚才"
+        ],
+        "rows": [
+          [
+            "他____来。",
+            "✓",
+            "✓"
+          ],
+          [
+            "____他去哪儿了？",
+            "✗",
+            "✓"
+          ],
+          [
+            "你____为什么不说？",
+            "✗",
+            "✓"
+          ],
+          [
+            "他____来北京一个月。",
+            "✓",
+            "✗"
+          ],
+          [
+            "____的问题",
+            "✗",
+            "✓"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据你的情况回答问题。",
+        "english": "Answer the questions about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你常常锻炼身体吗？在哪儿锻炼？",
+          "pinyin": "Nǐ chángcháng duànliàn shēntǐ ma? Zài nǎr duànliàn?",
+          "english": "Do you often exercise? Where?"
+        },
+        {
+          "hanzi": "你喜欢听什么音乐？",
+          "pinyin": "Nǐ xǐhuan tīng shénme yīnyuè?",
+          "english": "What kind of music do you like?"
+        },
+        {
+          "hanzi": "你睡不着的时候做什么？",
+          "pinyin": "Nǐ shuì bu zháo de shíhou zuò shénme?",
+          "english": "What do you do when you can't sleep?"
+        },
+        {
+          "hanzi": "老师说汉语的时候，你听得懂吗？",
+          "pinyin": "Lǎoshī shuō Hànyǔ de shíhou, nǐ tīng de dǒng ma?",
+          "english": "When the teacher speaks Chinese, can you understand?"
+        },
+        {
+          "hanzi": "你常常跟谁聊天儿？",
+          "pinyin": "Nǐ chángcháng gēn shéi liáo tiānr?",
+          "english": "Who do you often chat with?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"突然、刚才、帮忙、特别、离开、更\"填空。",
+        "english": "Fill in the blanks with 突然, 刚才, 帮忙, 特别, 离开 or 更."
+      },
+      "items": [
+        {
+          "hanzi": "____外面下雨了，你带伞了吗？",
+          "english": "It suddenly started raining outside. Did you bring an umbrella?",
+          "blank": "突然"
+        },
+        {
+          "hanzi": "____给你打电话的人是谁？",
+          "english": "Who was the person who called you just now?",
+          "blank": "刚才"
+        },
+        {
+          "hanzi": "明天我要搬家，你能来____吗？",
+          "english": "I'm moving tomorrow. Can you come and help?",
+          "blank": "帮忙"
+        },
+        {
+          "hanzi": "这个公园____漂亮，我每天都来。",
+          "english": "This park is especially beautiful — I come every day.",
+          "blank": "特别"
+        },
+        {
+          "hanzi": "他下午三点就____办公室了。",
+          "english": "He left the office at three in the afternoon.",
+          "blank": "离开"
+        },
+        {
+          "hanzi": "今天很冷，明天会____冷。",
+          "english": "It's cold today, and tomorrow will be even colder.",
+          "blank": "更"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"得\"或者\"不\"填空。",
+        "english": "Fill in the blanks with 得 or 不."
+      },
+      "items": [
+        {
+          "hanzi": "字太小了，我看____清楚。",
+          "english": "The characters are too small — I can't see them clearly.",
+          "blank": "不"
+        },
+        {
+          "hanzi": "老师讲得很慢，我听____懂。",
+          "english": "The teacher speaks slowly, so I can understand.",
+          "blank": "得"
+        },
+        {
+          "hanzi": "这么多菜，我们两个人吃____完。",
+          "english": "There's so much food — the two of us can't finish it.",
+          "blank": "不"
+        },
+        {
+          "hanzi": "A：你六点起____来吗？B：没问题。",
+          "english": "A: Can you get up at six? B: No problem.",
+          "blank": "得"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "我的手机呢？ — 在桌子上呢。",
+          "pinyin": "Wǒ de shǒujī ne? — Zài zhuōzi shang ne.",
+          "english": "Where's my phone? — It's on the desk."
+        },
+        {
+          "hanzi": "你怎么还不睡？ — 我睡不着。",
+          "pinyin": "Nǐ zěnme hái bú shuì? — Wǒ shuì bu zháo.",
+          "english": "Why aren't you going to bed? — I can't sleep."
+        },
+        {
+          "hanzi": "我讲的你明白了吗？ — 明白了，谢谢老师！",
+          "pinyin": "Wǒ jiǎng de nǐ míngbai le ma? — Míngbai le, xièxie lǎoshī!",
+          "english": "Did you understand what I explained? — Yes, thank you!"
+        },
+        {
+          "hanzi": "刚才谁来了？ — 王明来了，他找你。",
+          "pinyin": "Gāngcái shéi lái le? — Wáng Míng lái le, tā zhǎo nǐ.",
+          "english": "Who came just now? — Wang Ming. He was looking for you."
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk3_6_c_er",
+        "hanzi": "耳",
+        "pinyin": "ěr",
+        "meaning": "ear",
+        "etymology": "A picture of an ear: the outer frame is the ear's edge and the lines inside are its folds. It appears on the left of 聊 (聊天 to chat) — chatting is all about listening.",
+        "strokeCount": 6
+      },
+      {
+        "id": "hsk3_6_c_dao",
+        "hanzi": "刀",
+        "pinyin": "dāo",
+        "meaning": "knife",
+        "etymology": "A picture of a blade with its handle. On the right side of a character it is written as two upright strokes, 刂, as in 刚 (just), 别 (don't) and 到 (to arrive).",
+        "strokeCount": 2
+      },
+      {
+        "id": "hsk3_6_c_qing",
+        "hanzi": "青",
+        "pinyin": "qīng",
+        "meaning": "blue-green, the color of young plants",
+        "etymology": "Traditionally explained as 生 (a growing plant) above a mineral used for color, giving the fresh green-blue of new plants. Today it is best known as a sound part: 清 (clear), 请 (please), 晴 (sunny) and 睛 (eye) are all read qing.",
+        "strokeCount": 8
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "钅",
+        "pinyin": "jīn zì páng",
+        "english": "metal (on the left; related to metal things)",
+        "examples": [
+          "镜 jìng (mirror, lens — 眼镜 glasses)",
+          "锻 duàn (to forge — 锻炼 to exercise)",
+          "钱 qián (money)",
+          "错 cuò (wrong)"
+        ]
+      },
+      {
+        "hanzi": "目",
+        "pinyin": "mù zì páng",
+        "english": "eye (related to the eyes and seeing)",
+        "examples": [
+          "眼 yǎn (eye — 眼镜 glasses)",
+          "睛 jīng (eyeball — 眼睛 eyes)",
+          "睡 shuì (to sleep — eyes closed)",
+          "看 kàn (to look — 目 under a hand)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，说说找东西和每天的生活。",
+      "english": "In pairs, talk about looking for lost things and your daily routine."
+    },
+    "activities": [
+      "Lost and found: one partner has lost something (手机、眼镜、伞). Ask 你的……呢？ and 你刚才在哪儿？ and help them find it.",
+      "Can or can't?: take turns saying things you can and can't do with V得 / V不 (我早上六点起得来；字太小，我看不清楚).",
+      "Teacher for a minute: explain a new word to your partner. They answer 我明白了 or 我还不明白，你再讲一次.",
+      "Weekend plan: invite a classmate to exercise in the park with you. Talk about what time to meet and what people do there."
+    ]
+  },
+  "saying": {
+    "hanzi": "耳听为虚，眼见为实",
+    "pinyin": "Ěr tīng wéi xū, yǎn jiàn wéi shí",
+    "english": "What the ears hear may be false; what the eyes see is real.",
+    "meaning": "Don't believe everything you hear — check for yourself before you trust a story. People say it when a rumour goes around, or when someone insists on going to see something with their own eyes. It's the Chinese version of \"seeing is believing\" (as long as you can find your glasses)."
+  }
+}

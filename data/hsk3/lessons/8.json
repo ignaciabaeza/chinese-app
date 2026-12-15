@@ -1,0 +1,770 @@
+{
+  "id": "hsk3-8",
+  "level": 3,
+  "number": 8,
+  "title": {
+    "hanzi": "你去哪儿，我就去哪儿",
+    "pinyin": "Nǐ qù nǎr, wǒ jiù qù nǎr",
+    "english": "Wherever you go, I'll go"
+  },
+  "theme": "Going Out Together",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "坐电梯",
+        "pinyin": "zuò diàntī",
+        "english": "to take the elevator"
+      },
+      {
+        "hanzi": "十八层",
+        "pinyin": "shíbā céng",
+        "english": "the eighteenth floor"
+      },
+      {
+        "hanzi": "看熊猫",
+        "pinyin": "kàn xióngmāo",
+        "english": "to see the pandas"
+      },
+      {
+        "hanzi": "很安静",
+        "pinyin": "hěn ānjìng",
+        "english": "very quiet"
+      },
+      {
+        "hanzi": "一杯可乐",
+        "pinyin": "yì bēi kělè",
+        "english": "a glass of cola"
+      },
+      {
+        "hanzi": "去洗手间",
+        "pinyin": "qù xǐshǒujiān",
+        "english": "to go to the restroom"
+      },
+      {
+        "hanzi": "老同学",
+        "pinyin": "lǎo tóngxué",
+        "english": "old classmate"
+      },
+      {
+        "hanzi": "身体健康",
+        "pinyin": "shēntǐ jiànkāng",
+        "english": "to be in good health"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "看房子",
+        "english": "Flat hunting"
+      },
+      "audioRef": "8-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "小美，你又去看房子了？",
+          "pinyin": "Xiǎoměi, nǐ yòu qù kàn fángzi le?",
+          "english": "Xiaomei, did you go flat hunting again?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是啊，这是第三次了。今天看的那个房子，我很满意。",
+          "pinyin": "Shì a, zhè shì dì sān cì le. Jīntiān kàn de nàge fángzi, wǒ hěn mǎnyì.",
+          "english": "Yes, that's the third time. I'm really happy with the one I saw today."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "在几层？",
+          "pinyin": "Zài jǐ céng?",
+          "english": "Which floor is it on?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "在十八层。楼里有电梯，上下楼很快。",
+          "pinyin": "Zài shíbā céng. Lóu li yǒu diàntī, shàng xià lóu hěn kuài.",
+          "english": "The eighteenth. The building has an elevator, so getting up and down is quick."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "太好了！你什么时候搬？",
+          "pinyin": "Tài hǎo le! Nǐ shénme shíhou bān?",
+          "english": "Great! When are you moving?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "还没想好。明天你能跟我再去看一次吗？",
+          "pinyin": "Hái méi xiǎnghǎo. Míngtiān nǐ néng gēn wǒ zài qù kàn yí cì ma?",
+          "english": "I haven't decided yet. Could you come and see it with me again tomorrow?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好啊，明天我跟你再去看看。",
+          "pinyin": "Hǎo a, míngtiān wǒ gēn nǐ zài qù kànkan.",
+          "english": "Sure, I'll go and have another look with you tomorrow."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_8_you",
+          "hanzi": "又",
+          "pinyin": "yòu",
+          "pos": "adv.",
+          "english": "again"
+        },
+        {
+          "id": "hsk3_8_manyi",
+          "hanzi": "满意",
+          "pinyin": "mǎnyì",
+          "pos": "v.",
+          "english": "to be satisfied"
+        },
+        {
+          "id": "hsk3_8_dianti",
+          "hanzi": "电梯",
+          "pinyin": "diàntī",
+          "pos": "n.",
+          "english": "elevator"
+        },
+        {
+          "id": "hsk3_8_ceng",
+          "hanzi": "层",
+          "pinyin": "céng",
+          "pos": "m.",
+          "english": "used for floors (of a building)"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_8_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "周末去哪儿",
+        "english": "Where to go this weekend"
+      },
+      "audioRef": "8-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "小美，这个周末你想去哪儿玩儿？",
+          "pinyin": "Xiǎoměi, zhège zhōumò nǐ xiǎng qù nǎr wánr?",
+          "english": "Xiaomei, where do you want to go this weekend?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "你去哪儿，我就去哪儿。",
+          "pinyin": "Nǐ qù nǎr, wǒ jiù qù nǎr.",
+          "english": "Wherever you go, I'll go."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那我们去看熊猫吧！我来中国一年了，还没见过熊猫。",
+          "pinyin": "Nà wǒmen qù kàn xióngmāo ba! Wǒ lái Zhōngguó yì nián le, hái méi jiànguo xióngmāo.",
+          "english": "Then let's go and see the pandas! I've been in China a year and I still haven't seen one."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好啊！我也很喜欢熊猫。",
+          "pinyin": "Hǎo a! Wǒ yě hěn xǐhuan xióngmāo.",
+          "english": "Great! I love pandas too."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "熊猫很大，你不害怕吗？",
+          "pinyin": "Xióngmāo hěn dà, nǐ bú hàipà ma?",
+          "english": "Pandas are big. Aren't you scared?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "不害怕！熊猫那么可爱，谁会害怕它？",
+          "pinyin": "Bú hàipà! Xióngmāo nàme kě'ài, shéi huì hàipà tā?",
+          "english": "No! Pandas are so cute — who could be scared of them?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那我们星期六几点见面？",
+          "pinyin": "Nà wǒmen xīngqīliù jǐ diǎn jiàn miàn?",
+          "english": "So what time shall we meet on Saturday?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "九点在学校门口吧。谁先到，谁买票！",
+          "pinyin": "Jiǔ diǎn zài xuéxiào ménkǒu ba. Shéi xiān dào, shéi mǎi piào!",
+          "english": "Nine o'clock at the school gate. Whoever gets there first buys the tickets!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_8_xiongmao",
+          "hanzi": "熊猫",
+          "pinyin": "xióngmāo",
+          "pos": "n.",
+          "english": "panda"
+        },
+        {
+          "id": "hsk3_8_haipa",
+          "hanzi": "害怕",
+          "pinyin": "hàipà",
+          "pos": "v.",
+          "english": "to be afraid"
+        },
+        {
+          "id": "hsk3_8_jianmian",
+          "hanzi": "见面",
+          "pinyin": "jiàn miàn",
+          "pos": "v.",
+          "english": "to meet (each other)"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "在咖啡馆",
+        "english": "At a café"
+      },
+      "audioRef": "8-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "这家咖啡馆真安静，我们在这儿坐一会儿吧。",
+          "pinyin": "Zhè jiā kāfēiguǎn zhēn ānjìng, wǒmen zài zhèr zuò yíhuìr ba.",
+          "english": "This café is really quiet. Let's sit here for a while."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好啊。王明，你想喝什么？今天我请客。",
+          "pinyin": "Hǎo a. Wáng Míng, nǐ xiǎng hē shénme? Jīntiān wǒ qǐng kè.",
+          "english": "Sure. Wang Ming, what would you like to drink? It's my treat today."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那我喝可乐吧。",
+          "pinyin": "Nà wǒ hē kělè ba.",
+          "english": "Then I'll have a cola."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "这儿的蛋糕也很好吃，你想吃什么就点什么。",
+          "pinyin": "Zhèr de dàngāo yě hěn hǎochī, nǐ xiǎng chī shénme jiù diǎn shénme.",
+          "english": "The cakes here are good too — order whatever you like."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "谢谢！你先点，我去一下洗手间，马上回来。",
+          "pinyin": "Xièxie! Nǐ xiān diǎn, wǒ qù yíxià xǐshǒujiān, mǎshàng huílai.",
+          "english": "Thanks! You order first — I'm just going to the restroom. I'll be right back."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好，我等你。",
+          "pinyin": "Hǎo, wǒ děng nǐ.",
+          "english": "OK, I'll wait for you."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_8_anjing",
+          "hanzi": "安静",
+          "pinyin": "ānjìng",
+          "pos": "adj.",
+          "english": "quiet"
+        },
+        {
+          "id": "hsk3_8_yihuir",
+          "hanzi": "一会儿",
+          "pinyin": "yíhuìr",
+          "pos": "n.",
+          "english": "a moment, a little while"
+        },
+        {
+          "id": "hsk3_8_kele",
+          "hanzi": "可乐",
+          "pinyin": "kělè",
+          "pos": "n.",
+          "english": "cola"
+        },
+        {
+          "id": "hsk3_8_mashang",
+          "hanzi": "马上",
+          "pinyin": "mǎshàng",
+          "pos": "adv.",
+          "english": "right away, at once"
+        },
+        {
+          "id": "hsk3_8_xishoujian",
+          "hanzi": "洗手间",
+          "pinyin": "xǐshǒujiān",
+          "pos": "n.",
+          "english": "restroom, bathroom"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_8_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "老同学见面",
+        "english": "A class reunion"
+      },
+      "audioRef": "8-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "刘老师，听说您上个星期跟老同学见面了？",
+          "pinyin": "Liú lǎoshī, tīngshuō nín shàng ge xīngqī gēn lǎo tóngxué jiàn miàn le?",
+          "english": "Ms. Liu, I heard you met up with your old classmates last week?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是啊，我们二十年没见面了！",
+          "pinyin": "Shì a, wǒmen èrshí nián méi jiàn miàn le!",
+          "english": "Yes — we hadn't seen each other for twenty years!"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "大家的变化大吗？",
+          "pinyin": "Dàjiā de biànhuà dà ma?",
+          "english": "Had everyone changed a lot?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "有的人变化很大，我几乎不认识了；有的人几乎没有变化。",
+          "pinyin": "Yǒude rén biànhuà hěn dà, wǒ jīhū bú rènshi le; yǒude rén jīhū méiyǒu biànhuà.",
+          "english": "Some had changed so much I barely recognised them; some had hardly changed at all."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "大家身体都好吧？",
+          "pinyin": "Dàjiā shēntǐ dōu hǎo ba?",
+          "english": "Is everyone in good health?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "都很健康。我们都说，钱不是最重要的，身体健康最重要。",
+          "pinyin": "Dōu hěn jiànkāng. Wǒmen dōu shuō, qián bú shì zuì zhòngyào de, shēntǐ jiànkāng zuì zhòngyào.",
+          "english": "All very healthy. We all agreed: money isn't the most important thing — good health is."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "您说得对！",
+          "pinyin": "Nín shuō de duì!",
+          "english": "You're right!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_8_lao",
+          "hanzi": "老",
+          "pinyin": "lǎo",
+          "pos": "adj.",
+          "english": "old"
+        },
+        {
+          "id": "hsk3_8_jihu",
+          "hanzi": "几乎",
+          "pinyin": "jīhū",
+          "pos": "adv.",
+          "english": "almost"
+        },
+        {
+          "id": "hsk3_8_bianhua",
+          "hanzi": "变化",
+          "pinyin": "biànhuà",
+          "pos": "v.",
+          "english": "to change"
+        },
+        {
+          "id": "hsk3_8_jiankang",
+          "hanzi": "健康",
+          "pinyin": "jiànkāng",
+          "pos": "adj.",
+          "english": "healthy"
+        },
+        {
+          "id": "hsk3_8_zhongyao",
+          "hanzi": "重要",
+          "pinyin": "zhòngyào",
+          "pos": "adj.",
+          "english": "important"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk3_8_g_you_zai",
+      "number": 1,
+      "title": {
+        "hanzi": "\"又\"和\"再\"",
+        "english": "又 vs 再: Two Ways to Say \"Again\""
+      },
+      "explanation": {
+        "hanzi": "\"又\"和\"再\"都表示重复。\"又\"多用于已经发生的事情，句子后面常常有\"了\"；有时候也可以说一定会发生的事情，比如\"明天又是星期六了\"。\"再\"用于还没发生的事情，常常是打算、请求或者建议。",
+        "english": "Both mean \"again\", but they look in different directions. 又 looks back: the repetition has already happened, and the sentence often ends with 了 — 你又迟到了！ \"You're late again!\", 他昨天来了，今天又来了 \"he came yesterday and came again today\". 又 can also describe something in the future that's sure to come round again, like the calendar: 明天又是星期六了 \"tomorrow is Saturday again\". 再 looks forward: the repetition hasn't happened yet, so it's used for plans, requests and suggestions — 明天再来吧 \"come again tomorrow\", 我想再看一次 \"I want to see it once more\". A quick test: if you could add \"already\", use 又; if it's \"please / let's / I want to\", use 再."
+      },
+      "examples": [
+        {
+          "hanzi": "你怎么又迟到了？",
+          "pinyin": "Nǐ zěnme yòu chídào le?",
+          "english": "Why are you late again?"
+        },
+        {
+          "hanzi": "他昨天来了，今天又来了。",
+          "pinyin": "Tā zuótiān lái le, jīntiān yòu lái le.",
+          "english": "He came yesterday, and he came again today."
+        },
+        {
+          "hanzi": "这个电影很好看，我想再看一次。",
+          "pinyin": "Zhège diànyǐng hěn hǎokàn, wǒ xiǎng zài kàn yí cì.",
+          "english": "This film is great. I want to watch it again."
+        },
+        {
+          "hanzi": "明天你能跟我再去看一次吗？",
+          "pinyin": "Míngtiān nǐ néng gēn wǒ zài qù kàn yí cì ma?",
+          "english": "Can you come and see it with me again tomorrow?"
+        },
+        {
+          "hanzi": "明天又是星期六了。",
+          "pinyin": "Míngtiān yòu shì xīngqīliù le.",
+          "english": "Tomorrow is Saturday again."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "句子 Sentence",
+          "又",
+          "再"
+        ],
+        "rows": [
+          [
+            "他昨天来了，今天____来了。",
+            "✓",
+            "✗"
+          ],
+          [
+            "你怎么____迟到了？",
+            "✓",
+            "✗"
+          ],
+          [
+            "明天____是星期六了。",
+            "✓",
+            "✗"
+          ],
+          [
+            "请你明天____来。",
+            "✗",
+            "✓"
+          ],
+          [
+            "我想____看一次。",
+            "✗",
+            "✓"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_8_g_wh_indefinite",
+      "number": 2,
+      "title": {
+        "hanzi": "疑问代词活用（1）：……哪儿，……就……哪儿",
+        "english": "Question Words Used Twice: \"Wherever… Whatever… Whoever…\""
+      },
+      "explanation": {
+        "hanzi": "两个句子里用同一个疑问代词，说的是同一个地方、同一个东西或者同一个人。这时候疑问代词不是问问题。第二个句子前面常常用\"就\"。",
+        "english": "When the same question word appears in two linked clauses, it isn't a question any more: both copies point to the same place, thing or person, like English \"wherever / whatever / whoever\". 你去哪儿，我就去哪儿 \"wherever you go, I'll go\"; 你想吃什么就点什么 \"order whatever you want to eat\"; 谁先到，谁买票 \"whoever arrives first buys the tickets\". It works with 哪儿, 什么, 谁, 哪个 and 怎么. 就 usually links the second clause; with 谁……谁…… it's often left out. Both clauses must use the very same question word."
+      },
+      "examples": [
+        {
+          "hanzi": "你去哪儿，我就去哪儿。",
+          "pinyin": "Nǐ qù nǎr, wǒ jiù qù nǎr.",
+          "english": "Wherever you go, I'll go."
+        },
+        {
+          "hanzi": "你想吃什么就点什么。",
+          "pinyin": "Nǐ xiǎng chī shénme jiù diǎn shénme.",
+          "english": "Order whatever you'd like to eat."
+        },
+        {
+          "hanzi": "谁先到，谁买票。",
+          "pinyin": "Shéi xiān dào, shéi mǎi piào.",
+          "english": "Whoever gets there first buys the tickets."
+        },
+        {
+          "hanzi": "哪个便宜，我们就买哪个。",
+          "pinyin": "Nǎge piányi, wǒmen jiù mǎi nǎge.",
+          "english": "We'll buy whichever one is cheaper."
+        },
+        {
+          "hanzi": "你想怎么去就怎么去。",
+          "pinyin": "Nǐ xiǎng zěnme qù jiù zěnme qù.",
+          "english": "Go however you like."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "……疑问代词……",
+          "（就）……同一个疑问代词……"
+        ],
+        "rows": [
+          [
+            "你去哪儿，",
+            "我就去哪儿。"
+          ],
+          [
+            "你想吃什么，",
+            "就点什么。"
+          ],
+          [
+            "谁先到，",
+            "谁买票。"
+          ],
+          [
+            "哪个便宜，",
+            "我们就买哪个。"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据你的情况回答问题。",
+        "english": "Answer the questions about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你住在几层？你住的楼有电梯吗？",
+          "pinyin": "Nǐ zhù zài jǐ céng? Nǐ zhù de lóu yǒu diàntī ma?",
+          "english": "Which floor do you live on? Does your building have an elevator?"
+        },
+        {
+          "hanzi": "你见过熊猫吗？在哪儿见的？",
+          "pinyin": "Nǐ jiànguo xióngmāo ma? Zài nǎr jiàn de?",
+          "english": "Have you ever seen a panda? Where?"
+        },
+        {
+          "hanzi": "你害怕什么？",
+          "pinyin": "Nǐ hàipà shénme?",
+          "english": "What are you afraid of?"
+        },
+        {
+          "hanzi": "你觉得什么最重要？为什么？",
+          "pinyin": "Nǐ juéde shénme zuì zhòngyào? Wèi shénme?",
+          "english": "What do you think is most important? Why?"
+        },
+        {
+          "hanzi": "这几年你有什么变化？",
+          "pinyin": "Zhè jǐ nián nǐ yǒu shénme biànhuà?",
+          "english": "How have you changed in the last few years?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"又\"或者\"再\"填空。",
+        "english": "Fill in the blanks with 又 or 再."
+      },
+      "items": [
+        {
+          "hanzi": "我的手机____找不到了！",
+          "english": "I can't find my phone again!",
+          "blank": "又"
+        },
+        {
+          "hanzi": "我没听清楚，请您____说一次。",
+          "english": "I didn't hear that clearly. Could you say it again, please?",
+          "blank": "再"
+        },
+        {
+          "hanzi": "这家饭店的菜真好吃，下个星期我们____来吧。",
+          "english": "The food at this restaurant is delicious. Let's come again next week.",
+          "blank": "再"
+        },
+        {
+          "hanzi": "昨天下雨了，今天____下雨了。",
+          "english": "It rained yesterday, and it's raining again today.",
+          "blank": "又"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"满意、害怕、安静、马上、几乎、重要、健康\"填空。",
+        "english": "Fill in the blanks with 满意, 害怕, 安静, 马上, 几乎, 重要 or 健康."
+      },
+      "items": [
+        {
+          "hanzi": "这个房间又大又便宜，我很____。",
+          "english": "This room is big and cheap — I'm very happy with it.",
+          "blank": "满意"
+        },
+        {
+          "hanzi": "我妹妹很____狗。",
+          "english": "My younger sister is very afraid of dogs.",
+          "blank": "害怕"
+        },
+        {
+          "hanzi": "图书馆里很____，大家都在看书。",
+          "english": "It's very quiet in the library — everyone is reading.",
+          "blank": "安静"
+        },
+        {
+          "hanzi": "你等我一下，我____就来。",
+          "english": "Wait a moment, I'll be right there.",
+          "blank": "马上"
+        },
+        {
+          "hanzi": "他____每天都去公园跑步。",
+          "english": "He goes running in the park almost every day.",
+          "blank": "几乎"
+        },
+        {
+          "hanzi": "明天的考试很____，你要好好复习。",
+          "english": "Tomorrow's exam is very important — you need to review properly.",
+          "blank": "重要"
+        },
+        {
+          "hanzi": "多锻炼身体，身体才会____。",
+          "english": "Exercise more and you'll be healthy.",
+          "blank": "健康"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "我们去哪儿吃饭？ — 你想去哪儿，我们就去哪儿。",
+          "pinyin": "Wǒmen qù nǎr chī fàn? — Nǐ xiǎng qù nǎr, wǒmen jiù qù nǎr.",
+          "english": "Where shall we eat? — Wherever you want."
+        },
+        {
+          "hanzi": "你住在几层？ — 十二层，我每天坐电梯。",
+          "pinyin": "Nǐ zhù zài jǐ céng? — Shí'èr céng, wǒ měi tiān zuò diàntī.",
+          "english": "Which floor do you live on? — The twelfth. I take the elevator every day."
+        },
+        {
+          "hanzi": "洗手间在哪儿？ — 一直往前走，就在左边。",
+          "pinyin": "Xǐshǒujiān zài nǎr? — Yìzhí wǎng qián zǒu, jiù zài zuǒbian.",
+          "english": "Where's the restroom? — Go straight ahead; it's on the left."
+        },
+        {
+          "hanzi": "你朋友有变化吗？ — 几乎没有变化。",
+          "pinyin": "Nǐ péngyou yǒu biànhuà ma? — Jīhū méiyǒu biànhuà.",
+          "english": "Has your friend changed? — Hardly at all."
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk3_8_c_neng",
+        "hanzi": "能",
+        "pinyin": "néng",
+        "meaning": "can, to be able to",
+        "etymology": "Originally a picture of a bear — head and mouth on the left, paws on the right. The character was borrowed for \"can\", so four dots (灬) were added underneath to write \"bear\" again: 熊, as in 熊猫 (panda, literally \"bear-cat\").",
+        "strokeCount": 10
+      },
+      {
+        "id": "hsk3_8_c_di",
+        "hanzi": "弟",
+        "pinyin": "dì",
+        "meaning": "younger brother",
+        "etymology": "A cord wound around a stick turn after turn, showing \"order, sequence\" — and a younger brother is the next one in order. It gives the sound in 第 (dì, ordinal prefix) and 梯 (tī, ladder — 电梯 elevator).",
+        "strokeCount": 7
+      },
+      {
+        "id": "hsk3_8_c_ma",
+        "hanzi": "马",
+        "pinyin": "mǎ",
+        "meaning": "horse",
+        "etymology": "A horse standing on its side: head and mane at the top, legs and tail below; the simplified form keeps only the outline. 马上 means \"on horseback\", so \"at once\". As a sound part it gives ma in 吗, 妈 and 骂.",
+        "strokeCount": 3
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "宀",
+        "pinyin": "bǎo gài tóu",
+        "english": "roof (on top; related to houses and the home)",
+        "examples": [
+          "安 ān (safe, calm — 安静 quiet)",
+          "害 hài (harm — 害怕 to be afraid)",
+          "家 jiā (home, family)",
+          "客 kè (guest)"
+        ]
+      },
+      {
+        "hanzi": "忄",
+        "pinyin": "shù xīn páng",
+        "english": "heart (upright form on the left; related to feelings)",
+        "examples": [
+          "怕 pà (to fear — 害怕 to be afraid)",
+          "快 kuài (happy; fast)",
+          "慢 màn (slow)",
+          "懂 dǒng (to understand)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，计划一次出去玩儿。",
+      "english": "In pairs, plan an outing together."
+    },
+    "activities": [
+      "Weekend plan: decide where to go together. Answer with question words used twice (你想去哪儿，我们就去哪儿；谁先到，谁买票), then agree when and where to 见面.",
+      "Again or again?: tell your partner three things that happened again recently (又……了) and three things you want to do again (再……).",
+      "Café order: one partner is the customer, one the waiter. Order drinks (可乐、咖啡、茶), excuse yourself to the 洗手间 and say you'll be right back (马上回来).",
+      "Then and now: show a photo of yourself from a few years ago and talk about what has changed (变化) and what is most important to you now (最重要的是……)."
+    ]
+  },
+  "saying": {
+    "hanzi": "在家靠父母，出门靠朋友",
+    "pinyin": "Zài jiā kào fùmǔ, chū mén kào péngyou",
+    "english": "At home you rely on your parents; away from home you rely on your friends.",
+    "meaning": "When you leave home — to study, work or travel — your family can't help you every day, so friends become the people you lean on. People say it to thank a friend who helped them in a new city, or to remind someone to be kind to others who are far from home. It's a good motto for going out together."
+  }
+}

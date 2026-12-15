@@ -1,0 +1,1093 @@
+{
+  "id": "hsk4-20",
+  "level": 4,
+  "number": 20,
+  "title": {
+    "hanzi": "路上的风景",
+    "pinyin": "Lù shang de fēngjǐng",
+    "english": "The view along the way"
+  },
+  "theme": "Journeys",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "收拾行李",
+        "pinyin": "shōushi xíngli",
+        "english": "to pack your luggage"
+      },
+      {
+        "hanzi": "航班推迟了",
+        "pinyin": "hángbān tuīchí le",
+        "english": "the flight is delayed"
+      },
+      {
+        "hanzi": "拿登机牌",
+        "pinyin": "ná dēngjīpái",
+        "english": "to collect your boarding pass"
+      },
+      {
+        "hanzi": "好吃的小吃",
+        "pinyin": "hǎochī de xiǎochī",
+        "english": "tasty snacks"
+      },
+      {
+        "hanzi": "又酸又辣",
+        "pinyin": "yòu suān yòu là",
+        "english": "sour and spicy"
+      },
+      {
+        "hanzi": "上高速公路",
+        "pinyin": "shàng gāosù gōnglù",
+        "english": "to get on the expressway"
+      },
+      {
+        "hanzi": "说普通话",
+        "pinyin": "shuō pǔtōnghuà",
+        "english": "to speak Mandarin"
+      },
+      {
+        "hanzi": "大家一起干杯",
+        "pinyin": "dàjiā yìqǐ gān bēi",
+        "english": "to raise a toast together"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "出发以前",
+        "english": "Before setting off"
+      },
+      "audioRef": "20-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，都八点了，你收拾好了没有？我们九点就得出发。",
+          "pinyin": "Ānnà, dōu bā diǎn le, nǐ shōushi hǎo le méiyǒu? Wǒmen jiǔ diǎn jiù děi chūfā.",
+          "english": "Anna, it's already eight — have you finished packing? We have to leave at nine."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "马上就好！可是我的钥匙不见了，找来找去都找不到。",
+          "pinyin": "Mǎshàng jiù hǎo! Kěshì wǒ de yàoshi bú jiàn le, zhǎo lái zhǎo qù dōu zhǎo bu dào.",
+          "english": "Nearly done! But my keys have disappeared — I've looked everywhere and can't find them."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "别着急，好好儿想想，你最后一次用钥匙是什么时候？",
+          "pinyin": "Bié zháojí, hǎohāor xiǎngxiang, nǐ zuìhòu yí cì yòng yàoshi shì shénme shíhou?",
+          "english": "Don't panic. Think carefully — when did you last use them?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "昨天晚上回来开门的时候……啊，我想起来了！在我大衣的口袋里。",
+          "pinyin": "Zuótiān wǎnshang huílai kāi mén de shíhou…… à, wǒ xiǎng qilai le! Zài wǒ dàyī de kǒudai li.",
+          "english": "Last night when I came home and opened the door… oh, I remember! They're in my coat pocket."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "找到了就好。行李箱里放不下的东西，可以先存在我朋友家。",
+          "pinyin": "Zhǎodàole jiù hǎo. Xínglixiāng li fàng bu xià de dōngxi, kěyǐ xiān cún zài wǒ péngyou jiā.",
+          "english": "Good, you found them. Anything that won't fit in your suitcase can be left at my friend's place for now."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好主意。对了，小美，你今天怎么打扮得这么漂亮？",
+          "pinyin": "Hǎo zhǔyi. Duì le, Xiǎoměi, nǐ jīntiān zěnme dǎban de zhème piàoliang?",
+          "english": "Good idea. By the way, Xiaomei, why are you so dressed up today?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "出去玩儿，当然要打扮一下，照相才好看。你也去换件衣服吧。",
+          "pinyin": "Chūqu wánr, dāngrán yào dǎban yíxià, zhào xiàng cái hǎokàn. Nǐ yě qù huàn jiàn yīfu ba.",
+          "english": "We're going on a trip — of course I dressed up, so the photos look good. Go and change too."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "不换了，我穿这件就怪舒服的。走吧，出发！",
+          "pinyin": "Bú huàn le, wǒ chuān zhè jiàn jiù guài shūfu de. Zǒu ba, chūfā!",
+          "english": "No, I'm quite comfortable in this. Come on, let's go!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_20_shoushi",
+          "hanzi": "收拾",
+          "pinyin": "shōushi",
+          "pos": "v.",
+          "english": "to put in order, to pack"
+        },
+        {
+          "id": "hsk4_20_chufa",
+          "hanzi": "出发",
+          "pinyin": "chūfā",
+          "pos": "v.",
+          "english": "to depart, to set off"
+        },
+        {
+          "id": "hsk4_20_yaoshi",
+          "hanzi": "钥匙",
+          "pinyin": "yàoshi",
+          "pos": "n.",
+          "english": "key"
+        },
+        {
+          "id": "hsk4_20_cun",
+          "hanzi": "存",
+          "pinyin": "cún",
+          "pos": "v.",
+          "english": "to store, to keep"
+        },
+        {
+          "id": "hsk4_20_daban",
+          "hanzi": "打扮",
+          "pinyin": "dǎban",
+          "pos": "v.",
+          "english": "to dress up, to deck out"
+        },
+        {
+          "id": "hsk4_20_guai",
+          "hanzi": "怪",
+          "pinyin": "guài",
+          "pos": "adv.",
+          "english": "rather, quite"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_20_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        },
+        {
+          "id": "hsk4_20_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "航班推迟了",
+        "english": "The flight is delayed"
+      },
+      "audioRef": "20-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，登机牌拿到了吗？",
+          "pinyin": "Wáng Míng, dēngjīpái nádào le ma?",
+          "english": "Wang Ming, have you got the boarding passes?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "拿到了。不过你看，我们的航班推迟了。",
+          "pinyin": "Nádào le. Búguò nǐ kàn, wǒmen de hángbān tuīchí le.",
+          "english": "Yes. But look — our flight's been delayed."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "又推迟了？究竟要等多长时间啊？",
+          "pinyin": "Yòu tuīchí le? Jiūjìng yào děng duō cháng shíjiān a?",
+          "english": "Delayed again? How long exactly do we have to wait?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "上面还没写。听说北京那边一下大雪，航班就容易推迟。",
+          "pinyin": "Shàngmian hái méi xiě. Tīngshuō Běijīng nàbian yí xià dà xuě, hángbān jiù róngyì tuīchí.",
+          "english": "It doesn't say yet. Apparently whenever it snows heavily in Beijing, flights tend to be delayed."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那我们别在这儿站着了，去对面的咖啡馆坐坐吧。",
+          "pinyin": "Nà wǒmen bié zài zhèr zhànzhe le, qù duìmiàn de kāfēiguǎn zuòzuo ba.",
+          "english": "Then let's not stand around here — let's go and sit in the café opposite."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好。等的时候我给你讲个笑话吧，保证让你笑起来。",
+          "pinyin": "Hǎo. Děng de shíhou wǒ gěi nǐ jiǎng ge xiàohua ba, bǎozhèng ràng nǐ xiào qilai.",
+          "english": "OK. While we wait I'll tell you a joke — I promise it'll make you laugh."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你的笑话啊，每次讲着讲着，你自己先笑了，我还不知道哪儿好笑呢。",
+          "pinyin": "Nǐ de xiàohua a, měi cì jiǎngzhe jiǎngzhe, nǐ zìjǐ xiān xiào le, wǒ hái bù zhīdào nǎr hǎoxiào ne.",
+          "english": "Your jokes — every time, halfway through you start laughing yourself, and I still don't know what's funny."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "这次不会了。马克，你听着……",
+          "pinyin": "Zhè cì bú huì le. Mǎkè, nǐ tīngzhe……",
+          "english": "Not this time. Mark, listen…"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_20_dengjipai",
+          "hanzi": "登机牌",
+          "pinyin": "dēngjīpái",
+          "pos": "n.",
+          "english": "boarding pass"
+        },
+        {
+          "id": "hsk4_20_hangban",
+          "hanzi": "航班",
+          "pinyin": "hángbān",
+          "pos": "n.",
+          "english": "scheduled flight"
+        },
+        {
+          "id": "hsk4_20_tuichi",
+          "hanzi": "推迟",
+          "pinyin": "tuīchí",
+          "pos": "v.",
+          "english": "to postpone, to delay"
+        },
+        {
+          "id": "hsk4_20_jiujing",
+          "hanzi": "究竟",
+          "pinyin": "jiūjìng",
+          "pos": "adv.",
+          "english": "(used in questions for emphasis) exactly"
+        },
+        {
+          "id": "hsk4_20_duimian",
+          "hanzi": "对面",
+          "pinyin": "duìmiàn",
+          "pos": "n.",
+          "english": "opposite, across"
+        },
+        {
+          "id": "hsk4_20_xiaohua",
+          "hanzi": "笑话",
+          "pinyin": "xiàohua",
+          "pos": "n.",
+          "english": "joke"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_20_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        },
+        {
+          "id": "hsk4_20_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "尝尝小吃",
+        "english": "Trying the street food"
+      },
+      "audioRef": "20-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "小美，到了北京，是不是一定要吃烤鸭？",
+          "pinyin": "Xiǎoměi, dàole Běijīng, shì bu shì yídìng yào chī kǎoyā?",
+          "english": "Xiaomei, now that we're in Beijing, do we have to eat roast duck?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "那当然！不过今天我先带你去尝尝这儿的小吃。",
+          "pinyin": "Nà dāngrán! Búguò jīntiān wǒ xiān dài nǐ qù chángchang zhèr de xiǎochī.",
+          "english": "Of course! But today I'll take you to try the local snacks first."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这条街上的小吃也太多了！闻起来好香啊！",
+          "pinyin": "Zhè tiáo jiē shang de xiǎochī yě tài duō le! Wén qilai hǎo xiāng a!",
+          "english": "There are so many snacks on this street! It smells so good!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "安娜，你尝尝这个，有点儿酸，也有点儿辣。",
+          "pinyin": "Ānnà, nǐ chángchang zhège, yǒudiǎnr suān, yě yǒudiǎnr là.",
+          "english": "Anna, try this — it's a little sour and a little spicy."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "又酸又辣，真好吃！吃着吃着，我都出汗了。",
+          "pinyin": "Yòu suān yòu là, zhēn hǎochī! Chīzhe chīzhe, wǒ dōu chū hàn le.",
+          "english": "Sour and spicy — delicious! I've been eating so much I'm sweating."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "再喝碗汤吧，喝了就不那么辣了。",
+          "pinyin": "Zài hē wǎn tāng ba, hēle jiù bú nàme là le.",
+          "english": "Have a bowl of soup — it'll take the heat away."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这汤也很香！说起吃的，中国菜的味道比我想的丰富多了。",
+          "pinyin": "Zhè tāng yě hěn xiāng! Shuōqǐ chī de, Zhōngguó cài de wèidào bǐ wǒ xiǎng de fēngfù duō le.",
+          "english": "This soup smells great too! Talking of food, Chinese flavours are much richer than I imagined."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "明天晚上我们去吃烤鸭，你一吃就知道为什么那么多人喜欢了。",
+          "pinyin": "Míngtiān wǎnshang wǒmen qù chī kǎoyā, nǐ yì chī jiù zhīdào wèi shénme nàme duō rén xǐhuan le.",
+          "english": "Tomorrow evening we'll have roast duck — one bite and you'll know why so many people love it."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_20_kaoya",
+          "hanzi": "烤鸭",
+          "pinyin": "kǎoyā",
+          "pos": "n.",
+          "english": "roast duck"
+        },
+        {
+          "id": "hsk4_20_xiaochi",
+          "hanzi": "小吃",
+          "pinyin": "xiǎochī",
+          "pos": "n.",
+          "english": "small and cheap dishes"
+        },
+        {
+          "id": "hsk4_20_xiang",
+          "hanzi": "香",
+          "pinyin": "xiāng",
+          "pos": "adj.",
+          "english": "fragrant, scented"
+        },
+        {
+          "id": "hsk4_20_suan",
+          "hanzi": "酸",
+          "pinyin": "suān",
+          "pos": "adj.",
+          "english": "sour, tart"
+        },
+        {
+          "id": "hsk4_20_la",
+          "hanzi": "辣",
+          "pinyin": "là",
+          "pos": "adj.",
+          "english": "hot, spicy"
+        },
+        {
+          "id": "hsk4_20_tang",
+          "hanzi": "汤",
+          "pinyin": "tāng",
+          "pos": "n.",
+          "english": "soup"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "第一次上高速公路",
+        "english": "First time on the expressway"
+      },
+      "audioRef": "20-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，祝贺你！听说你开车的考试合格了？",
+          "pinyin": "Wáng Míng, zhùhè nǐ! Tīngshuō nǐ kāi chē de kǎoshì hégé le?",
+          "english": "Wang Ming, congratulations! I hear you passed your driving test?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "谢谢！今天我想开车带你去城外看看风景，你敢坐吗？",
+          "pinyin": "Xièxie! Jīntiān wǒ xiǎng kāi chē dài nǐ qù chéng wài kànkan fēngjǐng, nǐ gǎn zuò ma?",
+          "english": "Thanks! Today I want to drive you out of town to see the scenery — dare you get in?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "有什么不敢的？不过第一次上高速公路，你不紧张吗？",
+          "pinyin": "Yǒu shénme bù gǎn de? Búguò dì yī cì shàng gāosù gōnglù, nǐ bù jǐnzhāng ma?",
+          "english": "Why wouldn't I? But isn't it nerve-racking, your first time on the expressway?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "说实话，有点儿紧张。我一紧张，手就出汗。",
+          "pinyin": "Shuō shíhuà, yǒudiǎnr jǐnzhāng. Wǒ yì jǐnzhāng, shǒu jiù chū hàn.",
+          "english": "To be honest, a bit. Whenever I'm nervous my hands sweat."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "别怕，开慢一点儿就行。你看，油不多了，前边就有一个加油站。",
+          "pinyin": "Bié pà, kāi màn yìdiǎnr jiù xíng. Nǐ kàn, yóu bù duō le, qiánbian jiù yǒu yí ge jiāyóuzhàn.",
+          "english": "Don't worry, just drive slowly. Look, we're low on fuel — there's a gas station just ahead."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好，我们先去加油，顺便休息一会儿。",
+          "pinyin": "Hǎo, wǒmen xiān qù jiā yóu, shùnbiàn xiūxi yíhuìr.",
+          "english": "OK, let's fill up first and have a short rest while we're at it."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你看加油站旁边那棵树下面，有一只小狗。",
+          "pinyin": "Nǐ kàn jiāyóuzhàn pángbiān nà kē shù xiàmian, yǒu yì zhī xiǎo gǒu.",
+          "english": "Look — under that tree next to the gas station, there's a puppy."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "它好像找不到主人了，真可怜。我们给它点儿吃的吧。",
+          "pinyin": "Tā hǎoxiàng zhǎo bu dào zhǔrén le, zhēn kělián. Wǒmen gěi tā diǎnr chī de ba.",
+          "english": "It seems to have lost its owner, poor thing. Let's give it something to eat."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_20_zhuhe",
+          "hanzi": "祝贺",
+          "pinyin": "zhùhè",
+          "pos": "v.",
+          "english": "to congratulate"
+        },
+        {
+          "id": "hsk4_20_hege",
+          "hanzi": "合格",
+          "pinyin": "hégé",
+          "pos": "adj.",
+          "english": "qualified, up to standard"
+        },
+        {
+          "id": "hsk4_20_gaosugonglu",
+          "hanzi": "高速公路",
+          "pinyin": "gāosù gōnglù",
+          "pos": "phrase",
+          "english": "expressway"
+        },
+        {
+          "id": "hsk4_20_jiayouzhan",
+          "hanzi": "加油站",
+          "pinyin": "jiāyóuzhàn",
+          "pos": "n.",
+          "english": "gas station"
+        },
+        {
+          "id": "hsk4_20_ke",
+          "hanzi": "棵",
+          "pinyin": "kē",
+          "pos": "m.",
+          "english": "used for plants"
+        },
+        {
+          "id": "hsk4_20_kelian",
+          "hanzi": "可怜",
+          "pinyin": "kělián",
+          "pos": "adj.",
+          "english": "pitiable, poor"
+        }
+      ]
+    },
+    {
+      "situationNumber": 5,
+      "title": {
+        "hanzi": "安娜的博客：路上的人",
+        "english": "Anna's blog: the people along the way"
+      },
+      "audioRef": "20-5",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "说起这次旅行，我最想写的不是风景，而是路上遇到的人。",
+          "pinyin": "Shuōqǐ zhè cì lǚxíng, wǒ zuì xiǎng xiě de bú shì fēngjǐng, ér shì lù shang yùdào de rén.",
+          "english": "When it comes to this trip, what I most want to write about isn't the scenery but the people I met along the way."
+        },
+        {
+          "speaker": "",
+          "hanzi": "离开首都北京以后，我们坐飞机去了云南。云南有二十多个少数民族，很多人除了说自己民族的语言，也会说普通话。",
+          "pinyin": "Líkāi shǒudū Běijīng yǐhòu, wǒmen zuò fēijī qùle Yúnnán. Yúnnán yǒu èrshí duō ge shǎoshù mínzú, hěn duō rén chúle shuō zìjǐ mínzú de yǔyán, yě huì shuō pǔtōnghuà.",
+          "english": "After leaving the capital, Beijing, we flew to Yunnan. Yunnan has more than twenty ethnic minorities, and many people speak Mandarin as well as their own language."
+        },
+        {
+          "speaker": "",
+          "hanzi": "有一天晚上，我们去一个少数民族朋友家里吃饭。我想用普通话跟他们对话，可是我一紧张，就什么都说不出来了。",
+          "pinyin": "Yǒu yì tiān wǎnshang, wǒmen qù yí ge shǎoshù mínzú péngyou jiā li chī fàn. Wǒ xiǎng yòng pǔtōnghuà gēn tāmen duìhuà, kěshì wǒ yì jǐnzhāng, jiù shénme dōu shuō bu chūlái le.",
+          "english": "One evening we had dinner at the home of a friend from one of the minorities. I wanted to talk with them in Mandarin, but as soon as I got nervous I couldn't say a thing."
+        },
+        {
+          "speaker": "",
+          "hanzi": "主人笑着说：“没关系，来，干杯！”大家喝着喝着，聊着聊着，我的汉语也越说越流利了。",
+          "pinyin": "Zhǔrén xiàozhe shuō: “Méi guānxi, lái, gān bēi!” Dàjiā hēzhe hēzhe, liáozhe liáozhe, wǒ de Hànyǔ yě yuè shuō yuè liúlì le.",
+          "english": "Our host smiled and said, \"Never mind — come on, cheers!\" As we drank and chatted, my Chinese got more and more fluent."
+        },
+        {
+          "speaker": "",
+          "hanzi": "后来，大家唱起歌来。我听不懂他们唱的是什么，可是听起来特别美。",
+          "pinyin": "Hòulái, dàjiā chàng qi gē lai. Wǒ tīng bu dǒng tāmen chàng de shì shénme, kěshì tīng qilai tèbié měi.",
+          "english": "Later everyone started singing. I couldn't understand the words, but it sounded beautiful."
+        },
+        {
+          "speaker": "",
+          "hanzi": "这就是旅行吧：路上的风景很美，路上的人更美。",
+          "pinyin": "Zhè jiù shì lǚxíng ba: lù shang de fēngjǐng hěn měi, lù shang de rén gèng měi.",
+          "english": "Maybe that's what travelling is: the views along the way are beautiful, but the people along the way are even more so."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_20_lvxing",
+          "hanzi": "旅行",
+          "pinyin": "lǚxíng",
+          "pos": "v.",
+          "english": "to travel, to tour"
+        },
+        {
+          "id": "hsk4_20_shoudu",
+          "hanzi": "首都",
+          "pinyin": "shǒudū",
+          "pos": "n.",
+          "english": "capital (of a country)"
+        },
+        {
+          "id": "hsk4_20_minzu",
+          "hanzi": "民族",
+          "pinyin": "mínzú",
+          "pos": "n.",
+          "english": "nationality, ethnic group"
+        },
+        {
+          "id": "hsk4_20_putonghua",
+          "hanzi": "普通话",
+          "pinyin": "pǔtōnghuà",
+          "pos": "n.",
+          "english": "Mandarin Chinese"
+        },
+        {
+          "id": "hsk4_20_duihua",
+          "hanzi": "对话",
+          "pinyin": "duìhuà",
+          "pos": "v.",
+          "english": "to have a dialogue"
+        },
+        {
+          "id": "hsk4_20_ganbei",
+          "hanzi": "干杯",
+          "pinyin": "gān bēi",
+          "pos": "v.",
+          "english": "to drink a toast"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_20_pn_yunnan",
+          "hanzi": "云南",
+          "pinyin": "Yúnnán",
+          "english": "Yunnan (province)"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk4_20_g_vzhevzhe",
+      "number": 1,
+      "title": {
+        "hanzi": "V着V着",
+        "english": "V着V着: While Doing Something, … Happens"
+      },
+      "explanation": {
+        "hanzi": "“V着V着”用同一个动词，常常是单音节动词，比如“说着说着、走着走着、吃着吃着”。它表示一个动作正在进行的时候，出现了另一个动作或者情况，常常是没想到的。后面常常用“就”。",
+        "english": "Repeat a one-syllable verb with 着 — 说着说着, 走着走着, 吃着吃着 — to set the scene: \"while (someone) was doing it, …\". The second clause tells you what happened during the action, often something unplanned or unexpected, and often with 就: 孩子看着看着就睡着了 \"The child fell asleep in the middle of watching.\" 讲着讲着，你自己先笑了 \"Halfway through telling it, you start laughing yourself.\" The two halves can have the same subject or different ones (我们走着走着，天就黑了)."
+      },
+      "examples": [
+        {
+          "hanzi": "他讲着讲着，自己先笑了。",
+          "pinyin": "Tā jiǎngzhe jiǎngzhe, zìjǐ xiān xiào le.",
+          "english": "Halfway through telling it, he burst out laughing himself."
+        },
+        {
+          "hanzi": "孩子看着看着就睡着了。",
+          "pinyin": "Háizi kànzhe kànzhe jiù shuìzháo le.",
+          "english": "The child fell asleep while watching."
+        },
+        {
+          "hanzi": "我们走着走着，天就黑了。",
+          "pinyin": "Wǒmen zǒuzhe zǒuzhe, tiān jiù hēi le.",
+          "english": "As we walked on, it got dark."
+        },
+        {
+          "hanzi": "这个菜太辣了，吃着吃着我就出汗了。",
+          "pinyin": "Zhège cài tài là le, chīzhe chīzhe wǒ jiù chū hàn le.",
+          "english": "This dish is so spicy that I started sweating as I ate."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "V着V着",
+          "（就）+ 另一件事 Something else happens"
+        ],
+        "rows": [
+          [
+            "讲着讲着",
+            "自己先笑了"
+          ],
+          [
+            "看着看着",
+            "就睡着了"
+          ],
+          [
+            "走着走着",
+            "天就黑了"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_20_g_yijiu",
+      "number": 2,
+      "title": {
+        "hanzi": "一……就……",
+        "english": "一……就……: As Soon As; Whenever"
+      },
+      "explanation": {
+        "hanzi": "“一……就……”有两个意思：（1）两件事一前一后，时间很近，第二件事马上发生，比如“我一到北京就给你打电话”；（2）表示条件，“一”后面是条件，“就”后面是在这个条件下常常出现的结果，比如“我一紧张，手就出汗”。前后两部分的主语可以一样，也可以不一样。",
+        "english": "一 A 就 B has two uses. (1) \"As soon as A, B\": two events follow each other immediately — 我一到北京就给你打电话 \"I'll call you as soon as I get to Beijing.\" (2) \"Whenever / if A, (then) B\": A is a condition and B what (usually) follows from it — 我一紧张，手就出汗 \"Whenever I'm nervous, my hands sweat\"; 你一吃就知道了 \"Once you taste it, you'll know.\" 一 comes before the first verb and 就 before the second; the two parts can share a subject or have different subjects (北京一下大雪，航班就推迟)."
+      },
+      "examples": [
+        {
+          "hanzi": "我一到北京就给你打电话。",
+          "pinyin": "Wǒ yí dào Běijīng jiù gěi nǐ dǎ diànhuà.",
+          "english": "I'll call you as soon as I get to Beijing."
+        },
+        {
+          "hanzi": "他一紧张，手就出汗。",
+          "pinyin": "Tā yì jǐnzhāng, shǒu jiù chū hàn.",
+          "english": "Whenever he gets nervous, his hands sweat."
+        },
+        {
+          "hanzi": "这个菜好不好吃，你一尝就知道了。",
+          "pinyin": "Zhège cài hǎo bu hǎochī, nǐ yì cháng jiù zhīdào le.",
+          "english": "Is this dish any good? You'll know as soon as you taste it."
+        },
+        {
+          "hanzi": "天气一冷，我就不想出门。",
+          "pinyin": "Tiānqì yì lěng, wǒ jiù bù xiǎng chū mén.",
+          "english": "Whenever it gets cold, I don't feel like going out."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语",
+          "一 + 动作 / 条件",
+          "（主语）就 + 结果"
+        ],
+        "rows": [
+          [
+            "我",
+            "一到北京",
+            "就给你打电话"
+          ],
+          [
+            "他",
+            "一紧张",
+            "手就出汗"
+          ],
+          [
+            "你",
+            "一尝",
+            "就知道了"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_20_g_jiujing",
+      "number": 3,
+      "title": {
+        "hanzi": "究竟",
+        "english": "究竟: Exactly, After All (in Questions)"
+      },
+      "explanation": {
+        "hanzi": "“究竟”是副词，用在问句里，表示一定要知道答案，使问的语气更强。多用在书面语里。如果主语是“谁、什么”等疑问代词，“究竟”要放在主语前面。“究竟”和第十六课学过的“到底”意思差不多，“到底”更口语一些。",
+        "english": "究竟 is an adverb used in questions (with a question word or an A-not-A form) to press for a real answer: 航班究竟什么时候起飞？ \"When exactly is the flight taking off?\" It sounds more insistent than the bare question and is a little more formal. It normally goes after the subject, but if the subject itself is a question word (谁, 什么), 究竟 must come first: 究竟谁说的是真的？ \"Who on earth is telling the truth?\" It means almost the same as 到底 (Lesson 16), which is more colloquial."
+      },
+      "examples": [
+        {
+          "hanzi": "航班究竟什么时候能起飞？",
+          "pinyin": "Hángbān jiūjìng shénme shíhou néng qǐfēi?",
+          "english": "When exactly can the flight take off?"
+        },
+        {
+          "hanzi": "你究竟想去哪儿旅行？",
+          "pinyin": "Nǐ jiūjìng xiǎng qù nǎr lǚxíng?",
+          "english": "Where exactly do you want to travel to?"
+        },
+        {
+          "hanzi": "究竟谁说的是真的？",
+          "pinyin": "Jiūjìng shéi shuō de shì zhēn de?",
+          "english": "Who on earth is telling the truth?"
+        },
+        {
+          "hanzi": "这件事究竟是怎么发生的？",
+          "pinyin": "Zhè jiàn shì jiūjìng shì zěnme fāshēng de?",
+          "english": "How exactly did this happen?"
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语",
+          "究竟",
+          "疑问部分 Question"
+        ],
+        "rows": [
+          [
+            "航班",
+            "究竟",
+            "什么时候起飞？"
+          ],
+          [
+            "你",
+            "究竟",
+            "想去哪儿？"
+          ],
+          [
+            "—",
+            "究竟",
+            "谁说的是真的？"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_20_g_qilai",
+      "number": 4,
+      "title": {
+        "hanzi": "动词 + 起来",
+        "english": "Verb + 起来: Up, Starting, Seeming"
+      },
+      "explanation": {
+        "hanzi": "“起来”放在动词后面，有三个常用的意思：（1）从下到上，比如“站起来、抬起来”；（2）动作或者情况开始并且继续下去，比如“笑起来、热起来”，有宾语的时候放在“起”和“来”中间：唱起歌来；（3）从某一个方面说出看法，比如“看起来、听起来、闻起来、吃起来”。",
+        "english": "起来 after a verb has three common uses. (1) Upward movement: 站起来 \"to stand up\", 把胳膊抬起来 \"raise your arms\". (2) An action or state begins and carries on: 笑起来 \"to burst out laughing\", 天气热起来了 \"it's getting hot\". An object goes between 起 and 来: 大家唱起歌来 \"everyone started singing\". (3) The speaker's impression from one angle — \"it looks / sounds / smells / tastes…\": 看起来很帅, 听起来特别美, 闻起来好香, 吃起来有点儿辣."
+      },
+      "examples": [
+        {
+          "hanzi": "天气慢慢暖和起来了。",
+          "pinyin": "Tiānqì mànmàn nuǎnhuo qilai le.",
+          "english": "The weather is gradually getting warmer."
+        },
+        {
+          "hanzi": "他的笑话听起来很简单，可是特别好笑。",
+          "pinyin": "Tā de xiàohua tīng qilai hěn jiǎndān, kěshì tèbié hǎoxiào.",
+          "english": "His joke sounds simple, but it's really funny."
+        },
+        {
+          "hanzi": "这碗汤闻起来真香。",
+          "pinyin": "Zhè wǎn tāng wén qilai zhēn xiāng.",
+          "english": "This bowl of soup smells wonderful."
+        },
+        {
+          "hanzi": "音乐一开始，大家就跳起舞来。",
+          "pinyin": "Yīnyuè yì kāishǐ, dàjiā jiù tiào qi wǔ lai.",
+          "english": "As soon as the music started, everyone began to dance."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "动词 + 起来",
+          "意思 Meaning"
+        ],
+        "rows": [
+          [
+            "站起来、抬起来",
+            "从下到上 Upward"
+          ],
+          [
+            "笑起来、热起来、唱起歌来",
+            "开始并继续 Start and continue"
+          ],
+          [
+            "看起来、听起来、闻起来",
+            "说看法 How it seems"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_20_g_vqi",
+      "number": 5,
+      "title": {
+        "hanzi": "动词 + 起",
+        "english": "Verb + 起: Bringing Up a Topic"
+      },
+      "explanation": {
+        "hanzi": "“V + 起”表示动作说到、问到某个人或者某件事。动词常常是“说、谈、讲、问、提、聊、回忆”等跟说话、想有关系的动词，后面一般是名词。“说起……”常常放在句子开头，引出一个话题。",
+        "english": "V + 起 (without 来) means \"to bring up, to mention\" someone or something. The verb is almost always about talking or remembering — 说起, 谈起, 讲起, 问起, 提起, 聊起, 回忆起 — and it is followed by a noun: 他很少提起自己的家 \"He rarely mentions his family.\" At the start of a sentence, 说起 + topic introduces what you're about to talk about: 说起这次旅行，…… \"Speaking of this trip, …\"; 说起吃的，…… \"Talking of food, …\". Compare 起来 in note 4, which doesn't take this kind of topic noun after it."
+      },
+      "examples": [
+        {
+          "hanzi": "说起北京，我最先想到的是烤鸭。",
+          "pinyin": "Shuōqǐ Běijīng, wǒ zuì xiān xiǎngdào de shì kǎoyā.",
+          "english": "When Beijing comes up, the first thing I think of is roast duck."
+        },
+        {
+          "hanzi": "每次聊起那次旅行，我们都很开心。",
+          "pinyin": "Měi cì liáoqǐ nà cì lǚxíng, wǒmen dōu hěn kāixīn.",
+          "english": "Every time we talk about that trip, we're really happy."
+        },
+        {
+          "hanzi": "要是有人问起我，就说我出去了。",
+          "pinyin": "Yàoshi yǒu rén wènqǐ wǒ, jiù shuō wǒ chūqu le.",
+          "english": "If anyone asks about me, say I've gone out."
+        },
+        {
+          "hanzi": "他很少提起自己的家。",
+          "pinyin": "Tā hěn shǎo tíqǐ zìjǐ de jiā.",
+          "english": "He rarely mentions his family."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "动词 Verb",
+          "起",
+          "话题 Topic"
+        ],
+        "rows": [
+          [
+            "说",
+            "起",
+            "北京"
+          ],
+          [
+            "聊",
+            "起",
+            "那次旅行"
+          ],
+          [
+            "问",
+            "起",
+            "我"
+          ],
+          [
+            "提",
+            "起",
+            "自己的家"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文1—4。",
+        "english": "In pairs, read Texts 1–4 aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据课文回答问题。",
+        "english": "Answer the questions about the texts."
+      },
+      "items": [
+        {
+          "hanzi": "安娜在找什么？最后是在哪儿找到的？",
+          "pinyin": "Ānnà zài zhǎo shénme? Zuìhòu shì zài nǎr zhǎodào de?",
+          "english": "What is Anna looking for? Where does she finally find it?"
+        },
+        {
+          "hanzi": "马克和王明的航班怎么了？他们去哪儿等？",
+          "pinyin": "Mǎkè hé Wáng Míng de hángbān zěnme le? Tāmen qù nǎr děng?",
+          "english": "What's happened to Mark and Wang Ming's flight? Where do they go to wait?"
+        },
+        {
+          "hanzi": "安娜觉得那条街上的小吃怎么样？",
+          "pinyin": "Ānnà juéde nà tiáo jiē shang de xiǎochī zěnmeyàng?",
+          "english": "What does Anna think of the snacks on that street?"
+        },
+        {
+          "hanzi": "王明第一次上高速公路紧张吗？他们在加油站看到了什么？",
+          "pinyin": "Wáng Míng dì yī cì shàng gāosù gōnglù jǐnzhāng ma? Tāmen zài jiāyóuzhàn kàndàole shénme?",
+          "english": "Is Wang Ming nervous on his first time on the expressway? What do they see at the gas station?"
+        },
+        {
+          "hanzi": "在安娜看来，旅行中最美的是什么？",
+          "pinyin": "Zài Ānnà kànlái, lǚxíng zhōng zuì měi de shì shénme?",
+          "english": "In Anna's view, what is the most beautiful thing about travelling?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用“推迟、收拾、祝贺、钥匙、普通话、对面”填空。",
+        "english": "Fill in the blanks with 推迟, 收拾, 祝贺, 钥匙, 普通话 or 对面."
+      },
+      "items": [
+        {
+          "hanzi": "由于天气不好，航班____了两个小时。",
+          "english": "Because of bad weather, the flight was delayed by two hours.",
+          "blank": "推迟"
+        },
+        {
+          "hanzi": "明天就要出发了，你的行李____好了吗？",
+          "english": "We leave tomorrow — have you packed your luggage?",
+          "blank": "收拾"
+        },
+        {
+          "hanzi": "听说你考上研究生了，____你！",
+          "english": "I hear you got into graduate school — congratulations!",
+          "blank": "祝贺"
+        },
+        {
+          "hanzi": "出门的时候别忘了带____。",
+          "english": "Don't forget your keys when you go out.",
+          "blank": "钥匙"
+        },
+        {
+          "hanzi": "他是少数民族，不过____说得很好。",
+          "english": "He's from an ethnic minority, but he speaks Mandarin very well.",
+          "blank": "普通话"
+        },
+        {
+          "hanzi": "银行就在学校____，过了马路就是。",
+          "english": "The bank is right across from the school — just cross the road.",
+          "blank": "对面"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "你觉得这个菜怎么样？ — 有点儿辣，不过闻起来很香。",
+          "pinyin": "Nǐ juéde zhège cài zěnmeyàng? — Yǒudiǎnr là, búguò wén qilai hěn xiāng.",
+          "english": "What do you think of this dish? — A bit spicy, but it smells great."
+        },
+        {
+          "hanzi": "我们的航班究竟什么时候起飞？ — 还不知道，听说要推迟一个小时。",
+          "pinyin": "Wǒmen de hángbān jiūjìng shénme shíhou qǐfēi? — Hái bù zhīdào, tīngshuō yào tuīchí yí ge xiǎoshí.",
+          "english": "When exactly does our flight take off? — Not sure yet; apparently it's delayed by an hour."
+        },
+        {
+          "hanzi": "你会说普通话吗？ — 会一点儿，可是一紧张就说不出来了。",
+          "pinyin": "Nǐ huì shuō pǔtōnghuà ma? — Huì yìdiǎnr, kěshì yì jǐnzhāng jiù shuō bu chūlái le.",
+          "english": "Can you speak Mandarin? — A little, but as soon as I'm nervous the words won't come out."
+        },
+        {
+          "hanzi": "说起旅行，你最想去哪儿？ — 我最想去首都北京看看。",
+          "pinyin": "Shuōqǐ lǚxíng, nǐ zuì xiǎng qù nǎr? — Wǒ zuì xiǎng qù shǒudū Běijīng kànkan.",
+          "english": "Speaking of travel, where would you most like to go? — I'd most like to visit the capital, Beijing."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "说一说你自己。",
+        "english": "Talk about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "旅行以前，你一般怎么收拾行李？",
+          "pinyin": "Lǚxíng yǐqián, nǐ yìbān zěnme shōushi xíngli?",
+          "english": "How do you usually pack before a trip?"
+        },
+        {
+          "hanzi": "你喜欢吃酸的还是辣的？你最喜欢什么小吃？",
+          "pinyin": "Nǐ xǐhuan chī suān de háishi là de? Nǐ zuì xǐhuan shénme xiǎochī?",
+          "english": "Do you prefer sour or spicy food? What's your favourite snack?"
+        },
+        {
+          "hanzi": "说起旅行，你最难忘的是哪一次？为什么？",
+          "pinyin": "Shuōqǐ lǚxíng, nǐ zuì nánwàng de shì nǎ yí cì? Wèi shénme?",
+          "english": "Speaking of travel, which trip do you remember best? Why?"
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk4_20_c_niao",
+        "hanzi": "鸟",
+        "pinyin": "niǎo",
+        "meaning": "bird",
+        "etymology": "A bird drawn from the side: the head and eye at the top, the body and folded wings in the middle, the tail feathers at the bottom. As a component it gives the meaning to the names of many birds, such as 鸭 (duck — as in 烤鸭 roast duck) and 鸡 (chicken).",
+        "strokeCount": 5
+      },
+      {
+        "id": "hsk4_20_c_you",
+        "hanzi": "酉",
+        "pinyin": "yǒu",
+        "meaning": "wine jar (10th Earthly Branch)",
+        "etymology": "A tall jar with a narrow neck and something inside — a jar for brewing wine. Today 酉 is mostly used as the tenth of the twelve Earthly Branches in the traditional calendar, but as a component it still points to fermenting and drinking: 酒 (alcohol), 酸 (sour — like wine turned to vinegar).",
+        "strokeCount": 7
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "酉",
+        "pinyin": "yǒu zì páng",
+        "english": "wine jar (related to alcohol and fermentation)",
+        "examples": [
+          "酸 suān (sour)",
+          "酒 jiǔ (alcohol, wine)",
+          "醒 xǐng (to wake up; to sober up)",
+          "配 pèi (to match; to mix)"
+        ]
+      },
+      {
+        "hanzi": "舟",
+        "pinyin": "zhōu zì páng",
+        "english": "boat (related to boats and travel)",
+        "examples": [
+          "航 háng (to sail, to fly; 航班 flight)",
+          "船 chuán (boat, ship)",
+          "般 bān (sort, kind; 一般 ordinary)",
+          "舰 jiàn (warship)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，说说旅行中的事。",
+      "english": "In pairs, talk about things that happen when you travel."
+    },
+    "activities": [
+      "Running late: one partner is still 收拾-ing and can't find their 钥匙; the other keeps reminding them when you have to 出发. Use 一……就…… and 怪.",
+      "Delayed!: at the airport your 航班 is 推迟-ed. One partner keeps asking questions with 究竟; the other suggests what to do meanwhile (the café 对面, a 笑话…).",
+      "Street-food stall: one partner sells local 小吃, the other tastes them and describes them with 闻起来 / 吃起来 and 酸, 辣, 香.",
+      "My best trip: tell your partner about a journey with 说起……, using at least one V着V着 sentence; your partner asks follow-up questions and ends with a toast (干杯)."
+    ]
+  },
+  "saying": {
+    "hanzi": "百闻不如一见",
+    "pinyin": "Bǎi wén bù rú yí jiàn",
+    "english": "Hearing about something a hundred times is not as good as seeing it once.",
+    "meaning": "The saying comes from an old story about a general who, asked how to deal with a distant frontier, insisted on going to look for himself before making any plan. Today it's the classic line for travel: you can read about a place, watch videos and hear friends' stories, but only being there shows you what it is really like. People also use it after finally seeing something famous — a landscape, a festival, a dish — that turned out to be better (or different) than everything they had heard."
+  },
+  "culture": {
+    "title": {
+      "hanzi": "中国的少数民族",
+      "english": "China's ethnic minorities"
+    },
+    "body": "China officially recognizes 56 民族 (mínzú, ethnic groups). The largest by far is the 汉族 (Han), a little over 90 per cent of the population. The other 55 are called 少数民族 (shǎoshù mínzú, \"minority nationalities\"). \"Minority\" is relative: together they number more than 120 million people, and the biggest of them, the 壮族 (Zhuang) of 广西 in the south, has nearly 20 million members — more than many European countries.\n\nThe minorities live all over China, but especially in the border regions of the west, north and south-west. Five provinces-level areas are 自治区 (zìzhìqū, autonomous regions) named after a minority: 内蒙古 (Inner Mongolia), 新疆 (Xinjiang, home of the Uyghurs), 西藏 (Tibet), 宁夏 (Ningxia, with many Hui) and 广西 (Guangxi). The most varied province of all is 云南 (Yunnan): it is home to around 25 minority groups, and some of them, such as the 傣族 (Dai) and the 白族 (Bai), live almost nowhere else.\n\nMany groups have their own language, and some have their own writing — Mongolian, Tibetan and Uyghur scripts look nothing like Chinese characters. In schools in these areas children often learn in two languages: their own and 普通话, which lets people from different groups talk to each other, just as Anna's hosts did with her.\n\nFor travellers, the differences are easiest to see in festivals, clothes and food. The Dai celebrate their new year in April with the 泼水节 (Water-Splashing Festival), when everyone throws water at everyone else for good luck. The 彝族 (Yi) light huge bonfires and parade with torches at the summer 火把节 (Torch Festival). Mongolians hold the 那达慕 (Naadam) with wrestling, horse racing and archery. Miao women wear spectacular silver headdresses on festival days, and in many villages of the south-west guests are greeted at the gate with a song and a cup of home-made rice wine. Some of China's best-known dishes also come from minority cooking, such as the lamb skewers of Xinjiang and the beef noodles sold by Hui cooks in almost every Chinese city.\n\nSo when someone says \"Chinese food\" or \"Chinese culture\", it is worth asking: whose? Behind the one word 中国 are dozens of peoples, each with its own songs, stories and flavours — one more reason why, as the saying goes, 百闻不如一见."
+  }
+}

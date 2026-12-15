@@ -1,0 +1,1127 @@
+{
+  "id": "hsk4-18",
+  "level": 4,
+  "number": 18,
+  "title": {
+    "hanzi": "科技与世界",
+    "pinyin": "Kējì yǔ shìjiè",
+    "english": "Science, technology and the world"
+  },
+  "theme": "Technology",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "在网站上买东西",
+        "pinyin": "zài wǎngzhàn shang mǎi dōngxi",
+        "english": "to buy things on a website"
+      },
+      {
+        "hanzi": "用手机付款",
+        "pinyin": "yòng shǒujī fù kuǎn",
+        "english": "to pay by phone"
+      },
+      {
+        "hanzi": "忘了密码",
+        "pinyin": "wàngle mìmǎ",
+        "english": "to forget a password"
+      },
+      {
+        "hanzi": "写清楚地址",
+        "pinyin": "xiě qīngchu dìzhǐ",
+        "english": "to write the address clearly"
+      },
+      {
+        "hanzi": "交通很方便",
+        "pinyin": "jiāotōng hěn fāngbiàn",
+        "english": "easy to get around"
+      },
+      {
+        "hanzi": "一座桥",
+        "pinyin": "yí zuò qiáo",
+        "english": "a bridge"
+      },
+      {
+        "hanzi": "飞机就要降落",
+        "pinyin": "fēijī jiù yào jiàngluò",
+        "english": "the plane is about to land"
+      },
+      {
+        "hanzi": "二十一世纪",
+        "pinyin": "èrshíyī shìjì",
+        "english": "the 21st century"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "在网上买东西",
+        "english": "Shopping online"
+      },
+      "audioRef": "18-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "小美，你这条裙子真好看！在哪儿买的？",
+          "pinyin": "Xiǎoměi, nǐ zhè tiáo qúnzi zhēn hǎokàn! Zài nǎr mǎi de?",
+          "english": "Xiaomei, that skirt is lovely! Where did you buy it?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "在一个网站上买的。这个网站最近特别火，东西又便宜又好。",
+          "pinyin": "Zài yí ge wǎngzhàn shang mǎi de. Zhège wǎngzhàn zuìjìn tèbié huǒ, dōngxi yòu piányi yòu hǎo.",
+          "english": "On a website. It's really popular right now: cheap and good quality."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "可是在网上付款安全吗？我总担心密码被别人知道。",
+          "pinyin": "Kěshì zài wǎng shang fù kuǎn ānquán ma? Wǒ zǒng dānxīn mìmǎ bèi biéren zhīdào.",
+          "english": "But is it safe to pay online? I'm always worried someone will find out my password."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "安娜，你放心吧，这个网站很安全。付款方式也很多，你也可以收到东西以后再付款。",
+          "pinyin": "Ānnà, nǐ fàng xīn ba, zhège wǎngzhàn hěn ānquán. Fù kuǎn fāngshì yě hěn duō, nǐ yě kěyǐ shōudào dōngxi yǐhòu zài fù kuǎn.",
+          "english": "Don't worry, Anna, the site is safe. There are lots of ways to pay; you can even pay after the item arrives."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那太好了。买的时候要写什么？",
+          "pinyin": "Nà tài hǎo le. Mǎi de shíhou yào xiě shénme?",
+          "english": "Great. What do I have to fill in when I buy something?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "写上你的名字、手机号码和地址就行了。",
+          "pinyin": "Xiěshang nǐ de míngzi, shǒujī hàomǎ hé dìzhǐ jiù xíng le.",
+          "english": "Just your name, phone number and address."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "一般几天能收到？",
+          "pinyin": "Yìbān jǐ tiān néng shōudào?",
+          "english": "How many days does it usually take to arrive?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "很快，两三天就能收到。",
+          "pinyin": "Hěn kuài, liǎng sān tiān jiù néng shōudào.",
+          "english": "It's quick: two or three days."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_18_wangzhan",
+          "hanzi": "网站",
+          "pinyin": "wǎngzhàn",
+          "pos": "n.",
+          "english": "website"
+        },
+        {
+          "id": "hsk4_18_huo",
+          "hanzi": "火",
+          "pinyin": "huǒ",
+          "pos": "adj.",
+          "english": "hot, popular"
+        },
+        {
+          "id": "hsk4_18_fukuan",
+          "hanzi": "付款",
+          "pinyin": "fù kuǎn",
+          "pos": "phrase",
+          "english": "to pay a sum of money"
+        },
+        {
+          "id": "hsk4_18_anquan",
+          "hanzi": "安全",
+          "pinyin": "ānquán",
+          "pos": "adj.",
+          "english": "safe, secure"
+        },
+        {
+          "id": "hsk4_18_mima",
+          "hanzi": "密码",
+          "pinyin": "mìmǎ",
+          "pos": "n.",
+          "english": "password"
+        },
+        {
+          "id": "hsk4_18_fangshi",
+          "hanzi": "方式",
+          "pinyin": "fāngshì",
+          "pos": "n.",
+          "english": "way, mode"
+        },
+        {
+          "id": "hsk4_18_shou",
+          "hanzi": "收",
+          "pinyin": "shōu",
+          "pos": "v.",
+          "english": "to receive"
+        },
+        {
+          "id": "hsk4_18_dizhi",
+          "hanzi": "地址",
+          "pinyin": "dìzhǐ",
+          "pos": "n.",
+          "english": "address"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_18_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        },
+        {
+          "id": "hsk4_18_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "迷路了",
+        "english": "Lost"
+      },
+      "audioRef": "18-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "喂，王明，我好像迷路了。",
+          "pinyin": "Wéi, Wáng Míng, wǒ hǎoxiàng mí lù le.",
+          "english": "Hello, Wang Ming? I think I'm lost."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "马克，别着急。你把现在的地点发给我吧。",
+          "pinyin": "Mǎkè, bié zháojí. Nǐ bǎ xiànzài de dìdiǎn fā gěi wǒ ba.",
+          "english": "Don't panic, Mark. Send me your current location."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我的手机快没电了，地图也打不开。",
+          "pinyin": "Wǒ de shǒujī kuài méi diàn le, dìtú yě dǎ bu kāi.",
+          "english": "My phone's almost dead, and the map won't open."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "那你看看周围有什么？",
+          "pinyin": "Nà nǐ kànkan zhōuwéi yǒu shénme?",
+          "english": "Then look around. What can you see?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我旁边有一座桥，桥下面有一条河，路上车特别多。",
+          "pinyin": "Wǒ pángbiān yǒu yí zuò qiáo, qiáo xiàmiàn yǒu yì tiáo hé, lù shang chē tèbié duō.",
+          "english": "There's a bridge next to me with a river under it, and the road is packed with cars."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我知道了，那儿的交通很复杂。你别自己过马路，太危险了。",
+          "pinyin": "Wǒ zhīdào le, nàr de jiāotōng hěn fùzá. Nǐ bié zìjǐ guò mǎlù, tài wēixiǎn le.",
+          "english": "I know where that is. The traffic there is chaotic. Don't cross the road on your own, it's too dangerous."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那我怎么办？",
+          "pinyin": "Nà wǒ zěnme bàn?",
+          "english": "So what should I do?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "桥边一般有警察，你去问问他。我马上去接你。",
+          "pinyin": "Qiáo biān yìbān yǒu jǐngchá, nǐ qù wènwen tā. Wǒ mǎshàng qù jiē nǐ.",
+          "english": "There's usually a police officer by the bridge, go and ask him. I'll come and pick you up right away."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_18_milu",
+          "hanzi": "迷路",
+          "pinyin": "mí lù",
+          "pos": "v.",
+          "english": "to lose one's way"
+        },
+        {
+          "id": "hsk4_18_didian",
+          "hanzi": "地点",
+          "pinyin": "dìdiǎn",
+          "pos": "n.",
+          "english": "place, site"
+        },
+        {
+          "id": "hsk4_18_zuo",
+          "hanzi": "座",
+          "pinyin": "zuò",
+          "pos": "m.",
+          "english": "used for bridges, mountains, buildings, etc."
+        },
+        {
+          "id": "hsk4_18_qiao",
+          "hanzi": "桥",
+          "pinyin": "qiáo",
+          "pos": "n.",
+          "english": "bridge"
+        },
+        {
+          "id": "hsk4_18_jiaotong",
+          "hanzi": "交通",
+          "pinyin": "jiāotōng",
+          "pos": "n.",
+          "english": "traffic, communication"
+        },
+        {
+          "id": "hsk4_18_weixian",
+          "hanzi": "危险",
+          "pinyin": "wēixiǎn",
+          "pos": "adj.",
+          "english": "dangerous"
+        },
+        {
+          "id": "hsk4_18_jingcha",
+          "hanzi": "警察",
+          "pinyin": "jǐngchá",
+          "pos": "n.",
+          "english": "police"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_18_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        },
+        {
+          "id": "hsk4_18_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "在飞机上",
+        "english": "On the plane"
+      },
+      "audioRef": "18-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "马克，你要喝水吗？我刚买了一瓶矿泉水。",
+          "pinyin": "Mǎkè, nǐ yào hē shuǐ ma? Wǒ gāng mǎile yì píng kuàngquánshuǐ.",
+          "english": "Mark, do you want some water? I just bought a bottle of mineral water."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "太好了，谢谢！检查的时候，机场不允许带水，我渴得受不了。",
+          "pinyin": "Tài hǎo le, xièxie! Jiǎnchá de shíhou, jīchǎng bù yǔnxǔ dài shuǐ, wǒ kě de shòubuliǎo.",
+          "english": "Great, thanks! They don't let you take water through security, and I'm dying of thirst."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "飞机上的饭你吃了吗？",
+          "pinyin": "Fēijī shang de fàn nǐ chī le ma?",
+          "english": "Did you eat the in-flight meal?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "吃了一点儿，太咸了，我受不了那么咸的菜。",
+          "pinyin": "Chīle yìdiǎnr, tài xián le, wǒ shòubuliǎo nàme xián de cài.",
+          "english": "A bit. It was far too salty. I can't stand food that salty."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你听，广播说飞机二十分钟以后就要降落了。",
+          "pinyin": "Nǐ tīng, guǎngbō shuō fēijī èrshí fēnzhōng yǐhòu jiù yào jiàngluò le.",
+          "english": "Listen, the announcement says we'll be landing in twenty minutes."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "说实话，我每次坐飞机，最怕降落前的那几十秒。",
+          "pinyin": "Shuō shíhuà, wǒ měi cì zuò fēijī, zuì pà jiàngluò qián de nà jǐ shí miǎo.",
+          "english": "To be honest, every time I fly, the last few dozen seconds before landing scare me the most."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "别紧张，飞机是最安全的交通工具。",
+          "pinyin": "Bié jǐnzhāng, fēijī shì zuì ānquán de jiāotōng gōngjù.",
+          "english": "Relax, planes are the safest way to travel."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "道理我都懂，可是我仍然很紧张。",
+          "pinyin": "Dàoli wǒ dōu dǒng, kěshì wǒ réngrán hěn jǐnzhāng.",
+          "english": "I know all that, but I still get nervous."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_18_kuangquanshui",
+          "hanzi": "矿泉水",
+          "pinyin": "kuàngquánshuǐ",
+          "pos": "n.",
+          "english": "mineral water"
+        },
+        {
+          "id": "hsk4_18_yunxu",
+          "hanzi": "允许",
+          "pinyin": "yǔnxǔ",
+          "pos": "v.",
+          "english": "to allow, to permit"
+        },
+        {
+          "id": "hsk4_18_shoubuliao",
+          "hanzi": "受不了",
+          "pinyin": "shòubuliǎo",
+          "pos": "phrase",
+          "english": "cannot stand, cannot bear"
+        },
+        {
+          "id": "hsk4_18_xian",
+          "hanzi": "咸",
+          "pinyin": "xián",
+          "pos": "adj.",
+          "english": "salty"
+        },
+        {
+          "id": "hsk4_18_jiangluo",
+          "hanzi": "降落",
+          "pinyin": "jiàngluò",
+          "pos": "v.",
+          "english": "to descend, to land"
+        },
+        {
+          "id": "hsk4_18_miao",
+          "hanzi": "秒",
+          "pinyin": "miǎo",
+          "pos": "m.",
+          "english": "second, 1/60 minute"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "还在写信的人",
+        "english": "Someone who still writes letters"
+      },
+      "audioRef": "18-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "刘老师，您拿着这么多信封，要去哪儿？",
+          "pinyin": "Liú lǎoshī, nín názhe zhème duō xìnfēng, yào qù nǎr?",
+          "english": "Ms. Liu, where are you off to with all those envelopes?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我去邮局寄信。",
+          "pinyin": "Wǒ qù yóujú jì xìn.",
+          "english": "I'm going to the post office to send some letters."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "现在还有人写信吗？发个信息不就行了？",
+          "pinyin": "Xiànzài hái yǒu rén xiě xìn ma? Fā ge xìnxī bú jiù xíng le?",
+          "english": "Do people still write letters? Couldn't you just send a message?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "信息方便是方便，可是我觉得写信更有感情。收到信的人也会更高兴。",
+          "pinyin": "Xìnxī fāngbiàn shì fāngbiàn, kěshì wǒ juéde xiě xìn gèng yǒu gǎnqíng. Shōudào xìn de rén yě huì gèng gāoxìng.",
+          "english": "Messages are convenient, sure, but I think letters have more feeling. The person who gets one is happier too."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我想问一下，您是否每天都写日记？",
+          "pinyin": "Wǒ xiǎng wèn yíxià, nín shìfǒu měi tiān dōu xiě rìjì?",
+          "english": "Can I ask: do you write in a diary every day?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是的，已经写了三十年了。我最喜欢的一个作者说过：日记是写给将来的自己的信。",
+          "pinyin": "Shì de, yǐjīng xiěle sānshí nián le. Wǒ zuì xǐhuan de yí ge zuòzhě shuōguo: rìjì shì xiě gěi jiānglái de zìjǐ de xìn.",
+          "english": "Yes, for thirty years now. One of my favourite authors said a diary is a letter to your future self."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这句话说得真好。不知道我是否也能坚持写下去。",
+          "pinyin": "Zhè jù huà shuō de zhēn hǎo. Bù zhīdào wǒ shìfǒu yě néng jiānchí xiě xiaqu.",
+          "english": "What a lovely line. I wonder whether I could keep one going too."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "试试吧，从今天开始，每天写几句。",
+          "pinyin": "Shìshi ba, cóng jīntiān kāishǐ, měi tiān xiě jǐ jù.",
+          "english": "Give it a try. Start today with a few sentences a day."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_18_xinfeng",
+          "hanzi": "信封",
+          "pinyin": "xìnfēng",
+          "pos": "n.",
+          "english": "envelope"
+        },
+        {
+          "id": "hsk4_18_youju",
+          "hanzi": "邮局",
+          "pinyin": "yóujú",
+          "pos": "n.",
+          "english": "post office"
+        },
+        {
+          "id": "hsk4_18_xinxi",
+          "hanzi": "信息",
+          "pinyin": "xìnxī",
+          "pos": "n.",
+          "english": "news, information"
+        },
+        {
+          "id": "hsk4_18_shifou",
+          "hanzi": "是否",
+          "pinyin": "shìfǒu",
+          "pos": "adv.",
+          "english": "if, whether"
+        },
+        {
+          "id": "hsk4_18_riji",
+          "hanzi": "日记",
+          "pinyin": "rìjì",
+          "pos": "n.",
+          "english": "diary, journal"
+        },
+        {
+          "id": "hsk4_18_zuozhe",
+          "hanzi": "作者",
+          "pinyin": "zuòzhě",
+          "pos": "n.",
+          "english": "author"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_18_pn_liulaoshi",
+          "hanzi": "刘老师",
+          "pinyin": "Liú lǎoshī",
+          "english": "Ms. Liu (teacher)"
+        }
+      ]
+    },
+    {
+      "situationNumber": 5,
+      "title": {
+        "hanzi": "马克的作业：一百年的变化",
+        "english": "Mark's essay: a hundred years of change"
+      },
+      "audioRef": "18-5",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "一百多年以前，人们要知道远方的消息，只能写信。一封信常常要走好几个月。",
+          "pinyin": "Yìbǎi duō nián yǐqián, rénmen yào zhīdào yuǎnfāng de xiāoxi, zhǐ néng xiě xìn. Yì fēng xìn chángcháng yào zǒu hǎo jǐ ge yuè.",
+          "english": "A little over a hundred years ago, the only way to get news from far away was by letter, and a letter often took months to arrive."
+        },
+        {
+          "speaker": "",
+          "hanzi": "后来，有了电话。接着，又有了电视，世界好像变得越来越小。",
+          "pinyin": "Hòulái, yǒule diànhuà. Jiēzhe, yòu yǒule diànshì, shìjiè hǎoxiàng biàn de yuè lái yuè xiǎo.",
+          "english": "Then came the telephone, and right after it television, and the world seemed to grow smaller and smaller."
+        },
+        {
+          "speaker": "",
+          "hanzi": "到了二十一世纪，互联网技术发展得非常快，我们的生活也跟着变了。",
+          "pinyin": "Dàole èrshíyī shìjì, hùliánwǎng jìshù fāzhǎn de fēicháng kuài, wǒmen de shēnghuó yě gēnzhe biàn le.",
+          "english": "In the 21st century internet technology developed incredibly fast, and our lives changed along with it."
+        },
+        {
+          "speaker": "",
+          "hanzi": "举个例子：以前买东西要去商店，现在在手机上就能买；以前要去银行，现在几秒就能付款。",
+          "pinyin": "Jǔ ge lìzi: yǐqián mǎi dōngxi yào qù shāngdiàn, xiànzài zài shǒujī shang jiù néng mǎi; yǐqián yào qù yínháng, xiànzài jǐ miǎo jiù néng fù kuǎn.",
+          "english": "To give an example: you used to go to a shop to buy things, and now you can do it on your phone; you used to go to the bank, and now you can pay in seconds."
+        },
+        {
+          "speaker": "",
+          "hanzi": "除此以外，手机还改变了人们交朋友的方式。所以，有人把手机叫作“第二个大脑”。",
+          "pinyin": "Chú cǐ yǐwài, shǒujī hái gǎibiànle rénmen jiāo péngyou de fāngshì. Suǒyǐ, yǒu rén bǎ shǒujī jiàozuò \"dì-èr ge dànǎo\".",
+          "english": "Besides that, phones have changed the way people make friends. That's why some people call the phone \"the second brain\"."
+        },
+        {
+          "speaker": "",
+          "hanzi": "不过，新技术也带来了新问题。很多人一天到晚看手机，连吃饭的时候也不放下。我们是否应该多花点儿时间，跟身边的人聊聊天呢？",
+          "pinyin": "Búguò, xīn jìshù yě dàiláile xīn wèntí. Hěn duō rén yì tiān dào wǎn kàn shǒujī, lián chī fàn de shíhou yě bú fàngxia. Wǒmen shìfǒu yīnggāi duō huā diǎnr shíjiān, gēn shēnbiān de rén liáoliao tiān ne?",
+          "english": "But new technology has brought new problems too. Lots of people look at their phones from morning till night and don't put them down even while eating. Shouldn't we spend a bit more time chatting with the people around us?"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_18_shiji",
+          "hanzi": "世纪",
+          "pinyin": "shìjì",
+          "pos": "n.",
+          "english": "century"
+        },
+        {
+          "id": "hsk4_18_jishu",
+          "hanzi": "技术",
+          "pinyin": "jìshù",
+          "pos": "n.",
+          "english": "technology"
+        },
+        {
+          "id": "hsk4_18_jiezhe",
+          "hanzi": "接着",
+          "pinyin": "jiēzhe",
+          "pos": "adv.",
+          "english": "then, immediately after that"
+        },
+        {
+          "id": "hsk4_18_ju",
+          "hanzi": "举",
+          "pinyin": "jǔ",
+          "pos": "v.",
+          "english": "to give, to enumerate"
+        },
+        {
+          "id": "hsk4_18_chuciyiwai",
+          "hanzi": "除此以外",
+          "pinyin": "chú cǐ yǐwài",
+          "pos": "phrase",
+          "english": "apart from this, besides"
+        },
+        {
+          "id": "hsk4_18_jiaozuo",
+          "hanzi": "叫作",
+          "pinyin": "jiàozuò",
+          "pos": "v.",
+          "english": "to be called, to be known as (把……叫作……)"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk4_18_g_shifou",
+      "number": 1,
+      "title": {
+        "hanzi": "是否",
+        "english": "是否: Whether (or Not)"
+      },
+      "explanation": {
+        "hanzi": "“是否”是副词，意思是“是不是”，比较正式，书面语里用得多。它放在动词或者形容词前面，可以用在问句里，也可以用在“不知道……是否……”这样的句子里。用了“是否”，句子后面就不用“吗”了。",
+        "english": "是否 (shìfǒu) means \"whether (or not)\". It's the formal, written version of 是不是, and goes right before the verb or adjective: 您是否每天都写日记？ It turns a statement into a yes/no question, so don't add 吗. It's also used inside a bigger sentence after verbs like 知道, 问, 看 or 决定: 不知道我是否也能坚持 \"I wonder whether I could keep it up.\" You'll see it a lot on forms, signs and notices."
+      },
+      "examples": [
+        {
+          "hanzi": "你是否同意这个看法？",
+          "pinyin": "Nǐ shìfǒu tóngyì zhège kànfǎ?",
+          "english": "Do you agree with this view?"
+        },
+        {
+          "hanzi": "我不知道他是否收到了我的信。",
+          "pinyin": "Wǒ bù zhīdào tā shìfǒu shōudàole wǒ de xìn.",
+          "english": "I don't know whether he got my letter."
+        },
+        {
+          "hanzi": "请问，这儿是否允许照相？",
+          "pinyin": "Qǐngwèn, zhèr shìfǒu yǔnxǔ zhào xiàng?",
+          "english": "Excuse me, is photography allowed here?"
+        },
+        {
+          "hanzi": "一个网站是否安全，要看它的技术怎么样。",
+          "pinyin": "Yí ge wǎngzhàn shìfǒu ānquán, yào kàn tā de jìshù zěnmeyàng.",
+          "english": "Whether a website is safe depends on its technology."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语",
+          "是否",
+          "动词 / 形容词"
+        ],
+        "rows": [
+          [
+            "你",
+            "是否",
+            "同意这个看法"
+          ],
+          [
+            "他",
+            "是否",
+            "收到了我的信"
+          ],
+          [
+            "这个网站",
+            "是否",
+            "安全"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_18_g_shoubuliao",
+      "number": 2,
+      "title": {
+        "hanzi": "受不了",
+        "english": "受不了: Can't Stand It"
+      },
+      "explanation": {
+        "hanzi": "“受不了”表示不能忍受，后面可以有宾语，比如“受不了那么咸的菜”。“形容词 + 得 + 受不了”表示程度很高，比如“渴得受不了”。问别人的时候说“受得了吗”。",
+        "english": "受不了 (shòubuliǎo) means \"can't stand, can't bear\". It's a potential complement (受 + 不了), so its positive form is 受得了 \"can bear it\", mostly used in questions: 你受得了吗？ It can take an object: 我受不了那么咸的菜. After an adjective + 得 it describes an extreme degree: 渴得受不了 \"so thirsty I can't stand it\", 热得受不了 \"unbearably hot\". Like 我受不了他, it's informal and a bit dramatic."
+      },
+      "examples": [
+        {
+          "hanzi": "这儿的夏天太热了，我真受不了。",
+          "pinyin": "Zhèr de xiàtiān tài rè le, wǒ zhēn shòubuliǎo.",
+          "english": "Summers here are too hot. I really can't stand it."
+        },
+        {
+          "hanzi": "他每次都迟到，我们真受不了他。",
+          "pinyin": "Tā měi cì dōu chídào, wǒmen zhēn shòubuliǎo tā.",
+          "english": "He's late every single time. We really can't put up with him."
+        },
+        {
+          "hanzi": "我渴得受不了，有矿泉水吗？",
+          "pinyin": "Wǒ kě de shòubuliǎo, yǒu kuàngquánshuǐ ma?",
+          "english": "I'm dying of thirst. Is there any mineral water?"
+        },
+        {
+          "hanzi": "菜这么咸，你受得了吗？",
+          "pinyin": "Cài zhème xián, nǐ shòu de liǎo ma?",
+          "english": "The food is so salty. Can you stand it?"
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语",
+          "（形容词 + 得）",
+          "受不了 / 受得了",
+          "（宾语）"
+        ],
+        "rows": [
+          [
+            "我",
+            "",
+            "受不了",
+            "那么咸的菜"
+          ],
+          [
+            "我",
+            "渴得",
+            "受不了",
+            ""
+          ],
+          [
+            "你",
+            "",
+            "受得了",
+            "吗"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_18_g_jiezhe",
+      "number": 3,
+      "title": {
+        "hanzi": "接着",
+        "english": "接着: Then, Next; To Carry On"
+      },
+      "explanation": {
+        "hanzi": "“接着”是副词，表示一件事做完以后，马上做另一件事，常常跟“先”一起用，也可以放在句子开头。“接着”还可以放在动词前面，表示继续做前面没做完的事，比如“你接着说”。",
+        "english": "接着 (jiēzhe) has two common uses. First, \"then, right after that\": it links one event to the next, often after 先: 他先去了邮局，接着又去了银行. It can also open a sentence: 接着，又有了电视. Second, before a verb it means \"carry on (doing what was interrupted)\": 你接着说 \"go on\", 我们接着看 \"let's keep watching\". Compare 然后: 然后 just means \"afterwards\", while 接着 suggests the next thing follows straight on."
+      },
+      "examples": [
+        {
+          "hanzi": "他先去了邮局，接着又去了银行。",
+          "pinyin": "Tā xiān qùle yóujú, jiēzhe yòu qùle yínháng.",
+          "english": "He went to the post office first, then straight on to the bank."
+        },
+        {
+          "hanzi": "先有了电话，接着有了电视。",
+          "pinyin": "Xiān yǒule diànhuà, jiēzhe yǒule diànshì.",
+          "english": "First came the phone, then television."
+        },
+        {
+          "hanzi": "你说得很好，接着说吧。",
+          "pinyin": "Nǐ shuō de hěn hǎo, jiēzhe shuō ba.",
+          "english": "You're doing great. Go on."
+        },
+        {
+          "hanzi": "飞机降落以后，接着就是检查护照。",
+          "pinyin": "Fēijī jiàngluò yǐhòu, jiēzhe jiù shì jiǎnchá hùzhào.",
+          "english": "After the plane lands, next comes passport control."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "先……",
+          "接着",
+          "……"
+        ],
+        "rows": [
+          [
+            "他先去了邮局",
+            "接着",
+            "又去了银行"
+          ],
+          [
+            "先有了电话",
+            "接着",
+            "有了电视"
+          ],
+          [
+            "你说得很好",
+            "接着",
+            "说吧"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_18_g_chuciyiwai",
+      "number": 4,
+      "title": {
+        "hanzi": "除此以外",
+        "english": "除此以外: Apart from This, Besides"
+      },
+      "explanation": {
+        "hanzi": "“除此以外”的意思是“除了这个以外”，“此”就是“这”。它用在后一个句子的开头，指前面说的情况。后面有“还、也”，表示再加上别的；后面有“都”或者否定，表示只有前面说的那个。",
+        "english": "除此以外 (chú cǐ yǐwài) means \"apart from this\". 此 is the formal word for 这, so it's literally 除了这个以外, pointing back at what was just said. It starts the next clause and works in two directions. With 还 / 也 it adds something: 除此以外，还写日记 \"besides that, I also keep a diary.\" With 都 or a negative it excludes everything else: 除此以外，别的菜都不会做 \"apart from that, he can't cook anything.\""
+      },
+      "examples": [
+        {
+          "hanzi": "这个网站的东西很便宜，除此以外，付款也很方便。",
+          "pinyin": "Zhège wǎngzhàn de dōngxi hěn piányi, chú cǐ yǐwài, fù kuǎn yě hěn fāngbiàn.",
+          "english": "Things on this site are cheap; besides that, paying is easy too."
+        },
+        {
+          "hanzi": "我每天都看新闻，除此以外，还写日记。",
+          "pinyin": "Wǒ měi tiān dōu kàn xīnwén, chú cǐ yǐwài, hái xiě rìjì.",
+          "english": "I read the news every day, and besides that I keep a diary."
+        },
+        {
+          "hanzi": "他只会做一个菜，除此以外，别的菜都不会做。",
+          "pinyin": "Tā zhǐ huì zuò yí ge cài, chú cǐ yǐwài, bié de cài dōu bú huì zuò.",
+          "english": "He can only cook one dish; apart from that, he can't cook anything."
+        },
+        {
+          "hanzi": "学汉语要多听多说，除此以外，还要多读多写。",
+          "pinyin": "Xué Hànyǔ yào duō tīng duō shuō, chú cǐ yǐwài, hái yào duō dú duō xiě.",
+          "english": "To learn Chinese you have to listen and speak a lot, and besides that, read and write a lot."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "前一句",
+          "除此以外，",
+          "还 / 也 / 都……"
+        ],
+        "rows": [
+          [
+            "东西很便宜",
+            "除此以外，",
+            "付款也很方便"
+          ],
+          [
+            "我每天都看新闻",
+            "除此以外，",
+            "还写日记"
+          ],
+          [
+            "他只会做一个菜",
+            "除此以外，",
+            "别的菜都不会做"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_18_g_bajiaozuo",
+      "number": 5,
+      "title": {
+        "hanzi": "把……叫作……",
+        "english": "把 A 叫作 B: To Call A B"
+      },
+      "explanation": {
+        "hanzi": "“把A叫作B”表示给A一个名字或者说法B。A是说的人或者东西，B是它的名字。这个格式常常用来介绍一个说法。",
+        "english": "把 A 叫作 B means \"to call A B\", giving A a name, nickname or label: 有人把手机叫作\"第二个大脑\". A is the thing being named; B is the name, often in quotation marks. It's a 把 sentence, so the subject (有人, 人们, 我们) comes first and the thing being named comes right after 把. Very handy for explaining words: 很多中国人把过春节叫作\"过年\"."
+      },
+      "examples": [
+        {
+          "hanzi": "有人把手机叫作“第二个大脑”。",
+          "pinyin": "Yǒu rén bǎ shǒujī jiàozuò \"dì-èr ge dànǎo\".",
+          "english": "Some people call the phone \"the second brain\"."
+        },
+        {
+          "hanzi": "很多中国人把过春节叫作“过年”。",
+          "pinyin": "Hěn duō Zhōngguó rén bǎ guò Chūnjié jiàozuò \"guò nián\".",
+          "english": "Many Chinese people call celebrating the Spring Festival \"passing the year\"."
+        },
+        {
+          "hanzi": "我们把这座桥叫作“爱情桥”。",
+          "pinyin": "Wǒmen bǎ zhè zuò qiáo jiàozuò \"Àiqíng Qiáo\".",
+          "english": "We call this bridge \"Love Bridge\"."
+        },
+        {
+          "hanzi": "人们把二十一世纪叫作“互联网世纪”。",
+          "pinyin": "Rénmen bǎ èrshíyī shìjì jiàozuò \"hùliánwǎng shìjì\".",
+          "english": "People call the 21st century \"the internet century\"."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语",
+          "把",
+          "A",
+          "叫作",
+          "B"
+        ],
+        "rows": [
+          [
+            "有人",
+            "把",
+            "手机",
+            "叫作",
+            "“第二个大脑”"
+          ],
+          [
+            "我们",
+            "把",
+            "这座桥",
+            "叫作",
+            "“爱情桥”"
+          ],
+          [
+            "人们",
+            "把",
+            "二十一世纪",
+            "叫作",
+            "“互联网世纪”"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文1—4。",
+        "english": "In pairs, read Texts 1–4 aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据课文回答问题。",
+        "english": "Answer the questions about the texts."
+      },
+      "items": [
+        {
+          "hanzi": "小美的裙子是在哪儿买的？那个网站怎么样？",
+          "pinyin": "Xiǎoměi de qúnzi shì zài nǎr mǎi de? Nàge wǎngzhàn zěnmeyàng?",
+          "english": "Where did Xiaomei buy her skirt? What's the website like?"
+        },
+        {
+          "hanzi": "马克迷路的时候，旁边有什么？王明让他怎么做？",
+          "pinyin": "Mǎkè mí lù de shíhou, pángbiān yǒu shénme? Wáng Míng ràng tā zěnme zuò?",
+          "english": "What was near Mark when he got lost? What did Wang Ming tell him to do?"
+        },
+        {
+          "hanzi": "在飞机上，马克为什么受不了？",
+          "pinyin": "Zài fēijī shang, Mǎkè wèi shénme shòubuliǎo?",
+          "english": "On the plane, what can't Mark stand?"
+        },
+        {
+          "hanzi": "刘老师为什么喜欢写信？她写日记写了多少年了？",
+          "pinyin": "Liú lǎoshī wèi shénme xǐhuan xiě xìn? Tā xiě rìjì xiěle duōshao nián le?",
+          "english": "Why does Ms. Liu like writing letters? How long has she kept a diary?"
+        },
+        {
+          "hanzi": "一百多年以前，人们怎么知道远方的消息？",
+          "pinyin": "Yìbǎi duō nián yǐqián, rénmen zěnme zhīdào yuǎnfāng de xiāoxi?",
+          "english": "A hundred-odd years ago, how did people get news from far away?"
+        },
+        {
+          "hanzi": "为什么有人把手机叫作“第二个大脑”？",
+          "pinyin": "Wèi shénme yǒu rén bǎ shǒujī jiàozuò \"dì-èr ge dànǎo\"?",
+          "english": "Why do some people call the phone \"the second brain\"?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用“是否、受不了、接着、除此以外、叫作、迷路”填空。",
+        "english": "Fill in the blanks with 是否, 受不了, 接着, 除此以外, 叫作 or 迷路."
+      },
+      "items": [
+        {
+          "hanzi": "我不知道这个网站____安全。",
+          "english": "I don't know whether this website is safe.",
+          "blank": "是否"
+        },
+        {
+          "hanzi": "今天热得____，我们去游泳吧。",
+          "english": "It's unbearably hot today. Let's go swimming.",
+          "blank": "受不了"
+        },
+        {
+          "hanzi": "他先洗了澡，____又看了一会儿书。",
+          "english": "He had a shower first, then read for a while.",
+          "blank": "接着"
+        },
+        {
+          "hanzi": "这个城市交通很方便，____，东西也不贵。",
+          "english": "Getting around this city is easy; besides that, things aren't expensive.",
+          "blank": "除此以外"
+        },
+        {
+          "hanzi": "人们把这座桥____“长桥”。",
+          "english": "People call this bridge \"the Long Bridge\".",
+          "blank": "叫作"
+        },
+        {
+          "hanzi": "我第一次来这儿，所以____了。",
+          "english": "It's my first time here, so I got lost.",
+          "blank": "迷路"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question or comment with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "网上付款安全吗？ — 放心吧，这个网站很安全。",
+          "pinyin": "Wǎng shang fù kuǎn ānquán ma? — Fàng xīn ba, zhège wǎngzhàn hěn ānquán.",
+          "english": "Is it safe to pay online? — Don't worry, this website is safe."
+        },
+        {
+          "hanzi": "请问，邮局怎么走？ — 过了那座桥，就在左边。",
+          "pinyin": "Qǐngwèn, yóujú zěnme zǒu? — Guòle nà zuò qiáo, jiù zài zuǒbian.",
+          "english": "Excuse me, how do I get to the post office? — Cross that bridge and it's on the left."
+        },
+        {
+          "hanzi": "你怎么没吃完？ — 太咸了，我受不了。",
+          "pinyin": "Nǐ zěnme méi chīwán? — Tài xián le, wǒ shòubuliǎo.",
+          "english": "Why didn't you finish it? — It's too salty, I can't stand it."
+        },
+        {
+          "hanzi": "您是否还写日记？ — 写，每天都写几句。",
+          "pinyin": "Nín shìfǒu hái xiě rìjì? — Xiě, měi tiān dōu xiě jǐ jù.",
+          "english": "Do you still keep a diary? — Yes, I write a few lines every day."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "说一说你自己。",
+        "english": "Talk about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你常在网上买东西吗？你觉得网上付款安全吗？",
+          "pinyin": "Nǐ cháng zài wǎng shang mǎi dōngxi ma? Nǐ juéde wǎng shang fù kuǎn ānquán ma?",
+          "english": "Do you often shop online? Do you think paying online is safe?"
+        },
+        {
+          "hanzi": "你迷过路吗？当时你是怎么办的？",
+          "pinyin": "Nǐ míguo lù ma? Dāngshí nǐ shì zěnme bàn de?",
+          "english": "Have you ever got lost? What did you do?"
+        },
+        {
+          "hanzi": "在你看来，这个世纪最重要的技术是什么？",
+          "pinyin": "Zài nǐ kànlái, zhège shìjì zuì zhòngyào de jìshù shì shénme?",
+          "english": "In your view, what's the most important technology of this century?"
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk4_18_c_huo",
+        "hanzi": "火",
+        "pinyin": "huǒ",
+        "meaning": "fire; hot, popular",
+        "etymology": "Flames leaping up from a fire: a tall central flame with sparks on either side. Besides \"fire\" (火车 train, first a fire-driven engine), in modern spoken Chinese 火 means \"hot, popular\": 这个网站特别火. On the left of a character it keeps this shape (灯 lamp, 烧 to burn); at the bottom it becomes four dots, 灬.",
+        "strokeCount": 4
+      },
+      {
+        "id": "hsk4_18_c_li",
+        "hanzi": "立",
+        "pinyin": "lì",
+        "meaning": "to stand; to set up",
+        "etymology": "A person standing with arms out, feet planted on the ground (the long bottom line). It means to stand or to set something up, as in 立刻 (at once, literally \"standing moment\"). As a component it gives 站 (to stand; a station, as in 网站 website), 位 (seat, place) and 拉.",
+        "strokeCount": 5
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "灬",
+        "pinyin": "sì diǎn dǐ",
+        "english": "fire (bottom form, related to heat and cooking)",
+        "examples": [
+          "热 rè (hot)",
+          "照 zhào (to shine; to take a photo)",
+          "点 diǎn (to light; o'clock)",
+          "然 rán (originally \"to burn\"; 然后)"
+        ]
+      },
+      {
+        "hanzi": "阝",
+        "pinyin": "yòu ěr páng",
+        "english": "town (on the right: related to places and cities)",
+        "examples": [
+          "邮 yóu (post; 邮局)",
+          "都 dū (capital city; dōu all)",
+          "部 bù (part; 部分)",
+          "郊 jiāo (outskirts; 郊区)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，谈谈科技和生活。",
+      "english": "In pairs, talk about technology and everyday life."
+    },
+    "activities": [
+      "Online shopping help: one partner wants to buy something on a 网站 but keeps asking 是否 it's 安全; the other explains 付款, 密码 and 地址 step by step.",
+      "Lost!: one partner phones the other, saying they've 迷路了. Describe the 地点 (a 座 of something, a 桥, the 交通) until your partner guesses where you are, then decide whether to ask a 警察.",
+      "Complaint corner: take turns saying what you 受不了 (咸的菜, 等很久, 没有信号…) and let your partner suggest a fix.",
+      "A century of change: list three inventions of the last 世纪 in order with 先……接着……, add one more with 除此以外, and give your phone a nickname with 把……叫作……."
+    ]
+  },
+  "saying": {
+    "hanzi": "秀才不出门，能知天下事",
+    "pinyin": "Xiùcai bù chū mén, néng zhī tiānxià shì",
+    "english": "A scholar knows what's happening in the world without leaving home.",
+    "meaning": "In old China a 秀才 was someone who had passed the first imperial exam, a man of books. The saying praised reading: through books you could understand the whole world from your own desk. Today people quote it with a smile about the internet, where anyone can follow the world's news from the sofa. It's also a gentle warning: knowing about the world from a screen isn't quite the same as going out and seeing it."
+  }
+}

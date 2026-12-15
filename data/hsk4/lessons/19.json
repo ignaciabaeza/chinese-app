@@ -1,0 +1,1129 @@
+{
+  "id": "hsk4-19",
+  "level": 4,
+  "number": 19,
+  "title": {
+    "hanzi": "生活的味道",
+    "pinyin": "Shēnghuó de wèidào",
+    "english": "The taste of life"
+  },
+  "theme": "Life Lessons",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "填报名表",
+        "pinyin": "tián bàomíngbiǎo",
+        "english": "to fill in a registration form"
+      },
+      {
+        "hanzi": "打印出来",
+        "pinyin": "dǎyìn chulai",
+        "english": "to print out"
+      },
+      {
+        "hanzi": "租房子",
+        "pinyin": "zū fángzi",
+        "english": "to rent a flat"
+      },
+      {
+        "hanzi": "电话占线",
+        "pinyin": "diànhuà zhànxiàn",
+        "english": "the line is busy"
+      },
+      {
+        "hanzi": "戴眼镜",
+        "pinyin": "dài yǎnjìng",
+        "english": "to wear glasses"
+      },
+      {
+        "hanzi": "去理发",
+        "pinyin": "qù lǐ fà",
+        "english": "to go for a haircut"
+      },
+      {
+        "hanzi": "包饺子",
+        "pinyin": "bāo jiǎozi",
+        "english": "to make dumplings"
+      },
+      {
+        "hanzi": "打乒乓球",
+        "pinyin": "dǎ pīngpāngqiú",
+        "english": "to play table tennis"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "下个学期的报名表",
+        "english": "The registration form for next semester"
+      },
+      "audioRef": "19-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "刘老师，下个学期我还想在这儿学习，要做些什么？",
+          "pinyin": "Liú lǎoshī, xià ge xuéqī wǒ hái xiǎng zài zhèr xuéxí, yào zuò xiē shénme?",
+          "english": "Ms. Liu, I'd like to keep studying here next semester. What do I need to do?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "马克，你先在网上填一张报名表。姓名、性别、国籍、出生日期，什么都不能少。",
+          "pinyin": "Mǎkè, nǐ xiān zài wǎng shang tián yì zhāng bàomíngbiǎo. Xìngmíng, xìngbié, guójí, chūshēng rìqī, shénme dōu bù néng shǎo.",
+          "english": "Mark, first fill in a registration form online. Name, sex, nationality, date of birth — you can't leave anything out."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "填好以后呢？",
+          "pinyin": "Tiánhǎo yǐhòu ne?",
+          "english": "And once it's filled in?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "把表打印出来，签上你的名字，再复印一下你的护照。",
+          "pinyin": "Bǎ biǎo dǎyìn chulai, qiānshang nǐ de míngzi, zài fùyìn yíxià nǐ de hùzhào.",
+          "english": "Print the form out, sign your name on it, and make a photocopy of your passport."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "复印几张？什么时候交给您？",
+          "pinyin": "Fùyìn jǐ zhāng? Shénme shíhou jiāo gěi nín?",
+          "english": "How many copies? When should I hand them in to you?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "一张就够了。这个星期你哪天来都可以，可是别太晚，人满了就报不上了。",
+          "pinyin": "Yì zhāng jiù gòu le. Zhège xīngqī nǐ nǎ tiān lái dōu kěyǐ, kěshì bié tài wǎn, rén mǎn le jiù bào bu shàng le.",
+          "english": "One is enough. You can come any day this week, but don't leave it too late — once the class is full you won't get a place."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我今天下午就去打印。学校哪儿能复印？",
+          "pinyin": "Wǒ jīntiān xiàwǔ jiù qù dǎyìn. Xuéxiào nǎr néng fùyìn?",
+          "english": "I'll go and print it this afternoon. Where at school can I make copies?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "图书馆一楼就可以，打印和复印都很方便。",
+          "pinyin": "Túshūguǎn yī lóu jiù kěyǐ, dǎyìn hé fùyìn dōu hěn fāngbiàn.",
+          "english": "On the ground floor of the library — printing and copying are both easy there."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_19_xueqi",
+          "hanzi": "学期",
+          "pinyin": "xuéqī",
+          "pos": "n.",
+          "english": "term, semester"
+        },
+        {
+          "id": "hsk4_19_xingbie",
+          "hanzi": "性别",
+          "pinyin": "xìngbié",
+          "pos": "n.",
+          "english": "sex, gender"
+        },
+        {
+          "id": "hsk4_19_guoji",
+          "hanzi": "国籍",
+          "pinyin": "guójí",
+          "pos": "n.",
+          "english": "nationality, citizenship"
+        },
+        {
+          "id": "hsk4_19_chusheng",
+          "hanzi": "出生",
+          "pinyin": "chūshēng",
+          "pos": "v.",
+          "english": "to be born"
+        },
+        {
+          "id": "hsk4_19_dayin",
+          "hanzi": "打印",
+          "pinyin": "dǎyìn",
+          "pos": "v.",
+          "english": "to print out"
+        },
+        {
+          "id": "hsk4_19_fuyin",
+          "hanzi": "复印",
+          "pinyin": "fùyìn",
+          "pos": "v.",
+          "english": "to photocopy, to xerox"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_19_pn_liulaoshi",
+          "hanzi": "刘老师",
+          "pinyin": "Liú lǎoshī",
+          "english": "Ms. Liu (teacher)"
+        },
+        {
+          "id": "hsk4_19_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "看房子",
+        "english": "Viewing a flat"
+      },
+      "audioRef": "19-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "您好！您是房东吧？我是马克，上午给您打过好几次电话。",
+          "pinyin": "Nín hǎo! Nín shì fángdōng ba? Wǒ shì Mǎkè, shàngwǔ gěi nín dǎguo hǎo jǐ cì diànhuà.",
+          "english": "Hello! You must be the landlord? I'm Mark — I called you several times this morning."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "对。真不好意思，我的电话一上午都占线，想租这个房子的人太多了。请进，进门得脱鞋。",
+          "pinyin": "Duì. Zhēn bù hǎoyìsi, wǒ de diànhuà yí shàngwǔ dōu zhànxiàn, xiǎng zū zhège fángzi de rén tài duō le. Qǐng jìn, jìn mén děi tuō xié.",
+          "english": "Yes. Sorry about that — my phone was busy all morning; so many people want to rent this flat. Come in — please take your shoes off at the door."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好的。这房子比照片上的还大！这是厨房吗？",
+          "pinyin": "Hǎo de. Zhè fángzi bǐ zhàopiàn shang de hái dà! Zhè shì chúfáng ma?",
+          "english": "Sure. The flat is even bigger than in the photos! Is this the kitchen?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "对，厨房里什么都有，刀、碗、筷子……你什么都不用买。",
+          "pinyin": "Duì, chúfáng li shénme dōu yǒu, dāo, wǎn, kuàizi…… nǐ shénme dōu bú yòng mǎi.",
+          "english": "Yes, the kitchen has everything — knives, bowls, chopsticks… you don't need to buy a thing."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "太好了，我喜欢自己做饭。晚上外边吵不吵？",
+          "pinyin": "Tài hǎo le, wǒ xǐhuan zìjǐ zuò fàn. Wǎnshang wàibian chǎo bu chǎo?",
+          "english": "Great, I like to cook for myself. Is it noisy outside at night?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "一点儿也不吵，这个小区很安静。",
+          "pinyin": "Yìdiǎnr yě bù chǎo, zhège xiǎoqū hěn ānjìng.",
+          "english": "Not noisy at all — this neighbourhood is very quiet."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那我就租了。今天能签合同吗？要不然别人又来看，我就租不上了。",
+          "pinyin": "Nà wǒ jiù zū le. Jīntiān néng qiān hétong ma? Yàobùrán biérén yòu lái kàn, wǒ jiù zū bu shàng le.",
+          "english": "Then I'll take it. Can we sign the contract today? Otherwise someone else will come to look and I'll miss out."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "没问题，你什么时候方便，我们就什么时候签。",
+          "pinyin": "Méi wèntí, nǐ shénme shíhou fāngbiàn, wǒmen jiù shénme shíhou qiān.",
+          "english": "No problem — we'll sign whenever it suits you."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_19_fangdong",
+          "hanzi": "房东",
+          "pinyin": "fángdōng",
+          "pos": "n.",
+          "english": "landlord/landlady"
+        },
+        {
+          "id": "hsk4_19_zhanxian",
+          "hanzi": "占线",
+          "pinyin": "zhànxiàn",
+          "pos": "v.",
+          "english": "(of a telephone line) to be busy, to be engaged"
+        },
+        {
+          "id": "hsk4_19_zu",
+          "hanzi": "租",
+          "pinyin": "zū",
+          "pos": "v.",
+          "english": "to rent, to lease"
+        },
+        {
+          "id": "hsk4_19_tuo",
+          "hanzi": "脱",
+          "pinyin": "tuō",
+          "pos": "v.",
+          "english": "to take off"
+        },
+        {
+          "id": "hsk4_19_chufang",
+          "hanzi": "厨房",
+          "pinyin": "chúfáng",
+          "pos": "n.",
+          "english": "kitchen"
+        },
+        {
+          "id": "hsk4_19_dao",
+          "hanzi": "刀",
+          "pinyin": "dāo",
+          "pos": "n.",
+          "english": "knife"
+        },
+        {
+          "id": "hsk4_19_chao",
+          "hanzi": "吵",
+          "pinyin": "chǎo",
+          "pos": "adj.",
+          "english": "noisy"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "我没认出你来",
+        "english": "I didn't recognize you"
+      },
+      "audioRef": "19-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，早上在学校门口我跟你打招呼，你怎么不理我？",
+          "pinyin": "Ānnà, zǎoshang zài xuéxiào ménkǒu wǒ gēn nǐ dǎ zhāohu, nǐ zěnme bù lǐ wǒ?",
+          "english": "Anna, I said hello to you at the school gate this morning — why did you ignore me?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "真的吗？对不起，我没看见你。我今天没戴眼镜，看什么都不清楚。",
+          "pinyin": "Zhēn de ma? Duìbuqǐ, wǒ méi kànjiàn nǐ. Wǒ jīntiān méi dài yǎnjìng, kàn shénme dōu bù qīngchu.",
+          "english": "Really? Sorry, I didn't see you. I'm not wearing my glasses today, so everything looks blurry."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你的眼镜呢？",
+          "pinyin": "Nǐ de yǎnjìng ne?",
+          "english": "Where are your glasses?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "昨天我不小心把眼镜坐破了。",
+          "pinyin": "Zuótiān wǒ bù xiǎoxīn bǎ yǎnjìng zuòpò le.",
+          "english": "Yesterday I accidentally sat on them and broke them."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "原来是这样。不过，你戴了眼镜也不一定认得出我来，我昨天刚去理发了。",
+          "pinyin": "Yuánlái shì zhèyàng. Búguò, nǐ dàile yǎnjìng yě bù yídìng rèn de chū wǒ lái, wǒ zuótiān gāng qù lǐ fà le.",
+          "english": "So that's why. Still, even with your glasses on you might not have recognized me — I only got my hair cut yesterday."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "让我看看……头发这么短！真的，我差点儿没看出来是你。",
+          "pinyin": "Ràng wǒ kànkan…… tóufa zhème duǎn! Zhēn de, wǒ chàdiǎnr méi kàn chulai shì nǐ.",
+          "english": "Let me see… your hair's so short! Honestly, I almost didn't see it was you."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "怎么样？好看吗？",
+          "pinyin": "Zěnmeyàng? Hǎokàn ma?",
+          "english": "So? Does it look good?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "挺好看的，看起来很帅。还有，早上的事，我得跟你道歉。",
+          "pinyin": "Tǐng hǎokàn de, kàn qilai hěn shuài. Hái yǒu, zǎoshang de shì, wǒ děi gēn nǐ dào qiàn.",
+          "english": "It looks great — very handsome. And about this morning, I owe you an apology."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "不用道歉，你又不是故意的。快去买个新眼镜吧！",
+          "pinyin": "Bú yòng dào qiàn, nǐ yòu bú shì gùyì de. Kuài qù mǎi ge xīn yǎnjìng ba!",
+          "english": "No need to apologize — you didn't do it on purpose. Hurry up and get some new glasses!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_19_dazhaohu",
+          "hanzi": "打招呼",
+          "pinyin": "dǎ zhāohu",
+          "pos": "phrase",
+          "english": "to greet, to say hello"
+        },
+        {
+          "id": "hsk4_19_dai",
+          "hanzi": "戴",
+          "pinyin": "dài",
+          "pos": "v.",
+          "english": "to wear (accessories)"
+        },
+        {
+          "id": "hsk4_19_yanjing",
+          "hanzi": "眼镜",
+          "pinyin": "yǎnjìng",
+          "pos": "n.",
+          "english": "glasses, spectacles"
+        },
+        {
+          "id": "hsk4_19_po",
+          "hanzi": "破",
+          "pinyin": "pò",
+          "pos": "adj.",
+          "english": "broken, torn"
+        },
+        {
+          "id": "hsk4_19_lifa",
+          "hanzi": "理发",
+          "pinyin": "lǐ fà",
+          "pos": "v.",
+          "english": "to get a haircut"
+        },
+        {
+          "id": "hsk4_19_daoqian",
+          "hanzi": "道歉",
+          "pinyin": "dào qiàn",
+          "pos": "v.",
+          "english": "to apologize"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_19_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "跟王明学功夫",
+        "english": "Learning kung fu from Wang Ming"
+      },
+      "audioRef": "19-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，你每天早上在公园练的是什么？",
+          "pinyin": "Wáng Míng, nǐ měi tiān zǎoshang zài gōngyuán liàn de shì shénme?",
+          "english": "Wang Ming, what is it you practise in the park every morning?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是功夫。我从小就跟爷爷学。你想试试吗？",
+          "pinyin": "Shì gōngfu. Wǒ cóng xiǎo jiù gēn yéye xué. Nǐ xiǎng shìshi ma?",
+          "english": "Kung fu. I've learned it from my grandpa since I was little. Want to try?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "想！可是我一点儿基础都没有，学得会吗？",
+          "pinyin": "Xiǎng! Kěshì wǒ yìdiǎnr jīchǔ dōu méiyǒu, xué de huì ma?",
+          "english": "Yes! But I have no background at all — can I learn it?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "功夫谁都能学，跟年龄没关系。来，先把两只胳膊抬起来。",
+          "pinyin": "Gōngfu shéi dōu néng xué, gēn niánlíng méi guānxi. Lái, xiān bǎ liǎng zhī gēbo tái qilai.",
+          "english": "Anyone can learn kung fu — age doesn't matter. Come on, first raise both arms."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这样？抬到这么高？",
+          "pinyin": "Zhèyàng? Tái dào zhème gāo?",
+          "english": "Like this? Up to here?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "再高一点儿。好，现在身体慢慢地向左转，眼睛要看手。",
+          "pinyin": "Zài gāo yìdiǎnr. Hǎo, xiànzài shēntǐ mànmàn de xiàng zuǒ zhuǎn, yǎnjing yào kàn shǒu.",
+          "english": "A bit higher. Good — now slowly turn your body to the left and keep your eyes on your hands."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我怎么觉得像在跳舞？",
+          "pinyin": "Wǒ zěnme juéde xiàng zài tiào wǔ?",
+          "english": "Why does this feel like dancing?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "很多人都说功夫看起来像舞蹈。不过，练功夫最重要的是每天坚持。",
+          "pinyin": "Hěn duō rén dōu shuō gōngfu kàn qilai xiàng wǔdǎo. Búguò, liàn gōngfu zuì zhòngyào de shì měi tiān jiānchí.",
+          "english": "Lots of people say kung fu looks like a dance. But the most important thing is to keep practising every day."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "才练了半个小时，我就饿了。",
+          "pinyin": "Cái liànle bàn ge xiǎoshí, wǒ jiù è le.",
+          "english": "Only half an hour of practice and I'm already hungry."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "走，去吃包子！那家店的包子特别有名，去晚了就吃不上了。",
+          "pinyin": "Zǒu, qù chī bāozi! Nà jiā diàn de bāozi tèbié yǒumíng, qù wǎn le jiù chī bu shàng le.",
+          "english": "Come on, let's go eat baozi! That shop's buns are famous — if we're late we won't get any."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我请你吧，我正好有零钱。",
+          "pinyin": "Wǒ qǐng nǐ ba, wǒ zhènghǎo yǒu língqián.",
+          "english": "My treat — I happen to have some change."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_19_gongfu",
+          "hanzi": "功夫",
+          "pinyin": "gōngfu",
+          "pos": "n.",
+          "english": "kung fu"
+        },
+        {
+          "id": "hsk4_19_gebo",
+          "hanzi": "胳膊",
+          "pinyin": "gēbo",
+          "pos": "n.",
+          "english": "arm"
+        },
+        {
+          "id": "hsk4_19_tai",
+          "hanzi": "抬",
+          "pinyin": "tái",
+          "pos": "v.",
+          "english": "to lift, to raise"
+        },
+        {
+          "id": "hsk4_19_zhuan",
+          "hanzi": "转",
+          "pinyin": "zhuǎn",
+          "pos": "v.",
+          "english": "to turn, to shift"
+        },
+        {
+          "id": "hsk4_19_wudao",
+          "hanzi": "舞蹈",
+          "pinyin": "wǔdǎo",
+          "pos": "n.",
+          "english": "dance"
+        },
+        {
+          "id": "hsk4_19_baozi",
+          "hanzi": "包子",
+          "pinyin": "bāozi",
+          "pos": "n.",
+          "english": "steamed stuffed bun"
+        },
+        {
+          "id": "hsk4_19_lingqian",
+          "hanzi": "零钱",
+          "pinyin": "língqián",
+          "pos": "n.",
+          "english": "small change"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_19_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 5,
+      "title": {
+        "hanzi": "安娜的博客：这个学期",
+        "english": "Anna's blog: this semester"
+      },
+      "audioRef": "19-5",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "这个学期快结束了，我想说说我在中国的生活。",
+          "pinyin": "Zhège xuéqī kuài jiéshù le, wǒ xiǎng shuōshuo wǒ zài Zhōngguó de shēnghuó.",
+          "english": "The semester is nearly over, and I'd like to write about my life in China."
+        },
+        {
+          "speaker": "",
+          "hanzi": "来中国以前，我以为每个中国人都练过功夫。来了以后才发现，大家最喜欢的运动是乒乓球和羽毛球。公园里、学校里，哪儿都能看到打球的人。",
+          "pinyin": "Lái Zhōngguó yǐqián, wǒ yǐwéi měi ge Zhōngguórén dōu liànguo gōngfu. Láile yǐhòu cái fāxiàn, dàjiā zuì xǐhuan de yùndòng shì pīngpāngqiú hé yǔmáoqiú. Gōngyuán li, xuéxiào li, nǎr dōu néng kàndào dǎ qiú de rén.",
+          "english": "Before I came, I thought every Chinese person had practised kung fu. Only after I arrived did I find out that the favourite sports are table tennis and badminton. In parks, at school — you see people playing everywhere."
+        },
+        {
+          "speaker": "",
+          "hanzi": "上个月，王明带我去看了一场乒乓球比赛。比赛的时候禁止大声说话，大家都安安静静地坐在自己的座位上。可是只要有人打出一个好球，大家就都高兴地叫起来。",
+          "pinyin": "Shàng ge yuè, Wáng Míng dài wǒ qù kànle yì chǎng pīngpāngqiú bǐsài. Bǐsài de shíhou jìnzhǐ dàshēng shuō huà, dàjiā dōu ān'ānjìngjìng de zuò zài zìjǐ de zuòwèi shang. Kěshì zhǐyào yǒu rén dǎchū yí ge hǎo qiú, dàjiā jiù dōu gāoxìng de jiào qilai.",
+          "english": "Last month Wang Ming took me to a table-tennis match. Talking loudly is forbidden during play, so everyone sat quietly in their seats. But whenever someone hit a great shot, the whole crowd cheered."
+        },
+        {
+          "speaker": "",
+          "hanzi": "春节的时候，我在刘老师家学会了包饺子。我包的饺子不太好看，可是刘老师说，饺子好吃不好吃，不在于样子，而在于是跟谁一起包的。",
+          "pinyin": "Chūn Jié de shíhou, wǒ zài Liú lǎoshī jiā xuéhuìle bāo jiǎozi. Wǒ bāo de jiǎozi bú tài hǎokàn, kěshì Liú lǎoshī shuō, jiǎozi hǎochī bu hǎochī, bú zàiyú yàngzi, ér zàiyú shì gēn shéi yìqǐ bāo de.",
+          "english": "At Spring Festival I learned to make dumplings at Ms. Liu's home. Mine didn't look very nice, but Ms. Liu said whether dumplings taste good doesn't depend on how they look — it depends on who you make them with."
+        },
+        {
+          "speaker": "",
+          "hanzi": "总的来说，这个学期过得又忙又愉快。我发现，生活的味道就在这些小事里。",
+          "pinyin": "Zǒng de lái shuō, zhège xuéqī guò de yòu máng yòu yúkuài. Wǒ fāxiàn, shēnghuó de wèidào jiù zài zhèxiē xiǎo shì li.",
+          "english": "All in all, this semester has been busy and happy. I've found that the taste of life is in these little things."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_19_pingpangqiu",
+          "hanzi": "乒乓球",
+          "pinyin": "pīngpāngqiú",
+          "pos": "n.",
+          "english": "table tennis, ping-pong"
+        },
+        {
+          "id": "hsk4_19_yumaoqiu",
+          "hanzi": "羽毛球",
+          "pinyin": "yǔmáoqiú",
+          "pos": "n.",
+          "english": "badminton"
+        },
+        {
+          "id": "hsk4_19_chang",
+          "hanzi": "场",
+          "pinyin": "chǎng",
+          "pos": "m.",
+          "english": "used for sports or recreational events, etc."
+        },
+        {
+          "id": "hsk4_19_jinzhi",
+          "hanzi": "禁止",
+          "pinyin": "jìnzhǐ",
+          "pos": "v.",
+          "english": "to prohibit, to forbid"
+        },
+        {
+          "id": "hsk4_19_zuowei",
+          "hanzi": "座位",
+          "pinyin": "zuòwèi",
+          "pos": "n.",
+          "english": "seat"
+        },
+        {
+          "id": "hsk4_19_jiaozi",
+          "hanzi": "饺子",
+          "pinyin": "jiǎozi",
+          "pos": "n.",
+          "english": "jiaozi, dumpling"
+        },
+        {
+          "id": "hsk4_19_zaiyu",
+          "hanzi": "在于",
+          "pinyin": "zàiyú",
+          "pos": "v.",
+          "english": "to lie in, to rest with"
+        },
+        {
+          "id": "hsk4_19_zongdelaishuo",
+          "hanzi": "总的来说",
+          "pinyin": "zǒng de lái shuō",
+          "pos": "phrase",
+          "english": "generally speaking, all in all"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk4_19_g_renzhi",
+      "number": 1,
+      "title": {
+        "hanzi": "疑问代词活用表示任指",
+        "english": "Question Words Meaning \"Any\": 谁都, 什么都, 哪儿都"
+      },
+      "explanation": {
+        "hanzi": "“谁、什么、哪儿、哪、什么时候、怎么”等疑问代词不一定表示问问题，也可以表示“任何一个”：谁都 = 每个人，什么都 = 每样东西，哪儿都 = 每个地方。后面常常用“都”或者“也”。还可以用两个一样的疑问代词，前后说的是同一个人或者同一件事，比如“谁先到，谁就去买票”。",
+        "english": "Question words don't always ask questions. Followed by 都 or 也, they mean \"any-\" or \"every-\": 谁都 \"anyone, everyone\", 什么都 \"anything, everything\", 哪儿都 \"anywhere\", 什么时候都 \"any time\", 怎么……都 \"however (you do it)\". 功夫谁都能学 \"Anyone can learn kung fu\"; in the negative it means \"no-\": 什么都不用买 \"you don't need to buy anything\". A second pattern uses the same question word twice to link two clauses: 谁先到，谁就去买票 \"Whoever arrives first buys the tickets\"; 你什么时候方便，我们就什么时候签 \"We'll sign whenever it suits you\"."
+      },
+      "examples": [
+        {
+          "hanzi": "这个问题很简单，谁都会回答。",
+          "pinyin": "Zhège wèntí hěn jiǎndān, shéi dōu huì huídá.",
+          "english": "This question is easy — anyone can answer it."
+        },
+        {
+          "hanzi": "我今天没戴眼镜，看什么都不清楚。",
+          "pinyin": "Wǒ jīntiān méi dài yǎnjìng, kàn shénme dōu bù qīngchu.",
+          "english": "I'm not wearing my glasses today, so everything looks blurry."
+        },
+        {
+          "hanzi": "周末你哪天来都可以。",
+          "pinyin": "Zhōumò nǐ nǎ tiān lái dōu kěyǐ.",
+          "english": "You can come any day at the weekend."
+        },
+        {
+          "hanzi": "我给房东打电话，怎么打都占线。",
+          "pinyin": "Wǒ gěi fángdōng dǎ diànhuà, zěnme dǎ dōu zhànxiàn.",
+          "english": "I kept calling the landlord, but however many times I tried, the line was busy."
+        },
+        {
+          "hanzi": "谁先到，谁就去买票。",
+          "pinyin": "Shéi xiān dào, shéi jiù qù mǎi piào.",
+          "english": "Whoever gets there first buys the tickets."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "疑问代词 Question word",
+          "都 / 也",
+          "谓语 Predicate"
+        ],
+        "rows": [
+          [
+            "谁",
+            "都",
+            "能学"
+          ],
+          [
+            "什么",
+            "都",
+            "不用买"
+          ],
+          [
+            "哪儿",
+            "都",
+            "能看到"
+          ],
+          [
+            "怎么（打）",
+            "都",
+            "占线"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_19_g_shang",
+      "number": 2,
+      "title": {
+        "hanzi": "动词 + 上（可能补语）",
+        "english": "Verb + 得上 / 不上: Managing to Get Something"
+      },
+      "explanation": {
+        "hanzi": "“上”放在动词后面，表示动作达到了目的，常常是不太容易得到的东西，比如“租上房子、吃上包子、报上名”。中间加“得”或者“不”，表示能不能达到目的：“租得上 / 租不上”“吃得上 / 吃不上”。",
+        "english": "In Lesson 9 you met 上 after a verb meaning \"reaching a goal\" (考上研究生). This lesson adds the potential form: put 得 or 不 between the verb and 上 to say whether you can manage to get something — usually something limited that others want too. 去晚了就吃不上了 \"If we're late we won't get any (buns)\"; 人满了就报不上了 \"Once it's full you won't get a place\"; 现在去还买得上票 \"If we go now we can still get tickets\". The plain form with 了 says you did get it: 他终于租上了房子 \"He finally managed to rent a flat.\""
+      },
+      "examples": [
+        {
+          "hanzi": "那家店的包子很有名，去晚了就吃不上了。",
+          "pinyin": "Nà jiā diàn de bāozi hěn yǒumíng, qù wǎn le jiù chī bu shàng le.",
+          "english": "That shop's buns are famous — go late and you won't get any."
+        },
+        {
+          "hanzi": "现在报名还来得及，应该报得上。",
+          "pinyin": "Xiànzài bào míng hái láidejí, yīnggāi bào de shàng.",
+          "english": "There's still time to sign up now — you should get a place."
+        },
+        {
+          "hanzi": "路上堵车堵得这么厉害，我们恐怕赶不上飞机了。",
+          "pinyin": "Lù shang dǔ chē dǔ de zhème lìhai, wǒmen kǒngpà gǎn bu shàng fēijī le.",
+          "english": "The traffic is so bad we probably won't make our flight."
+        },
+        {
+          "hanzi": "他找了一个月，终于租上了一个离学校很近的房子。",
+          "pinyin": "Tā zhǎole yí ge yuè, zhōngyú zūshangle yí ge lí xuéxiào hěn jìn de fángzi.",
+          "english": "After a month of looking, he finally got a flat close to school."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "动词 Verb",
+          "得 / 不",
+          "上",
+          "例子 Example"
+        ],
+        "rows": [
+          [
+            "吃",
+            "不",
+            "上",
+            "去晚了就吃不上了"
+          ],
+          [
+            "报",
+            "得",
+            "上",
+            "现在报名还报得上"
+          ],
+          [
+            "租",
+            "不",
+            "上",
+            "别人先签了，我就租不上了"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_19_g_chulai",
+      "number": 3,
+      "title": {
+        "hanzi": "动词 + 出来",
+        "english": "Verb + 出来: Bringing Something Out"
+      },
+      "explanation": {
+        "hanzi": "“出来”放在动词后面，除了表示从里面到外面，还可以表示：（1）事物从没有到有，比如“写出来、想出来、打印出来”；（2）事物从看不清楚到清楚，比如“看出来、听出来、认出来”。可能形式是“看得出来 / 看不出来”。宾语可以放在“出”和“来”中间：认出他来。",
+        "english": "Besides \"out (of somewhere)\", 出来 after a verb has two extended meanings. (1) Something comes into being: 写出来 \"to write (it) out\", 想出来 \"to come up with\", 打印出来 \"to print out\". (2) Something hidden becomes clear or recognisable: 看出来 \"to tell (by looking)\", 听出来 \"to tell (by hearing)\", 认出来 \"to recognize\". The potential form is V得出来 / V不出来: 我看不出来是你 \"I couldn't tell it was you\". An object can go between 出 and 来: 认不出我来. Don't confuse 想出来 (come up with something new) with 想起来 (remember something you had forgotten)."
+      },
+      "examples": [
+        {
+          "hanzi": "他理了发，我差点儿没认出来。",
+          "pinyin": "Tā lǐle fà, wǒ chàdiǎnr méi rèn chulai.",
+          "english": "He'd had a haircut — I almost didn't recognize him."
+        },
+        {
+          "hanzi": "你听得出来这是谁的声音吗？",
+          "pinyin": "Nǐ tīng de chūlái zhè shì shéi de shēngyīn ma?",
+          "english": "Can you tell whose voice this is?"
+        },
+        {
+          "hanzi": "这个好办法是小美想出来的。",
+          "pinyin": "Zhège hǎo bànfǎ shì Xiǎoměi xiǎng chulai de.",
+          "english": "Xiaomei is the one who came up with this good idea."
+        },
+        {
+          "hanzi": "请把报名表打印出来，明天交给我。",
+          "pinyin": "Qǐng bǎ bàomíngbiǎo dǎyìn chulai, míngtiān jiāo gěi wǒ.",
+          "english": "Please print out the registration form and give it to me tomorrow."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "动词 + 出来",
+          "意思 Meaning"
+        ],
+        "rows": [
+          [
+            "写出来、想出来、打印出来",
+            "从没有到有 Comes into being"
+          ],
+          [
+            "看出来、听出来、认出来",
+            "从不清楚到清楚 Becomes clear"
+          ],
+          [
+            "看得出来 / 看不出来",
+            "能不能 Can or can't"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_19_g_zongdelaishuo",
+      "number": 4,
+      "title": {
+        "hanzi": "总的来说",
+        "english": "总的来说: All in All"
+      },
+      "explanation": {
+        "hanzi": "“总的来说”用在句子开头，后面加逗号，表示从整体上说，对前面说的情况做一个总结。前面常常先说一些好的和不好的地方，然后用“总的来说”说出最后的看法。",
+        "english": "总的来说 means \"all in all, on the whole, generally speaking\". It's an inserted phrase, usually at the start of a sentence and followed by a comma. You first list details — often a mix of good and bad points — and then sum up your overall view: 房子有点儿小，不过离学校很近。总的来说，我很满意 \"The flat's a bit small, but it's close to school. All in all, I'm happy with it.\" It is common in speech and in writing, e.g. at the end of a report or a blog post."
+      },
+      "examples": [
+        {
+          "hanzi": "这个房子有点儿小，不过离学校很近，房租也不贵。总的来说，我很满意。",
+          "pinyin": "Zhège fángzi yǒudiǎnr xiǎo, búguò lí xuéxiào hěn jìn, fángzū yě bú guì. Zǒng de lái shuō, wǒ hěn mǎnyì.",
+          "english": "The flat is a bit small, but it's close to school and the rent isn't high. All in all, I'm happy with it."
+        },
+        {
+          "hanzi": "这次比赛我们输了两场，赢了三场，总的来说还不错。",
+          "pinyin": "Zhè cì bǐsài wǒmen shūle liǎng chǎng, yíngle sān chǎng, zǒng de lái shuō hái búcuò.",
+          "english": "We lost two games and won three in this tournament — not bad, on the whole."
+        },
+        {
+          "hanzi": "总的来说，这个学期我的汉语进步了很多。",
+          "pinyin": "Zǒng de lái shuō, zhège xuéqī wǒ de Hànyǔ jìnbùle hěn duō.",
+          "english": "Generally speaking, my Chinese has improved a lot this semester."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "具体情况 Details",
+          "总的来说，",
+          "总的看法 Overall view"
+        ],
+        "rows": [
+          [
+            "房子有点儿小，可是离学校近",
+            "总的来说，",
+            "我很满意"
+          ],
+          [
+            "输了两场，赢了三场",
+            "总的来说，",
+            "还不错"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_19_g_zaiyu",
+      "number": 5,
+      "title": {
+        "hanzi": "在于",
+        "english": "在于: To Lie In, To Depend On"
+      },
+      "explanation": {
+        "hanzi": "“在于”是动词，多用在书面语里，用来说明事情最重要的地方或者原因在哪儿。主语常常是“关键、问题、原因、区别、幸福”等，后面可以是名词、动词短语或者一个小句子。常常用“不在于……，而在于……”。",
+        "english": "在于 is a formal verb meaning \"to lie in, to rest with, to depend on\". It points out where the essence, key or cause of something lies. The subject is usually an abstract noun such as 关键 (key), 问题 (problem), 原因 (reason), 区别 (difference); the object can be a noun, a verb phrase or a short clause: 学好汉语的关键在于多说 \"The key to learning Chinese well lies in speaking a lot.\" A very common frame is 不在于 A，而在于 B \"it's not about A but about B\"."
+      },
+      "examples": [
+        {
+          "hanzi": "学好汉语的关键在于多听多说。",
+          "pinyin": "Xuéhǎo Hànyǔ de guānjiàn zàiyú duō tīng duō shuō.",
+          "english": "The key to learning Chinese well lies in listening and speaking a lot."
+        },
+        {
+          "hanzi": "饺子好吃不好吃，不在于样子，而在于味道。",
+          "pinyin": "Jiǎozi hǎochī bu hǎochī, bú zàiyú yàngzi, ér zàiyú wèidào.",
+          "english": "Whether dumplings are good doesn't depend on how they look but on how they taste."
+        },
+        {
+          "hanzi": "他这次没考好，原因在于太紧张了。",
+          "pinyin": "Tā zhè cì méi kǎohǎo, yuányīn zàiyú tài jǐnzhāng le.",
+          "english": "The reason he didn't do well this time was that he was too nervous."
+        },
+        {
+          "hanzi": "这两门课的区别在于一门要考试，一门要写报告。",
+          "pinyin": "Zhè liǎng mén kè de qūbié zàiyú yì mén yào kǎoshì, yì mén yào xiě bàogào.",
+          "english": "The difference between the two courses is that one has an exam and the other needs a report."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "在于",
+          "名词 / 动词短语"
+        ],
+        "rows": [
+          [
+            "学好汉语的关键",
+            "在于",
+            "多听多说"
+          ],
+          [
+            "他没考好的原因",
+            "在于",
+            "太紧张了"
+          ],
+          [
+            "两门课的区别",
+            "在于",
+            "考试还是写报告"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文1—4。",
+        "english": "In pairs, read Texts 1–4 aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据课文回答问题。",
+        "english": "Answer the questions about the texts."
+      },
+      "items": [
+        {
+          "hanzi": "马克下个学期还想在这儿学习，他要做哪些事？",
+          "pinyin": "Mǎkè xià ge xuéqī hái xiǎng zài zhèr xuéxí, tā yào zuò nǎxiē shì?",
+          "english": "Mark wants to keep studying here next semester. What does he need to do?"
+        },
+        {
+          "hanzi": "马克上午为什么找不到房东？房子的厨房里有什么？",
+          "pinyin": "Mǎkè shàngwǔ wèi shénme zhǎo bu dào fángdōng? Fángzi de chúfáng li yǒu shénme?",
+          "english": "Why couldn't Mark reach the landlord in the morning? What's in the flat's kitchen?"
+        },
+        {
+          "hanzi": "安娜为什么没跟王明打招呼？她的眼镜怎么了？",
+          "pinyin": "Ānnà wèi shénme méi gēn Wáng Míng dǎ zhāohu? Tā de yǎnjìng zěnme le?",
+          "english": "Why didn't Anna say hello to Wang Ming? What happened to her glasses?"
+        },
+        {
+          "hanzi": "王明教马克的动作是什么样的？练完以后他们去做什么？",
+          "pinyin": "Wáng Míng jiāo Mǎkè de dòngzuò shì shénme yàng de? Liànwán yǐhòu tāmen qù zuò shénme?",
+          "english": "What movement does Wang Ming teach Mark? What do they do after practice?"
+        },
+        {
+          "hanzi": "刘老师说，饺子好吃不好吃在于什么？",
+          "pinyin": "Liú lǎoshī shuō, jiǎozi hǎochī bu hǎochī zàiyú shénme?",
+          "english": "According to Ms. Liu, what makes dumplings good?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用“打招呼、性别、场、禁止、座位、零钱”填空。",
+        "english": "Fill in the blanks with 打招呼, 性别, 场, 禁止, 座位 or 零钱."
+      },
+      "items": [
+        {
+          "hanzi": "早上见到老师，要先____，说一声“老师好”。",
+          "english": "When you see your teacher in the morning, say hello first: \"Good morning, teacher.\"",
+          "blank": "打招呼"
+        },
+        {
+          "hanzi": "表上要写姓名、____和国籍。",
+          "english": "On the form you write your name, sex and nationality.",
+          "blank": "性别"
+        },
+        {
+          "hanzi": "这____比赛特别精彩，大家都很兴奋。",
+          "english": "This match was fantastic — everyone got really excited.",
+          "blank": "场"
+        },
+        {
+          "hanzi": "图书馆里____大声说话。",
+          "english": "Talking loudly is forbidden in the library.",
+          "blank": "禁止"
+        },
+        {
+          "hanzi": "请问，这个____有人吗？",
+          "english": "Excuse me, is anyone sitting in this seat?",
+          "blank": "座位"
+        },
+        {
+          "hanzi": "坐公共汽车最好带一点儿____。",
+          "english": "It's best to carry some small change when taking the bus.",
+          "blank": "零钱"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "你的电话怎么一直占线？ — 对不起，我刚才在跟房东说租房子的事。",
+          "pinyin": "Nǐ de diànhuà zěnme yìzhí zhànxiàn? — Duìbuqǐ, wǒ gāngcái zài gēn fángdōng shuō zū fángzi de shì.",
+          "english": "Why was your phone busy the whole time? — Sorry, I was talking to the landlord about renting the flat."
+        },
+        {
+          "hanzi": "你今天怎么没戴眼镜？ — 我的眼镜破了，还没去买新的。",
+          "pinyin": "Nǐ jīntiān zěnme méi dài yǎnjìng? — Wǒ de yǎnjìng pò le, hái méi qù mǎi xīn de.",
+          "english": "Why aren't you wearing your glasses today? — They broke and I haven't bought new ones yet."
+        },
+        {
+          "hanzi": "你周末哪天有空儿？ — 我哪天都有空儿，你说吧。",
+          "pinyin": "Nǐ zhōumò nǎ tiān yǒu kòngr? — Wǒ nǎ tiān dōu yǒu kòngr, nǐ shuō ba.",
+          "english": "Which day are you free at the weekend? — Any day — you choose."
+        },
+        {
+          "hanzi": "你看得出来这是谁写的字吗？ — 看得出来，是王明写的。",
+          "pinyin": "Nǐ kàn de chūlái zhè shì shéi xiě de zì ma? — Kàn de chūlái, shì Wáng Míng xiě de.",
+          "english": "Can you tell whose handwriting this is? — Yes, it's Wang Ming's."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "说一说你自己。",
+        "english": "Talk about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你会包饺子或者包子吗？你喜欢吃什么？",
+          "pinyin": "Nǐ huì bāo jiǎozi huòzhě bāozi ma? Nǐ xǐhuan chī shénme?",
+          "english": "Can you make dumplings or steamed buns? What do you like to eat?"
+        },
+        {
+          "hanzi": "你喜欢打乒乓球还是羽毛球？你看过什么比赛？",
+          "pinyin": "Nǐ xǐhuan dǎ pīngpāngqiú háishi yǔmáoqiú? Nǐ kànguo shénme bǐsài?",
+          "english": "Do you prefer table tennis or badminton? What matches have you watched?"
+        },
+        {
+          "hanzi": "总的来说，你这个学期过得怎么样？",
+          "pinyin": "Zǒng de lái shuō, nǐ zhège xuéqī guò de zěnmeyàng?",
+          "english": "All in all, how has this semester gone for you?"
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk4_19_c_dao",
+        "hanzi": "刀",
+        "pinyin": "dāo",
+        "meaning": "knife",
+        "etymology": "An old picture of a blade with its handle: the hook on the right is the sharp edge. It means \"knife\" as in 厨房里的刀, and on the right side of a character it becomes the two standing strokes 刂, found in characters about cutting (刻, 划) and in common words like 到, 别 and 刚.",
+        "strokeCount": 2
+      },
+      {
+        "id": "hsk4_19_c_mu",
+        "hanzi": "目",
+        "pinyin": "mù",
+        "meaning": "eye",
+        "etymology": "An eye turned on its side and drawn standing up — the two lines inside are the eyeball. 目 gives its meaning to characters about seeing: 眼 (eye; 眼镜 glasses), 看 (to look — a hand over the eye), 睡 (to sleep — eyes drooping). It also appears in 目的 (aim) and 节目 (programme).",
+        "strokeCount": 5
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "目",
+        "pinyin": "mù zì páng",
+        "english": "eye (related to eyes and looking)",
+        "examples": [
+          "眼 yǎn (eye; 眼镜 glasses)",
+          "睛 jīng (eyeball; 眼睛 eyes)",
+          "睡 shuì (to sleep)",
+          "盯 dīng (to stare at)"
+        ]
+      },
+      {
+        "hanzi": "⻊",
+        "pinyin": "zú zì páng",
+        "english": "foot (related to feet and movement)",
+        "examples": [
+          "路 lù (road)",
+          "跑 pǎo (to run)",
+          "跳 tiào (to jump; 跳舞 to dance)",
+          "踢 tī (to kick)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，练习生活中常常要办的事。",
+      "english": "In pairs, act out everyday errands and situations."
+    },
+    "activities": [
+      "Registration desk: one partner works at a school office and asks for 姓名, 性别, 国籍 and 出生 date; the other answers and asks where to 打印 and 复印. Use 什么都 / 哪天都.",
+      "Flat hunting: one partner is a 房东, the other wants to 租 a flat. Ask about the 厨房, whether it's 吵, and the rent, and finish with a sentence using 总的来说.",
+      "Sorry I didn't see you!: one partner didn't 打招呼 because they weren't wearing their 眼镜 (or didn't recognize a new haircut). Apologize (道歉) and use 认出来 / 看出来.",
+      "Teach a move: teach your partner a simple exercise or dance move with 抬胳膊 and 向左 / 向右转, then tell them where its key lies with 在于."
+    ]
+  },
+  "saying": {
+    "hanzi": "民以食为天",
+    "pinyin": "Mín yǐ shí wéi tiān",
+    "english": "To the people, food is heaven.",
+    "meaning": "An old saying, first recorded in histories over two thousand years ago, that rulers used to remind themselves that a country is only as stable as its people's full stomachs. Today it is used much more lightly: to explain why so much of Chinese life — greetings like 吃了吗？, festivals, business deals, making up after a quarrel — happens around food, or as a cheerful excuse to stop working and go eat. It fits a lesson where the taste of life is found in steamed buns and home-made dumplings."
+  }
+}

@@ -1,0 +1,739 @@
+{
+  "id": "hsk3-14",
+  "level": 3,
+  "number": 14,
+  "title": {
+    "hanzi": "先打扫，再休息",
+    "pinyin": "Xiān dǎsǎo, zài xiūxi",
+    "english": "Clean first, rest later"
+  },
+  "theme": "Housework",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "打扫房间",
+        "pinyin": "dǎsǎo fángjiān",
+        "english": "to clean the room"
+      },
+      {
+        "hanzi": "很干净",
+        "pinyin": "hěn gānjìng",
+        "english": "very clean"
+      },
+      {
+        "hanzi": "冰箱",
+        "pinyin": "bīngxiāng",
+        "english": "fridge"
+      },
+      {
+        "hanzi": "洗盘子",
+        "pinyin": "xǐ pánzi",
+        "english": "to wash the plates"
+      },
+      {
+        "hanzi": "看电视节目",
+        "pinyin": "kàn diànshì jiémù",
+        "english": "to watch a TV show"
+      },
+      {
+        "hanzi": "月亮",
+        "pinyin": "yuèliang",
+        "english": "the moon"
+      },
+      {
+        "hanzi": "刮风了",
+        "pinyin": "guā fēng le",
+        "english": "the wind has picked up"
+      },
+      {
+        "hanzi": "讲故事",
+        "pinyin": "jiǎng gùshi",
+        "english": "to tell a story"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "客人要来了",
+        "english": "Guests are coming"
+      },
+      "audioRef": "14-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，王明和马克一会儿就来了，我们快把房间打扫干净吧。",
+          "pinyin": "Ānnà, Wáng Míng hé Mǎkè yíhuìr jiù lái le, wǒmen kuài bǎ fángjiān dǎsǎo gānjìng ba.",
+          "english": "Anna, Wang Ming and Mark will be here any minute. Let's get the room cleaned up, quick."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好。我先把桌子上的东西拿走，再打扫一下地。",
+          "pinyin": "Hǎo. Wǒ xiān bǎ zhuōzi shang de dōngxi názǒu, zài dǎsǎo yíxià dì.",
+          "english": "OK. First I'll clear the things off the table, then I'll sweep the floor."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我先洗盘子，然后把水果放进冰箱里。",
+          "pinyin": "Wǒ xiān xǐ pánzi, ránhòu bǎ shuǐguǒ fàng jìn bīngxiāng li.",
+          "english": "I'll wash the plates first, and then put the fruit in the fridge."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "冰箱里还有香蕉吗？",
+          "pinyin": "Bīngxiāng li hái yǒu xiāngjiāo ma?",
+          "english": "Are there any bananas left in the fridge?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "没有了，香蕉昨天就吃完了。一会儿我们去超市买一些吧。",
+          "pinyin": "Méiyǒu le, xiāngjiāo zuótiān jiù chīwán le. Yíhuìr wǒmen qù chāoshì mǎi yìxiē ba.",
+          "english": "No, we finished them yesterday. Let's go and buy some at the supermarket in a bit."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好。你看，房间是不是干净多了？",
+          "pinyin": "Hǎo. Nǐ kàn, fángjiān shì bu shì gānjìng duō le?",
+          "english": "OK. Look — isn't the room much cleaner?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "真干净！我们先休息一会儿，然后去超市。",
+          "pinyin": "Zhēn gānjìng! Wǒmen xiān xiūxi yíhuìr, ránhòu qù chāoshì.",
+          "english": "Spotless! Let's rest for a bit first, then go to the supermarket."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_14_dasao",
+          "hanzi": "打扫",
+          "pinyin": "dǎsǎo",
+          "pos": "v.",
+          "english": "to clean, to sweep"
+        },
+        {
+          "id": "hsk3_14_ganjing",
+          "hanzi": "干净",
+          "pinyin": "gānjìng",
+          "pos": "adj.",
+          "english": "clean"
+        },
+        {
+          "id": "hsk3_14_panzi",
+          "hanzi": "盘子",
+          "pinyin": "pánzi",
+          "pos": "n.",
+          "english": "plate"
+        },
+        {
+          "id": "hsk3_14_ranhou",
+          "hanzi": "然后",
+          "pinyin": "ránhòu",
+          "pos": "conj.",
+          "english": "then, after that"
+        },
+        {
+          "id": "hsk3_14_bingxiang",
+          "hanzi": "冰箱",
+          "pinyin": "bīngxiāng",
+          "pos": "n.",
+          "english": "refrigerator"
+        },
+        {
+          "id": "hsk3_14_xiangjiao",
+          "hanzi": "香蕉",
+          "pinyin": "xiāngjiāo",
+          "pos": "n.",
+          "english": "banana"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_14_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        },
+        {
+          "id": "hsk3_14_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        },
+        {
+          "id": "hsk3_14_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "在饭店",
+        "english": "At the restaurant"
+      },
+      "audioRef": "14-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "服务员，请把菜单拿过来。",
+          "pinyin": "Fúwùyuán, qǐng bǎ càidān ná guòlai.",
+          "english": "Excuse me, could you bring the menu over, please?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好的，给您。您几个人？",
+          "pinyin": "Hǎo de, gěi nín. Nín jǐ ge rén?",
+          "english": "Certainly, here you are. How many of you are there?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "四个人。我叔叔和阿姨一会儿就到。他们第一次来北京，我想请他们吃北京菜。",
+          "pinyin": "Sì ge rén. Wǒ shūshu hé āyí yíhuìr jiù dào. Tāmen dì-yī cì lái Běijīng, wǒ xiǎng qǐng tāmen chī Běijīng cài.",
+          "english": "Four. My uncle and aunt will be here shortly. It's their first time in Beijing, and I want to treat them to Beijing food."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "您可以看看这几个菜，都很简单，可是很好吃。",
+          "pinyin": "Nín kěyǐ kànkan zhè jǐ ge cài, dōu hěn jiǎndān, kěshì hěn hǎochī.",
+          "english": "Have a look at these dishes. They're simple, but delicious."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那就先要这两个菜，再来一个鱼。",
+          "pinyin": "Nà jiù xiān yào zhè liǎng ge cài, zài lái yí ge yú.",
+          "english": "Then we'll start with these two, and a fish as well."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好的。要喝点儿什么？",
+          "pinyin": "Hǎo de. Yào hē diǎnr shénme?",
+          "english": "Very good. Anything to drink?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "先来一瓶啤酒。我叔叔来了以后，再让他看看菜单。",
+          "pinyin": "Xiān lái yì píng píjiǔ. Wǒ shūshu láile yǐhòu, zài ràng tā kànkan càidān.",
+          "english": "A bottle of beer to start. When my uncle gets here, I'll let him look at the menu too."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_14_caidan",
+          "hanzi": "菜单",
+          "pinyin": "càidān",
+          "pos": "n.",
+          "english": "menu"
+        },
+        {
+          "id": "hsk3_14_shushu",
+          "hanzi": "叔叔",
+          "pinyin": "shūshu",
+          "pos": "n.",
+          "english": "uncle"
+        },
+        {
+          "id": "hsk3_14_ayi",
+          "hanzi": "阿姨",
+          "pinyin": "āyí",
+          "pos": "n.",
+          "english": "aunt"
+        },
+        {
+          "id": "hsk3_14_jiandan",
+          "hanzi": "简单",
+          "pinyin": "jiǎndān",
+          "pos": "adj.",
+          "english": "simple"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "今天的月亮",
+        "english": "Tonight's moon"
+      },
+      "audioRef": "14-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，快出来看，今天的月亮又大又亮！",
+          "pinyin": "Ānnà, kuài chūlai kàn, jīntiān de yuèliang yòu dà yòu liàng!",
+          "english": "Anna, come out and look — the moon is so big and bright tonight!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "真漂亮！像一个白色的大盘子。",
+          "pinyin": "Zhēn piàoliang! Xiàng yí ge báisè de dà pánzi.",
+          "english": "It's beautiful! Like a big white plate."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "外面刮风了，你多穿一件衣服吧。",
+          "pinyin": "Wàimian guā fēng le, nǐ duō chuān yí jiàn yīfu ba.",
+          "english": "It's got windy out here. Put another layer on."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "没关系，不冷。你听，这是什么声音？",
+          "pinyin": "Méi guānxi, bù lěng. Nǐ tīng, zhè shì shénme shēngyīn?",
+          "english": "It's fine, I'm not cold. Listen — what's that sound?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "是楼下的电视。他们在看一个唱歌的节目。",
+          "pinyin": "Shì lóu xià de diànshì. Tāmen zài kàn yí ge chàng gē de jiémù.",
+          "english": "It's the TV downstairs. They're watching a singing show."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "这个节目我也喜欢！我们进去把电视打开吧。",
+          "pinyin": "Zhège jiémù wǒ yě xǐhuan! Wǒmen jìnqu bǎ diànshì dǎkāi ba.",
+          "english": "I like that show too! Let's go in and turn our TV on."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_14_yueliang",
+          "hanzi": "月亮",
+          "pinyin": "yuèliang",
+          "pos": "n.",
+          "english": "moon"
+        },
+        {
+          "id": "hsk3_14_xiang",
+          "hanzi": "像",
+          "pinyin": "xiàng",
+          "pos": "v.",
+          "english": "to look like, to resemble"
+        },
+        {
+          "id": "hsk3_14_guafeng",
+          "hanzi": "刮风",
+          "pinyin": "guā fēng",
+          "pos": "v.",
+          "english": "(of wind) to blow"
+        },
+        {
+          "id": "hsk3_14_shengyin",
+          "hanzi": "声音",
+          "pinyin": "shēngyīn",
+          "pos": "n.",
+          "english": "sound, voice"
+        },
+        {
+          "id": "hsk3_14_jiemu",
+          "hanzi": "节目",
+          "pinyin": "jiémù",
+          "pos": "n.",
+          "english": "program, show"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "小美照顾孩子",
+        "english": "Xiaomei babysits"
+      },
+      "audioRef": "14-4",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "上个星期六，阿姨和叔叔有事出去了，让我照顾他们五岁的儿子。",
+          "pinyin": "Shàng ge xīngqīliù, āyí hé shūshu yǒu shì chūqu le, ràng wǒ zhàogù tāmen wǔ suì de érzi.",
+          "english": "Last Saturday my aunt and uncle had to go out, and they asked me to look after their five-year-old son."
+        },
+        {
+          "speaker": "",
+          "hanzi": "我先和他一起吃晚饭，然后带他去洗澡。",
+          "pinyin": "Wǒ xiān hé tā yìqǐ chī wǎnfàn, ránhòu dài tā qù xǐ zǎo.",
+          "english": "First we had dinner together, then I took him for his bath."
+        },
+        {
+          "speaker": "",
+          "hanzi": "洗完澡，他又要我给他讲故事。",
+          "pinyin": "Xǐwán zǎo, tā yòu yào wǒ gěi tā jiǎng gùshi.",
+          "english": "After his bath, he wanted me to tell him a story."
+        },
+        {
+          "speaker": "",
+          "hanzi": "我讲了一个月亮上的故事，他一边听一边问问题。",
+          "pinyin": "Wǒ jiǎngle yí ge yuèliang shang de gùshi, tā yìbiān tīng yìbiān wèn wèntí.",
+          "english": "I told him a story about the moon, and he asked questions the whole time he listened."
+        },
+        {
+          "speaker": "",
+          "hanzi": "讲完一个，他又要听一个。我讲了三个故事，他才睡着。",
+          "pinyin": "Jiǎngwán yí ge, tā yòu yào tīng yí ge. Wǒ jiǎngle sān ge gùshi, tā cái shuìzháo.",
+          "english": "When one was finished, he wanted another. It took three stories before he fell asleep."
+        },
+        {
+          "speaker": "",
+          "hanzi": "那天晚上阿姨回来，发现孩子已经睡着了，房间也很干净。",
+          "pinyin": "Nà tiān wǎnshang āyí huílai, fāxiàn háizi yǐjīng shuìzháo le, fángjiān yě hěn gānjìng.",
+          "english": "When my aunt came home that night, she found the boy fast asleep and the flat nice and tidy."
+        },
+        {
+          "speaker": "",
+          "hanzi": "她笑着说：\"下次还请你来！\"",
+          "pinyin": "Tā xiàozhe shuō: \"Xià cì hái qǐng nǐ lái!\"",
+          "english": "She smiled and said: \"We'll ask you again next time!\""
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_14_xizao",
+          "hanzi": "洗澡",
+          "pinyin": "xǐ zǎo",
+          "pos": "v.",
+          "english": "to take a bath or shower"
+        },
+        {
+          "id": "hsk3_14_gushi",
+          "hanzi": "故事",
+          "pinyin": "gùshi",
+          "pos": "n.",
+          "english": "story"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk3_14_g_ba_complement",
+      "number": 1,
+      "title": {
+        "hanzi": "\"把\"字句3：A把B＋V＋结果补语/趋向补语",
+        "english": "The 把 Sentence 3: A 把 B + Verb + Result / Direction Complement"
+      },
+      "explanation": {
+        "hanzi": "如果一个动作让B有了新的样子（结果），或者让B到了别的地方（方向），可以用\"A把B＋动词＋结果补语/趋向补语\"。\"把\"字句的动词后面一定要有别的成分，不能只用一个动词。",
+        "english": "Lesson 12's 把 sentences sent B to a place with 在 / 到 / 给. This pattern shows what the action does to B in two other ways. With a result complement, B ends up in a new state: 把房间打扫干净 \"clean the room (until it's clean)\", 把作业写完 \"finish the homework\", 把电视打开 \"turn the TV on\". With a direction complement, B moves: 把菜单拿过来 \"bring the menu over\", 把香蕉放进冰箱里 \"put the bananas into the fridge\". In a 把 sentence the verb can never stand alone — you can't say 我把房间打扫 — something must come after it to show the result. Negatives go before 把: 我还没把盘子洗干净."
+      },
+      "examples": [
+        {
+          "hanzi": "我们先把房间打扫干净吧。",
+          "pinyin": "Wǒmen xiān bǎ fángjiān dǎsǎo gānjìng ba.",
+          "english": "Let's get the room cleaned up first."
+        },
+        {
+          "hanzi": "服务员，请把菜单拿过来。",
+          "pinyin": "Fúwùyuán, qǐng bǎ càidān ná guòlai.",
+          "english": "Excuse me, please bring the menu over."
+        },
+        {
+          "hanzi": "他把盘子都洗干净了。",
+          "pinyin": "Tā bǎ pánzi dōu xǐ gānjìng le.",
+          "english": "He's washed all the plates."
+        },
+        {
+          "hanzi": "我把香蕉放进冰箱里了。",
+          "pinyin": "Wǒ bǎ xiāngjiāo fàng jìn bīngxiāng li le.",
+          "english": "I put the bananas in the fridge."
+        },
+        {
+          "hanzi": "你把作业写完了吗？",
+          "pinyin": "Nǐ bǎ zuòyè xiěwán le ma?",
+          "english": "Have you finished your homework?"
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "A",
+          "把",
+          "B",
+          "动词 Verb",
+          "结果补语 / 趋向补语"
+        ],
+        "rows": [
+          [
+            "我们",
+            "把",
+            "房间",
+            "打扫",
+            "干净"
+          ],
+          [
+            "他",
+            "把",
+            "作业",
+            "写",
+            "完了"
+          ],
+          [
+            "请你",
+            "把",
+            "菜单",
+            "拿",
+            "过来"
+          ],
+          [
+            "我",
+            "把",
+            "香蕉",
+            "放",
+            "进冰箱里"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_14_g_xian_zai_ranhou",
+      "number": 2,
+      "title": {
+        "hanzi": "先……，再/又……，然后……",
+        "english": "First…, Next…, Then…: 先……，再 / 又……，然后……"
+      },
+      "explanation": {
+        "hanzi": "\"先……，再/又……，然后……\"说明几个动作发生的先后。\"先\"是第一个动作；还没发生的事用\"再\"，已经发生的事用\"又\"；\"然后\"是后面的动作。\"先\"\"再\"\"又\"放在动词前面，\"然后\"放在句子前面。",
+        "english": "Use this frame to put a sequence of actions in order. 先 marks the first one. For the next one, use 再 when it hasn't happened yet (plans, instructions: 我们先打扫，再去超市) and 又 when it already has (昨天我先去了银行，又去了图书馆). 然后 \"after that\" introduces the following step. 先, 再 and 又 go right before the verb (after the subject); 然后 starts its clause. You don't need all three: 先……然后…… and 先……再…… are both very common."
+      },
+      "examples": [
+        {
+          "hanzi": "我们先打扫房间，再去超市，然后休息。",
+          "pinyin": "Wǒmen xiān dǎsǎo fángjiān, zài qù chāoshì, ránhòu xiūxi.",
+          "english": "We'll clean the room first, then go to the supermarket, and after that have a rest."
+        },
+        {
+          "hanzi": "昨天我先去了银行，又去了图书馆，然后才回家。",
+          "pinyin": "Zuótiān wǒ xiān qùle yínháng, yòu qùle túshūguǎn, ránhòu cái huí jiā.",
+          "english": "Yesterday I went to the bank first, then the library, and only after that did I go home."
+        },
+        {
+          "hanzi": "你先洗澡，然后我给你讲故事。",
+          "pinyin": "Nǐ xiān xǐ zǎo, ránhòu wǒ gěi nǐ jiǎng gùshi.",
+          "english": "Have your bath first, and then I'll tell you a story."
+        },
+        {
+          "hanzi": "先把水果洗干净，再放进冰箱。",
+          "pinyin": "Xiān bǎ shuǐguǒ xǐ gānjìng, zài fàng jìn bīngxiāng.",
+          "english": "Wash the fruit first, then put it in the fridge."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "先",
+          "再 / 又",
+          "然后"
+        ],
+        "rows": [
+          [
+            "先打扫房间",
+            "再去超市",
+            "然后休息"
+          ],
+          [
+            "先去了银行",
+            "又去了图书馆",
+            "然后回家了"
+          ],
+          [
+            "先吃晚饭",
+            "再洗澡",
+            "然后睡觉"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据你的情况回答问题。",
+        "english": "Answer the questions about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你多长时间打扫一次房间？",
+          "pinyin": "Nǐ duō cháng shíjiān dǎsǎo yí cì fángjiān?",
+          "english": "How often do you clean your room?"
+        },
+        {
+          "hanzi": "你的冰箱里有什么？",
+          "pinyin": "Nǐ de bīngxiāng li yǒu shénme?",
+          "english": "What's in your fridge?"
+        },
+        {
+          "hanzi": "你喜欢看什么电视节目？",
+          "pinyin": "Nǐ xǐhuan kàn shénme diànshì jiémù?",
+          "english": "What TV shows do you like to watch?"
+        },
+        {
+          "hanzi": "你晚上回家以后先做什么，再做什么？",
+          "pinyin": "Nǐ wǎnshang huí jiā yǐhòu xiān zuò shénme, zài zuò shénme?",
+          "english": "When you get home in the evening, what do you do first, and what next?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"干净、然后、洗澡、像、刮风、声音、简单、故事\"填空。",
+        "english": "Fill in the blanks with 干净, 然后, 洗澡, 像, 刮风, 声音, 简单 or 故事."
+      },
+      "items": [
+        {
+          "hanzi": "房间打扫得很____。",
+          "english": "The room has been cleaned really well.",
+          "blank": "干净"
+        },
+        {
+          "hanzi": "我们先吃饭，____去看电影。",
+          "english": "Let's eat first, then go and see a film.",
+          "blank": "然后"
+        },
+        {
+          "hanzi": "我每天晚上睡觉以前都要____。",
+          "english": "I take a shower every night before bed.",
+          "blank": "洗澡"
+        },
+        {
+          "hanzi": "她长得很____她妈妈。",
+          "english": "She looks a lot like her mother.",
+          "blank": "像"
+        },
+        {
+          "hanzi": "外面____了，多穿一件衣服吧。",
+          "english": "It's windy outside — put on another layer.",
+          "blank": "刮风"
+        },
+        {
+          "hanzi": "你的____太小了，我听不清楚。",
+          "english": "Your voice is too quiet; I can't hear you clearly.",
+          "blank": "声音"
+        },
+        {
+          "hanzi": "这个题很____，我一分钟就做完了。",
+          "english": "This question is easy — I finished it in a minute.",
+          "blank": "简单"
+        },
+        {
+          "hanzi": "奶奶经常给我讲过去的____。",
+          "english": "Grandma often tells me stories about the old days.",
+          "blank": "故事"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "你把盘子洗干净了吗？ — 洗干净了，都放好了。",
+          "pinyin": "Nǐ bǎ pánzi xǐ gānjìng le ma? — Xǐ gānjìng le, dōu fànghǎo le.",
+          "english": "Have you washed the plates? — Yes, and they're all put away."
+        },
+        {
+          "hanzi": "冰箱里还有什么？ — 只有两个香蕉了。",
+          "pinyin": "Bīngxiāng li hái yǒu shénme? — Zhǐ yǒu liǎng ge xiāngjiāo le.",
+          "english": "What's left in the fridge? — Just two bananas."
+        },
+        {
+          "hanzi": "服务员，请把菜单拿过来。 — 好的，给您。",
+          "pinyin": "Fúwùyuán, qǐng bǎ càidān ná guòlai. — Hǎo de, gěi nín.",
+          "english": "Excuse me, please bring the menu over. — Certainly, here you are."
+        },
+        {
+          "hanzi": "你吃完饭做什么？ — 先洗澡，然后看电视。",
+          "pinyin": "Nǐ chīwán fàn zuò shénme? — Xiān xǐ zǎo, ránhòu kàn diànshì.",
+          "english": "What do you do after dinner? — First I shower, then I watch TV."
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk3_14_c_yue",
+        "hanzi": "月",
+        "pinyin": "yuè",
+        "meaning": "moon; month",
+        "etymology": "A crescent moon. The moon was also used to count time, so 月 means \"month\" too (一月, 三个月). In 月亮 it keeps its first meaning: the bright moon.",
+        "strokeCount": 4
+      },
+      {
+        "id": "hsk3_14_c_min",
+        "hanzi": "皿",
+        "pinyin": "mǐn",
+        "meaning": "dish, vessel",
+        "etymology": "A wide bowl standing on a base, seen from the side. It is rarely used alone today, but sits at the bottom of characters for containers: 盘 (plate — 盘子), 盒 (box), 盆 (basin).",
+        "strokeCount": 5
+      },
+      {
+        "id": "hsk3_14_c_shui",
+        "hanzi": "水",
+        "pinyin": "shuǐ",
+        "meaning": "water",
+        "etymology": "A stream: the long line in the middle is the main current, with smaller ripples on either side. On the left of a character it becomes three drops, 氵, as in 洗 (to wash) and 澡 (bath).",
+        "strokeCount": 4
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "氵",
+        "pinyin": "sān diǎn shuǐ",
+        "english": "water (three drops; related to water and liquids)",
+        "examples": [
+          "洗 xǐ (to wash)",
+          "澡 zǎo (bath; 洗澡 to take a bath)",
+          "游 yóu (to swim)",
+          "汉 hàn (Han; 汉语 Chinese)",
+          "酒 jiǔ (alcohol)"
+        ]
+      },
+      {
+        "hanzi": "冫",
+        "pinyin": "liǎng diǎn shuǐ",
+        "english": "ice (two drops; related to cold and ice)",
+        "examples": [
+          "冰 bīng (ice; 冰箱 fridge)",
+          "冷 lěng (cold)",
+          "净 jìng (clean; 干净 clean)",
+          "冬 dōng (winter)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，说说家务和生活。",
+      "english": "In pairs, talk about housework and daily life."
+    },
+    "activities": [
+      "Cleaning plan: guests arrive in an hour. Split the jobs with your partner using 先……，再……，然后…… and 把 sentences (你先把盘子洗干净，我把东西放进冰箱里).",
+      "At the restaurant: one partner is the waiter. Ask for the menu (请把菜单拿过来), order for a family dinner with your uncle and aunt, and keep the dishes simple (简单).",
+      "What does it look like?: describe the moon, a cloud or an object in the classroom with 像 (月亮像一个盘子) and let your partner guess what it is.",
+      "Bedtime routine: tell your partner what you did yesterday evening in order, using 先……，又……，然后…… for things that already happened."
+    ]
+  },
+  "saying": {
+    "hanzi": "一屋不扫，何以扫天下",
+    "pinyin": "Yì wū bù sǎo, hé yǐ sǎo tiānxià",
+    "english": "If you can't sweep a single room, how can you sweep the whole world?",
+    "meaning": "Big plans start with small, everyday jobs: someone who won't keep their own room in order is unlikely to put the world in order. The saying comes from an old story about a young scholar who left his room in a mess and boasted that a great man should sweep clean the whole country, not one little room. Today parents and teachers quote it to anyone who dreams big but skips the small tasks in front of them."
+  }
+}

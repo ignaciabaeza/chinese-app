@@ -1,0 +1,832 @@
+{
+  "id": "hsk3-15",
+  "level": 3,
+  "number": 15,
+  "title": {
+    "hanzi": "留学的日子",
+    "pinyin": "Liúxué de rìzi",
+    "english": "Days studying abroad"
+  },
+  "theme": "Studying Abroad",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "去中国留学",
+        "pinyin": "qù Zhōngguó liú xué",
+        "english": "to go to study in China"
+      },
+      {
+        "hanzi": "提高水平",
+        "pinyin": "tígāo shuǐpíng",
+        "english": "to raise one's level"
+      },
+      {
+        "hanzi": "完成作业",
+        "pinyin": "wánchéng zuòyè",
+        "english": "to finish one's homework"
+      },
+      {
+        "hanzi": "发电子邮件",
+        "pinyin": "fā diànzǐ yóujiàn",
+        "english": "to send an email"
+      },
+      {
+        "hanzi": "上网看新闻",
+        "pinyin": "shàng wǎng kàn xīnwén",
+        "english": "to read the news online"
+      },
+      {
+        "hanzi": "中国文化",
+        "pinyin": "Zhōngguó wénhuà",
+        "english": "Chinese culture"
+      },
+      {
+        "hanzi": "花时间",
+        "pinyin": "huā shíjiān",
+        "english": "to spend time"
+      },
+      {
+        "hanzi": "好极了",
+        "pinyin": "hǎo jí le",
+        "english": "excellent"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "老师的要求",
+        "english": "What the teacher wants"
+      },
+      "audioRef": "15-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，你昨天的练习我看了，写得很好。",
+          "pinyin": "Ānnà, nǐ zuótiān de liànxí wǒ kàn le, xiě de hěn hǎo.",
+          "english": "Anna, I've looked at yesterday's exercise. You did it really well."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "谢谢刘老师！有没有什么问题？",
+          "pinyin": "Xièxie Liú lǎoshī! Yǒu méiyǒu shénme wèntí?",
+          "english": "Thank you, Ms Liu! Was anything wrong?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "只有两个句子不太对，其他都没什么问题。",
+          "pinyin": "Zhǐ yǒu liǎng ge jùzi bú tài duì, qítā dōu méi shénme wèntí.",
+          "english": "Only two sentences weren't quite right. Everything else is fine."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是哪两个？我回去再写一下。",
+          "pinyin": "Shì nǎ liǎng ge? Wǒ huíqu zài xiě yíxià.",
+          "english": "Which two? I'll write them again when I get home."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "第三个和第八个。写\"把\"字句的时候，要注意动词后面的词。",
+          "pinyin": "Dì-sān ge hé dì-bā ge. Xiě \"bǎ\" zì jù de shíhou, yào zhùyì dòngcí hòumian de cí.",
+          "english": "The third and the eighth. When you write a 把 sentence, pay attention to what comes after the verb."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好的。老师，明天的作业有什么要求？",
+          "pinyin": "Hǎo de. Lǎoshī, míngtiān de zuòyè yǒu shénme yāoqiú?",
+          "english": "OK. Ms Liu, what do we have to do for tomorrow's homework?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "用这课的新词写五个句子，上课以前完成就可以。",
+          "pinyin": "Yòng zhè kè de xīn cí xiě wǔ ge jùzi, shàng kè yǐqián wánchéng jiù kěyǐ.",
+          "english": "Write five sentences with this lesson's new words. Just have them done before class."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "没问题，我今天晚上就写。",
+          "pinyin": "Méi wèntí, wǒ jīntiān wǎnshang jiù xiě.",
+          "english": "No problem, I'll write them this evening."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_15_lianxi",
+          "hanzi": "练习",
+          "pinyin": "liànxí",
+          "pos": "n.",
+          "english": "exercise"
+        },
+        {
+          "id": "hsk3_15_juzi",
+          "hanzi": "句子",
+          "pinyin": "jùzi",
+          "pos": "n.",
+          "english": "sentence"
+        },
+        {
+          "id": "hsk3_15_qita",
+          "hanzi": "其他",
+          "pinyin": "qítā",
+          "pos": "pron.",
+          "english": "other, the rest"
+        },
+        {
+          "id": "hsk3_15_zhuyi",
+          "hanzi": "注意",
+          "pinyin": "zhùyì",
+          "pos": "v.",
+          "english": "to pay attention to"
+        },
+        {
+          "id": "hsk3_15_yaoqiu",
+          "hanzi": "要求",
+          "pinyin": "yāoqiú",
+          "pos": "n.",
+          "english": "requirement, demand"
+        },
+        {
+          "id": "hsk3_15_wancheng",
+          "hanzi": "完成",
+          "pinyin": "wánchéng",
+          "pos": "v.",
+          "english": "to complete, to finish"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_15_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        },
+        {
+          "id": "hsk3_15_pn_liulaoshi",
+          "hanzi": "刘老师",
+          "pinyin": "Liú lǎoshī",
+          "english": "Ms Liu (teacher)"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "上网",
+        "english": "Online"
+      },
+      "audioRef": "15-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "马克，你每天上网多长时间？",
+          "pinyin": "Mǎkè, nǐ měi tiān shàng wǎng duō cháng shíjiān?",
+          "english": "Mark, how long are you online every day?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "两个多小时吧。除了看新闻以外，我还常常给家里人发电子邮件。",
+          "pinyin": "Liǎng ge duō xiǎoshí ba. Chúle kàn xīnwén yǐwài, wǒ hái chángcháng gěi jiā li rén fā diànzǐ yóujiàn.",
+          "english": "A bit over two hours, I guess. Besides reading the news, I also often email my family."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你看中文新闻吗？",
+          "pinyin": "Nǐ kàn Zhōngwén xīnwén ma?",
+          "english": "Do you read the news in Chinese?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "看啊。刚开始的时候我只能看懂几个字，现在能看懂一半了。",
+          "pinyin": "Kàn a. Gāng kāishǐ de shíhou wǒ zhǐ néng kàndǒng jǐ ge zì, xiànzài néng kàndǒng yíbàn le.",
+          "english": "Sure. At first I could only understand a few characters. Now I can understand half."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你花这么多时间学习，汉语当然越来越好了！",
+          "pinyin": "Nǐ huā zhème duō shíjiān xuéxí, Hànyǔ dāngrán yuè lái yuè hǎo le!",
+          "english": "You spend so much time studying — no wonder your Chinese keeps getting better!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "哪里哪里，我还有很多不懂的地方呢。",
+          "pinyin": "Nǎli nǎli, wǒ hái yǒu hěn duō bù dǒng de dìfang ne.",
+          "english": "Oh, not really. There's still a lot I don't understand."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你有什么问题，就上网问我吧，我每天晚上都在。",
+          "pinyin": "Nǐ yǒu shénme wèntí, jiù shàng wǎng wèn wǒ ba, wǒ měi tiān wǎnshang dōu zài.",
+          "english": "If you have any questions, just ask me online. I'm on every evening."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "太好了，谢谢你！",
+          "pinyin": "Tài hǎo le, xièxie nǐ!",
+          "english": "Great, thank you!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_15_shangwang",
+          "hanzi": "上网",
+          "pinyin": "shàng wǎng",
+          "pos": "v.",
+          "english": "to go online"
+        },
+        {
+          "id": "hsk3_15_chule",
+          "hanzi": "除了",
+          "pinyin": "chúle",
+          "pos": "prep.",
+          "english": "except, besides"
+        },
+        {
+          "id": "hsk3_15_xinwen",
+          "hanzi": "新闻",
+          "pinyin": "xīnwén",
+          "pos": "n.",
+          "english": "news"
+        },
+        {
+          "id": "hsk3_15_fa",
+          "hanzi": "发",
+          "pinyin": "fā",
+          "pos": "v.",
+          "english": "to send"
+        },
+        {
+          "id": "hsk3_15_hua",
+          "hanzi": "花",
+          "pinyin": "huā",
+          "pos": "v.",
+          "english": "to spend"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_15_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "文化节",
+        "english": "The culture festival"
+      },
+      "audioRef": "15-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，下个星期六我们学校举行文化节，你来吗？",
+          "pinyin": "Ānnà, xià ge xīngqīliù wǒmen xuéxiào jǔxíng wénhuà jié, nǐ lái ma?",
+          "english": "Anna, our school is holding a culture festival next Saturday. Are you coming?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "文化节？那是什么节日？",
+          "pinyin": "Wénhuà jié? Nà shì shénme jiérì?",
+          "english": "A culture festival? What kind of festival is that?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "每年十月都有。世界各国的留学生都来参加。",
+          "pinyin": "Měi nián shíyuè dōu yǒu. Shìjiè gè guó de liúxuéshēng dōu lái cānjiā.",
+          "english": "It's every October. Students from countries all over the world take part."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "有意思极了！在哪儿举行？",
+          "pinyin": "Yǒu yìsi jí le! Zài nǎr jǔxíng?",
+          "english": "That sounds so interesting! Where is it held?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "在学校东边的那条街道上。有各国的菜，还有音乐和电影。",
+          "pinyin": "Zài xuéxiào dōngbian de nà tiáo jiēdào shang. Yǒu gè guó de cài, hái yǒu yīnyuè hé diànyǐng.",
+          "english": "On the street east of the school. There's food from every country, plus music and films."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "太好了！小美，我可以带马克一起去吗？",
+          "pinyin": "Tài hǎo le! Xiǎoměi, wǒ kěyǐ dài Mǎkè yìqǐ qù ma?",
+          "english": "Great! Xiaomei, can I bring Mark along?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "当然可以，人越多越好！",
+          "pinyin": "Dāngrán kěyǐ, rén yuè duō yuè hǎo!",
+          "english": "Of course — the more the merrier!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_15_jieri",
+          "hanzi": "节日",
+          "pinyin": "jiérì",
+          "pos": "n.",
+          "english": "festival, holiday"
+        },
+        {
+          "id": "hsk3_15_juxing",
+          "hanzi": "举行",
+          "pinyin": "jǔxíng",
+          "pos": "v.",
+          "english": "to hold (a meeting, an event)"
+        },
+        {
+          "id": "hsk3_15_shijie",
+          "hanzi": "世界",
+          "pinyin": "shìjiè",
+          "pos": "n.",
+          "english": "world"
+        },
+        {
+          "id": "hsk3_15_ge",
+          "hanzi": "各",
+          "pinyin": "gè",
+          "pos": "pron.",
+          "english": "each, every"
+        },
+        {
+          "id": "hsk3_15_jiedao",
+          "hanzi": "街道",
+          "pinyin": "jiēdào",
+          "pos": "n.",
+          "english": "street"
+        },
+        {
+          "id": "hsk3_15_wenhua",
+          "hanzi": "文化",
+          "pinyin": "wénhuà",
+          "pos": "n.",
+          "english": "culture"
+        },
+        {
+          "id": "hsk3_15_ji",
+          "hanzi": "极",
+          "pinyin": "jí",
+          "pos": "adv.",
+          "english": "extremely (also 极了)"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_15_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "我的留学生活",
+        "english": "My life as an exchange student"
+      },
+      "audioRef": "15-4",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "我来中国留学已经一年了。",
+          "pinyin": "Wǒ lái Zhōngguó liú xué yǐjīng yì nián le.",
+          "english": "I've been studying in China for a year now."
+        },
+        {
+          "speaker": "",
+          "hanzi": "刚来的时候，我的汉语水平不高，上课的时候很多话都听不懂。",
+          "pinyin": "Gāng lái de shíhou, wǒ de Hànyǔ shuǐpíng bù gāo, shàng kè de shíhou hěn duō huà dōu tīng bu dǒng.",
+          "english": "When I first arrived my Chinese wasn't very good, and in class there was a lot I couldn't understand."
+        },
+        {
+          "speaker": "",
+          "hanzi": "我很想提高汉语水平，所以每天都跟中国朋友聊天，还上网看中文电影。",
+          "pinyin": "Wǒ hěn xiǎng tígāo Hànyǔ shuǐpíng, suǒyǐ měi tiān dōu gēn Zhōngguó péngyou liáo tiān, hái shàng wǎng kàn Zhōngwén diànyǐng.",
+          "english": "I really wanted to improve, so every day I chatted with Chinese friends and watched Chinese films online."
+        },
+        {
+          "speaker": "",
+          "hanzi": "除了学习以外，我也参加了学校的很多活动，认识了很多新朋友。",
+          "pinyin": "Chúle xuéxí yǐwài, wǒ yě cānjiāle xuéxiào de hěn duō huódòng, rènshile hěn duō xīn péngyou.",
+          "english": "Besides studying, I also took part in lots of school activities and made lots of new friends."
+        },
+        {
+          "speaker": "",
+          "hanzi": "现在我的汉语提高了很多，在这儿的生活也越来越有意思了。",
+          "pinyin": "Xiànzài wǒ de Hànyǔ tígāole hěn duō, zài zhèr de shēnghuó yě yuè lái yuè yǒu yìsi le.",
+          "english": "Now my Chinese has improved a lot, and life here is getting more and more interesting."
+        },
+        {
+          "speaker": "",
+          "hanzi": "留学的日子过得真快！",
+          "pinyin": "Liú xué de rìzi guò de zhēn kuài!",
+          "english": "Time really flies when you're studying abroad!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_15_liuxue",
+          "hanzi": "留学",
+          "pinyin": "liú xué",
+          "pos": "v.",
+          "english": "to study abroad"
+        },
+        {
+          "id": "hsk3_15_shuiping",
+          "hanzi": "水平",
+          "pinyin": "shuǐpíng",
+          "pos": "n.",
+          "english": "level, standard"
+        },
+        {
+          "id": "hsk3_15_tigao",
+          "hanzi": "提高",
+          "pinyin": "tígāo",
+          "pos": "v.",
+          "english": "to raise, to improve"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk3_15_g_chule",
+      "number": 1,
+      "title": {
+        "hanzi": "除了……以外，都/还/也……",
+        "english": "除了……以外: Except / Besides"
+      },
+      "explanation": {
+        "hanzi": "\"除了……以外\"有两个意思。后面用\"都\"，表示说到的人或事情不在里面；后面用\"还、也\"，表示除了说到的，还有别的。\"以外\"可以不说。",
+        "english": "除了……(以外) has two uses, and the adverb that follows tells you which one you mean. With 都 it means \"except\": the thing named is left out — 除了马克以外，大家都来了 \"everyone came except Mark\". With 还 or 也 it means \"besides, as well as\": the thing named counts, and there's more — 除了看新闻以外，他还发电子邮件 \"besides reading the news, he also sends emails\". In speech 以外 is often dropped: 除了马克，大家都来了."
+      },
+      "examples": [
+        {
+          "hanzi": "除了马克以外，其他同学都完成了作业。",
+          "pinyin": "Chúle Mǎkè yǐwài, qítā tóngxué dōu wánchéngle zuòyè.",
+          "english": "Everyone except Mark has finished the homework."
+        },
+        {
+          "hanzi": "除了星期天，我每天都要上课。",
+          "pinyin": "Chúle xīngqītiān, wǒ měi tiān dōu yào shàng kè.",
+          "english": "I have class every day except Sunday."
+        },
+        {
+          "hanzi": "除了看新闻以外，他还上网听音乐。",
+          "pinyin": "Chúle kàn xīnwén yǐwài, tā hái shàng wǎng tīng yīnyuè.",
+          "english": "Besides reading the news, he also listens to music online."
+        },
+        {
+          "hanzi": "除了安娜，小美也想去文化节。",
+          "pinyin": "Chúle Ānnà, Xiǎoměi yě xiǎng qù wénhuà jié.",
+          "english": "Besides Anna, Xiaomei wants to go to the culture festival too."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "除了……(以外)",
+          "主语 Subject",
+          "都 / 还 / 也",
+          "谓语 Predicate"
+        ],
+        "rows": [
+          [
+            "除了马克以外",
+            "其他同学",
+            "都",
+            "来了"
+          ],
+          [
+            "除了看新闻以外",
+            "他",
+            "还",
+            "发电子邮件"
+          ],
+          [
+            "除了安娜",
+            "小美",
+            "也",
+            "想去"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_15_g_shenme_indef",
+      "number": 2,
+      "title": {
+        "hanzi": "疑问代词活用（2）：\"什么\"表示不确定的东西",
+        "english": "Flexible Use of Question Words (2): 什么 = \"Anything, Something\""
+      },
+      "explanation": {
+        "hanzi": "\"什么\"不一定是问问题。它可以说一个不清楚、不一定的东西或者事情，意思跟\"一些、一点儿\"差不多。常常用在\"有没有什么……\"\"没什么……\"\"……点儿什么\"里。不用\"什么\"意思也一样，用了说起来更客气、更自然。",
+        "english": "什么 isn't always asking \"what?\". It can stand for an unspecified \"something / anything\". 你有没有什么问题？ is a yes/no question — \"Do you have any questions?\" — not \"What questions do you have?\". 没什么问题 means \"no real problems, nothing much wrong\", and 我想吃点儿什么 is \"I'd like something to eat\". You could leave 什么 out without changing the meaning, but with it the sentence sounds softer and more natural."
+      },
+      "examples": [
+        {
+          "hanzi": "你明天有什么事吗？",
+          "pinyin": "Nǐ míngtiān yǒu shénme shì ma?",
+          "english": "Have you got anything on tomorrow?"
+        },
+        {
+          "hanzi": "冰箱里有没有什么吃的？",
+          "pinyin": "Bīngxiāng li yǒu méiyǒu shénme chī de?",
+          "english": "Is there anything to eat in the fridge?"
+        },
+        {
+          "hanzi": "这几个句子没什么问题。",
+          "pinyin": "Zhè jǐ ge jùzi méi shénme wèntí.",
+          "english": "There's nothing much wrong with these sentences."
+        },
+        {
+          "hanzi": "我有点儿饿，想吃点儿什么。",
+          "pinyin": "Wǒ yǒudiǎnr è, xiǎng chī diǎnr shénme.",
+          "english": "I'm a bit hungry — I'd like something to eat."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "结构 Pattern",
+          "例子 Example"
+        ],
+        "rows": [
+          [
+            "有没有什么 + 名词",
+            "有没有什么问题"
+          ],
+          [
+            "没什么 + 名词",
+            "没什么问题"
+          ],
+          [
+            "动词 + 点儿什么",
+            "吃点儿什么"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_15_g_jile",
+      "number": 3,
+      "title": {
+        "hanzi": "形容词/心理动词＋极了",
+        "english": "Extremely: Adjective / Feeling Verb + 极了"
+      },
+      "explanation": {
+        "hanzi": "\"形容词/心理动词＋极了\"表示程度非常高，比\"很、非常\"还高。\"极了\"放在后面，前面不能再用\"很、非常\"。口语里用得很多。",
+        "english": "Put 极了 after an adjective or a verb of feeling to push it to the top: 好极了 \"excellent\", 累极了 \"exhausted\", 喜欢极了 \"really love it\". It's stronger than 很 or 非常 and very common in speech. 极了 always comes after the word, and you can't also put 很 or 非常 in front (not 很好极了). It isn't used with a negative either: say 一点儿也不好, not 不好极了."
+      },
+      "examples": [
+        {
+          "hanzi": "这个文化节有意思极了！",
+          "pinyin": "Zhège wénhuà jié yǒu yìsi jí le!",
+          "english": "This culture festival is incredibly interesting!"
+        },
+        {
+          "hanzi": "我今天有八个小时的课，忙极了。",
+          "pinyin": "Wǒ jīntiān yǒu bā ge xiǎoshí de kè, máng jí le.",
+          "english": "I've got eight hours of class today — I'm incredibly busy."
+        },
+        {
+          "hanzi": "现在上网看新闻，方便极了。",
+          "pinyin": "Xiànzài shàng wǎng kàn xīnwén, fāngbiàn jí le.",
+          "english": "Reading the news online these days is so convenient."
+        },
+        {
+          "hanzi": "听到这个新闻，大家都高兴极了。",
+          "pinyin": "Tīngdào zhège xīnwén, dàjiā dōu gāoxìng jí le.",
+          "english": "When they heard the news, everyone was overjoyed."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "形容词 / 心理动词",
+          "极了"
+        ],
+        "rows": [
+          [
+            "文化节",
+            "有意思",
+            "极了"
+          ],
+          [
+            "我",
+            "忙",
+            "极了"
+          ],
+          [
+            "她",
+            "喜欢",
+            "极了"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据你的情况回答问题。",
+        "english": "Answer the questions about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你学汉语多长时间了？你的汉语水平怎么样？",
+          "pinyin": "Nǐ xué Hànyǔ duō cháng shíjiān le? Nǐ de Hànyǔ shuǐpíng zěnmeyàng?",
+          "english": "How long have you been learning Chinese? What's your level like?"
+        },
+        {
+          "hanzi": "除了汉语以外，你还学过什么？",
+          "pinyin": "Chúle Hànyǔ yǐwài, nǐ hái xuéguo shénme?",
+          "english": "Besides Chinese, what else have you studied?"
+        },
+        {
+          "hanzi": "你每天上网做什么？",
+          "pinyin": "Nǐ měi tiān shàng wǎng zuò shénme?",
+          "english": "What do you do online every day?"
+        },
+        {
+          "hanzi": "你最喜欢哪个节日？为什么？",
+          "pinyin": "Nǐ zuì xǐhuan nǎge jiérì? Wèi shénme?",
+          "english": "Which festival do you like best? Why?"
+        },
+        {
+          "hanzi": "你想去哪个国家留学？",
+          "pinyin": "Nǐ xiǎng qù nǎge guójiā liú xué?",
+          "english": "Which country would you like to study in?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"完成、其他、注意、提高、花、新闻\"填空。",
+        "english": "Fill in the blanks with 完成, 其他, 注意, 提高, 花 or 新闻."
+      },
+      "items": [
+        {
+          "hanzi": "今天的作业你____了吗？",
+          "english": "Have you finished today's homework?",
+          "blank": "完成"
+        },
+        {
+          "hanzi": "除了王明，____人都去了。",
+          "english": "Everyone went except Wang Ming.",
+          "blank": "其他"
+        },
+        {
+          "hanzi": "天气冷了，你要____身体。",
+          "english": "It's got cold — look after your health.",
+          "blank": "注意"
+        },
+        {
+          "hanzi": "他每天跟中国朋友聊天，汉语水平____得很快。",
+          "english": "He chats with Chinese friends every day, and his Chinese is improving fast.",
+          "blank": "提高"
+        },
+        {
+          "hanzi": "这件衣服我____了五百块钱。",
+          "english": "I spent 500 yuan on this piece of clothing.",
+          "blank": "花"
+        },
+        {
+          "hanzi": "你看今天的____了吗？",
+          "english": "Have you seen today's news?",
+          "blank": "新闻"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "大家有没有什么问题？ — 没什么问题，都很清楚。",
+          "pinyin": "Dàjiā yǒu méiyǒu shénme wèntí? — Méi shénme wèntí, dōu hěn qīngchu.",
+          "english": "Does anyone have any questions? — No, it's all clear."
+        },
+        {
+          "hanzi": "你觉得那个电影怎么样？ — 好看极了！",
+          "pinyin": "Nǐ juéde nàge diànyǐng zěnmeyàng? — Hǎokàn jí le!",
+          "english": "What did you think of that film? — It was fantastic!"
+        },
+        {
+          "hanzi": "除了汉语，你还学什么？ — 我还学中国音乐。",
+          "pinyin": "Chúle Hànyǔ, nǐ hái xué shénme? — Wǒ hái xué Zhōngguó yīnyuè.",
+          "english": "Besides Chinese, what else are you learning? — Chinese music, too."
+        },
+        {
+          "hanzi": "你怎么知道这个新闻的？ — 我上网看到的。",
+          "pinyin": "Nǐ zěnme zhīdào zhège xīnwén de? — Wǒ shàng wǎng kàndào de.",
+          "english": "How did you hear this news? — I saw it online."
+        },
+        {
+          "hanzi": "你给他发电子邮件了吗？ — 发了，他还没回。",
+          "pinyin": "Nǐ gěi tā fā diànzǐ yóujiàn le ma? — Fā le, tā hái méi huí.",
+          "english": "Did you email him? — Yes, but he hasn't replied yet."
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk3_15_c_wen",
+        "hanzi": "文",
+        "pinyin": "wén",
+        "meaning": "writing, culture",
+        "etymology": "An early drawing of a person seen from the front with a pattern marked on the chest. From \"pattern, marks\" the meaning grew to \"written signs\" and then \"writing, language, culture\": 中文 (the Chinese language), 文化 (culture).",
+        "strokeCount": 4
+      },
+      {
+        "id": "hsk3_15_c_shi",
+        "hanzi": "世",
+        "pinyin": "shì",
+        "meaning": "generation, the world",
+        "etymology": "Three 十 (ten) joined at the bottom: thirty years, roughly one human generation. From \"a generation, an age\" it came to mean \"the world we live in\", as in 世界.",
+        "strokeCount": 5
+      },
+      {
+        "id": "hsk3_15_c_ping",
+        "hanzi": "平",
+        "pinyin": "píng",
+        "meaning": "flat, level, even",
+        "etymology": "A balanced, symmetrical shape with level horizontal strokes — think of a scale at rest. 水平 is literally \"water-level\", the flat surface of still water, which came to mean \"standard, level\": 汉语水平 \"level of Chinese\".",
+        "strokeCount": 5
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "氵",
+        "pinyin": "sān diǎn shuǐ",
+        "english": "water (three drops on the left; related to water and liquids)",
+        "examples": [
+          "注 zhù (to pour; 注意 to pay attention)",
+          "没 méi (originally \"to sink\"; not)",
+          "游 yóu (to swim)",
+          "洗 xǐ (to wash)"
+        ]
+      },
+      {
+        "hanzi": "门",
+        "pinyin": "mén zì kuàng",
+        "english": "door (a frame around the character; often also gives the sound)",
+        "examples": [
+          "闻 wén (to hear; 新闻 news)",
+          "问 wèn (to ask)",
+          "间 jiān (space, room; 时间 time)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，说说留学和学汉语的生活。",
+      "english": "In pairs, talk about studying abroad and learning Chinese."
+    },
+    "activities": [
+      "Exchange-student interview: ask your partner how long they've studied Chinese, how they try to 提高水平 and what they do 除了上课以外. Report back to the class.",
+      "Except or besides?: write two lists about your week — things you do every day except one (除了……都……) and extra things you do as well as class (除了……还/也……). Read them out and let the class say which meaning each sentence has.",
+      "Anything?: practise soft questions with 什么 — 你有没有什么问题？周末有什么打算？想喝点儿什么？ — and answer with 没什么…… or a real answer.",
+      "Festival planner: design a culture festival for your school. Say when and where it will be held (举行), what each country (各国) brings, and react to each idea with ……极了！"
+    ]
+  },
+  "saying": {
+    "hanzi": "入乡随俗",
+    "pinyin": "Rù xiāng suí sú",
+    "english": "When you enter a village, follow its customs.",
+    "meaning": "Literally \"enter the village, follow the customs\" — the Chinese counterpart of \"when in Rome, do as the Romans do\". People say it to, or about, anyone who has just moved to a new country or city: learn how things are done there and join in, whether it's how people eat, greet each other or celebrate festivals. Exchange students hear it a lot, and saying it yourself shows you're making an effort to fit in."
+  },
+  "culture": {
+    "title": {
+      "hanzi": "长寿面和红鸡蛋",
+      "english": "Long Noodles and Red Eggs: Birthday Food in China"
+    },
+    "body": "Ask a Chinese friend what they eat on their birthday and many will answer 长寿面 (chángshòu miàn, \"long-life noodles\"). Long noodles stand for a long life, so the bowl holds a few very long noodles — sometimes just one — in a simple soup. You're meant to eat them without biting them short; slurping a whole noodle in one go is a small piece of good luck. In many families a parent or grandparent cooks the birthday noodles in the morning, before any party, and a fried or boiled egg often sits on top.\n\nEggs are the other traditional birthday food. An egg is round and whole, a symbol of new life and a fresh start. In many regions eggs are boiled and dyed red — the colour of happiness — and given to relatives and neighbours to share good news, especially when a baby is one month old (满月, mǎnyuè).\n\nFor older relatives, above all at round birthdays such as 60, 70 or 80, the table may also have 寿桃 (shòutáo, \"longevity peaches\"): soft steamed buns shaped like peaches, with a pink tip and sweet bean paste inside. In Chinese legend the peach is the fruit of long life, so the buns are a wish for many more years.\n\nToday most young people also have a cream cake with candles and sing 祝你生日快乐, the Chinese version of \"Happy Birthday to You\". Plenty of people do both: noodles at home with the family, cake later with friends. If you're invited to a birthday meal, eat at least a little of the noodles — and you can never go wrong with 生日快乐！ (shēngrì kuàilè, \"happy birthday\")."
+  }
+}

@@ -1,0 +1,692 @@
+{
+  "id": "hsk3-9",
+  "level": 3,
+  "number": 9,
+  "title": {
+    "hanzi": "说得跟老师一样好",
+    "pinyin": "Shuō de gēn lǎoshī yíyàng hǎo",
+    "english": "As good as the teacher"
+  },
+  "theme": "Comparing & Learning",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "中文班",
+        "pinyin": "Zhōngwén bān",
+        "english": "Chinese class"
+      },
+      {
+        "hanzi": "参加比赛",
+        "pinyin": "cānjiā bǐsài",
+        "english": "to take part in a contest"
+      },
+      {
+        "hanzi": "别担心",
+        "pinyin": "bié dān xīn",
+        "english": "don't worry"
+      },
+      {
+        "hanzi": "放心吧",
+        "pinyin": "fàng xīn ba",
+        "english": "don't worry, rest assured"
+      },
+      {
+        "hanzi": "最后一个",
+        "pinyin": "zuìhòu yí ge",
+        "english": "the last one"
+      },
+      {
+        "hanzi": "了解中国",
+        "pinyin": "liǎojiě Zhōngguó",
+        "english": "to get to know China"
+      },
+      {
+        "hanzi": "跟老师一样",
+        "pinyin": "gēn lǎoshī yíyàng",
+        "english": "the same as the teacher"
+      },
+      {
+        "hanzi": "越说越好",
+        "pinyin": "yuè shuō yuè hǎo",
+        "english": "the more you speak, the better it gets"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "我们的中文班",
+        "english": "Our Chinese class"
+      },
+      "audioRef": "9-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，你们中文班谁说得最好？",
+          "pinyin": "Ānnà, nǐmen Zhōngwén bān shéi shuō de zuì hǎo?",
+          "english": "Anna, who speaks best in your Chinese class?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "马克。他说得跟老师一样好！",
+          "pinyin": "Mǎkè. Tā shuō de gēn lǎoshī yíyàng hǎo!",
+          "english": "Mark. He speaks as well as the teacher!"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "真的吗？他学了多长时间了？",
+          "pinyin": "Zhēn de ma? Tā xuéle duō cháng shíjiān le?",
+          "english": "Really? How long has he been learning?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "两年。他每天都跟中国朋友聊天，越说越好。",
+          "pinyin": "Liǎng nián. Tā měi tiān dōu gēn Zhōngguó péngyou liáo tiān, yuè shuō yuè hǎo.",
+          "english": "Two years. He chats with Chinese friends every day, and the more he talks, the better he gets."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你也可以每天跟我说中文啊。",
+          "pinyin": "Nǐ yě kěyǐ měi tiān gēn wǒ shuō Zhōngwén a.",
+          "english": "You could speak Chinese with me every day too, you know."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好啊！那从今天开始，我们只说中文。",
+          "pinyin": "Hǎo a! Nà cóng jīntiān kāishǐ, wǒmen zhǐ shuō Zhōngwén.",
+          "english": "Great! Then from today on, we only speak Chinese."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_9_zhongwen",
+          "hanzi": "中文",
+          "pinyin": "Zhōngwén",
+          "pos": "n.",
+          "english": "Chinese (language)"
+        },
+        {
+          "id": "hsk3_9_ban",
+          "hanzi": "班",
+          "pinyin": "bān",
+          "pos": "n.",
+          "english": "class"
+        },
+        {
+          "id": "hsk3_9_yiyang",
+          "hanzi": "一样",
+          "pinyin": "yíyàng",
+          "pos": "adj.",
+          "english": "the same"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_9_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        },
+        {
+          "id": "hsk3_9_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "唱歌比赛",
+        "english": "The singing contest"
+      },
+      "audioRef": "9-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，下个星期的唱歌比赛，你参加吗？",
+          "pinyin": "Wáng Míng, xià ge xīngqī de chàng gē bǐsài, nǐ cānjiā ma?",
+          "english": "Wang Ming, are you taking part in the singing contest next week?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "参加。可是我有点儿担心，我是最后一个唱的。",
+          "pinyin": "Cānjiā. Kěshì wǒ yǒudiǎnr dān xīn, wǒ shì zuìhòu yí ge chàng de.",
+          "english": "Yes. But I'm a bit worried — I'm the last one to sing."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "最后一个不错啊，大家会记得你的。",
+          "pinyin": "Zuìhòu yí ge búcuò a, dàjiā huì jìde nǐ de.",
+          "english": "Being last is good — everyone will remember you."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "可是我越想越害怕。",
+          "pinyin": "Kěshì wǒ yuè xiǎng yuè hàipà.",
+          "english": "But the more I think about it, the more nervous I get."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "放心吧！你唱得那么好，一定没问题。",
+          "pinyin": "Fàng xīn ba! Nǐ chàng de nàme hǎo, yídìng méi wèntí.",
+          "english": "Don't worry! You sing so well, you'll definitely be fine."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "谢谢你！那天你一定要来啊。",
+          "pinyin": "Xièxie nǐ! Nà tiān nǐ yídìng yào lái a.",
+          "english": "Thanks! You have to come that day, OK?"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_9_canjia",
+          "hanzi": "参加",
+          "pinyin": "cānjiā",
+          "pos": "v.",
+          "english": "to take part in"
+        },
+        {
+          "id": "hsk3_9_danxin",
+          "hanzi": "担心",
+          "pinyin": "dān xīn",
+          "pos": "v.",
+          "english": "to worry"
+        },
+        {
+          "id": "hsk3_9_zuihou",
+          "hanzi": "最后",
+          "pinyin": "zuìhòu",
+          "pos": "n.",
+          "english": "final, last"
+        },
+        {
+          "id": "hsk3_9_fangxin",
+          "hanzi": "放心",
+          "pinyin": "fàng xīn",
+          "pos": "v.",
+          "english": "to rest assured, not to worry"
+        },
+        {
+          "id": "hsk3_9_yiding",
+          "hanzi": "一定",
+          "pinyin": "yídìng",
+          "pos": "adv.",
+          "english": "certainly, definitely"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_9_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "怎么了解中国",
+        "english": "Getting to know China"
+      },
+      "audioRef": "9-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "刘老师，我想多了解中国，我先做什么好呢？",
+          "pinyin": "Liú lǎoshī, wǒ xiǎng duō liǎojiě Zhōngguó, wǒ xiān zuò shénme hǎo ne?",
+          "english": "Teacher Liu, I want to get to know China better. What should I start with?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "你可以先看看中国电影，电影里的话比较容易懂。",
+          "pinyin": "Nǐ kěyǐ xiān kànkan Zhōngguó diànyǐng, diànyǐng li de huà bǐjiào róngyì dǒng.",
+          "english": "You could start by watching some Chinese films. The language in films is fairly easy to understand."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我看过几个，可是他们说话太快了。",
+          "pinyin": "Wǒ kànguo jǐ ge, kěshì tāmen shuō huà tài kuài le.",
+          "english": "I've seen a few, but they talk too fast."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "那你先看下面有汉字的。看得越多，懂得越多。",
+          "pinyin": "Nà nǐ xiān kàn xiàmian yǒu Hànzì de. Kàn de yuè duō, dǒng de yuè duō.",
+          "english": "Then start with ones that have Chinese subtitles. The more you watch, the more you'll understand."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好，这个周末我就开始看。",
+          "pinyin": "Hǎo, zhège zhōumò wǒ jiù kāishǐ kàn.",
+          "english": "OK, I'll start this weekend."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_9_liaojie",
+          "hanzi": "了解",
+          "pinyin": "liǎojiě",
+          "pos": "v.",
+          "english": "to understand, to know well"
+        },
+        {
+          "id": "hsk3_9_xian",
+          "hanzi": "先",
+          "pinyin": "xiān",
+          "pos": "adv.",
+          "english": "first, before"
+        },
+        {
+          "id": "hsk3_9_bijiao",
+          "hanzi": "比较",
+          "pinyin": "bǐjiào",
+          "pos": "adv.",
+          "english": "fairly, rather"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_9_pn_liulaoshi",
+          "hanzi": "刘老师",
+          "pinyin": "Liú lǎoshī",
+          "english": "Teacher Liu"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "我们班的照片",
+        "english": "Our class photo"
+      },
+      "audioRef": "9-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "这是你们班的照片吗？中间这个人是谁？",
+          "pinyin": "Zhè shì nǐmen bān de zhàopiàn ma? Zhōngjiān zhège rén shì shéi?",
+          "english": "Is this your class photo? Who's the person in the middle?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是刘老师。她对我的影响很大。",
+          "pinyin": "Shì Liú lǎoshī. Tā duì wǒ de yǐngxiǎng hěn dà.",
+          "english": "That's Teacher Liu. She's had a big influence on me."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "为什么这么说？",
+          "pinyin": "Wèi shénme zhème shuō?",
+          "english": "Why do you say that?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "她上课非常认真，对学生也很热情。因为她，我越来越喜欢中文了。",
+          "pinyin": "Tā shàng kè fēicháng rènzhēn, duì xuésheng yě hěn rèqíng. Yīnwèi tā, wǒ yuè lái yuè xǐhuan Zhōngwén le.",
+          "english": "She teaches very conscientiously and is really warm with her students. Because of her, I like Chinese more and more."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你以后也想跟她一样当老师吗？",
+          "pinyin": "Nǐ yǐhòu yě xiǎng gēn tā yíyàng dāng lǎoshī ma?",
+          "english": "Do you want to be a teacher like her one day?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是啊，我希望以后能跟她一样，做一个好老师。",
+          "pinyin": "Shì a, wǒ xīwàng yǐhòu néng gēn tā yíyàng, zuò yí ge hǎo lǎoshī.",
+          "english": "Yes, I hope I can be a good teacher like her one day."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_9_zhongjian",
+          "hanzi": "中间",
+          "pinyin": "zhōngjiān",
+          "pos": "n.",
+          "english": "middle"
+        },
+        {
+          "id": "hsk3_9_yingxiang",
+          "hanzi": "影响",
+          "pinyin": "yǐngxiǎng",
+          "pos": "n./v.",
+          "english": "influence; to affect"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk3_9_g_yue_a_yue_b",
+      "number": 1,
+      "title": {
+        "hanzi": "越A越B",
+        "english": "The More A, the More B: 越A越B"
+      },
+      "explanation": {
+        "hanzi": "\"越A越B\"表示B随着A的变化而变化。A常常是动词，B常常是形容词或者心理动词。前后两个部分的主语可以一样，也可以不一样。",
+        "english": "越A越B means \"the more A, the more B\": B changes as A goes on or grows. A is usually a verb and B an adjective or a verb of feeling: 越说越好 \"the more you speak, the better it gets\", 越想越害怕 \"the more I think about it, the more scared I get\". The two halves can have different subjects: 你说得越慢，我听得越清楚 \"the slower you speak, the more clearly I can follow\". With verb + 得 it becomes 看得越多，懂得越多. Compare 越来越 (lesson 5), which only says that something keeps changing over time; 越A越B also tells you what makes it change. As with 越来越, don't put 很 or 非常 before B."
+      },
+      "examples": [
+        {
+          "hanzi": "马克的中文越说越好。",
+          "pinyin": "Mǎkè de Zhōngwén yuè shuō yuè hǎo.",
+          "english": "The more Mark speaks Chinese, the better he gets."
+        },
+        {
+          "hanzi": "雨越下越大，我们别出去了。",
+          "pinyin": "Yǔ yuè xià yuè dà, wǒmen bié chūqu le.",
+          "english": "The rain is getting heavier and heavier — let's not go out."
+        },
+        {
+          "hanzi": "这个游戏越玩儿越有意思。",
+          "pinyin": "Zhège yóuxì yuè wánr yuè yǒu yìsi.",
+          "english": "The more you play this game, the more fun it gets."
+        },
+        {
+          "hanzi": "你说得越慢，我听得越清楚。",
+          "pinyin": "Nǐ shuō de yuè màn, wǒ tīng de yuè qīngchu.",
+          "english": "The slower you speak, the more clearly I can follow."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "越",
+          "A 动词 Verb",
+          "越",
+          "B 形容词 / 心理动词"
+        ],
+        "rows": [
+          [
+            "马克的中文",
+            "越",
+            "说",
+            "越",
+            "好"
+          ],
+          [
+            "雨",
+            "越",
+            "下",
+            "越",
+            "大"
+          ],
+          [
+            "我",
+            "越",
+            "想",
+            "越",
+            "担心"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_9_g_gen_yiyang",
+      "number": 2,
+      "title": {
+        "hanzi": "比较句1：A跟B一样（＋形容词）",
+        "english": "Comparing 1: A 跟 B 一样 (+ Adjective)"
+      },
+      "explanation": {
+        "hanzi": "\"A跟B一样\"表示A和B相同。后面可以加形容词，说明在哪个方面相同。否定形式是\"A跟B不一样\"。",
+        "english": "To say two things are the same, use A 跟 B 一样: 我的手机跟你的一样 \"my phone is the same as yours\". Add an adjective to say in what way they're alike: 今天跟昨天一样热 \"today is as hot as yesterday\". The negative puts 不 before 一样: 北方的天气跟南方不一样. To ask, add 吗 at the end. After verb + 得, the whole comparison follows 得: 他说得跟老师一样好 \"he speaks as well as the teacher\". 跟……一样 can also come before a verb phrase: 我想跟她一样当老师 \"I want to be a teacher, like her\"."
+      },
+      "examples": [
+        {
+          "hanzi": "我的手机跟你的一样。",
+          "pinyin": "Wǒ de shǒujī gēn nǐ de yíyàng.",
+          "english": "My phone is the same as yours."
+        },
+        {
+          "hanzi": "今天跟昨天一样热。",
+          "pinyin": "Jīntiān gēn zuótiān yíyàng rè.",
+          "english": "Today is as hot as yesterday."
+        },
+        {
+          "hanzi": "北方的天气跟南方不一样。",
+          "pinyin": "Běifāng de tiānqì gēn nánfāng bù yíyàng.",
+          "english": "The weather in the north is different from the south."
+        },
+        {
+          "hanzi": "马克说得跟中国人一样好。",
+          "pinyin": "Mǎkè shuō de gēn Zhōngguó rén yíyàng hǎo.",
+          "english": "Mark speaks as well as a Chinese person."
+        },
+        {
+          "hanzi": "这件衬衫跟那件一样贵吗？",
+          "pinyin": "Zhè jiàn chènshān gēn nà jiàn yíyàng guì ma?",
+          "english": "Is this shirt as expensive as that one?"
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "A",
+          "跟",
+          "B",
+          "(不)一样",
+          "(形容词 Adj)"
+        ],
+        "rows": [
+          [
+            "我的手机",
+            "跟",
+            "你的",
+            "一样",
+            ""
+          ],
+          [
+            "今天",
+            "跟",
+            "昨天",
+            "一样",
+            "热"
+          ],
+          [
+            "北方的天气",
+            "跟",
+            "南方",
+            "不一样",
+            ""
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据你的情况回答问题。",
+        "english": "Answer the questions about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你们班谁的中文说得最好？",
+          "pinyin": "Nǐmen bān shéi de Zhōngwén shuō de zuì hǎo?",
+          "english": "Who speaks Chinese best in your class?"
+        },
+        {
+          "hanzi": "你参加过什么比赛？",
+          "pinyin": "Nǐ cānjiāguo shénme bǐsài?",
+          "english": "What contests or competitions have you taken part in?"
+        },
+        {
+          "hanzi": "考试以前，你担心不担心？",
+          "pinyin": "Kǎoshì yǐqián, nǐ dān xīn bu dān xīn?",
+          "english": "Do you worry before exams?"
+        },
+        {
+          "hanzi": "你想了解中国的什么？",
+          "pinyin": "Nǐ xiǎng liǎojiě Zhōngguó de shénme?",
+          "english": "What would you like to learn about China?"
+        },
+        {
+          "hanzi": "谁对你的影响最大？",
+          "pinyin": "Shéi duì nǐ de yǐngxiǎng zuì dà?",
+          "english": "Who has had the biggest influence on you?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"一样、最后、放心、比较、先、参加\"填空。",
+        "english": "Fill in the blanks with 一样, 最后, 放心, 比较, 先 or 参加."
+      },
+      "items": [
+        {
+          "hanzi": "我的生日跟我妈妈的生日____，都是五月八号。",
+          "english": "My birthday is the same as my mom's — both on May 8th.",
+          "blank": "一样"
+        },
+        {
+          "hanzi": "你准备得很好，____吧，明天的考试没问题。",
+          "english": "You're well prepared — don't worry, tomorrow's exam will be fine.",
+          "blank": "放心"
+        },
+        {
+          "hanzi": "这个题____容易，你一定会。",
+          "english": "This question is fairly easy. You'll definitely get it.",
+          "blank": "比较"
+        },
+        {
+          "hanzi": "你____吃饭，吃完了再做作业。",
+          "english": "Eat first, then do your homework when you've finished.",
+          "blank": "先"
+        },
+        {
+          "hanzi": "他跑得太慢了，是____一个到的。",
+          "english": "He ran too slowly and was the last one to arrive.",
+          "blank": "最后"
+        },
+        {
+          "hanzi": "下个星期的篮球比赛，你____吗？",
+          "english": "Are you taking part in next week's basketball game?",
+          "blank": "参加"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "你担心什么？ — 我担心明天的考试。",
+          "pinyin": "Nǐ dān xīn shénme? — Wǒ dān xīn míngtiān de kǎoshì.",
+          "english": "What are you worried about? — I'm worried about tomorrow's exam."
+        },
+        {
+          "hanzi": "你的手机跟我的一样吗？ — 不一样，我的是新的。",
+          "pinyin": "Nǐ de shǒujī gēn wǒ de yíyàng ma? — Bù yíyàng, wǒ de shì xīn de.",
+          "english": "Is your phone the same as mine? — No, mine's new."
+        },
+        {
+          "hanzi": "这个电影怎么样？ — 越看越有意思。",
+          "pinyin": "Zhège diànyǐng zěnmeyàng? — Yuè kàn yuè yǒu yìsi.",
+          "english": "How's this film? — The more you watch, the better it gets."
+        },
+        {
+          "hanzi": "我一个人去，你放心吗？ — 放心，你一定没问题。",
+          "pinyin": "Wǒ yí ge rén qù, nǐ fàng xīn ma? — Fàng xīn, nǐ yídìng méi wèntí.",
+          "english": "Are you OK with me going alone? — Sure, you'll be absolutely fine."
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk3_9_c_xin",
+        "hanzi": "心",
+        "pinyin": "xīn",
+        "meaning": "heart, mind",
+        "etymology": "A drawing of the heart, its chambers reduced to a curve and three dots. Many words about feelings use it: 担心 (to worry), 放心 (to rest assured), 小心 (be careful). At the bottom of a character it keeps this shape (想, 您); on the left it stands up as 忄 (忙, 快).",
+        "strokeCount": 4
+      },
+      {
+        "id": "hsk3_9_c_zhong",
+        "hanzi": "中",
+        "pinyin": "zhōng",
+        "meaning": "middle, centre",
+        "etymology": "A vertical line running through the middle of a box — perhaps a flagpole planted in the centre of a camp. It means \"middle\" in 中间 and is the first character of 中国 and 中文.",
+        "strokeCount": 4
+      },
+      {
+        "id": "hsk3_9_c_wen",
+        "hanzi": "文",
+        "pinyin": "wén",
+        "meaning": "writing, language",
+        "etymology": "Originally a standing person with a pattern marked on the chest. \"Marks, patterns\" came to mean written signs, then writing and language: 中文 (Chinese), 英文 (English).",
+        "strokeCount": 4
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "忄",
+        "pinyin": "shù xīn páng",
+        "english": "heart (upright form on the left; related to feelings and the mind)",
+        "examples": [
+          "忙 máng (busy)",
+          "快 kuài (fast; happy)",
+          "慢 màn (slow)",
+          "情 qíng (feeling; 热情 warm-hearted)"
+        ]
+      },
+      {
+        "hanzi": "心",
+        "pinyin": "xīn zì dǐ",
+        "english": "heart (at the bottom; related to thinking and feeling)",
+        "examples": [
+          "想 xiǎng (to think; to want)",
+          "意 yì (meaning; 意思)",
+          "您 nín (you, polite)",
+          "思 sī (to think)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，比一比、说一说你们的学习。",
+      "english": "In pairs, compare yourselves and talk about how you learn."
+    },
+    "activities": [
+      "Same or different?: compare yourself with your partner — birthday, phone, favorite food, hometown weather — using A跟B一样 / 不一样 (我的手机跟你的一样).",
+      "The more, the more: finish these sentences with 越A越B and compare answers — 汉语越学越……；这个电影越看越……；我越想越…….",
+      "Before the contest: one partner is in a contest tomorrow and is nervous (我有点儿担心，我是最后一个). The other reassures them with 放心吧 and 一定.",
+      "Someone who shaped me: tell the group about a person who has had a big influence on you (……对我的影响很大) and explain why."
+    ]
+  },
+  "saying": {
+    "hanzi": "三人行，必有我师",
+    "pinyin": "Sān rén xíng, bì yǒu wǒ shī",
+    "english": "When three people walk together, one of them can be my teacher.",
+    "meaning": "A line from the Analects of Confucius. In any group there is someone you can learn from: copy what they do well, and let their faults remind you to check your own. Teachers and parents quote it to say that learning doesn't only happen in class — a classmate, a neighbour or a friend can teach you something too, so stay open and modest."
+  }
+}

@@ -1,0 +1,1081 @@
+{
+  "id": "hsk4-16",
+  "level": 4,
+  "number": 16,
+  "title": {
+    "hanzi": "生活可以更美好",
+    "pinyin": "Shēnghuó kěyǐ gèng měihǎo",
+    "english": "Life can be better"
+  },
+  "theme": "Better Living",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "办签证",
+        "pinyin": "bàn qiānzhèng",
+        "english": "to apply for a visa"
+      },
+      {
+        "hanzi": "填表格",
+        "pinyin": "tián biǎogé",
+        "english": "to fill in a form"
+      },
+      {
+        "hanzi": "报名参加比赛",
+        "pinyin": "bào míng cānjiā bǐsài",
+        "english": "to sign up for a competition"
+      },
+      {
+        "hanzi": "去郊区参观",
+        "pinyin": "qù jiāoqū cānguān",
+        "english": "to go on a visit to the suburbs"
+      },
+      {
+        "hanzi": "上课以前预习",
+        "pinyin": "shàng kè yǐqián yùxí",
+        "english": "to prepare before class"
+      },
+      {
+        "hanzi": "对人有礼貌",
+        "pinyin": "duì rén yǒu lǐmào",
+        "english": "to be polite to people"
+      },
+      {
+        "hanzi": "尊重别人",
+        "pinyin": "zūnzhòng biérén",
+        "english": "to respect others"
+      },
+      {
+        "hanzi": "对自己有信心",
+        "pinyin": "duì zìjǐ yǒu xìnxīn",
+        "english": "to believe in yourself"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "办签证",
+        "english": "Renewing a visa"
+      },
+      "audioRef": "16-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "马克，你的签证下个月就要到期了吧？",
+          "pinyin": "Mǎkè, nǐ de qiānzhèng xià ge yuè jiù yào dào qī le ba?",
+          "english": "Mark, your visa runs out next month, doesn't it?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "对，我正在填表格呢。这儿要写什么号码？我的电话号码吗？",
+          "pinyin": "Duì, wǒ zhèngzài tián biǎogé ne. Zhèr yào xiě shénme hàomǎ? Wǒ de diànhuà hàomǎ ma?",
+          "english": "Yes, I'm filling in the form right now. What number goes here? My phone number?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "不是，是护照号码。你看，你这里还写错了一个字。你可真马虎！",
+          "pinyin": "Bú shì, shì hùzhào hàomǎ. Nǐ kàn, nǐ zhèlǐ hái xiěcuòle yí ge zì. Nǐ kě zhēn mǎhu!",
+          "english": "No, your passport number. Look, you've written a character wrong here too. You really are careless!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "还好你看见了。还要交学校的证明，怎么给他们呢？",
+          "pinyin": "Hái hǎo nǐ kànjiàn le. Hái yào jiāo xuéxiào de zhèngmíng, zěnme gěi tāmen ne?",
+          "english": "Good thing you spotted it. I also have to hand in a letter from the school — how do I get it to them?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "可以让学校的办公室传真过去。",
+          "pinyin": "Kěyǐ ràng xuéxiào de bàngōngshì chuánzhēn guoqu.",
+          "english": "You can ask the school office to fax it over."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好。不过现在已经五点半了，办公室恐怕已经下班了。",
+          "pinyin": "Hǎo. Búguò xiànzài yǐjīng wǔ diǎn bàn le, bàngōngshì kǒngpà yǐjīng xià bān le.",
+          "english": "OK. But it's already half past five — I'm afraid the office has closed for the day."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那你明天可得早点儿去。签证的事可不能马虎。",
+          "pinyin": "Nà nǐ míngtiān kě děi zǎo diǎnr qù. Qiānzhèng de shì kě bù néng mǎhu.",
+          "english": "Then you'd better go early tomorrow. You really can't be careless about your visa."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_16_qianzheng",
+          "hanzi": "签证",
+          "pinyin": "qiānzhèng",
+          "pos": "n.",
+          "english": "visa"
+        },
+        {
+          "id": "hsk4_16_biaoge",
+          "hanzi": "表格",
+          "pinyin": "biǎogé",
+          "pos": "n.",
+          "english": "form, table"
+        },
+        {
+          "id": "hsk4_16_haoma",
+          "hanzi": "号码",
+          "pinyin": "hàomǎ",
+          "pos": "n.",
+          "english": "number"
+        },
+        {
+          "id": "hsk4_16_mahu",
+          "hanzi": "马虎",
+          "pinyin": "mǎhu",
+          "pos": "adj.",
+          "english": "careless, slipshod"
+        },
+        {
+          "id": "hsk4_16_chuanzhen",
+          "hanzi": "传真",
+          "pinyin": "chuánzhēn",
+          "pos": "v.",
+          "english": "to send by fax"
+        },
+        {
+          "id": "hsk4_16_kongpa",
+          "hanzi": "恐怕",
+          "pinyin": "kǒngpà",
+          "pos": "adv.",
+          "english": "(indicating an estimation) I'm afraid…, probably"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_16_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "唱歌比赛",
+        "english": "The singing contest"
+      },
+      "audioRef": "16-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "小美，学校下个月要举办唱歌比赛，你报名了吗？",
+          "pinyin": "Xiǎoměi, xuéxiào xià ge yuè yào jǔbàn chàng gē bǐsài, nǐ bào míng le ma?",
+          "english": "Xiaomei, the school is holding a singing contest next month. Have you signed up?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "没有。我不敢在那么多人面前唱。",
+          "pinyin": "Méiyǒu. Wǒ bù gǎn zài nàme duō rén miànqián chàng.",
+          "english": "No. I don't dare sing in front of that many people."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你唱得那么好听，应该自信一点儿！",
+          "pinyin": "Nǐ chàng de nàme hǎotīng, yīnggāi zìxìn yìdiǎnr!",
+          "english": "You sing so beautifully — you should be more confident!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "可是要是输了，多不好意思呀！",
+          "pinyin": "Kěshì yàoshi shū le, duō bù hǎoyìsi ya!",
+          "english": "But if I lose, how embarrassing would that be!"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "输了也没关系。上次网球比赛我也输了，我当时很失望。",
+          "pinyin": "Shū le yě méi guānxi. Shàng cì wǎngqiú bǐsài wǒ yě shū le, wǒ dāngshí hěn shīwàng.",
+          "english": "It doesn't matter if you lose. I lost my last tennis match too, and I was really disappointed at the time."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "后来呢？",
+          "pinyin": "Hòulái ne?",
+          "english": "And then?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "后来我冷静下来想了想：比赛不只是为了赢，也是为了让自己进步。",
+          "pinyin": "Hòulái wǒ lěngjìng xialai xiǎngle xiǎng: bǐsài bù zhǐ shì wèile yíng, yě shì wèile ràng zìjǐ jìnbù.",
+          "english": "Then I calmed down and thought it over: competing isn't only about winning, it's also about making yourself better."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "王明，你说得对。好吧，我明天就去报名！",
+          "pinyin": "Wáng Míng, nǐ shuō de duì. Hǎo ba, wǒ míngtiān jiù qù bào míng!",
+          "english": "You're right, Wang Ming. All right, I'll go and sign up tomorrow!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_16_baoming",
+          "hanzi": "报名",
+          "pinyin": "bào míng",
+          "pos": "v.",
+          "english": "to apply, to sign up"
+        },
+        {
+          "id": "hsk4_16_gan",
+          "hanzi": "敢",
+          "pinyin": "gǎn",
+          "pos": "v.",
+          "english": "to dare"
+        },
+        {
+          "id": "hsk4_16_zixin",
+          "hanzi": "自信",
+          "pinyin": "zìxìn",
+          "pos": "adj.",
+          "english": "self-confident"
+        },
+        {
+          "id": "hsk4_16_shu",
+          "hanzi": "输",
+          "pinyin": "shū",
+          "pos": "v.",
+          "english": "to lose, to suffer defeat"
+        },
+        {
+          "id": "hsk4_16_ya",
+          "hanzi": "呀",
+          "pinyin": "ya",
+          "pos": "part.",
+          "english": "a variant of the interjection 啊, used at the end of a sentence to soften the tone"
+        },
+        {
+          "id": "hsk4_16_shiwang",
+          "hanzi": "失望",
+          "pinyin": "shīwàng",
+          "pos": "v.",
+          "english": "disappointed"
+        },
+        {
+          "id": "hsk4_16_lengjing",
+          "hanzi": "冷静",
+          "pinyin": "lěngjìng",
+          "pos": "adj.",
+          "english": "calm, composed"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_16_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        },
+        {
+          "id": "hsk4_16_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "去郊区参观",
+        "english": "A trip to the suburbs"
+      },
+      "audioRef": "16-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，上个周末你们去郊区参观了？怎么样？",
+          "pinyin": "Ānnà, shàng ge zhōumò nǐmen qù jiāoqū cānguān le? Zěnmeyàng?",
+          "english": "Anna, you went on a visit to the suburbs last weekend? How was it?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "特别好！我们参观了一个茶园。导游是一个二十多岁的小伙子，讲得特别有意思。",
+          "pinyin": "Tèbié hǎo! Wǒmen cānguānle yí ge cháyuán. Dǎoyóu shì yí ge èrshí duō suì de xiǎohuǒzi, jiǎng de tèbié yǒu yìsi.",
+          "english": "Great! We visited a tea plantation. The guide was a young man in his twenties, and he made it really interesting."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "听说那天还有记者去了？",
+          "pinyin": "Tīngshuō nà tiān hái yǒu jìzhě qù le?",
+          "english": "I heard there were reporters there that day too?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "对！一个电视台的记者问了我几个问题。我太激动了，说话都有点儿紧张。",
+          "pinyin": "Duì! Yí ge diànshìtái de jìzhě wènle wǒ jǐ ge wèntí. Wǒ tài jīdòng le, shuō huà dōu yǒudiǎnr jǐnzhāng.",
+          "english": "Yes! A TV reporter asked me a few questions. I was so excited I was a bit nervous when I spoke."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "他到底问了你什么？",
+          "pinyin": "Tā dàodǐ wènle nǐ shénme?",
+          "english": "So what exactly did he ask you?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "他问外国人喜不喜欢喝中国茶。我说，拿我来说，我每天都喝。",
+          "pinyin": "Tā wèn wàiguó rén xǐ bu xǐhuan hē Zhōngguó chá. Wǒ shuō, ná wǒ lái shuō, wǒ měi tiān dōu hē.",
+          "english": "He asked whether foreigners like Chinese tea. I said: take me, for example — I drink it every day."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那我今天晚上一定要看电视！",
+          "pinyin": "Nà wǒ jīntiān wǎnshang yídìng yào kàn diànshì!",
+          "english": "Then I'm definitely watching TV tonight!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_16_jiaoqu",
+          "hanzi": "郊区",
+          "pinyin": "jiāoqū",
+          "pos": "n.",
+          "english": "suburb, outskirts"
+        },
+        {
+          "id": "hsk4_16_canguan",
+          "hanzi": "参观",
+          "pinyin": "cānguān",
+          "pos": "v.",
+          "english": "to visit, to look around"
+        },
+        {
+          "id": "hsk4_16_daoyou",
+          "hanzi": "导游",
+          "pinyin": "dǎoyóu",
+          "pos": "n.",
+          "english": "tour guide"
+        },
+        {
+          "id": "hsk4_16_xiaohuozi",
+          "hanzi": "小伙子",
+          "pinyin": "xiǎohuǒzi",
+          "pos": "n.",
+          "english": "young man"
+        },
+        {
+          "id": "hsk4_16_jizhe",
+          "hanzi": "记者",
+          "pinyin": "jìzhě",
+          "pos": "n.",
+          "english": "journalist, reporter"
+        },
+        {
+          "id": "hsk4_16_jidong",
+          "hanzi": "激动",
+          "pinyin": "jīdòng",
+          "pos": "adj.",
+          "english": "excited, emotional"
+        },
+        {
+          "id": "hsk4_16_daodi",
+          "hanzi": "到底",
+          "pinyin": "dàodǐ",
+          "pos": "adv.",
+          "english": "(used in questions for emphasis) … on earth, exactly"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_16_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "在刘老师的办公室",
+        "english": "In Ms. Liu's office"
+      },
+      "audioRef": "16-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "刘老师，真对不起，昨天的作业我忘了交了。请您原谅。",
+          "pinyin": "Liú lǎoshī, zhēn duìbuqǐ, zuótiān de zuòyè wǒ wàngle jiāo le. Qǐng nín yuánliàng.",
+          "english": "Ms. Liu, I'm really sorry — I forgot to hand in yesterday's homework. Please forgive me."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "没关系，明天交给我就行。对了，下个星期的考试推到下下个星期了。",
+          "pinyin": "Méi guānxi, míngtiān jiāo gěi wǒ jiù xíng. Duì le, xià ge xīngqī de kǎoshì tuīdào xià xià ge xīngqī le.",
+          "english": "That's all right, just give it to me tomorrow. Oh, and next week's exam has been put off to the week after."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "太好了！那这次考试的重点是什么？",
+          "pinyin": "Tài hǎo le! Nà zhè cì kǎoshì de zhòngdiǎn shì shénme?",
+          "english": "Great! So what will the exam focus on?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "重点是第十五课和第十六课的语法。上课以前一定要好好儿预习。",
+          "pinyin": "Zhòngdiǎn shì dì-shíwǔ kè hé dì-shíliù kè de yǔfǎ. Shàng kè yǐqián yídìng yào hǎohāor yùxí.",
+          "english": "Mainly the grammar of Lessons 15 and 16. Make sure you prepare properly before class."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好的。刘老师，您办公室里挂的这张照片是在哪儿照的？",
+          "pinyin": "Hǎo de. Liú lǎoshī, nín bàngōngshì li guà de zhè zhāng zhàopiàn shì zài nǎr zhào de?",
+          "english": "OK. Ms. Liu, where was this photo on your office wall taken?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "这是我博士毕业的时候照的，已经十年了。",
+          "pinyin": "Zhè shì wǒ bóshì bì yè de shíhou zhào de, yǐjīng shí nián le.",
+          "english": "That was taken when I finished my doctorate — ten years ago now."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "真羡慕您！我以后也想读博士。",
+          "pinyin": "Zhēn xiànmù nín! Wǒ yǐhòu yě xiǎng dú bóshì.",
+          "english": "I really envy you! I'd like to do a doctorate one day too."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好啊！那你可得从现在开始，每节课都好好儿预习。",
+          "pinyin": "Hǎo a! Nà nǐ kě děi cóng xiànzài kāishǐ, měi jié kè dōu hǎohāor yùxí.",
+          "english": "Good for you! Then you'd better start now and prepare properly for every class."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_16_yuanliang",
+          "hanzi": "原谅",
+          "pinyin": "yuánliàng",
+          "pos": "v.",
+          "english": "to forgive"
+        },
+        {
+          "id": "hsk4_16_tui",
+          "hanzi": "推",
+          "pinyin": "tuī",
+          "pos": "v.",
+          "english": "to put off, to postpone"
+        },
+        {
+          "id": "hsk4_16_zhongdian",
+          "hanzi": "重点",
+          "pinyin": "zhòngdiǎn",
+          "pos": "n.",
+          "english": "focal point, emphasis"
+        },
+        {
+          "id": "hsk4_16_yuxi",
+          "hanzi": "预习",
+          "pinyin": "yùxí",
+          "pos": "v.",
+          "english": "to prepare lessons before class"
+        },
+        {
+          "id": "hsk4_16_gua",
+          "hanzi": "挂",
+          "pinyin": "guà",
+          "pos": "v.",
+          "english": "to hang, to put up"
+        },
+        {
+          "id": "hsk4_16_boshi",
+          "hanzi": "博士",
+          "pinyin": "bóshì",
+          "pos": "n.",
+          "english": "doctor (academic degree)"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_16_pn_liulaoshi",
+          "hanzi": "刘老师",
+          "pinyin": "Liú lǎoshī",
+          "english": "Ms. Liu (teacher)"
+        }
+      ]
+    },
+    {
+      "situationNumber": 5,
+      "title": {
+        "hanzi": "小美的博客：楼下的师傅",
+        "english": "Xiaomei's blog: the man downstairs"
+      },
+      "audioRef": "16-5",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "怎样才能让生活更美好？每个人的答案都不一样。在我看来，最重要的是尊重别人。",
+          "pinyin": "Zěnyàng cái néng ràng shēnghuó gèng měihǎo? Měi ge rén de dá'àn dōu bù yíyàng. Zài wǒ kànlái, zuì zhòngyào de shì zūnzhòng biérén.",
+          "english": "How can life be made better? Everyone has a different answer. In my view, the most important thing is to respect others."
+        },
+        {
+          "speaker": "",
+          "hanzi": "拿我们楼下开小饭馆的师傅来说，他对每个客人都很有礼貌，不管是老人、孩子，还是外国人。",
+          "pinyin": "Ná wǒmen lóu xià kāi xiǎo fànguǎn de shīfu lái shuō, tā duì měi ge kèrén dōu hěn yǒu lǐmào, bùguǎn shì lǎorén, háizi, háishi wàiguó rén.",
+          "english": "Take the man who runs the little restaurant downstairs: he's polite to every customer, whether they're old people, children or foreigners."
+        },
+        {
+          "speaker": "",
+          "hanzi": "有一次，一个学生吃完饭才发现钱不够，很不好意思。",
+          "pinyin": "Yǒu yí cì, yí ge xuésheng chīwán fàn cái fāxiàn qián bú gòu, hěn bù hǎoyìsi.",
+          "english": "Once, a student found out after his meal that he didn't have enough money, and he was very embarrassed."
+        },
+        {
+          "speaker": "",
+          "hanzi": "师傅很同情他，笑着说：“没关系，下次再给吧。”",
+          "pinyin": "Shīfu hěn tóngqíng tā, xiàozhe shuō: “Méi guānxi, xià cì zài gěi ba.”",
+          "english": "The owner felt for him and said with a smile, \"Don't worry, pay me next time.\""
+        },
+        {
+          "speaker": "",
+          "hanzi": "他说，他重视的不是钱，而是人和人之间的关系。我觉得，他的笑容代表了这个城市最美的地方。",
+          "pinyin": "Tā shuō, tā zhòngshì de bú shì qián, ér shì rén hé rén zhī jiān de guānxi. Wǒ juéde, tā de xiàoróng dàibiǎole zhège chéngshì zuì měi de dìfang.",
+          "english": "He says what matters to him isn't money but how people treat each other. I think his smile stands for the best thing about this city."
+        },
+        {
+          "speaker": "",
+          "hanzi": "只要我们都尊重别人，多同情和帮助别人，生活就可以更美好。",
+          "pinyin": "Zhǐyào wǒmen dōu zūnzhòng biérén, duō tóngqíng hé bāngzhù biérén, shēnghuó jiù kěyǐ gèng měihǎo.",
+          "english": "As long as we all respect others and show more sympathy and help, life can be better."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_16_zunzhong",
+          "hanzi": "尊重",
+          "pinyin": "zūnzhòng",
+          "pos": "v.",
+          "english": "to respect"
+        },
+        {
+          "id": "hsk4_16_limao",
+          "hanzi": "礼貌",
+          "pinyin": "lǐmào",
+          "pos": "n.",
+          "english": "politeness, manners"
+        },
+        {
+          "id": "hsk4_16_tongqing",
+          "hanzi": "同情",
+          "pinyin": "tóngqíng",
+          "pos": "v.",
+          "english": "to show sympathy for"
+        },
+        {
+          "id": "hsk4_16_zhongshi",
+          "hanzi": "重视",
+          "pinyin": "zhòngshì",
+          "pos": "v.",
+          "english": "to attach importance to"
+        },
+        {
+          "id": "hsk4_16_daibiao",
+          "hanzi": "代表",
+          "pinyin": "dàibiǎo",
+          "pos": "v.",
+          "english": "to represent, to stand for"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk4_16_g_ke",
+      "number": 1,
+      "title": {
+        "hanzi": "可",
+        "english": "可: Really, Indeed (Emphasis)"
+      },
+      "explanation": {
+        "hanzi": "“可”是副词，用在动词、形容词或者“得、不能、要”等前面，加强语气，意思是“真、确实”。在问句里用“可”，语气更强，比如“这可怎么办？”",
+        "english": "As an adverb, 可 adds emphasis, a bit like \"really, sure, indeed\": 你可真马虎! \"You really are careless!\", 这个导游可有意思了 \"This guide is so much fun\". Before 得, 要 or 不能 it turns advice into an urgent warning: 你可得早点儿去 \"you'd better go early\", 这件事可不能马虎 \"you absolutely can't be careless about this\". In a question it sharpens the tone: 这可怎么办? \"Now what on earth do we do?\". Don't confuse it with 可是 \"but\" or 可以 \"can\"."
+      },
+      "examples": [
+        {
+          "hanzi": "你可真马虎！",
+          "pinyin": "Nǐ kě zhēn mǎhu!",
+          "english": "You really are careless!"
+        },
+        {
+          "hanzi": "签证的事可不能马虎。",
+          "pinyin": "Qiānzhèng de shì kě bù néng mǎhu.",
+          "english": "You really can't be careless about your visa."
+        },
+        {
+          "hanzi": "下个星期就要考试了，这可怎么办？",
+          "pinyin": "Xià ge xīngqī jiù yào kǎoshì le, zhè kě zěnme bàn?",
+          "english": "The exam is next week — what on earth am I going to do?"
+        },
+        {
+          "hanzi": "那个导游可有意思了。",
+          "pinyin": "Nàge dǎoyóu kě yǒu yìsi le.",
+          "english": "That guide was so much fun."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "可",
+          "形容词 / 动词 Predicate"
+        ],
+        "rows": [
+          [
+            "你",
+            "可",
+            "真马虎"
+          ],
+          [
+            "签证的事",
+            "可",
+            "不能马虎"
+          ],
+          [
+            "那个导游",
+            "可",
+            "有意思了"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_16_g_kongpa",
+      "number": 2,
+      "title": {
+        "hanzi": "恐怕",
+        "english": "恐怕: I'm Afraid, Probably"
+      },
+      "explanation": {
+        "hanzi": "“恐怕”可以是动词，意思是“担心、害怕”。更常用的是副词，表示估计，而且说话人有点儿担心，意思是“大概、也许”，常常估计一个不太好的结果。",
+        "english": "恐怕 can be a verb meaning \"to fear\", but it's most often an adverb that gives a guess about something — usually something unwelcome — with a touch of worry: \"I'm afraid…, probably\". 办公室恐怕已经下班了 \"I'm afraid the office has already closed\". It's softer and more polite than a flat statement, so it's handy for giving bad news. It can go before or after the subject: 恐怕他不来了 / 他恐怕不来了."
+      },
+      "examples": [
+        {
+          "hanzi": "办公室恐怕已经下班了。",
+          "pinyin": "Bàngōngshì kǒngpà yǐjīng xià bān le.",
+          "english": "I'm afraid the office has already closed."
+        },
+        {
+          "hanzi": "雨这么大，比赛恐怕要推到明天了。",
+          "pinyin": "Yǔ zhème dà, bǐsài kǒngpà yào tuīdào míngtiān le.",
+          "english": "With rain this heavy, the match will probably be put off till tomorrow."
+        },
+        {
+          "hanzi": "这么多作业，我今天恐怕写不完。",
+          "pinyin": "Zhème duō zuòyè, wǒ jīntiān kǒngpà xiě bu wán.",
+          "english": "With this much homework, I'm afraid I won't finish today."
+        },
+        {
+          "hanzi": "他恐怕已经知道这件事了。",
+          "pinyin": "Tā kǒngpà yǐjīng zhīdao zhè jiàn shì le.",
+          "english": "I'm afraid he already knows about it."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "恐怕",
+          "估计 Guess"
+        ],
+        "rows": [
+          [
+            "办公室",
+            "恐怕",
+            "已经下班了"
+          ],
+          [
+            "比赛",
+            "恐怕",
+            "要推到明天了"
+          ],
+          [
+            "我今天",
+            "恐怕",
+            "写不完"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_16_g_daodi",
+      "number": 3,
+      "title": {
+        "hanzi": "到底",
+        "english": "到底: On Earth, Exactly"
+      },
+      "explanation": {
+        "hanzi": "“到底”是副词，用在问句里，表示进一步追问，希望得到最后的答案。句子常常是有疑问代词的问句、“A不A”问句或者“还是”问句，不能用“吗”。如果主语是疑问代词，“到底”要放在主语前面。",
+        "english": "到底 is used in questions to press for a real, final answer — \"…on earth?\", \"…exactly?\", \"so which is it?\": 他到底问了你什么? \"So what exactly did he ask you?\". It goes in questions with a question word, A-not-A questions or 还是 questions, but never in a yes/no question with 吗 (not *你到底去吗?). If the subject itself is a question word, 到底 comes first: 到底谁去? \"Who on earth is going?\"."
+      },
+      "examples": [
+        {
+          "hanzi": "他到底问了你什么？",
+          "pinyin": "Tā dàodǐ wènle nǐ shénme?",
+          "english": "So what exactly did he ask you?"
+        },
+        {
+          "hanzi": "你到底去不去？快决定吧。",
+          "pinyin": "Nǐ dàodǐ qù bu qù? Kuài juédìng ba.",
+          "english": "Are you going or not? Make up your mind."
+        },
+        {
+          "hanzi": "这两个词到底有什么区别？",
+          "pinyin": "Zhè liǎng ge cí dàodǐ yǒu shénme qūbié?",
+          "english": "What on earth is the difference between these two words?"
+        },
+        {
+          "hanzi": "到底谁说的是真的？",
+          "pinyin": "Dàodǐ shéi shuō de shì zhēn de?",
+          "english": "Who on earth is telling the truth?"
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "到底",
+          "问题 Question"
+        ],
+        "rows": [
+          [
+            "他",
+            "到底",
+            "问了你什么"
+          ],
+          [
+            "你",
+            "到底",
+            "去不去"
+          ],
+          [
+            "这两个词",
+            "到底",
+            "有什么区别"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_16_g_nalaishuo",
+      "number": 4,
+      "title": {
+        "hanzi": "拿……来说",
+        "english": "拿……来说: Take … For Example"
+      },
+      "explanation": {
+        "hanzi": "“拿……来说”用来举例子：先说一个一般的情况，然后用“拿……来说”举出一个具体的人或者事来说明。“拿”后面是要举的例子。",
+        "english": "拿……来说 means \"take … for example\". First make a general statement, then use 拿 + example + 来说 to pick one person or thing that shows it: 很多外国人喜欢中国茶，拿我来说，我每天都喝 \"Lots of foreigners like Chinese tea — take me: I drink it every day\". The example goes between 拿 and 来说, and the sentence continues with what that example shows. It's similar to 比如, but it picks one example and talks about it in more detail."
+      },
+      "examples": [
+        {
+          "hanzi": "很多外国人喜欢喝中国茶，拿我来说，我每天都喝。",
+          "pinyin": "Hěn duō wàiguó rén xǐhuan hē Zhōngguó chá, ná wǒ lái shuō, wǒ měi tiān dōu hē.",
+          "english": "Lots of foreigners like Chinese tea — take me: I drink it every day."
+        },
+        {
+          "hanzi": "这个城市变化很大，拿交通来说，现在出门比以前方便多了。",
+          "pinyin": "Zhège chéngshì biànhuà hěn dà, ná jiāotōng lái shuō, xiànzài chū mén bǐ yǐqián fāngbiàn duō le.",
+          "english": "This city has changed a lot. Take transport: getting around is much easier than before."
+        },
+        {
+          "hanzi": "我们班的同学都很努力，拿王明来说，他每天六点就起床学习。",
+          "pinyin": "Wǒmen bān de tóngxué dōu hěn nǔlì, ná Wáng Míng lái shuō, tā měi tiān liù diǎn jiù qǐ chuáng xuéxí.",
+          "english": "Everyone in our class works hard. Take Wang Ming: he gets up at six every day to study."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "一般情况 General statement",
+          "拿 + 例子 + 来说",
+          "具体说明 Details"
+        ],
+        "rows": [
+          [
+            "很多外国人喜欢喝中国茶",
+            "拿我来说",
+            "我每天都喝"
+          ],
+          [
+            "这个城市变化很大",
+            "拿交通来说",
+            "出门比以前方便多了"
+          ],
+          [
+            "我们班的同学都很努力",
+            "拿王明来说",
+            "他每天六点就起床学习"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_16_g_gan",
+      "number": 5,
+      "title": {
+        "hanzi": "敢",
+        "english": "敢: To Dare"
+      },
+      "explanation": {
+        "hanzi": "“敢”是能愿动词，用在动词前面，表示有勇气做某件事。否定形式是“不敢”，问句可以说“敢不敢”。",
+        "english": "敢 \"to dare\" is a modal verb placed before another verb: 敢 + verb means having the courage to do it. The negative 不敢 is very common: 我不敢在那么多人面前唱 \"I don't dare sing in front of so many people\". Questions use 敢不敢 or 敢……吗. Unlike English, 敢 is not followed by 去 or 到 — just put the action straight after it (不敢说, 敢一个人去)."
+      },
+      "examples": [
+        {
+          "hanzi": "我不敢在那么多人面前唱歌。",
+          "pinyin": "Wǒ bù gǎn zài nàme duō rén miànqián chàng gē.",
+          "english": "I don't dare sing in front of that many people."
+        },
+        {
+          "hanzi": "你敢一个人去郊区吗？",
+          "pinyin": "Nǐ gǎn yí ge rén qù jiāoqū ma?",
+          "english": "Would you dare go to the suburbs on your own?"
+        },
+        {
+          "hanzi": "他太害羞了，不敢跟记者说话。",
+          "pinyin": "Tā tài hàixiū le, bù gǎn gēn jìzhě shuō huà.",
+          "english": "He's too shy — he doesn't dare talk to the reporter."
+        },
+        {
+          "hanzi": "小时候我不敢一个人睡觉。",
+          "pinyin": "Xiǎo shíhou wǒ bù gǎn yí ge rén shuì jiào.",
+          "english": "When I was little, I didn't dare sleep on my own."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "敢 / 不敢 / 敢不敢",
+          "动词 Verb"
+        ],
+        "rows": [
+          [
+            "我",
+            "不敢",
+            "在那么多人面前唱歌"
+          ],
+          [
+            "你",
+            "敢不敢",
+            "一个人去郊区"
+          ],
+          [
+            "他",
+            "不敢",
+            "跟记者说话"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文1—4。",
+        "english": "In pairs, read Texts 1–4 aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据课文回答问题。",
+        "english": "Answer the questions about the texts."
+      },
+      "items": [
+        {
+          "hanzi": "马克填表格的时候出了什么问题？",
+          "pinyin": "Mǎkè tián biǎogé de shíhou chūle shénme wèntí?",
+          "english": "What went wrong when Mark filled in the form?"
+        },
+        {
+          "hanzi": "小美为什么不敢报名？后来呢？",
+          "pinyin": "Xiǎoměi wèi shénme bù gǎn bào míng? Hòulái ne?",
+          "english": "Why doesn't Xiaomei dare to sign up? What happens in the end?"
+        },
+        {
+          "hanzi": "记者问了安娜什么？她是怎么回答的？",
+          "pinyin": "Jìzhě wènle Ānnà shénme? Tā shì zěnme huídá de?",
+          "english": "What did the reporter ask Anna? How did she answer?"
+        },
+        {
+          "hanzi": "这次考试的重点是什么？",
+          "pinyin": "Zhè cì kǎoshì de zhòngdiǎn shì shénme?",
+          "english": "What will this exam focus on?"
+        },
+        {
+          "hanzi": "小美楼下的师傅是一个什么样的人？",
+          "pinyin": "Xiǎoměi lóu xià de shīfu shì yí ge shénme yàng de rén?",
+          "english": "What kind of person is the man downstairs from Xiaomei?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用“可、恐怕、到底、敢、预习、自信”填空。",
+        "english": "Fill in the blanks with 可, 恐怕, 到底, 敢, 预习 or 自信."
+      },
+      "items": [
+        {
+          "hanzi": "签证下个月就到期了，你____得记住。",
+          "english": "Your visa runs out next month — you'd better remember that.",
+          "blank": "可"
+        },
+        {
+          "hanzi": "雨下得这么大，我们今天____去不了郊区了。",
+          "english": "It's raining so hard — I'm afraid we can't go to the suburbs today.",
+          "blank": "恐怕"
+        },
+        {
+          "hanzi": "你____想不想参加比赛？快决定吧！",
+          "english": "Do you want to enter the contest or not? Make up your mind!",
+          "blank": "到底"
+        },
+        {
+          "hanzi": "他很害羞，不____跟不认识的人说话。",
+          "english": "He's very shy and doesn't dare talk to people he doesn't know.",
+          "blank": "敢"
+        },
+        {
+          "hanzi": "上课以前好好儿____，上课的时候就轻松多了。",
+          "english": "If you prepare well before class, the class itself is much easier.",
+          "blank": "预习"
+        },
+        {
+          "hanzi": "你唱得这么好，应该____一点儿。",
+          "english": "You sing so well — you should be a bit more confident.",
+          "blank": "自信"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question or comment with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "唱歌比赛你报名了吗？ — 还没有，我不敢。",
+          "pinyin": "Chàng gē bǐsài nǐ bào míng le ma? — Hái méiyǒu, wǒ bù gǎn.",
+          "english": "Have you signed up for the singing contest? — Not yet, I don't dare."
+        },
+        {
+          "hanzi": "这次考试的重点是什么？ — 第十五课和第十六课的语法。",
+          "pinyin": "Zhè cì kǎoshì de zhòngdiǎn shì shénme? — Dì-shíwǔ kè hé dì-shíliù kè de yǔfǎ.",
+          "english": "What does this exam focus on? — The grammar of Lessons 15 and 16."
+        },
+        {
+          "hanzi": "对不起，我来晚了，请你原谅。 — 没关系，我们也刚到。",
+          "pinyin": "Duìbuqǐ, wǒ láiwǎn le, qǐng nǐ yuánliàng. — Méi guānxi, wǒmen yě gāng dào.",
+          "english": "Sorry I'm late, please forgive me. — No problem, we've only just arrived too."
+        },
+        {
+          "hanzi": "这儿要写什么号码？ — 写你的护照号码。",
+          "pinyin": "Zhèr yào xiě shénme hàomǎ? — Xiě nǐ de hùzhào hàomǎ.",
+          "english": "What number goes here? — Your passport number."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "说一说你自己。",
+        "english": "Talk about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你有没有什么事不敢做？",
+          "pinyin": "Nǐ yǒu méiyǒu shénme shì bù gǎn zuò?",
+          "english": "Is there anything you don't dare to do?"
+        },
+        {
+          "hanzi": "比赛输了或者考得不好的时候，你会很失望吗？",
+          "pinyin": "Bǐsài shū le huòzhě kǎo de bù hǎo de shíhou, nǐ huì hěn shīwàng ma?",
+          "english": "When you lose a match or do badly in an exam, do you get very disappointed?"
+        },
+        {
+          "hanzi": "你觉得怎样才能让生活更美好？",
+          "pinyin": "Nǐ juéde zěnyàng cái néng ràng shēnghuó gèng měihǎo?",
+          "english": "What do you think makes life better?"
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk4_16_c_ma",
+        "hanzi": "马",
+        "pinyin": "mǎ",
+        "meaning": "horse",
+        "etymology": "A horse seen from the side, standing up on its back legs: the old form shows the long head, the flying mane and the legs. The simplified form keeps the outline in three strokes. It gives the sound to many characters — 吗 (ma), 妈 (mā), 码 (mǎ, as in 号码 number) — and it is the first character of 马虎 (careless), literally \"horse-tiger\".",
+        "strokeCount": 3
+      },
+      {
+        "id": "hsk4_16_c_shi",
+        "hanzi": "士",
+        "pinyin": "shì",
+        "meaning": "scholar, gentleman; person trained in a skill",
+        "etymology": "Its origin is debated; a common explanation is the blade of a large axe, a sign of rank. In early times 士 meant a man of standing — first a warrior, later an educated official. Today it appears in words for trained people: 博士 (doctor, PhD), 护士 (nurse), 女士 (Ms., lady). Don't confuse it with 土 (earth), whose bottom line is the longer one.",
+        "strokeCount": 3
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "礻",
+        "pinyin": "shì zì páng",
+        "english": "altar, spirits (related to rites, blessings and respect)",
+        "examples": [
+          "礼 lǐ (rite, courtesy; 礼貌 politeness)",
+          "视 shì (to look at; 重视 to value)",
+          "福 fú (good fortune)",
+          "祝 zhù (to wish; 祝贺 to congratulate)"
+        ]
+      },
+      {
+        "hanzi": "石",
+        "pinyin": "shí zì páng",
+        "english": "stone (related to rocks, hard objects and grinding)",
+        "examples": [
+          "码 mǎ (number; 号码 number)",
+          "研 yán (to grind; 研究 to research)",
+          "破 pò (broken)",
+          "碗 wǎn (bowl)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，谈谈怎样让生活更美好。",
+      "english": "In pairs, talk about how to make life better."
+    },
+    "activities": [
+      "At the visa office: one partner fills in a form (name, passport number, phone number) and makes mistakes on purpose; the other checks it and reacts with 你可真马虎 / 这可不能马虎.",
+      "I don't dare…: each partner names two things they don't dare to do. The other encourages them (要自信一点儿) and asks 到底为什么不敢?",
+      "Take me, for example: make a general statement about life in your city or school, then support it with 拿……来说 and one real example.",
+      "Kindness story: tell your partner about a time someone was polite, forgiving or sympathetic to you, using 礼貌, 原谅, 同情 and 尊重. Together decide what one small thing would make your neighbourhood better."
+    ]
+  },
+  "saying": {
+    "hanzi": "礼多人不怪",
+    "pinyin": "Lǐ duō rén bú guài",
+    "english": "No one blames you for being too polite.",
+    "meaning": "Extra courtesy never offends. People say it to explain why they greet everyone, say thank you twice or bring a small gift when visiting, and to advise newcomers that when in doubt, it's safer to be a bit too polite than not polite enough. 礼 here means manners and courtesy (as in 礼貌), and 怪 means \"to blame\"."
+  }
+}

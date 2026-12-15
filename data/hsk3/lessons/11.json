@@ -1,0 +1,761 @@
+{
+  "id": "hsk3-11",
+  "level": 3,
+  "number": 11,
+  "title": {
+    "hanzi": "出门前关空调",
+    "pinyin": "Chū mén qián guān kōngtiáo",
+    "english": "Turn off the air conditioner before you go"
+  },
+  "theme": "Daily Habits",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "去图书馆",
+        "pinyin": "qù túshūguǎn",
+        "english": "to go to the library"
+      },
+      {
+        "hanzi": "借词典",
+        "pinyin": "jiè cídiǎn",
+        "english": "to borrow a dictionary"
+      },
+      {
+        "hanzi": "还书",
+        "pinyin": "huán shū",
+        "english": "to return a book"
+      },
+      {
+        "hanzi": "关灯",
+        "pinyin": "guān dēng",
+        "english": "to turn off the light"
+      },
+      {
+        "hanzi": "开空调",
+        "pinyin": "kāi kōngtiáo",
+        "english": "to turn on the air conditioner"
+      },
+      {
+        "hanzi": "坐地铁",
+        "pinyin": "zuò dìtiě",
+        "english": "to take the subway"
+      },
+      {
+        "hanzi": "一双筷子",
+        "pinyin": "yì shuāng kuàizi",
+        "english": "a pair of chopsticks"
+      },
+      {
+        "hanzi": "一瓶啤酒",
+        "pinyin": "yì píng píjiǔ",
+        "english": "a bottle of beer"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "去图书馆",
+        "english": "Off to the library"
+      },
+      "audioRef": "11-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，你去哪儿？",
+          "pinyin": "Ānnà, nǐ qù nǎr?",
+          "english": "Anna, where are you going?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "去图书馆。上个星期我借了一本词典，今天要去还。",
+          "pinyin": "Qù túshūguǎn. Shàng ge xīngqī wǒ jièle yì běn cídiǎn, jīntiān yào qù huán.",
+          "english": "To the library. I borrowed a dictionary last week and I have to return it today."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你能帮我把这两本书也还了吗？",
+          "pinyin": "Nǐ néng bāng wǒ bǎ zhè liǎng běn shū yě huán le ma?",
+          "english": "Could you return these two books for me too?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "没问题。你什么时候借的？",
+          "pinyin": "Méi wèntí. Nǐ shénme shíhou jiè de?",
+          "english": "No problem. When did you borrow them?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "一个月以前。我已经看完了。你什么时候回来？",
+          "pinyin": "Yí ge yuè yǐqián. Wǒ yǐjīng kànwán le. Nǐ shénme shíhou huílai?",
+          "english": "A month ago. I've finished them. When will you be back?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "一个小时左右吧。回来以后我给你打电话。",
+          "pinyin": "Yí ge xiǎoshí zuǒyòu ba. Huílai yǐhòu wǒ gěi nǐ dǎ diànhuà.",
+          "english": "In about an hour. I'll give you a call when I'm back."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_11_tushuguan",
+          "hanzi": "图书馆",
+          "pinyin": "túshūguǎn",
+          "pos": "n.",
+          "english": "library"
+        },
+        {
+          "id": "hsk3_11_jie",
+          "hanzi": "借",
+          "pinyin": "jiè",
+          "pos": "v.",
+          "english": "to borrow, to lend"
+        },
+        {
+          "id": "hsk3_11_cidian",
+          "hanzi": "词典",
+          "pinyin": "cídiǎn",
+          "pos": "n.",
+          "english": "dictionary"
+        },
+        {
+          "id": "hsk3_11_huan",
+          "hanzi": "还",
+          "pinyin": "huán",
+          "pos": "v.",
+          "english": "to return, to give back"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_11_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "开会以前",
+        "english": "Before the meeting"
+      },
+      "audioRef": "11-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "小美，今天下午的会议几点结束？",
+          "pinyin": "Xiǎoměi, jīntiān xiàwǔ de huìyì jǐ diǎn jiéshù?",
+          "english": "Xiaomei, what time does this afternoon's meeting finish?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "五点左右。怎么了？",
+          "pinyin": "Wǔ diǎn zuǒyòu. Zěnme le?",
+          "english": "Around five. Why?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我要早一点儿走，去机场接我妈妈。会议结束以后，你别忘记把灯关了。",
+          "pinyin": "Wǒ yào zǎo yìdiǎnr zǒu, qù jīchǎng jiē wǒ māma. Huìyì jiéshù yǐhòu, nǐ bié wàngjì bǎ dēng guān le.",
+          "english": "I have to leave a bit early to pick my mom up at the airport. When the meeting's over, don't forget to turn off the lights."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好的。空调呢？也要关吗？",
+          "pinyin": "Hǎo de. Kōngtiáo ne? Yě yào guān ma?",
+          "english": "OK. What about the air conditioner? Should I turn that off too?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "对，把空调也关了。上次大家都忘了，空调开了一个晚上。",
+          "pinyin": "Duì, bǎ kōngtiáo yě guān le. Shàng cì dàjiā dōu wàng le, kōngtiáo kāile yí ge wǎnshang.",
+          "english": "Yes, turn the air conditioner off too. Last time everyone forgot, and it was on all night."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "放心吧，我一定把灯和空调都关好。",
+          "pinyin": "Fàng xīn ba, wǒ yídìng bǎ dēng hé kōngtiáo dōu guānhǎo.",
+          "english": "Don't worry, I'll make sure the lights and the air conditioner are off."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_11_huiyi",
+          "hanzi": "会议",
+          "pinyin": "huìyì",
+          "pos": "n.",
+          "english": "meeting, conference"
+        },
+        {
+          "id": "hsk3_11_jieshu",
+          "hanzi": "结束",
+          "pinyin": "jiéshù",
+          "pos": "v.",
+          "english": "to end, to finish"
+        },
+        {
+          "id": "hsk3_11_wangji",
+          "hanzi": "忘记",
+          "pinyin": "wàngjì",
+          "pos": "v.",
+          "english": "to forget"
+        },
+        {
+          "id": "hsk3_11_deng",
+          "hanzi": "灯",
+          "pinyin": "dēng",
+          "pos": "n.",
+          "english": "light, lamp"
+        },
+        {
+          "id": "hsk3_11_guan",
+          "hanzi": "关",
+          "pinyin": "guān",
+          "pos": "v.",
+          "english": "to turn off, to close"
+        },
+        {
+          "id": "hsk3_11_kongtiao",
+          "hanzi": "空调",
+          "pinyin": "kōngtiáo",
+          "pos": "n.",
+          "english": "air conditioner"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_11_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "在饭店",
+        "english": "At the restaurant"
+      },
+      "audioRef": "11-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "马克，你是坐地铁来的吗？",
+          "pinyin": "Mǎkè, nǐ shì zuò dìtiě lái de ma?",
+          "english": "Mark, did you come by subway?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "对，坐地铁比坐出租车快多了，二十分钟左右就到了。",
+          "pinyin": "Duì, zuò dìtiě bǐ zuò chūzūchē kuài duō le, èrshí fēnzhōng zuǒyòu jiù dào le.",
+          "english": "Yes. The subway is much faster than a taxi — I got here in about twenty minutes."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我们先喝点儿什么？",
+          "pinyin": "Wǒmen xiān hē diǎnr shénme?",
+          "english": "What shall we have to drink first?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "来两瓶啤酒吧。服务员，请给我们两双筷子。",
+          "pinyin": "Lái liǎng píng píjiǔ ba. Fúwùyuán, qǐng gěi wǒmen liǎng shuāng kuàizi.",
+          "english": "Let's have two bottles of beer. Excuse me, could we have two pairs of chopsticks, please?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这个鱼很好吃，你吃一口。",
+          "pinyin": "Zhège yú hěn hǎochī, nǐ chī yì kǒu.",
+          "english": "This fish is delicious — have a bite."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "真好吃！服务员，请把这些空瓶子拿走吧。",
+          "pinyin": "Zhēn hǎochī! Fúwùyuán, qǐng bǎ zhèxiē kōng píngzi názǒu ba.",
+          "english": "It really is! Excuse me, could you take these empty bottles away, please?"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_11_ditie",
+          "hanzi": "地铁",
+          "pinyin": "dìtiě",
+          "pos": "n.",
+          "english": "subway"
+        },
+        {
+          "id": "hsk3_11_pijiu",
+          "hanzi": "啤酒",
+          "pinyin": "píjiǔ",
+          "pos": "n.",
+          "english": "beer"
+        },
+        {
+          "id": "hsk3_11_shuang",
+          "hanzi": "双",
+          "pinyin": "shuāng",
+          "pos": "m.",
+          "english": "pair"
+        },
+        {
+          "id": "hsk3_11_kuaizi",
+          "hanzi": "筷子",
+          "pinyin": "kuàizi",
+          "pos": "n.",
+          "english": "chopsticks"
+        },
+        {
+          "id": "hsk3_11_kou",
+          "hanzi": "口",
+          "pinyin": "kǒu",
+          "pos": "m.",
+          "english": "mouthful"
+        },
+        {
+          "id": "hsk3_11_pingzi",
+          "hanzi": "瓶子",
+          "pinyin": "píngzi",
+          "pos": "n.",
+          "english": "bottle"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_11_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "刘老师的好习惯",
+        "english": "Teacher Liu's good habits"
+      },
+      "audioRef": "11-4",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "刘老师有很多好习惯。",
+          "pinyin": "Liú lǎoshī yǒu hěn duō hǎo xíguàn.",
+          "english": "Teacher Liu has a lot of good habits."
+        },
+        {
+          "speaker": "",
+          "hanzi": "她每天早上六点半左右起床，先去公园跑步，再回家吃早饭。",
+          "pinyin": "Tā měi tiān zǎoshang liù diǎn bàn zuǒyòu qǐ chuáng, xiān qù gōngyuán pǎo bù, zài huí jiā chī zǎofàn.",
+          "english": "Every morning she gets up at about half past six, goes for a run in the park first, then comes home for breakfast."
+        },
+        {
+          "speaker": "",
+          "hanzi": "到了学校，她先看电子邮件，再在笔记本上写好今天要做的事情。",
+          "pinyin": "Dàole xuéxiào, tā xiān kàn diànzǐ yóujiàn, zài zài bǐjìběn shang xiěhǎo jīntiān yào zuò de shìqing.",
+          "english": "When she gets to school, she checks her email first, then writes down in her notebook what she has to do that day."
+        },
+        {
+          "speaker": "",
+          "hanzi": "她说：\"写好了，就不会忘记。\"",
+          "pinyin": "Tā shuō: \"Xiěhǎo le, jiù bú huì wàngjì.\"",
+          "english": "She says: \"Once it's written down, you won't forget it.\""
+        },
+        {
+          "speaker": "",
+          "hanzi": "下班以前，她总是把桌子上的东西放好，把灯和空调关了，再离开办公室。",
+          "pinyin": "Xià bān yǐqián, tā zǒngshì bǎ zhuōzi shang de dōngxi fànghǎo, bǎ dēng hé kōngtiáo guān le, zài líkāi bàngōngshì.",
+          "english": "Before she finishes work, she always tidies her desk and turns off the lights and the air conditioner before leaving the office."
+        },
+        {
+          "speaker": "",
+          "hanzi": "以前我没有这些习惯，常常找不到东西。现在我也想跟她一样，做一个有好习惯的人。",
+          "pinyin": "Yǐqián wǒ méiyǒu zhèxiē xíguàn, chángcháng zhǎo bu dào dōngxi. Xiànzài wǒ yě xiǎng gēn tā yíyàng, zuò yí ge yǒu hǎo xíguàn de rén.",
+          "english": "I used to have none of these habits and was always losing things. Now I want to be like her — someone with good habits."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_11_dianziyoujian",
+          "hanzi": "电子邮件",
+          "pinyin": "diànzǐ yóujiàn",
+          "pos": "n.",
+          "english": "e-mail"
+        },
+        {
+          "id": "hsk3_11_bijiben",
+          "hanzi": "笔记本",
+          "pinyin": "bǐjìběn",
+          "pos": "n.",
+          "english": "notebook, laptop (also 笔记本电脑)"
+        },
+        {
+          "id": "hsk3_11_xiguan",
+          "hanzi": "习惯",
+          "pinyin": "xíguàn",
+          "pos": "v./n.",
+          "english": "to be used to; habit"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_11_pn_liulaoshi",
+          "hanzi": "刘老师",
+          "pinyin": "Liú lǎoshī",
+          "english": "Teacher Liu"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk3_11_g_ba_1",
+      "number": 1,
+      "title": {
+        "hanzi": "\"把\"字句1：A把B＋V＋……",
+        "english": "The 把 Sentence 1: A 把 B + Verb + …"
+      },
+      "explanation": {
+        "hanzi": "\"把\"字句表示A对确定的B做了什么，B有了什么结果或者变化。B是说话人和听话人都知道的东西。动词后面要有别的成分，比如\"了、一下\"或者补语。\"没、别、不\"和\"能、要、想\"等放在\"把\"的前面。",
+        "english": "A 把 sentence moves the object in front of the verb to say what A does to B and how B ends up: 请把空调关了 \"please turn the air conditioner off\". B must be something definite that both speakers know about — this book, the light, those bottles. The verb can't stand alone at the end: it needs something after it, such as 了, 一下, or a result word like 好 / 完 / 走 (我把作业做完了；请把这些瓶子拿走). Negatives (没, 别, 不) and words like 能, 要, 想 go before 把, not before the verb: 别忘记把灯关了；你能把这两本书还了吗？ After 没, drop the 了: 他没把空调关好."
+      },
+      "examples": [
+        {
+          "hanzi": "请把空调关了。",
+          "pinyin": "Qǐng bǎ kōngtiáo guān le.",
+          "english": "Please turn off the air conditioner."
+        },
+        {
+          "hanzi": "我已经把作业做完了。",
+          "pinyin": "Wǒ yǐjīng bǎ zuòyè zuòwán le.",
+          "english": "I've already finished my homework."
+        },
+        {
+          "hanzi": "你把这个题再看一下。",
+          "pinyin": "Nǐ bǎ zhège tí zài kàn yíxià.",
+          "english": "Have another look at this question."
+        },
+        {
+          "hanzi": "别忘记把灯关了。",
+          "pinyin": "Bié wàngjì bǎ dēng guān le.",
+          "english": "Don't forget to turn off the light."
+        },
+        {
+          "hanzi": "他没把空调关好。",
+          "pinyin": "Tā méi bǎ kōngtiáo guānhǎo.",
+          "english": "He didn't turn the air conditioner off properly."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "A",
+          "(没 / 别 / 能……)",
+          "把",
+          "B",
+          "V",
+          "其他 Other"
+        ],
+        "rows": [
+          [
+            "我",
+            "",
+            "把",
+            "作业",
+            "做",
+            "完了"
+          ],
+          [
+            "你",
+            "能",
+            "把",
+            "这两本书",
+            "还",
+            "了吗"
+          ],
+          [
+            "你",
+            "别",
+            "把",
+            "词典",
+            "忘",
+            "了"
+          ],
+          [
+            "他",
+            "没",
+            "把",
+            "空调",
+            "关",
+            "好"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_11_g_zuoyou",
+      "number": 2,
+      "title": {
+        "hanzi": "概数的表达2：左右",
+        "english": "Approximate Numbers 2: 左右 \"About\""
+      },
+      "explanation": {
+        "hanzi": "\"左右\"放在数量词的后面，表示比这个数目多一点儿或者少一点儿。",
+        "english": "左右 after a number phrase means \"about, more or less\": 一个小时左右 \"about an hour\", 五点左右 \"around five o'clock\", 三十岁左右 \"about thirty years old\". Unlike English \"about\", it comes after the whole number + measure word (+ noun) phrase. Don't combine it with the neighbouring-number pattern from lesson 10 or with 几: say 三四个 or 三个左右, not 三四个左右."
+      },
+      "examples": [
+        {
+          "hanzi": "我一个小时左右就回来。",
+          "pinyin": "Wǒ yí ge xiǎoshí zuǒyòu jiù huílai.",
+          "english": "I'll be back in about an hour."
+        },
+        {
+          "hanzi": "会议五点左右结束。",
+          "pinyin": "Huìyì wǔ diǎn zuǒyòu jiéshù.",
+          "english": "The meeting finishes around five."
+        },
+        {
+          "hanzi": "坐地铁去机场要四十分钟左右。",
+          "pinyin": "Zuò dìtiě qù jīchǎng yào sìshí fēnzhōng zuǒyòu.",
+          "english": "It takes about forty minutes to the airport by subway."
+        },
+        {
+          "hanzi": "他哥哥三十岁左右。",
+          "pinyin": "Tā gēge sānshí suì zuǒyòu.",
+          "english": "His older brother is about thirty."
+        },
+        {
+          "hanzi": "这本词典一百块左右。",
+          "pinyin": "Zhè běn cídiǎn yìbǎi kuài zuǒyòu.",
+          "english": "This dictionary costs about a hundred yuan."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "数词 Number",
+          "量词 Measure",
+          "(名词 Noun)",
+          "左右"
+        ],
+        "rows": [
+          [
+            "一",
+            "个",
+            "小时",
+            "左右"
+          ],
+          [
+            "五",
+            "点",
+            "",
+            "左右"
+          ],
+          [
+            "三十",
+            "岁",
+            "",
+            "左右"
+          ],
+          [
+            "一百",
+            "块",
+            "钱",
+            "左右"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each. Then take turns reading the short text about Teacher Liu."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据你的情况回答问题。",
+        "english": "Answer the questions about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你常常去图书馆吗？你借过什么书？",
+          "pinyin": "Nǐ chángcháng qù túshūguǎn ma? Nǐ jièguo shénme shū?",
+          "english": "Do you often go to the library? What books have you borrowed?"
+        },
+        {
+          "hanzi": "你家附近有地铁吗？",
+          "pinyin": "Nǐ jiā fùjìn yǒu dìtiě ma?",
+          "english": "Is there a subway station near your home?"
+        },
+        {
+          "hanzi": "出门以前，你会把什么关了？",
+          "pinyin": "Chū mén yǐqián, nǐ huì bǎ shénme guān le?",
+          "english": "What do you turn off before you leave home?"
+        },
+        {
+          "hanzi": "你每天看电子邮件吗？一天看几次？",
+          "pinyin": "Nǐ měi tiān kàn diànzǐ yóujiàn ma? Yì tiān kàn jǐ cì?",
+          "english": "Do you check your email every day? How many times a day?"
+        },
+        {
+          "hanzi": "你有什么好习惯？",
+          "pinyin": "Nǐ yǒu shénme hǎo xíguàn?",
+          "english": "What good habits do you have?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"借、还、忘记、结束、习惯、双\"填空。",
+        "english": "Fill in the blanks with 借, 还, 忘记, 结束, 习惯 or 双."
+      },
+      "items": [
+        {
+          "hanzi": "我没有词典，能____你的用一下吗？",
+          "english": "I don't have a dictionary. Can I borrow yours for a moment?",
+          "blank": "借"
+        },
+        {
+          "hanzi": "这本书我看完了，明天去图书馆____。",
+          "english": "I've finished this book; I'll return it to the library tomorrow.",
+          "blank": "还"
+        },
+        {
+          "hanzi": "出门以前，别____关空调。",
+          "english": "Don't forget to turn off the air conditioner before you go out.",
+          "blank": "忘记"
+        },
+        {
+          "hanzi": "会议三点开始，五点左右____。",
+          "english": "The meeting starts at three and finishes around five.",
+          "blank": "结束"
+        },
+        {
+          "hanzi": "来中国一年了，我已经____用筷子吃饭了。",
+          "english": "I've been in China for a year, and I'm used to eating with chopsticks now.",
+          "blank": "习惯"
+        },
+        {
+          "hanzi": "服务员，请给我们三____筷子。",
+          "english": "Excuse me, could we have three pairs of chopsticks, please?",
+          "blank": "双"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "你什么时候回来？ — 一个小时左右。",
+          "pinyin": "Nǐ shénme shíhou huílai? — Yí ge xiǎoshí zuǒyòu.",
+          "english": "When will you be back? — In about an hour."
+        },
+        {
+          "hanzi": "空调关了吗？ — 关了，我已经把空调关了。",
+          "pinyin": "Kōngtiáo guān le ma? — Guān le, wǒ yǐjīng bǎ kōngtiáo guān le.",
+          "english": "Is the air conditioner off? — Yes, I've already turned it off."
+        },
+        {
+          "hanzi": "你们喝什么？ — 来两瓶啤酒吧。",
+          "pinyin": "Nǐmen hē shénme? — Lái liǎng píng píjiǔ ba.",
+          "english": "What would you like to drink? — Two bottles of beer, please."
+        },
+        {
+          "hanzi": "作业做完了吗？ — 还没有，我想先吃饭。",
+          "pinyin": "Zuòyè zuòwán le ma? — Hái méiyǒu, wǒ xiǎng xiān chī fàn.",
+          "english": "Have you finished your homework? — Not yet, I want to eat first."
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk3_11_c_kou",
+        "hanzi": "口",
+        "pinyin": "kǒu",
+        "meaning": "mouth; mouthful",
+        "etymology": "An open mouth, drawn round and later squared off. As a measure word it counts mouthfuls (吃一口 \"have a bite\") and people in a family (我家有四口人). On the left of a character it often marks speaking or sounds: 吗, 喝, 叫, 唱.",
+        "strokeCount": 3
+      },
+      {
+        "id": "hsk3_11_c_men",
+        "hanzi": "门",
+        "pinyin": "mén",
+        "meaning": "door, gate",
+        "etymology": "A pair of swinging doors in a frame, simplified from the older form 門. It appears in 出门 (to go out) and 关门 (to close the door), and gives its shape and often its sound to 们, 问 and 间.",
+        "strokeCount": 3
+      },
+      {
+        "id": "hsk3_11_c_zhu",
+        "hanzi": "竹",
+        "pinyin": "zhú",
+        "meaning": "bamboo",
+        "etymology": "Two stalks of bamboo with drooping leaves. On top of a character it is squeezed into ⺮, the bamboo radical: 筷 (chopsticks, once made of bamboo) and 笔 (pen — writing brushes had bamboo handles).",
+        "strokeCount": 6
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "⺮",
+        "pinyin": "zhú zì tóu",
+        "english": "bamboo (on top; things once made of bamboo, writing)",
+        "examples": [
+          "筷 kuài (筷子 chopsticks)",
+          "笔 bǐ (pen)",
+          "等 děng (to wait)",
+          "第 dì (prefix for ordinal numbers)"
+        ]
+      },
+      {
+        "hanzi": "钅",
+        "pinyin": "jīn zì páng",
+        "english": "metal (on the left; related to metals and money)",
+        "examples": [
+          "铁 tiě (iron; 地铁 subway)",
+          "钱 qián (money)",
+          "银 yín (silver; 银行 bank)",
+          "铅 qiān (lead; 铅笔 pencil)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，说说你们每天的习惯。",
+      "english": "In pairs, talk about your everyday habits."
+    },
+    "activities": [
+      "Before you leave: write a checklist for leaving home or the classroom with 把 sentences (把灯关了、把空调关了、把门关好), then check your partner's list and ask 你把……关了吗？",
+      "At the library: one partner borrows and returns books (我想借一本词典；我来还书). The librarian asks when they'll bring them back, and the borrower answers with 左右.",
+      "About how long?: ask each other how long everyday things take and answer with 左右 (你坐地铁要坐多长时间？——四十分钟左右。).",
+      "My habits: like the text about Teacher Liu, write five sentences about your own good and bad habits and read them to the group. The group says which habit they'd like to copy."
+    ]
+  },
+  "saying": {
+    "hanzi": "习惯成自然",
+    "pinyin": "Xíguàn chéng zìrán",
+    "english": "Habit becomes second nature.",
+    "meaning": "Anything you do every day for long enough stops feeling like an effort and becomes part of you. People say it to encourage someone building a new routine — getting up early, practising characters, eating with chopsticks — and also as a gentle warning: bad habits become natural just as easily as good ones, so it's worth choosing which ones you repeat."
+  }
+}

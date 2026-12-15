@@ -1,0 +1,728 @@
+{
+  "id": "hsk3-12",
+  "level": 3,
+  "number": 12,
+  "title": {
+    "hanzi": "护照放在哪儿了",
+    "pinyin": "Hùzhào fàng zài nǎr le",
+    "english": "Where did I put my passport?"
+  },
+  "theme": "Travel",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "一本护照",
+        "pinyin": "yì běn hùzhào",
+        "english": "a passport"
+      },
+      {
+        "hanzi": "一个行李箱",
+        "pinyin": "yí ge xínglixiāng",
+        "english": "a suitcase"
+      },
+      {
+        "hanzi": "出租车司机",
+        "pinyin": "chūzūchē sījī",
+        "english": "a taxi driver"
+      },
+      {
+        "hanzi": "飞机起飞了",
+        "pinyin": "fēijī qǐfēi le",
+        "english": "the plane has taken off"
+      },
+      {
+        "hanzi": "在黑板上画画儿",
+        "pinyin": "zài hēibǎn shang huà huàr",
+        "english": "to draw on the blackboard"
+      },
+      {
+        "hanzi": "太阳",
+        "pinyin": "tàiyáng",
+        "english": "the sun"
+      },
+      {
+        "hanzi": "别生气",
+        "pinyin": "bié shēng qì",
+        "english": "don't be angry"
+      },
+      {
+        "hanzi": "教汉语",
+        "pinyin": "jiāo Hànyǔ",
+        "english": "to teach Chinese"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "在宾馆",
+        "english": "At the hotel"
+      },
+      "audioRef": "12-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，你准备好了吗？出租车八点就到。",
+          "pinyin": "Ānnà, nǐ zhǔnbèi hǎo le ma? Chūzūchē bā diǎn jiù dào.",
+          "english": "Anna, are you ready? The taxi will be here at eight."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "等一下，我的护照呢？我记得把它放在包里了。",
+          "pinyin": "Děng yíxià, wǒ de hùzhào ne? Wǒ jìde bǎ tā fàng zài bāo li le.",
+          "english": "Hang on, where's my passport? I'm sure I put it in my bag."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你再找找。是不是放进行李箱里了？",
+          "pinyin": "Nǐ zài zhǎozhao. Shì bu shì fàng jìn xínglixiāng li le?",
+          "english": "Look again. Did you put it in the suitcase?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "也不在……啊，我发现它了！在桌子上，电脑旁边。",
+          "pinyin": "Yě bú zài…… À, wǒ fāxiàn tā le! Zài zhuōzi shang, diànnǎo pángbiān.",
+          "english": "It's not there either… Oh, I've spotted it! On the table, next to the computer."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你总是忘记自己把东西放在哪儿了。以后你把重要的东西放在我这儿吧。",
+          "pinyin": "Nǐ zǒngshì wàngjì zìjǐ bǎ dōngxi fàng zài nǎr le. Yǐhòu nǐ bǎ zhòngyào de dōngxi fàng zài wǒ zhèr ba.",
+          "english": "You always forget where you've put your things. From now on, leave the important things with me."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好吧，马克，我把护照给你。快走吧，车已经到了！",
+          "pinyin": "Hǎo ba, Mǎkè, wǒ bǎ hùzhào gěi nǐ. Kuài zǒu ba, chē yǐjīng dào le!",
+          "english": "All right, Mark, I'll give you my passport. Let's go, the car's already here!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_12_huzhao",
+          "hanzi": "护照",
+          "pinyin": "hùzhào",
+          "pos": "n.",
+          "english": "passport"
+        },
+        {
+          "id": "hsk3_12_bao",
+          "hanzi": "包",
+          "pinyin": "bāo",
+          "pos": "n.",
+          "english": "bag, sack"
+        },
+        {
+          "id": "hsk3_12_xinglixiang",
+          "hanzi": "行李箱",
+          "pinyin": "xínglixiāng",
+          "pos": "n.",
+          "english": "suitcase"
+        },
+        {
+          "id": "hsk3_12_faxian",
+          "hanzi": "发现",
+          "pinyin": "fāxiàn",
+          "pos": "v.",
+          "english": "to discover, to find"
+        },
+        {
+          "id": "hsk3_12_ziji",
+          "hanzi": "自己",
+          "pinyin": "zìjǐ",
+          "pos": "pron.",
+          "english": "oneself"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_12_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        },
+        {
+          "id": "hsk3_12_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "去机场",
+        "english": "To the airport"
+      },
+      "audioRef": "12-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "您好，去机场。我们的飞机十点起飞，九点能到吗？",
+          "pinyin": "Nín hǎo, qù jīchǎng. Wǒmen de fēijī shí diǎn qǐfēi, jiǔ diǎn néng dào ma?",
+          "english": "Hello, the airport, please. Our plane takes off at ten. Can we be there by nine?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "现在路上车很多，需要一个多小时。",
+          "pinyin": "Xiànzài lù shang chē hěn duō, xūyào yí ge duō xiǎoshí.",
+          "english": "There's a lot of traffic right now. It'll take over an hour."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "一个多小时？那我们九点半才能到！",
+          "pinyin": "Yí ge duō xiǎoshí? Nà wǒmen jiǔ diǎn bàn cái néng dào!",
+          "english": "Over an hour? Then we won't get there until half past nine!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "别着急，我知道一条近路，九点就能到。",
+          "pinyin": "Bié zháojí, wǒ zhīdào yì tiáo jìn lù, jiǔ diǎn jiù néng dào.",
+          "english": "Don't worry, I know a shortcut. We can be there by nine."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "太好了！刚才我朋友找护照找了很长时间，我都有点儿生气了。",
+          "pinyin": "Tài hǎo le! Gāngcái wǒ péngyou zhǎo hùzhào zhǎole hěn cháng shíjiān, wǒ dōu yǒudiǎnr shēng qì le.",
+          "english": "Great! Just now my friend spent ages looking for her passport — I was getting a bit annoyed."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "别生气，出门在外，谁都会忘东西。",
+          "pinyin": "Bié shēng qì, chū mén zài wài, shéi dōu huì wàng dōngxi.",
+          "english": "Don't be cross. When you're away from home, everyone forgets things."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "您说得对。您真是一个好司机！",
+          "pinyin": "Nín shuō de duì. Nín zhēn shì yí ge hǎo sījī!",
+          "english": "You're right. You really are a great driver!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_12_qifei",
+          "hanzi": "起飞",
+          "pinyin": "qǐfēi",
+          "pos": "v.",
+          "english": "(of a plane) to take off"
+        },
+        {
+          "id": "hsk3_12_xuyao",
+          "hanzi": "需要",
+          "pinyin": "xūyào",
+          "pos": "v.",
+          "english": "to need; to take (time)"
+        },
+        {
+          "id": "hsk3_12_shengqi",
+          "hanzi": "生气",
+          "pinyin": "shēng qì",
+          "pos": "v.",
+          "english": "to get angry"
+        },
+        {
+          "id": "hsk3_12_siji",
+          "hanzi": "司机",
+          "pinyin": "sījī",
+          "pos": "n.",
+          "english": "driver"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "教孩子画画儿",
+        "english": "Teaching children to draw"
+      },
+      "audioRef": "12-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "小美，这个周末你还去那个学校吗？",
+          "pinyin": "Xiǎoměi, zhège zhōumò nǐ hái qù nàge xuéxiào ma?",
+          "english": "Xiaomei, are you going to that school again this weekend?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "去啊。我每个星期六都教孩子们画画儿。",
+          "pinyin": "Qù a. Wǒ měi ge xīngqīliù dōu jiāo háizimen huà huàr.",
+          "english": "Sure. I teach the children drawing every Saturday."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你是怎么教的？",
+          "pinyin": "Nǐ shì zěnme jiāo de?",
+          "english": "How do you teach them?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我先把画儿画在黑板上，孩子们再跟着我画。",
+          "pinyin": "Wǒ xiān bǎ huàr huà zài hēibǎn shang, háizimen zài gēnzhe wǒ huà.",
+          "english": "First I draw the picture on the blackboard, then the children copy me."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "他们画得怎么样？",
+          "pinyin": "Tāmen huà de zěnmeyàng?",
+          "english": "How well do they draw?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "有的孩子画了一个小时才画完，有的十分钟就画好了。",
+          "pinyin": "Yǒude háizi huàle yí ge xiǎoshí cái huàwán, yǒude shí fēnzhōng jiù huàhǎo le.",
+          "english": "Some children take a whole hour to finish; others are done in ten minutes."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那你一定很忙吧？",
+          "pinyin": "Nà nǐ yídìng hěn máng ba?",
+          "english": "You must be really busy, then."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是啊，不过很有意思。上次一个孩子把他的画儿送给我了，我把它放在我的房间里了。",
+          "pinyin": "Shì a, búguò hěn yǒu yìsi. Shàng cì yí ge háizi bǎ tā de huàr sòng gěi wǒ le, wǒ bǎ tā fàng zài wǒ de fángjiān li le.",
+          "english": "Yes, but it's a lot of fun. Last time a child gave me his drawing, and I put it up in my room."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_12_jiao",
+          "hanzi": "教",
+          "pinyin": "jiāo",
+          "pos": "v.",
+          "english": "to teach"
+        },
+        {
+          "id": "hsk3_12_hua",
+          "hanzi": "画",
+          "pinyin": "huà",
+          "pos": "v./n.",
+          "english": "to draw, to paint; drawing, painting"
+        },
+        {
+          "id": "hsk3_12_heiban",
+          "hanzi": "黑板",
+          "pinyin": "hēibǎn",
+          "pos": "n.",
+          "english": "blackboard"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_12_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "马克的日记",
+        "english": "Mark's diary"
+      },
+      "audioRef": "12-4",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "今天是我和安娜旅游的最后一天。",
+          "pinyin": "Jīntiān shì wǒ hé Ānnà lǚyóu de zuìhòu yì tiān.",
+          "english": "Today was the last day of Anna's and my trip."
+        },
+        {
+          "speaker": "",
+          "hanzi": "早上安娜找了半天护照，最后才发现它在桌子上。",
+          "pinyin": "Zǎoshang Ānnà zhǎole bàntiān hùzhào, zuìhòu cái fāxiàn tā zài zhuōzi shang.",
+          "english": "In the morning Anna spent ages looking for her passport, and only in the end did she find it on the table."
+        },
+        {
+          "speaker": "",
+          "hanzi": "我们八点半才离开宾馆，还好司机知道一条近路，九点就到机场了。",
+          "pinyin": "Wǒmen bā diǎn bàn cái líkāi bīnguǎn, háihǎo sījī zhīdào yì tiáo jìn lù, jiǔ diǎn jiù dào jīchǎng le.",
+          "english": "We didn't leave the hotel until half past eight, but luckily the driver knew a shortcut and we were at the airport by nine."
+        },
+        {
+          "speaker": "",
+          "hanzi": "飞机飞了八个多小时。下午，我看见太阳慢慢地往西边下去了，非常漂亮。",
+          "pinyin": "Fēijī fēile bā ge duō xiǎoshí. Xiàwǔ, wǒ kànjiàn tàiyáng mànmàn de wǎng xībian xiàqu le, fēicháng piàoliang.",
+          "english": "The flight took over eight hours. In the afternoon I watched the sun slowly go down in the west. It was beautiful."
+        },
+        {
+          "speaker": "",
+          "hanzi": "这次旅游我明白了一件事：重要的东西要放在一个地方，这样用的时候就容易找到了。",
+          "pinyin": "Zhè cì lǚyóu wǒ míngbaile yí jiàn shì: zhòngyào de dōngxi yào fàng zài yí ge dìfang, zhèyàng yòng de shíhou jiù róngyì zhǎodào le.",
+          "english": "This trip taught me one thing: keep important things in one place, and they're easy to find when you need them."
+        },
+        {
+          "speaker": "",
+          "hanzi": "下次旅游，我要把两个人的护照都放在我自己的包里。",
+          "pinyin": "Xià cì lǚyóu, wǒ yào bǎ liǎng ge rén de hùzhào dōu fàng zài wǒ zìjǐ de bāo li.",
+          "english": "Next trip, I'm putting both our passports in my own bag."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_12_taiyang",
+          "hanzi": "太阳",
+          "pinyin": "tàiyáng",
+          "pos": "n.",
+          "english": "sun"
+        },
+        {
+          "id": "hsk3_12_xi",
+          "hanzi": "西",
+          "pinyin": "xī",
+          "pos": "n.",
+          "english": "west"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk3_12_g_cai_jiu",
+      "number": 1,
+      "title": {
+        "hanzi": "\"才\"和\"就\"",
+        "english": "Later or Sooner Than Expected: 才 vs 就"
+      },
+      "explanation": {
+        "hanzi": "\"就\"和\"才\"都放在动词前面。\"就\"表示说话人觉得时间早、时间短或者事情容易；\"才\"表示说话人觉得时间晚、时间长或者事情不容易。用\"就\"的句子后面常常有\"了\"，用\"才\"的句子后面一般不用\"了\"。",
+        "english": "Both 就 and 才 go before the verb and show how the speaker feels about a time or an amount. 就 means \"already, as early as, as quickly as\": sooner, shorter or easier than expected (他六点半就来了 \"he came at 6:30 — early!\"). 才 means \"not until, only then\": later, longer or harder than expected (他七点半才来 \"he didn't come until 7:30\"). The time or amount comes before 就 / 才. A 就 sentence often ends in 了; a 才 sentence about the past usually doesn't."
+      },
+      "examples": [
+        {
+          "hanzi": "电影七点开始，他六点半就来了。",
+          "pinyin": "Diànyǐng qī diǎn kāishǐ, tā liù diǎn bàn jiù lái le.",
+          "english": "The film started at seven, and he was there by half past six."
+        },
+        {
+          "hanzi": "电影七点开始，他七点半才来。",
+          "pinyin": "Diànyǐng qī diǎn kāishǐ, tā qī diǎn bàn cái lái.",
+          "english": "The film started at seven, and he didn't turn up until half past seven."
+        },
+        {
+          "hanzi": "这本书很有意思，我两天就看完了。",
+          "pinyin": "Zhè běn shū hěn yǒu yìsi, wǒ liǎng tiān jiù kànwán le.",
+          "english": "This book was so good that I finished it in just two days."
+        },
+        {
+          "hanzi": "这个题很难，我想了很长时间才明白。",
+          "pinyin": "Zhège tí hěn nán, wǒ xiǎngle hěn cháng shíjiān cái míngbai.",
+          "english": "This question was hard. It took me a long time to understand it."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "时间 / 数量",
+          "就 / 才",
+          "动词 Verb"
+        ],
+        "rows": [
+          [
+            "他",
+            "六点半",
+            "就",
+            "来了"
+          ],
+          [
+            "他",
+            "七点半",
+            "才",
+            "来"
+          ],
+          [
+            "我",
+            "两天",
+            "就",
+            "看完了"
+          ],
+          [
+            "我们",
+            "九点半",
+            "才",
+            "能到"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_12_g_ba_zai_dao_gei",
+      "number": 2,
+      "title": {
+        "hanzi": "\"把\"字句2：A把B＋V＋在/到/给……",
+        "english": "The 把 Sentence 2: A 把 B + Verb + 在 / 到 / 给"
+      },
+      "explanation": {
+        "hanzi": "如果一个动作让人或者东西到了一个地方，或者让东西到了一个人那儿，常常用\"A把B＋动词＋在/到＋地方\"或者\"A把B＋动词＋给＋人\"。B是说话人和听话人都知道的东西。",
+        "english": "Use this 把 pattern when an action puts something somewhere or passes it to someone. A 把 B + verb + 在 / 到 + place: B ends up at that place (把护照放在包里 \"put the passport in the bag\", 把行李箱搬到房间里 \"carry the suitcase into the room\"). A 把 B + verb + 给 + person: B ends up with that person (把画儿送给我 \"give me the drawing\"). B is something specific that both speakers know about. Verbs that fit well: 放, 写, 画, 搬, 带, 送, 借, 还. A negative or 要 goes before 把: 别把杯子放在这儿, 我要把护照放在包里."
+      },
+      "examples": [
+        {
+          "hanzi": "我把护照放在包里了。",
+          "pinyin": "Wǒ bǎ hùzhào fàng zài bāo li le.",
+          "english": "I put my passport in my bag."
+        },
+        {
+          "hanzi": "请把你的名字写在黑板上。",
+          "pinyin": "Qǐng bǎ nǐ de míngzi xiě zài hēibǎn shang.",
+          "english": "Please write your name on the blackboard."
+        },
+        {
+          "hanzi": "司机把我们的行李箱搬到宾馆里了。",
+          "pinyin": "Sījī bǎ wǒmen de xínglixiāng bān dào bīnguǎn li le.",
+          "english": "The driver carried our suitcases into the hotel."
+        },
+        {
+          "hanzi": "我把那本词典借给小美了。",
+          "pinyin": "Wǒ bǎ nà běn cídiǎn jiè gěi Xiǎoměi le.",
+          "english": "I lent that dictionary to Xiaomei."
+        },
+        {
+          "hanzi": "别把杯子放在电脑旁边。",
+          "pinyin": "Bié bǎ bēizi fàng zài diànnǎo pángbiān.",
+          "english": "Don't put the cup next to the computer."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "A",
+          "把",
+          "B",
+          "动词 Verb",
+          "在 / 到 / 给",
+          "地方 / 人"
+        ],
+        "rows": [
+          [
+            "我",
+            "把",
+            "护照",
+            "放",
+            "在",
+            "包里"
+          ],
+          [
+            "司机",
+            "把",
+            "行李箱",
+            "搬",
+            "到",
+            "宾馆里"
+          ],
+          [
+            "孩子",
+            "把",
+            "画儿",
+            "送",
+            "给",
+            "我"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据你的情况回答问题。",
+        "english": "Answer the questions about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你旅游的时候，把护照放在哪儿？",
+          "pinyin": "Nǐ lǚyóu de shíhou, bǎ hùzhào fàng zài nǎr?",
+          "english": "When you travel, where do you keep your passport?"
+        },
+        {
+          "hanzi": "你什么时候会生气？",
+          "pinyin": "Nǐ shénme shíhou huì shēng qì?",
+          "english": "What makes you angry?"
+        },
+        {
+          "hanzi": "你今天早上几点起床？你觉得早吗？",
+          "pinyin": "Nǐ jīntiān zǎoshang jǐ diǎn qǐ chuáng? Nǐ juéde zǎo ma?",
+          "english": "What time did you get up this morning? Do you think that's early?"
+        },
+        {
+          "hanzi": "你会画画儿吗？谁教你的？",
+          "pinyin": "Nǐ huì huà huàr ma? Shéi jiāo nǐ de?",
+          "english": "Can you draw? Who taught you?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"护照、起飞、司机、需要、发现、教、就、才\"填空。",
+        "english": "Fill in the blanks with 护照, 起飞, 司机, 需要, 发现, 教, 就 or 才."
+      },
+      "items": [
+        {
+          "hanzi": "去别的国家旅游，一定要带____。",
+          "english": "When you travel abroad, you must take your passport.",
+          "blank": "护照"
+        },
+        {
+          "hanzi": "飞机三点____，我们一点要到机场。",
+          "english": "The plane takes off at three, so we need to be at the airport by one.",
+          "blank": "起飞"
+        },
+        {
+          "hanzi": "那个出租车____对北京很了解。",
+          "english": "That taxi driver knows Beijing really well.",
+          "blank": "司机"
+        },
+        {
+          "hanzi": "这件事我____一点儿时间想一想。",
+          "english": "I need a bit of time to think this over.",
+          "blank": "需要"
+        },
+        {
+          "hanzi": "我回到家，____钱包不见了。",
+          "english": "When I got home, I discovered my wallet was gone.",
+          "blank": "发现"
+        },
+        {
+          "hanzi": "刘老师在大学____汉语。",
+          "english": "Teacher Liu teaches Chinese at a university.",
+          "blank": "教"
+        },
+        {
+          "hanzi": "电影七点开始，他六点半____来了。",
+          "english": "The film started at seven, and he came as early as half past six.",
+          "blank": "就"
+        },
+        {
+          "hanzi": "我等了一个小时，他____来。",
+          "english": "I waited a whole hour before he finally came.",
+          "blank": "才"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "你的护照呢？ — 我把它放在包里了。",
+          "pinyin": "Nǐ de hùzhào ne? — Wǒ bǎ tā fàng zài bāo li le.",
+          "english": "Where's your passport? — I put it in my bag."
+        },
+        {
+          "hanzi": "飞机几点起飞？ — 十点，我们八点就要到机场。",
+          "pinyin": "Fēijī jǐ diǎn qǐfēi? — Shí diǎn, wǒmen bā diǎn jiù yào dào jīchǎng.",
+          "english": "What time does the plane take off? — At ten, so we have to be at the airport by eight."
+        },
+        {
+          "hanzi": "你怎么现在才来？ — 对不起，路上车太多了。",
+          "pinyin": "Nǐ zěnme xiànzài cái lái? — Duìbuqǐ, lù shang chē tài duō le.",
+          "english": "Why are you only getting here now? — Sorry, the traffic was terrible."
+        },
+        {
+          "hanzi": "这本书送给谁？ — 你把它送给王明吧。",
+          "pinyin": "Zhè běn shū sòng gěi shéi? — Nǐ bǎ tā sòng gěi Wáng Míng ba.",
+          "english": "Who is this book for? — Give it to Wang Ming."
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk3_12_c_zi",
+        "hanzi": "自",
+        "pinyin": "zì",
+        "meaning": "self; from",
+        "etymology": "Originally a picture of a nose, seen from the front. When Chinese people say \"me\" they often point at their own nose, so the sign came to mean \"self\", as in 自己. A new character, 鼻, was later made for \"nose\" with 自 on top.",
+        "strokeCount": 6
+      },
+      {
+        "id": "hsk3_12_c_xi",
+        "hanzi": "西",
+        "pinyin": "xī",
+        "meaning": "west",
+        "etymology": "The oldest form shows a bird's nest. Birds fly back to their nests when the sun goes down in the west, and the sign was borrowed for the word \"west\". It is also the first half of 东西 (thing), literally \"east-west\".",
+        "strokeCount": 6
+      },
+      {
+        "id": "hsk3_12_c_fei",
+        "hanzi": "飞",
+        "pinyin": "fēi",
+        "meaning": "to fly",
+        "etymology": "Simplified from 飛, a bird with its wings spread wide. The modern form keeps just one sweeping wing and two feathers. You see it in 飞机 (plane, \"flying machine\") and 起飞 (to take off).",
+        "strokeCount": 3
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "木",
+        "pinyin": "mù zì páng",
+        "english": "wood, tree (related to things made of wood)",
+        "examples": [
+          "板 bǎn (board; 黑板 blackboard)",
+          "机 jī (machine; 司机 driver)",
+          "树 shù (tree)",
+          "椅 yǐ (chair)",
+          "校 xiào (school)"
+        ]
+      },
+      {
+        "hanzi": "宀",
+        "pinyin": "bǎo gài tóu",
+        "english": "roof (related to houses and rooms)",
+        "examples": [
+          "家 jiā (home)",
+          "室 shì (room)",
+          "宾 bīn (guest; 宾馆 hotel)",
+          "字 zì (character)",
+          "安 ān (safe, calm)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，说说旅游和找东西。",
+      "english": "In pairs, talk about travelling and looking for lost things."
+    },
+    "activities": [
+      "Where did I put it?: one partner \"hides\" five things around a drawing of a room. The other asks 我的护照呢？ and the first answers with 我把它放在……了 until everything is found.",
+      "Early or late?: write your timetable for yesterday. Your partner reacts to each time with 就 or 才 (你六点就起床了！/ 你十一点才睡觉？).",
+      "Taxi to the airport: one partner is a driver, the other a passenger with a plane to catch. Talk about the time (起飞, 需要, 才能到, 就能到) and keep calm (别生气).",
+      "Packing list: plan a trip together. Decide what to take and where to pack it (把……放在行李箱里 / 包里), and who carries what (把……给我)."
+    ]
+  },
+  "saying": {
+    "hanzi": "在家千日好，出门一时难",
+    "pinyin": "Zài jiā qiān rì hǎo, chū mén yì shí nán",
+    "english": "A thousand days at home are easy; a single moment away is hard.",
+    "meaning": "At home everything is where you left it; on the road even simple things go wrong — a lost passport, a late taxi, a strange bed. People say it to comfort a friend whose trip has hit a problem, or to explain why travellers miss home. It is also a reminder to prepare well before setting out, and to be patient with people who are far from home."
+  }
+}

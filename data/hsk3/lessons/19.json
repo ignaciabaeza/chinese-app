@@ -1,0 +1,740 @@
+{
+  "id": "hsk3-19",
+  "level": 3,
+  "number": 19,
+  "title": {
+    "hanzi": "黄河边上",
+    "pinyin": "Huáng Hé biān shang",
+    "english": "On the banks of the Yellow River"
+  },
+  "theme": "Places & Seasons",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "秋天",
+        "pinyin": "qiūtiān",
+        "english": "autumn"
+      },
+      {
+        "hanzi": "坐船",
+        "pinyin": "zuò chuán",
+        "english": "to take a boat"
+      },
+      {
+        "hanzi": "蓝天",
+        "pinyin": "lán tiān",
+        "english": "blue sky"
+      },
+      {
+        "hanzi": "一只小鸟",
+        "pinyin": "yì zhī xiǎo niǎo",
+        "english": "a little bird"
+      },
+      {
+        "hanzi": "骑马",
+        "pinyin": "qí mǎ",
+        "english": "to ride a horse"
+      },
+      {
+        "hanzi": "头发很短",
+        "pinyin": "tóufa hěn duǎn",
+        "english": "the hair is short"
+      },
+      {
+        "hanzi": "耳朵和脸",
+        "pinyin": "ěrduo hé liǎn",
+        "english": "ears and face"
+      },
+      {
+        "hanzi": "哭了",
+        "pinyin": "kū le",
+        "english": "to have cried"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "秋天去哪儿",
+        "english": "Where to go this autumn"
+      },
+      "audioRef": "19-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，秋天快到了，你想去哪儿旅游？",
+          "pinyin": "Ānnà, qiūtiān kuài dào le, nǐ xiǎng qù nǎr lǚyóu?",
+          "english": "Anna, autumn's nearly here. Where would you like to travel?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "小美，我想去看看黄河。听说秋天的黄河特别漂亮。",
+          "pinyin": "Xiǎoměi, wǒ xiǎng qù kànkan Huáng Hé. Tīngshuō qiūtiān de Huáng Hé tèbié piàoliang.",
+          "english": "Xiaomei, I'd like to go and see the Yellow River. I hear it's especially beautiful in autumn."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我叔叔家就在黄河边上。我们可以坐船去，船会经过很多小城市。",
+          "pinyin": "Wǒ shūshu jiā jiù zài Huáng Hé biān shang. Wǒmen kěyǐ zuò chuán qù, chuán huì jīngguò hěn duō xiǎo chéngshì.",
+          "english": "My uncle's home is right on the bank of the Yellow River. We can go by boat — it passes lots of small towns."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "太好了！我从来没坐过那么长时间的船。",
+          "pinyin": "Tài hǎo le! Wǒ cónglái méi zuòguo nàme cháng shíjiān de chuán.",
+          "english": "Brilliant! I've never been on a boat for that long."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "别担心，船上很舒服。我们叫马克和王明也一起去吧。",
+          "pinyin": "Bié dānxīn, chuán shang hěn shūfu. Wǒmen jiào Mǎkè hé Wáng Míng yě yìqǐ qù ba.",
+          "english": "Don't worry, it's comfortable on the boat. Let's get Mark and Wang Ming to come along too."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好啊！大家一起去，一定很有意思。",
+          "pinyin": "Hǎo a! Dàjiā yìqǐ qù, yídìng hěn yǒu yìsi.",
+          "english": "Great! It'll be really fun if we all go together."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_19_qiu",
+          "hanzi": "秋",
+          "pinyin": "qiū",
+          "pos": "n.",
+          "english": "autumn, fall (also 秋天)"
+        },
+        {
+          "id": "hsk3_19_chuan",
+          "hanzi": "船",
+          "pinyin": "chuán",
+          "pos": "n.",
+          "english": "boat, ship"
+        },
+        {
+          "id": "hsk3_19_jingguo",
+          "hanzi": "经过",
+          "pinyin": "jīngguò",
+          "pos": "v.",
+          "english": "to pass by, to go through"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_19_pn_huanghe",
+          "hanzi": "黄河",
+          "pinyin": "Huáng Hé",
+          "english": "the Yellow River"
+        },
+        {
+          "id": "hsk3_19_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        },
+        {
+          "id": "hsk3_19_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        },
+        {
+          "id": "hsk3_19_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        },
+        {
+          "id": "hsk3_19_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "在河边",
+        "english": "By the river"
+      },
+      "audioRef": "19-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "马克，你看，今天的天多蓝啊！",
+          "pinyin": "Mǎkè, nǐ kàn, jīntiān de tiān duō lán a!",
+          "english": "Look, Mark — the sky's so blue today!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是啊！河边那些鸟在做什么？",
+          "pinyin": "Shì a! Hé biān nàxiē niǎo zài zuò shénme?",
+          "english": "It is! What are those birds by the river doing?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "它们张着嘴，在等人给它们吃的呢。",
+          "pinyin": "Tāmen zhāngzhe zuǐ, zài děng rén gěi tāmen chī de ne.",
+          "english": "They've got their beaks open, waiting for people to feed them."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "那边还有几个人在骑马！我们也去骑吧？",
+          "pinyin": "Nàbiān hái yǒu jǐ ge rén zài qí mǎ! Wǒmen yě qù qí ba?",
+          "english": "And there are some people riding horses over there! Shall we have a go too?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好啊。你骑过马吗？",
+          "pinyin": "Hǎo a. Nǐ qíguo mǎ ma?",
+          "english": "Sure. Have you ever ridden a horse?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "没骑过，我有点儿害怕。你得教我。",
+          "pinyin": "Méi qíguo, wǒ yǒudiǎnr hàipà. Nǐ děi jiāo wǒ.",
+          "english": "Never. I'm a bit scared — you'll have to teach me."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "没问题，让我来教你！",
+          "pinyin": "Méi wèntí, ràng wǒ lái jiāo nǐ!",
+          "english": "No problem, let me teach you!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_19_lan",
+          "hanzi": "蓝",
+          "pinyin": "lán",
+          "pos": "adj.",
+          "english": "blue"
+        },
+        {
+          "id": "hsk3_19_niao",
+          "hanzi": "鸟",
+          "pinyin": "niǎo",
+          "pos": "n.",
+          "english": "bird"
+        },
+        {
+          "id": "hsk3_19_zhang",
+          "hanzi": "张",
+          "pinyin": "zhāng",
+          "pos": "v.",
+          "english": "to open, to spread"
+        },
+        {
+          "id": "hsk3_19_ma",
+          "hanzi": "马",
+          "pinyin": "mǎ",
+          "pos": "n.",
+          "english": "horse"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "你没看出来吗",
+        "english": "Didn't you recognise him?"
+      },
+      "audioRef": "19-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "小美，刚才船上那位先生，你认识吗？",
+          "pinyin": "Xiǎoměi, gāngcái chuán shang nà wèi xiānsheng, nǐ rènshi ma?",
+          "english": "Xiaomei, that gentleman on the boat just now — do you know him?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "不认识啊。他是谁？",
+          "pinyin": "Bú rènshi a. Tā shì shéi?",
+          "english": "No. Who is he?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "他是刘老师的爱人！你没看出来吗？",
+          "pinyin": "Tā shì Liú lǎoshī de àiren! Nǐ méi kàn chūlai ma?",
+          "english": "He's Teacher Liu's husband! Didn't you recognise him?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "真的吗？他的头发变短了，脸也比以前黑了，我没认出来。",
+          "pinyin": "Zhēn de ma? Tā de tóufa biàn duǎn le, liǎn yě bǐ yǐqián hēi le, wǒ méi rèn chūlai.",
+          "english": "Really? His hair's shorter and his face is more tanned than before. I didn't recognise him."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我也是先听出来他的声音，才看出来是他。",
+          "pinyin": "Wǒ yě shì xiān tīng chūlai tā de shēngyīn, cái kàn chūlai shì tā.",
+          "english": "Me neither, at first — I recognised his voice first, and only then saw it was him."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "你的耳朵真好！",
+          "pinyin": "Nǐ de ěrduo zhēn hǎo!",
+          "english": "You've got good ears!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_19_wei",
+          "hanzi": "位",
+          "pinyin": "wèi",
+          "pos": "m.",
+          "english": "polite measure word for people"
+        },
+        {
+          "id": "hsk3_19_duan",
+          "hanzi": "短",
+          "pinyin": "duǎn",
+          "pos": "adj.",
+          "english": "short (in length)"
+        },
+        {
+          "id": "hsk3_19_lian",
+          "hanzi": "脸",
+          "pinyin": "liǎn",
+          "pos": "n.",
+          "english": "face"
+        },
+        {
+          "id": "hsk3_19_erduo",
+          "hanzi": "耳朵",
+          "pinyin": "ěrduo",
+          "pos": "n.",
+          "english": "ear"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_19_pn_liulaoshi",
+          "hanzi": "刘老师",
+          "pinyin": "Liú lǎoshī",
+          "english": "Teacher Liu"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "安娜的日记：黄河边上的三天",
+        "english": "Anna's diary: three days by the Yellow River"
+      },
+      "audioRef": "19-4",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "这个秋天，我和朋友们在黄河边上过了三天。",
+          "pinyin": "Zhège qiūtiān, wǒ hé péngyoumen zài Huáng Hé biān shang guòle sān tiān.",
+          "english": "This autumn, my friends and I spent three days on the banks of the Yellow River."
+        },
+        {
+          "speaker": "",
+          "hanzi": "黄河的水是黄色的，所以叫\"黄河\"。天很蓝，河很长，看起来特别美。",
+          "pinyin": "Huáng Hé de shuǐ shì huángsè de, suǒyǐ jiào \"Huáng Hé\". Tiān hěn lán, hé hěn cháng, kàn qǐlai tèbié měi.",
+          "english": "The water of the Yellow River is yellow, which is why it's called the \"Yellow River\". The sky was blue, the river went on and on, and it all looked beautiful."
+        },
+        {
+          "speaker": "",
+          "hanzi": "每天晚上，小美的叔叔都给我们讲关于黄河的故事。",
+          "pinyin": "Měi tiān wǎnshang, Xiǎoměi de shūshu dōu gěi wǒmen jiǎng guānyú Huáng Hé de gùshi.",
+          "english": "Every evening, Xiaomei's uncle told us stories about the Yellow River."
+        },
+        {
+          "speaker": "",
+          "hanzi": "叔叔的小女儿特别喜欢我们。我们走的那天，她哭了，问我们：\"你们明年还来吗？\"",
+          "pinyin": "Shūshu de xiǎo nǚ'ér tèbié xǐhuan wǒmen. Wǒmen zǒu de nà tiān, tā kū le, wèn wǒmen: \"Nǐmen míngnián hái lái ma?\"",
+          "english": "Her uncle's little daughter really liked us. The day we left, she cried and asked, \"Will you come back next year?\""
+        },
+        {
+          "speaker": "",
+          "hanzi": "她的话让我也想哭。我告诉她：\"只要有机会，我们一定再来。\"",
+          "pinyin": "Tā de huà ràng wǒ yě xiǎng kū. Wǒ gàosu tā: \"Zhǐyào yǒu jīhuì, wǒmen yídìng zài lái.\"",
+          "english": "Her words made me want to cry too. I told her, \"Whenever we get the chance, we'll definitely come back.\""
+        },
+        {
+          "speaker": "",
+          "hanzi": "现在想起来，那三天是我在中国过得最快乐的日子。",
+          "pinyin": "Xiànzài xiǎng qǐlai, nà sān tiān shì wǒ zài Zhōngguó guò de zuì kuàilè de rìzi.",
+          "english": "Looking back now, those three days were the happiest I've spent in China."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_19_guo",
+          "hanzi": "过",
+          "pinyin": "guò",
+          "pos": "v.",
+          "english": "to spend (time), to pass"
+        },
+        {
+          "id": "hsk3_19_ku",
+          "hanzi": "哭",
+          "pinyin": "kū",
+          "pos": "v.",
+          "english": "to cry"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk3_19_g_quxiang_yinshen",
+      "number": 1,
+      "title": {
+        "hanzi": "趋向补语的引申义",
+        "english": "Direction Complements with Extended Meanings"
+      },
+      "explanation": {
+        "hanzi": "\"出来、起来、下去\"这些趋向补语，除了表示方向，还有别的意思。\"看出来、听出来、认出来\"表示通过看、听，知道了一个以前不知道的东西；\"想起来\"表示想到了以前忘了的事；\"看起来、听起来\"表示从外面看、听，觉得怎么样；\"笑起来、哭起来\"表示开始；\"说下去、学下去\"表示继续。否定可以用\"没\"，也可以说\"看不出来、想不起来\"。",
+        "english": "Direction complements don't only describe movement. Some have extended, abstract meanings you'll hear every day. 出来 \"out\" = something becomes clear or known: 看出来 \"to make out, to see who/what it is\", 听出来 \"to recognise by ear\", 认出来 \"to recognise\". 起来 \"up\" = (1) to recall: 想起来 \"to remember\"; (2) \"judging by…\": 看起来很好吃 \"it looks tasty\", 听起来 \"it sounds…\"; (3) to start: 笑起来 \"to burst out laughing\". 下去 \"down\" = to keep going: 说下去 \"go on (talking)\". Say 没看出来 \"didn't recognise\", or with 不 in the middle for \"can't\": 看不出来, 想不起来. The object often follows the whole verb: 听出来他的声音, 想不起来他的名字."
+      },
+      "examples": [
+        {
+          "hanzi": "你没看出来吗？他是刘老师的爱人。",
+          "pinyin": "Nǐ méi kàn chūlai ma? Tā shì Liú lǎoshī de àiren.",
+          "english": "Didn't you recognise him? He's Teacher Liu's husband."
+        },
+        {
+          "hanzi": "我听出来了，这是马克的声音。",
+          "pinyin": "Wǒ tīng chūlai le, zhè shì Mǎkè de shēngyīn.",
+          "english": "I can tell — that's Mark's voice."
+        },
+        {
+          "hanzi": "他叫什么名字？我想不起来了。",
+          "pinyin": "Tā jiào shénme míngzi? Wǒ xiǎng bu qǐlái le.",
+          "english": "What's his name? I can't remember."
+        },
+        {
+          "hanzi": "这个蛋糕看起来很好吃。",
+          "pinyin": "Zhège dàngāo kàn qǐlai hěn hǎochī.",
+          "english": "This cake looks delicious."
+        },
+        {
+          "hanzi": "你说得很好，说下去！",
+          "pinyin": "Nǐ shuō de hěn hǎo, shuō xiaqu!",
+          "english": "You're doing well — keep going!"
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "动词 Verb",
+          "补语 Complement",
+          "意思 Meaning",
+          "例子 Example"
+        ],
+        "rows": [
+          [
+            "看 / 听 / 认",
+            "出来",
+            "to recognise, to make out",
+            "我没认出来他"
+          ],
+          [
+            "想",
+            "起来",
+            "to recall",
+            "我想不起来了"
+          ],
+          [
+            "看 / 听",
+            "起来",
+            "it looks / sounds …",
+            "看起来很好吃"
+          ],
+          [
+            "说 / 学",
+            "下去",
+            "to keep on doing",
+            "说下去"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_19_g_shi_jiao_rang",
+      "number": 2,
+      "title": {
+        "hanzi": "\"使\"\"叫\"\"让\"",
+        "english": "Making Someone Do Something: 使, 叫 and 让"
+      },
+      "explanation": {
+        "hanzi": "\"使、叫、让\"都可以用在\"A＋使/叫/让＋B＋动词/形容词\"里，表示A要B做什么，或者A让B有了什么样的感觉。\"叫\"和\"让\"多用在说话里；\"叫\"常常是要别人做一件事，\"让\"还可以表示\"同意别人做\"（让我想一想）。\"使\"多用在书面上，后面常常是形容词或者心情，不太用来要别人做一件事。",
+        "english": "All three fit the pattern A + 使/叫/让 + B + verb/adjective: \"A makes B do / feel something\". 叫 and 让 are everyday spoken words. 叫 is typical for telling someone to do something: 妈妈叫我回家 \"Mom told me to come home\". 让 can do that too, but it also means \"let, allow\" — 让我想一想 \"let me think\" — and it often describes how something makes you feel: 她的话让我很高兴 \"what she said made me happy\". 使 is the formal, written one: it mostly comes before a feeling or a state (使人高兴 \"makes people happy\") rather than a request to do something. You'll meet it in reading; in conversation use 叫 or 让."
+      },
+      "examples": [
+        {
+          "hanzi": "妈妈叫我早点儿回家。",
+          "pinyin": "Māma jiào wǒ zǎo diǎnr huí jiā.",
+          "english": "Mom told me to come home a bit early."
+        },
+        {
+          "hanzi": "老师让我们每天写二十个汉字。",
+          "pinyin": "Lǎoshī ràng wǒmen měi tiān xiě èrshí ge Hànzì.",
+          "english": "The teacher has us write twenty characters every day."
+        },
+        {
+          "hanzi": "让我想一想。",
+          "pinyin": "Ràng wǒ xiǎng yi xiǎng.",
+          "english": "Let me think about it."
+        },
+        {
+          "hanzi": "她的话让我很高兴。",
+          "pinyin": "Tā de huà ràng wǒ hěn gāoxìng.",
+          "english": "What she said made me very happy."
+        },
+        {
+          "hanzi": "这件事真叫人生气！",
+          "pinyin": "Zhè jiàn shì zhēn jiào rén shēngqì!",
+          "english": "This really makes you angry!"
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "A",
+          "叫 / 让",
+          "B",
+          "动词 / 形容词 Verb / Adjective"
+        ],
+        "rows": [
+          [
+            "妈妈",
+            "叫",
+            "我",
+            "早点儿回家"
+          ],
+          [
+            "老师",
+            "让",
+            "我们",
+            "每天写汉字"
+          ],
+          [
+            "她的话",
+            "让",
+            "我",
+            "很高兴"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据你的情况回答问题。",
+        "english": "Answer the questions about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "秋天的时候，你喜欢做什么？",
+          "pinyin": "Qiūtiān de shíhou, nǐ xǐhuan zuò shénme?",
+          "english": "What do you like doing in autumn?"
+        },
+        {
+          "hanzi": "你坐过船吗？去了哪儿？",
+          "pinyin": "Nǐ zuòguo chuán ma? Qùle nǎr?",
+          "english": "Have you ever been on a boat? Where did you go?"
+        },
+        {
+          "hanzi": "你的周末一般是怎么过的？",
+          "pinyin": "Nǐ de zhōumò yìbān shì zěnme guò de?",
+          "english": "How do you usually spend your weekends?"
+        },
+        {
+          "hanzi": "小时候，你的爸爸妈妈常常叫你做什么？",
+          "pinyin": "Xiǎo shíhou, nǐ de bàba māma chángcháng jiào nǐ zuò shénme?",
+          "english": "When you were little, what did your parents often tell you to do?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"位、蓝、经过、短、张、耳朵\"填空。",
+        "english": "Fill in the blanks with 位, 蓝, 经过, 短, 张 or 耳朵."
+      },
+      "items": [
+        {
+          "hanzi": "请问，这____先生是谁？",
+          "english": "Excuse me, who is this gentleman?",
+          "blank": "位"
+        },
+        {
+          "hanzi": "今天的天特别____。",
+          "english": "The sky is especially blue today.",
+          "blank": "蓝"
+        },
+        {
+          "hanzi": "我每天去学校都会____这个公园。",
+          "english": "I pass this park every day on my way to school.",
+          "blank": "经过"
+        },
+        {
+          "hanzi": "这条裤子太____了，我不能穿。",
+          "english": "These trousers are too short — I can't wear them.",
+          "blank": "短"
+        },
+        {
+          "hanzi": "小鸟____着嘴，等妈妈回来。",
+          "english": "The baby bird waits with its beak open for its mother to come back.",
+          "blank": "张"
+        },
+        {
+          "hanzi": "爷爷的____不太好，你说话要大声一点儿。",
+          "english": "Grandpa's hearing isn't very good, so speak up a little.",
+          "blank": "耳朵"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "你听出来了吗？ — 听出来了，是王明的声音。",
+          "pinyin": "Nǐ tīng chūlai le ma? — Tīng chūlai le, shì Wáng Míng de shēngyīn.",
+          "english": "Could you tell who it was? — Yes, it's Wang Ming's voice."
+        },
+        {
+          "hanzi": "他叫什么名字？ — 我想不起来了。",
+          "pinyin": "Tā jiào shénme míngzi? — Wǒ xiǎng bu qǐlái le.",
+          "english": "What's his name? — I can't remember."
+        },
+        {
+          "hanzi": "你哭什么？ — 我的小狗病了。",
+          "pinyin": "Nǐ kū shénme? — Wǒ de xiǎo gǒu bìng le.",
+          "english": "What are you crying about? — My puppy is ill."
+        },
+        {
+          "hanzi": "妈妈叫你做什么？ — 她叫我去买菜。",
+          "pinyin": "Māma jiào nǐ zuò shénme? — Tā jiào wǒ qù mǎi cài.",
+          "english": "What did Mom tell you to do? — She told me to go and buy groceries."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"出来、起来、下去\"填空。",
+        "english": "Fill in the blanks with 出来, 起来 or 下去."
+      },
+      "items": [
+        {
+          "hanzi": "他变了很多，我没认____。",
+          "english": "He's changed a lot — I didn't recognise him.",
+          "blank": "出来"
+        },
+        {
+          "hanzi": "这个菜看____很好吃。",
+          "english": "This dish looks delicious.",
+          "blank": "起来"
+        },
+        {
+          "hanzi": "你说得很好，请说____。",
+          "english": "You're doing well — please go on.",
+          "blank": "下去"
+        },
+        {
+          "hanzi": "那个地方叫什么？我想不____了。",
+          "english": "What's that place called? I can't remember.",
+          "blank": "起来"
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk3_19_c_niao",
+        "hanzi": "鸟",
+        "pinyin": "niǎo",
+        "meaning": "bird",
+        "etymology": "A bird with its head, eye, body and tail feathers. In the simplified form the dot is the eye and the last horizontal stroke is what is left of the feet. Many words for birds contain it, such as 鸡 (chicken) and 鸭 (duck).",
+        "strokeCount": 5
+      },
+      {
+        "id": "hsk3_19_c_mian",
+        "hanzi": "面",
+        "pinyin": "miàn",
+        "meaning": "face, surface",
+        "etymology": "The oldest form was an eye inside the outline of a face — the part of the head you see when someone looks at you. From \"face\" it came to mean \"surface\" and \"side\" (外面 outside, 前面 in front). Today 脸 is the everyday word for face, but 面 keeps the idea in 见面 (to meet face to face).",
+        "strokeCount": 9
+      },
+      {
+        "id": "hsk3_19_c_yu",
+        "hanzi": "羽",
+        "pinyin": "yǔ",
+        "meaning": "feather, wing",
+        "etymology": "Two feathers side by side. It appears in words about birds and flying, and in 习 (to practise), whose old form 習 showed a young bird beating its wings again and again as it learned to fly.",
+        "strokeCount": 6
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "马",
+        "pinyin": "mǎ zì páng",
+        "english": "horse (on the left; related to horses and riding)",
+        "examples": [
+          "骑 qí (to ride)",
+          "驾 jià (to drive)",
+          "验 yàn (to check)"
+        ]
+      },
+      {
+        "hanzi": "舟",
+        "pinyin": "zhōu zì páng",
+        "english": "boat (on the left; related to boats and sailing)",
+        "examples": [
+          "船 chuán (boat)",
+          "般 bān (一般 usually; first meant to turn a boat)",
+          "航 háng (to sail; 航班 flight)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，说说你去过的一个地方。",
+      "english": "In pairs, talk about a place you've been to."
+    },
+    "activities": [
+      "Travel story: tell your partner about a trip — how you spent the days (过了三天), what you passed on the way (经过) and what it looked like (看起来很美).",
+      "Who is it?: describe a classmate or famous person (face, hair, ears — long or short) until your partner can tell who it is: 我看出来了，是……！",
+      "Memory test: your partner reads out ten words from earlier lessons; afterwards say which ones you can still recall (我想起来了……) and which you can't (想不起来了).",
+      "Bossy family: take turns saying what people in your family make you do, using 叫 and 让 (妈妈叫我……；爸爸不让我……)."
+    ]
+  },
+  "saying": {
+    "hanzi": "不到黄河心不死",
+    "pinyin": "Bú dào Huáng Hé xīn bù sǐ",
+    "english": "The heart won't give up until it reaches the Yellow River.",
+    "meaning": "Said about someone who keeps going until there is truly no road left — like a traveller who only stops when the great river blocks the way. It can be admiring (a person who never gives up) or a gentle complaint about stubbornness (someone who won't accept \"no\" until they've seen it fail with their own eyes)."
+  }
+}

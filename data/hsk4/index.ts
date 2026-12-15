@@ -16,6 +16,18 @@ import lesson5 from "./lessons/5.json";
 import lesson6 from "./lessons/6.json";
 import lesson7 from "./lessons/7.json";
 import lesson8 from "./lessons/8.json";
+import lesson9 from "./lessons/9.json";
+import lesson10 from "./lessons/10.json";
+import lesson11 from "./lessons/11.json";
+import lesson12 from "./lessons/12.json";
+import lesson13 from "./lessons/13.json";
+import lesson14 from "./lessons/14.json";
+import lesson15 from "./lessons/15.json";
+import lesson16 from "./lessons/16.json";
+import lesson17 from "./lessons/17.json";
+import lesson18 from "./lessons/18.json";
+import lesson19 from "./lessons/19.json";
+import lesson20 from "./lessons/20.json";
 
 type StubMeta = {
   number: number;
@@ -24,20 +36,8 @@ type StubMeta = {
   wordHints: string[];
 };
 
-const STUBS: StubMeta[] = [
-  { number: 9, title: { hanzi: "阳光总在风雨后", pinyin: "Yángguāng zǒng zài fēngyǔ hòu", english: "The sun will shine again after the storm" }, theme: "Setbacks & Success", wordHints: ["放弃", "坚持", "失败", "勇敢", "经历", "理想", "结果", "难道"] },
-  { number: 10, title: { hanzi: "幸福的标准", pinyin: "Xìngfú de biāozhǔn", english: "Standards of happiness" }, theme: "Happiness", wordHints: ["条件", "职业", "经济", "将来", "建议", "优秀", "由于", "确实"] },
-  { number: 11, title: { hanzi: "读书好，读好书，好读书", pinyin: "Dú shū hǎo, dú hǎo shū, hào dú shū", english: "Reading is good; read good books, love reading" }, theme: "Reading", wordHints: ["连", "否则", "无论", "然而", "同时"] },
-  { number: 12, title: { hanzi: "用心发现世界", pinyin: "Yòng xīn fāxiàn shìjiè", english: "Discover the world with your heart" }, theme: "Curiosity", wordHints: ["并且", "对于", "相反"] },
-  { number: 13, title: { hanzi: "喝着茶看京剧", pinyin: "Hēzhe chá kàn jīngjù", english: "Drinking tea while watching Peking opera" }, theme: "Traditional Arts", wordHints: ["大概", "偶尔", "由", "进行", "随着"] },
-  { number: 14, title: { hanzi: "保护地球母亲", pinyin: "Bǎohù dìqiú mǔqīn", english: "Protect our Mother Earth" }, theme: "Environment", wordHints: ["够", "以", "既然", "于是", "什么的"] },
-  { number: 15, title: { hanzi: "教育孩子的艺术", pinyin: "Jiàoyù háizi de yìshù", english: "The art of educating children" }, theme: "Parenting", wordHints: ["想起来", "千万", "左右"] },
-  { number: 16, title: { hanzi: "生活可以更美好", pinyin: "Shēnghuó kěyǐ gèng měihǎo", english: "Life can be better" }, theme: "Better Living", wordHints: ["可", "恐怕", "到底", "敢"] },
-  { number: 17, title: { hanzi: "人与自然", pinyin: "Rén yǔ zìrán", english: "Humans and nature" }, theme: "Nature", wordHints: ["倒", "干", "趟", "仍然"] },
-  { number: 18, title: { hanzi: "科技与世界", pinyin: "Kējì yǔ shìjiè", english: "Science, technology and the world" }, theme: "Technology", wordHints: ["是否", "受不了", "接着", "除此以外"] },
-  { number: 19, title: { hanzi: "生活的味道", pinyin: "Shēnghuó de wèidào", english: "The taste of life" }, theme: "Life Lessons", wordHints: ["出来", "总的来说", "在于"] },
-  { number: 20, title: { hanzi: "路上的风景", pinyin: "Lù shang de fēngjǐng", english: "The view along the way" }, theme: "Journeys", wordHints: ["究竟", "起来"] },
-];
+// All 20 lessons are authored; kept for the stub fallback below.
+const STUBS: StubMeta[] = [];
 
 const REAL_LESSONS: Lesson[] = [
   lesson1 as Lesson,
@@ -48,6 +48,18 @@ const REAL_LESSONS: Lesson[] = [
   lesson6 as Lesson,
   lesson7 as Lesson,
   lesson8 as Lesson,
+  lesson9 as Lesson,
+  lesson10 as Lesson,
+  lesson11 as Lesson,
+  lesson12 as Lesson,
+  lesson13 as Lesson,
+  lesson14 as Lesson,
+  lesson15 as Lesson,
+  lesson16 as Lesson,
+  lesson17 as Lesson,
+  lesson18 as Lesson,
+  lesson19 as Lesson,
+  lesson20 as Lesson,
 ];
 
 export const hsk4Lessons: Lesson[] = Array.from({ length: 20 }, (_, i) => {

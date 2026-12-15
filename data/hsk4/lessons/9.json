@@ -1,0 +1,1101 @@
+{
+  "id": "hsk4-9",
+  "level": 4,
+  "number": 9,
+  "title": {
+    "hanzi": "阳光总在风雨后",
+    "pinyin": "Yángguāng zǒng zài fēngyǔ hòu",
+    "english": "The sun will shine again after the storm"
+  },
+  "theme": "Setbacks & Success",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "打网球",
+        "pinyin": "dǎ wǎngqiú",
+        "english": "to play tennis"
+      },
+      {
+        "hanzi": "出了很多汗",
+        "pinyin": "chūle hěn duō hàn",
+        "english": "to sweat a lot"
+      },
+      {
+        "hanzi": "坚持下去",
+        "pinyin": "jiānchí xiaqu",
+        "english": "to keep going"
+      },
+      {
+        "hanzi": "不要放弃",
+        "pinyin": "búyào fàngqì",
+        "english": "don't give up"
+      },
+      {
+        "hanzi": "失败的经历",
+        "pinyin": "shībài de jīnglì",
+        "english": "an experience of failure"
+      },
+      {
+        "hanzi": "勇敢的人",
+        "pinyin": "yǒnggǎn de rén",
+        "english": "a brave person"
+      },
+      {
+        "hanzi": "写一篇日记",
+        "pinyin": "xiě yì piān rìjì",
+        "english": "to write a diary entry"
+      },
+      {
+        "hanzi": "国际比赛",
+        "pinyin": "guójì bǐsài",
+        "english": "an international competition"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "打完网球以后",
+        "english": "After the tennis match"
+      },
+      "audioRef": "9-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，你出了这么多汗！今天的网球比赛怎么样？",
+          "pinyin": "Wáng Míng, nǐ chūle zhème duō hàn! Jīntiān de wǎngqiú bǐsài zěnmeyàng?",
+          "english": "Wang Ming, you're dripping with sweat! How did today's tennis match go?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "别提了，又没赢。这已经是第三次了。",
+          "pinyin": "Bié tí le, yòu méi yíng. Zhè yǐjīng shì dì sān cì le.",
+          "english": "Don't ask. I didn't win again. That's the third time now."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "先吃块儿饼干，喝点儿水吧。",
+          "pinyin": "Xiān chī kuàir bǐnggān, hē diǎnr shuǐ ba.",
+          "english": "Have a biscuit and some water first."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "谢谢。我觉得自己打得太差了，真想放弃。",
+          "pinyin": "Xièxie. Wǒ juéde zìjǐ dǎ de tài chà le, zhēn xiǎng fàngqì.",
+          "english": "Thanks. I think I play terribly. I really feel like giving up."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "难道你忘了刚开始打网球的时候吗？那时候你一个球都接不住。",
+          "pinyin": "Nándào nǐ wàngle gāng kāishǐ dǎ wǎngqiú de shíhou ma? Nà shíhou nǐ yí ge qiú dōu jiē bu zhù.",
+          "english": "Have you forgotten when you first started? Back then you couldn't return a single ball."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是啊。现在我已经能跟他们打得差不多了。",
+          "pinyin": "Shì a. Xiànzài wǒ yǐjīng néng gēn tāmen dǎ de chàbuduō le.",
+          "english": "True. Now I can almost keep up with them."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "对啊！你进步了这么多，难道就因为几次没赢就放弃吗？",
+          "pinyin": "Duì a! Nǐ jìnbùle zhème duō, nándào jiù yīnwèi jǐ cì méi yíng jiù fàngqì ma?",
+          "english": "Exactly! You've improved so much — are you really going to quit just because you lost a few times?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "马克，你说得对。下个星期我还要跟他打，这次一定要赢！",
+          "pinyin": "Mǎkè, nǐ shuō de duì. Xià ge xīngqī wǒ hái yào gēn tā dǎ, zhè cì yídìng yào yíng!",
+          "english": "Mark, you're right. I'm playing him again next week, and this time I'm going to win!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_9_wangqiu",
+          "hanzi": "网球",
+          "pinyin": "wǎngqiú",
+          "pos": "n.",
+          "english": "tennis"
+        },
+        {
+          "id": "hsk4_9_han",
+          "hanzi": "汗",
+          "pinyin": "hàn",
+          "pos": "n.",
+          "english": "sweat, perspiration"
+        },
+        {
+          "id": "hsk4_9_ying",
+          "hanzi": "赢",
+          "pinyin": "yíng",
+          "pos": "v.",
+          "english": "to win"
+        },
+        {
+          "id": "hsk4_9_binggan",
+          "hanzi": "饼干",
+          "pinyin": "bǐnggān",
+          "pos": "n.",
+          "english": "biscuit, cookie"
+        },
+        {
+          "id": "hsk4_9_fangqi",
+          "hanzi": "放弃",
+          "pinyin": "fàngqì",
+          "pos": "v.",
+          "english": "to give up"
+        },
+        {
+          "id": "hsk4_9_nandao",
+          "hanzi": "难道",
+          "pinyin": "nándào",
+          "pos": "adv.",
+          "english": "used in a rhetorical question for emphasis"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_9_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        },
+        {
+          "id": "hsk4_9_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "我想当作家",
+        "english": "I want to be a writer"
+      },
+      "audioRef": "9-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "刘老师，我写了一篇小说，想请您看看。",
+          "pinyin": "Liú lǎoshī, wǒ xiěle yì piān xiǎoshuō, xiǎng qǐng nín kànkan.",
+          "english": "Ms. Liu, I've written a short story. Could you take a look at it?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好啊！安娜，你想当作家吗？",
+          "pinyin": "Hǎo a! Ānnà, nǐ xiǎng dāng zuòjiā ma?",
+          "english": "Of course! Anna, do you want to be a writer?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "当作家是我从小的理想。可是我的汉语还不够好。",
+          "pinyin": "Dāng zuòjiā shì wǒ cóng xiǎo de lǐxiǎng. Kěshì wǒ de Hànyǔ hái bú gòu hǎo.",
+          "english": "Being a writer has been my dream since I was little. But my Chinese isn't good enough yet."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "别担心。通过写东西，你的汉语也会越来越好。",
+          "pinyin": "Bié dān xīn. Tōngguò xiě dōngxi, nǐ de Hànyǔ yě huì yuè lái yuè hǎo.",
+          "english": "Don't worry. Writing is exactly how your Chinese will keep getting better."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那我应该怎么练习呢？",
+          "pinyin": "Nà wǒ yīnggāi zěnme liànxí ne?",
+          "english": "So how should I practise?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "每天至少写三百个字，写什么都可以。",
+          "pinyin": "Měi tiān zhìshǎo xiě sānbǎi ge zì, xiě shénme dōu kěyǐ.",
+          "english": "Write at least three hundred characters a day — about anything at all."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "三百个字？可是我常常不知道写什么。",
+          "pinyin": "Sānbǎi ge zì? Kěshì wǒ chángcháng bù zhīdào xiě shénme.",
+          "english": "Three hundred characters? But I often don't know what to write."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "写你身边的事就行。很多作家都是通过写日记开始的。",
+          "pinyin": "Xiě nǐ shēnbiān de shì jiù xíng. Hěn duō zuòjiā dōu shì tōngguò xiě rìjì kāishǐ de.",
+          "english": "Just write about what's happening around you. Lots of writers started out by keeping a diary."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好，从今天开始，我每天至少写一篇日记！",
+          "pinyin": "Hǎo, cóng jīntiān kāishǐ, wǒ měi tiān zhìshǎo xiě yì piān rìjì!",
+          "english": "OK — starting today, I'll write at least one diary entry every day!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_9_pian",
+          "hanzi": "篇",
+          "pinyin": "piān",
+          "pos": "m.",
+          "english": "used for writings, papers or articles"
+        },
+        {
+          "id": "hsk4_9_zuojia",
+          "hanzi": "作家",
+          "pinyin": "zuòjiā",
+          "pos": "n.",
+          "english": "writer"
+        },
+        {
+          "id": "hsk4_9_lixiang",
+          "hanzi": "理想",
+          "pinyin": "lǐxiǎng",
+          "pos": "n.",
+          "english": "ideal, dream"
+        },
+        {
+          "id": "hsk4_9_keshi",
+          "hanzi": "可是",
+          "pinyin": "kěshì",
+          "pos": "conj.",
+          "english": "but, however"
+        },
+        {
+          "id": "hsk4_9_tongguo",
+          "hanzi": "通过",
+          "pinyin": "tōngguò",
+          "pos": "prep.",
+          "english": "through, by means of"
+        },
+        {
+          "id": "hsk4_9_zhishao",
+          "hanzi": "至少",
+          "pinyin": "zhìshǎo",
+          "pos": "adv.",
+          "english": "at least"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_9_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        },
+        {
+          "id": "hsk4_9_pn_liulaoshi",
+          "hanzi": "刘老师",
+          "pinyin": "Liú lǎoshī",
+          "english": "Ms. Liu (teacher)"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "第二次考上了",
+        "english": "Getting in on the second try"
+      },
+      "audioRef": "9-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "小美，听说你考上研究生了？太好了！",
+          "pinyin": "Xiǎoměi, tīngshuō nǐ kǎoshang yánjiūshēng le? Tài hǎo le!",
+          "english": "Xiaomei, I heard you passed the graduate school exam? That's wonderful!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "谢谢！可是这个过程可不容易。第一次考的时候，我失败了。",
+          "pinyin": "Xièxie! Kěshì zhège guòchéng kě bù róngyì. Dì yī cì kǎo de shíhou, wǒ shībài le.",
+          "english": "Thanks! But getting here wasn't easy. The first time I took the exam, I failed."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "真的吗？你当时一定很难过吧？",
+          "pinyin": "Zhēn de ma? Nǐ dāngshí yídìng hěn nánguò ba?",
+          "english": "Really? You must have been really upset at the time."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是啊，当时我都不想出门了。可是我妈妈说，这只是一次经历，不能说明什么。",
+          "pinyin": "Shì a, dāngshí wǒ dōu bù xiǎng chū mén le. Kěshì wǒ māma shuō, zhè zhǐ shì yí cì jīnglì, bù néng shuōmíng shénme.",
+          "english": "Yes, back then I didn't even want to leave the house. But my mum said it was just one experience — it didn't prove anything."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "所以你又坚持了一年？",
+          "pinyin": "Suǒyǐ nǐ yòu jiānchíle yì nián?",
+          "english": "So you kept at it for another year?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "对。那一年我每天早上六点起床，晚上十二点才睡。结果，第二次考得特别好。",
+          "pinyin": "Duì. Nà yì nián wǒ měi tiān zǎoshang liù diǎn qǐ chuáng, wǎnshang shí'èr diǎn cái shuì. Jiéguǒ, dì èr cì kǎo de tèbié hǎo.",
+          "english": "Yes. That year I got up at six every morning and didn't go to bed until midnight. In the end, I did really well the second time."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你真了不起！",
+          "pinyin": "Nǐ zhēn liǎobuqǐ!",
+          "english": "You're amazing!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "其实失败的经历也很有用，它让我更了解自己了。",
+          "pinyin": "Qíshí shībài de jīnglì yě hěn yǒuyòng, tā ràng wǒ gèng liǎojiě zìjǐ le.",
+          "english": "Actually, failing was useful too. It helped me understand myself better."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_9_guocheng",
+          "hanzi": "过程",
+          "pinyin": "guòchéng",
+          "pos": "n.",
+          "english": "course, process"
+        },
+        {
+          "id": "hsk4_9_shibai",
+          "hanzi": "失败",
+          "pinyin": "shībài",
+          "pos": "v.",
+          "english": "to fail"
+        },
+        {
+          "id": "hsk4_9_dangshi",
+          "hanzi": "当时",
+          "pinyin": "dāngshí",
+          "pos": "n.",
+          "english": "then, at that time"
+        },
+        {
+          "id": "hsk4_9_jingli",
+          "hanzi": "经历",
+          "pinyin": "jīnglì",
+          "pos": "v.",
+          "english": "to go through, to experience; experience"
+        },
+        {
+          "id": "hsk4_9_jianchi",
+          "hanzi": "坚持",
+          "pinyin": "jiānchí",
+          "pos": "v.",
+          "english": "to insist, to persist"
+        },
+        {
+          "id": "hsk4_9_jieguo",
+          "hanzi": "结果",
+          "pinyin": "jiéguǒ",
+          "pos": "n.",
+          "english": "result; as a result, in the end"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_9_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "选课",
+        "english": "Choosing courses"
+      },
+      "audioRef": "9-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，下学期的课，你选好了吗？",
+          "pinyin": "Wáng Míng, xià xuéqī de kè, nǐ xuǎnhǎo le ma?",
+          "english": "Wang Ming, have you chosen your courses for next term?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "还没有。我暂时还没有主意。你呢？",
+          "pinyin": "Hái méiyǒu. Wǒ zànshí hái méiyǒu zhǔyi. Nǐ ne?",
+          "english": "Not yet. I haven't made up my mind for now. What about you?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我也是。这两门课有什么区别？",
+          "pinyin": "Wǒ yě shì. Zhè liǎng mén kè yǒu shénme qūbié?",
+          "english": "Me neither. What's the difference between these two courses?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "一门最后要考试，一门要写一篇报告。",
+          "pinyin": "Yì mén zuìhòu yào kǎoshì, yì mén yào xiě yì piān bàogào.",
+          "english": "One has an exam at the end, the other needs a written report."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我想随便选一门，反正都差不多。",
+          "pinyin": "Wǒ xiǎng suíbiàn xuǎn yì mén, fǎnzhèng dōu chàbuduō.",
+          "english": "I'll just pick one at random — they're about the same anyway."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "选课可不能随便！你得先想清楚自己喜欢什么。",
+          "pinyin": "Xuǎn kè kě bù néng suíbiàn! Nǐ děi xiān xiǎng qīngchu zìjǐ xǐhuan shénme.",
+          "english": "You can't choose courses at random! You have to work out what you like first."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "可是怎么知道哪个选择是正确的呢？",
+          "pinyin": "Kěshì zěnme zhīdào nǎge xuǎnzé shì zhèngquè de ne?",
+          "english": "But how do you know which choice is the right one?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我觉得没有完全正确的选择。你可以先去听一次课，再做决定。",
+          "pinyin": "Wǒ juéde méiyǒu wánquán zhèngquè de xuǎnzé. Nǐ kěyǐ xiān qù tīng yí cì kè, zài zuò juédìng.",
+          "english": "I don't think there's a perfectly right choice. You could sit in on one class first and then decide."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好主意！那我们明天一起去听吧。",
+          "pinyin": "Hǎo zhǔyi! Nà wǒmen míngtiān yìqǐ qù tīng ba.",
+          "english": "Good idea! Let's go and sit in together tomorrow."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_9_zanshi",
+          "hanzi": "暂时",
+          "pinyin": "zànshí",
+          "pos": "n.",
+          "english": "temporary; for the time being"
+        },
+        {
+          "id": "hsk4_9_zhuyi",
+          "hanzi": "主意",
+          "pinyin": "zhǔyi",
+          "pos": "n.",
+          "english": "idea, plan"
+        },
+        {
+          "id": "hsk4_9_qubie",
+          "hanzi": "区别",
+          "pinyin": "qūbié",
+          "pos": "n.",
+          "english": "difference, distinction"
+        },
+        {
+          "id": "hsk4_9_suibian",
+          "hanzi": "随便",
+          "pinyin": "suíbiàn",
+          "pos": "adj.",
+          "english": "casual, at random"
+        },
+        {
+          "id": "hsk4_9_dei",
+          "hanzi": "得",
+          "pinyin": "děi",
+          "pos": "mod.",
+          "english": "must, have to"
+        },
+        {
+          "id": "hsk4_9_zhengque",
+          "hanzi": "正确",
+          "pinyin": "zhèngquè",
+          "pos": "adj.",
+          "english": "right, correct"
+        }
+      ]
+    },
+    {
+      "situationNumber": 5,
+      "title": {
+        "hanzi": "王明的比赛总结",
+        "english": "Wang Ming looks back on the tournament"
+      },
+      "audioRef": "9-5",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "我十岁就爱上了网球。上个月，我们学校举办了一个国际网球比赛，许多国家的学生都来参加了。",
+          "pinyin": "Wǒ shí suì jiù àishangle wǎngqiú. Shàng ge yuè, wǒmen xuéxiào jǔbànle yí ge guójì wǎngqiú bǐsài, xǔduō guójiā de xuésheng dōu lái cānjiā le.",
+          "english": "I fell in love with tennis when I was ten. Last month our university held an international tennis tournament, and students from many countries took part."
+        },
+        {
+          "speaker": "",
+          "hanzi": "比赛以前，我觉得自己准备得很好，一定能轻松地赢。",
+          "pinyin": "Bǐsài yǐqián, wǒ juéde zìjǐ zhǔnbèi de hěn hǎo, yídìng néng qīngsōng de yíng.",
+          "english": "Before it started, I thought I was well prepared and would win easily."
+        },
+        {
+          "speaker": "",
+          "hanzi": "结果，第一场比赛我就没赢。当时我特别难过。",
+          "pinyin": "Jiéguǒ, dì yī chǎng bǐsài wǒ jiù méi yíng. Dāngshí wǒ tèbié nánguò.",
+          "english": "As it turned out, I lost my very first match. I was really upset at the time."
+        },
+        {
+          "speaker": "",
+          "hanzi": "后来我总结了一下：我没赢，不是因为我打得不好，而是因为我太紧张了。",
+          "pinyin": "Hòulái wǒ zǒngjiéle yíxià: wǒ méi yíng, bú shì yīnwèi wǒ dǎ de bù hǎo, ér shì yīnwèi wǒ tài jǐnzhāng le.",
+          "english": "Later I thought it over: I didn't lose because I played badly, but because I was too nervous."
+        },
+        {
+          "speaker": "",
+          "hanzi": "刘老师告诉我：失败并不可怕，可怕的是不敢再试。只有勇敢面对失败，才能取得进步。",
+          "pinyin": "Liú lǎoshī gàosu wǒ: shībài bìng bù kěpà, kěpà de shì bù gǎn zài shì. Zhǐyǒu yǒnggǎn miànduì shībài, cái néng qǔdé jìnbù.",
+          "english": "Ms. Liu told me: failing isn't frightening — what's frightening is not daring to try again. Only by facing failure bravely can you make progress."
+        },
+        {
+          "speaker": "",
+          "hanzi": "现在我每天都去练习。我相信，阳光总在风雨后。",
+          "pinyin": "Xiànzài wǒ měi tiān dōu qù liànxí. Wǒ xiāngxìn, yángguāng zǒng zài fēngyǔ hòu.",
+          "english": "Now I go and practise every day. I believe the sun always comes out after the storm."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_9_guoji",
+          "hanzi": "国际",
+          "pinyin": "guójì",
+          "pos": "n.",
+          "english": "international"
+        },
+        {
+          "id": "hsk4_9_xuduo",
+          "hanzi": "许多",
+          "pinyin": "xǔduō",
+          "pos": "num.",
+          "english": "many, plenty of"
+        },
+        {
+          "id": "hsk4_9_qingsong",
+          "hanzi": "轻松",
+          "pinyin": "qīngsōng",
+          "pos": "adj.",
+          "english": "relaxed, effortless"
+        },
+        {
+          "id": "hsk4_9_zongjie",
+          "hanzi": "总结",
+          "pinyin": "zǒngjié",
+          "pos": "v.",
+          "english": "to sum up, to review"
+        },
+        {
+          "id": "hsk4_9_yonggan",
+          "hanzi": "勇敢",
+          "pinyin": "yǒnggǎn",
+          "pos": "adj.",
+          "english": "brave, courageous"
+        },
+        {
+          "id": "hsk4_9_qu",
+          "hanzi": "取",
+          "pinyin": "qǔ",
+          "pos": "v.",
+          "english": "to gain, to seek (取得 to obtain)"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk4_9_g_nandao",
+      "number": 1,
+      "title": {
+        "hanzi": "难道",
+        "english": "难道: Surely Not…?"
+      },
+      "explanation": {
+        "hanzi": "“难道”是副词，用在反问句里，加强语气。句子是问题的样子，可是说话人心里已经有答案了。句子最后常常用“吗”。",
+        "english": "难道 turns a question into a rhetorical one: the speaker already knows the answer and is pushing back. 难道你忘了吗？ \"Surely you haven't forgotten?\" (= you can't have forgotten). A negative question means a strong positive (难道你不知道吗？ = you must know), and a positive one means a strong negative (难道你要放弃吗？ = you mustn't give up). The sentence usually ends in 吗, and 难道 can stand before or after the subject."
+      },
+      "examples": [
+        {
+          "hanzi": "你学了三年汉语，难道还听不懂吗？",
+          "pinyin": "Nǐ xuéle sān nián Hànyǔ, nándào hái tīng bu dǒng ma?",
+          "english": "You've studied Chinese for three years — surely you can understand that?"
+        },
+        {
+          "hanzi": "难道你要因为一次失败就放弃吗？",
+          "pinyin": "Nándào nǐ yào yīnwèi yí cì shībài jiù fàngqì ma?",
+          "english": "You're not going to give up because of one failure, are you?"
+        },
+        {
+          "hanzi": "这么重要的事，难道你不知道吗？",
+          "pinyin": "Zhème zhòngyào de shì, nándào nǐ bù zhīdào ma?",
+          "english": "Something this important — how could you not know?"
+        },
+        {
+          "hanzi": "他难道忘了我们的约会吗？",
+          "pinyin": "Tā nándào wàngle wǒmen de yuēhuì ma?",
+          "english": "Can he really have forgotten our appointment?"
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "（主语）",
+          "难道",
+          "反问 Rhetorical question",
+          "吗？"
+        ],
+        "rows": [
+          [
+            "",
+            "难道",
+            "你忘了",
+            "吗？"
+          ],
+          [
+            "你",
+            "难道",
+            "不知道",
+            "吗？"
+          ],
+          [
+            "",
+            "难道",
+            "你要放弃",
+            "吗？"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_9_g_tongguo",
+      "number": 2,
+      "title": {
+        "hanzi": "通过",
+        "english": "通过: Through, By Means Of"
+      },
+      "explanation": {
+        "hanzi": "“通过”是介词，后面加一个方法、经历或者一个人，说明用什么办法得到后面的结果。“通过……”可以放在句子开头，也可以放在主语后面。",
+        "english": "As a preposition, 通过 means \"through, by means of\": it names the method, experience or person that leads to a result. 通过写日记，我的汉语进步了 \"Through keeping a diary, my Chinese improved.\" The 通过 phrase usually comes at the start of the sentence or right after the subject. 通过 is also a verb meaning \"to pass\" (考试通过了 \"passed the exam\"), but in this lesson focus on the method use."
+      },
+      "examples": [
+        {
+          "hanzi": "通过写日记，我的汉语进步了很多。",
+          "pinyin": "Tōngguò xiě rìjì, wǒ de Hànyǔ jìnbùle hěn duō.",
+          "english": "My Chinese improved a lot through keeping a diary."
+        },
+        {
+          "hanzi": "通过这次比赛，我认识了许多新朋友。",
+          "pinyin": "Tōngguò zhè cì bǐsài, wǒ rènshile xǔduō xīn péngyou.",
+          "english": "I got to know lots of new friends through this competition."
+        },
+        {
+          "hanzi": "我是通过一个朋友找到这个工作的。",
+          "pinyin": "Wǒ shì tōngguò yí ge péngyou zhǎodào zhège gōngzuò de.",
+          "english": "I found this job through a friend."
+        },
+        {
+          "hanzi": "她通过网上的课学会了做饭。",
+          "pinyin": "Tā tōngguò wǎng shang de kè xuéhuìle zuò fàn.",
+          "english": "She learned to cook through an online course."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "通过 + 方法 Method",
+          "结果 Result"
+        ],
+        "rows": [
+          [
+            "通过写日记",
+            "我的汉语进步了很多"
+          ],
+          [
+            "通过这次比赛",
+            "我认识了许多新朋友"
+          ],
+          [
+            "我是通过一个朋友",
+            "找到这个工作的"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_9_g_keshi",
+      "number": 3,
+      "title": {
+        "hanzi": "可是",
+        "english": "可是: But"
+      },
+      "explanation": {
+        "hanzi": "“可是”是连词，表示转折，意思跟“但是”一样，口语里用得更多。前面可以用“虽然”。",
+        "english": "可是 means \"but, however\". It introduces something that goes against what came before, just like 但是, and is a little more conversational. It can pair with 虽然: 虽然……，可是…… \"although…, (still)…\". Put it at the start of the second clause, before the subject: 我很想去，可是我没有时间."
+      },
+      "examples": [
+        {
+          "hanzi": "我很想去看比赛，可是我没有时间。",
+          "pinyin": "Wǒ hěn xiǎng qù kàn bǐsài, kěshì wǒ méiyǒu shíjiān.",
+          "english": "I'd love to go and watch the match, but I don't have time."
+        },
+        {
+          "hanzi": "虽然他没赢，可是他没有放弃。",
+          "pinyin": "Suīrán tā méi yíng, kěshì tā méiyǒu fàngqì.",
+          "english": "Although he didn't win, he didn't give up."
+        },
+        {
+          "hanzi": "这件衣服很漂亮，可是太贵了。",
+          "pinyin": "Zhè jiàn yīfu hěn piàoliang, kěshì tài guì le.",
+          "english": "This piece of clothing is lovely, but it's too expensive."
+        },
+        {
+          "hanzi": "我想当作家，可是我的汉语还不够好。",
+          "pinyin": "Wǒ xiǎng dāng zuòjiā, kěshì wǒ de Hànyǔ hái bú gòu hǎo.",
+          "english": "I want to be a writer, but my Chinese isn't good enough yet."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "（虽然）A",
+          "可是",
+          "B（转折 Contrast）"
+        ],
+        "rows": [
+          [
+            "我很想去",
+            "可是",
+            "我没有时间"
+          ],
+          [
+            "虽然他没赢",
+            "可是",
+            "他没有放弃"
+          ],
+          [
+            "这件衣服很漂亮",
+            "可是",
+            "太贵了"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_9_g_jieguo",
+      "number": 4,
+      "title": {
+        "hanzi": "结果",
+        "english": "结果: As a Result, In the End"
+      },
+      "explanation": {
+        "hanzi": "“结果”可以是名词，意思是最后的情况，比如“比赛的结果”。也可以是连词，用在后一个句子的开头，说明前面的事带来了什么样的最后情况。这个情况可能是好的，也可能是不好的。",
+        "english": "结果 is a noun, \"result\" (比赛的结果 \"the result of the match\"), and also a connector at the start of a clause meaning \"as a result, in the end, as it turned out\". The second clause tells how things finally turned out — good or bad, and often not what was expected: 我以为能轻松地赢，结果第一场就没赢. Unlike 所以, it stresses the final outcome rather than the logical reason."
+      },
+      "examples": [
+        {
+          "hanzi": "他每天都坚持练习，结果真的赢了。",
+          "pinyin": "Tā měi tiān dōu jiānchí liànxí, jiéguǒ zhēn de yíng le.",
+          "english": "He practised every single day, and in the end he really did win."
+        },
+        {
+          "hanzi": "我今天早上起得太晚，结果上课迟到了。",
+          "pinyin": "Wǒ jīntiān zǎoshang qǐ de tài wǎn, jiéguǒ shàng kè chídào le.",
+          "english": "I got up too late this morning, and as a result I was late for class."
+        },
+        {
+          "hanzi": "我以为这次考试很容易，结果很多问题都不会。",
+          "pinyin": "Wǒ yǐwéi zhè cì kǎoshì hěn róngyì, jiéguǒ hěn duō wèntí dōu bú huì.",
+          "english": "I thought this exam would be easy, but it turned out I couldn't answer lots of the questions."
+        },
+        {
+          "hanzi": "比赛的结果明天才能知道。",
+          "pinyin": "Bǐsài de jiéguǒ míngtiān cái néng zhīdào.",
+          "english": "We won't know the result of the competition until tomorrow."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "前面的事 What happened",
+          "结果",
+          "最后的情况 Outcome"
+        ],
+        "rows": [
+          [
+            "他每天都坚持练习",
+            "结果",
+            "真的赢了"
+          ],
+          [
+            "我今天早上起得太晚",
+            "结果",
+            "上课迟到了"
+          ],
+          [
+            "我以为考试很容易",
+            "结果",
+            "很多问题都不会"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_9_g_shang",
+      "number": 5,
+      "title": {
+        "hanzi": "动词 + 上",
+        "english": "Verb + 上: Reaching, Closing, Starting"
+      },
+      "explanation": {
+        "hanzi": "“上”放在动词后面，可以表示几种意思：一、达到了一个不容易达到的目的，比如“考上、住上”；二、两个东西合在一起，比如“关上、穿上”；三、开始了一种新的情况，常常是一种感情，比如“爱上、喜欢上”。",
+        "english": "上 after a verb is a result complement with three common meanings: (1) reaching a hard-won goal — 考上研究生 \"to get into graduate school\", 住上大房子 \"to end up living in a big flat\"; (2) closing or attaching — 关上门 \"to shut the door\", 穿上衣服 \"to put on clothes\"; (3) starting a new state, usually a feeling — 爱上网球 \"to fall in love with tennis\", 喜欢上一个人 \"to start liking someone\". The negative is 没 + V上: 他没考上."
+      },
+      "examples": [
+        {
+          "hanzi": "她第二次考上了研究生。",
+          "pinyin": "Tā dì èr cì kǎoshangle yánjiūshēng.",
+          "english": "She got into graduate school on her second try."
+        },
+        {
+          "hanzi": "我十岁就爱上了网球。",
+          "pinyin": "Wǒ shí suì jiù àishangle wǎngqiú.",
+          "english": "I fell in love with tennis when I was ten."
+        },
+        {
+          "hanzi": "外面很冷，穿上衣服再出去吧。",
+          "pinyin": "Wàimiàn hěn lěng, chuānshang yīfu zài chūqu ba.",
+          "english": "It's cold outside — put something warm on before you go out."
+        },
+        {
+          "hanzi": "请关上门，我们要开始考试了。",
+          "pinyin": "Qǐng guānshang mén, wǒmen yào kāishǐ kǎoshì le.",
+          "english": "Please shut the door — we're about to start the exam."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "意思 Meaning",
+          "动词 + 上",
+          "例子 Example"
+        ],
+        "rows": [
+          [
+            "得到想要的 Reach a goal",
+            "考上",
+            "她考上了研究生"
+          ],
+          [
+            "合在一起 Close / attach",
+            "关上",
+            "请关上门"
+          ],
+          [
+            "开始 Start a feeling",
+            "爱上",
+            "我爱上了网球"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文1—4。",
+        "english": "In pairs, read Texts 1–4 aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据课文回答问题。",
+        "english": "Answer the questions about the texts."
+      },
+      "items": [
+        {
+          "hanzi": "王明为什么想放弃打网球？马克是怎么说的？",
+          "pinyin": "Wáng Míng wèi shénme xiǎng fàngqì dǎ wǎngqiú? Mǎkè shì zěnme shuō de?",
+          "english": "Why does Wang Ming want to give up tennis? What does Mark say to him?"
+        },
+        {
+          "hanzi": "安娜的理想是什么？刘老师让她每天做什么？",
+          "pinyin": "Ānnà de lǐxiǎng shì shénme? Liú lǎoshī ràng tā měi tiān zuò shénme?",
+          "english": "What is Anna's dream? What does Ms. Liu tell her to do every day?"
+        },
+        {
+          "hanzi": "小美第一次考研究生的结果怎么样？后来她是怎么做的？",
+          "pinyin": "Xiǎoměi dì yī cì kǎo yánjiūshēng de jiéguǒ zěnmeyàng? Hòulái tā shì zěnme zuò de?",
+          "english": "How did Xiaomei's first graduate exam go? What did she do afterwards?"
+        },
+        {
+          "hanzi": "王明觉得怎么样才能做出正确的选择？",
+          "pinyin": "Wáng Míng juéde zěnmeyàng cái néng zuòchū zhèngquè de xuǎnzé?",
+          "english": "How does Wang Ming think you can make the right choice?"
+        },
+        {
+          "hanzi": "王明总结了自己没赢的原因，是什么？",
+          "pinyin": "Wáng Míng zǒngjiéle zìjǐ méi yíng de yuányīn, shì shénme?",
+          "english": "When Wang Ming looked back, what reason did he find for losing?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用“难道、通过、可是、结果、坚持、至少”填空。",
+        "english": "Fill in the blanks with 难道, 通过, 可是, 结果, 坚持 or 至少."
+      },
+      "items": [
+        {
+          "hanzi": "这么简单的问题，____你不会吗？",
+          "english": "Surely you can answer such a simple question?",
+          "blank": "难道"
+        },
+        {
+          "hanzi": "____这次国际比赛，我认识了很多朋友。",
+          "english": "I made lots of friends through this international competition.",
+          "blank": "通过"
+        },
+        {
+          "hanzi": "我很想去打网球，____外面下雨了。",
+          "english": "I really want to play tennis, but it's raining outside.",
+          "blank": "可是"
+        },
+        {
+          "hanzi": "他没带伞，____回家的时候下雨了。",
+          "english": "He didn't bring an umbrella, and it ended up raining on his way home.",
+          "blank": "结果"
+        },
+        {
+          "hanzi": "学外语要____，不能今天学明天不学。",
+          "english": "Learning a foreign language takes persistence — you can't study one day and skip the next.",
+          "blank": "坚持"
+        },
+        {
+          "hanzi": "去机场____要一个小时，我们早点儿出发吧。",
+          "english": "It takes at least an hour to get to the airport, so let's set off early.",
+          "blank": "至少"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question or comment with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "我又没赢，不想打了。 — 难道你要因为几次没赢就放弃吗？",
+          "pinyin": "Wǒ yòu méi yíng, bù xiǎng dǎ le. — Nándào nǐ yào yīnwèi jǐ cì méi yíng jiù fàngqì ma?",
+          "english": "I lost again, I don't want to play any more. — You're not quitting just because you lost a few times, are you?"
+        },
+        {
+          "hanzi": "你是怎么认识他的？ — 通过一个朋友认识的。",
+          "pinyin": "Nǐ shì zěnme rènshi tā de? — Tōngguò yí ge péngyou rènshi de.",
+          "english": "How did you meet him? — Through a friend."
+        },
+        {
+          "hanzi": "你考上研究生了吗？ — 考上了，这是我第二次考。",
+          "pinyin": "Nǐ kǎoshang yánjiūshēng le ma? — Kǎoshang le, zhè shì wǒ dì èr cì kǎo.",
+          "english": "Did you get into graduate school? — Yes — it was my second try."
+        },
+        {
+          "hanzi": "这两门课你选哪个？ — 我暂时还没有主意。",
+          "pinyin": "Zhè liǎng mén kè nǐ xuǎn nǎge? — Wǒ zànshí hái méiyǒu zhǔyi.",
+          "english": "Which of these two courses are you taking? — I haven't decided yet."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "说一说你自己。",
+        "english": "Talk about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你有没有一次失败的经历？当时你是怎么做的？",
+          "pinyin": "Nǐ yǒu méiyǒu yí cì shībài de jīnglì? Dāngshí nǐ shì zěnme zuò de?",
+          "english": "Have you ever failed at something? What did you do at the time?"
+        },
+        {
+          "hanzi": "你从小的理想是什么？现在还是一样吗？",
+          "pinyin": "Nǐ cóng xiǎo de lǐxiǎng shì shénme? Xiànzài hái shì yíyàng ma?",
+          "english": "What was your childhood dream? Is it still the same now?"
+        },
+        {
+          "hanzi": "你是什么时候爱上一个运动或者一个爱好的？",
+          "pinyin": "Nǐ shì shénme shíhou àishang yí ge yùndòng huòzhě yí ge àihào de?",
+          "english": "When did you fall in love with a sport or a hobby?"
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk4_9_c_gan",
+        "hanzi": "干",
+        "pinyin": "gān",
+        "meaning": "dry; (gàn) to do",
+        "etymology": "Drawn as a forked pole or shield — a simple tool held up in front of you. The shape was later borrowed for the sound gān \"dry\", as in 饼干 (biscuit, literally \"dry cake\") and 干净 (clean). Read gàn it means \"to do\": 你在干什么？ (What are you doing?).",
+        "strokeCount": 3
+      },
+      {
+        "id": "hsk4_9_c_zhu",
+        "hanzi": "主",
+        "pinyin": "zhǔ",
+        "meaning": "master, main",
+        "etymology": "The dot on top is a flame, and the rest is the stand of an oil lamp. The lamp stood at the centre of the room, so the character came to mean \"main\" and \"the person in charge\": 主意 (idea — the main thought), 主要 (main), 主人 (host, owner).",
+        "strokeCount": 5
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "氵",
+        "pinyin": "sān diǎn shuǐ",
+        "english": "water (related to liquids and rivers)",
+        "examples": [
+          "汗 hàn (sweat)",
+          "游 yóu (to swim)",
+          "洗 xǐ (to wash)",
+          "河 hé (river)"
+        ]
+      },
+      {
+        "hanzi": "饣",
+        "pinyin": "shí zì páng",
+        "english": "food (related to eating)",
+        "examples": [
+          "饼 bǐng (flat cake; 饼干 biscuit)",
+          "饭 fàn (meal)",
+          "饿 è (hungry)",
+          "饺 jiǎo (dumpling)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，谈谈失败、坚持和理想。",
+      "english": "In pairs, talk about failure, persistence and dreams."
+    },
+    "activities": [
+      "Don't give up!: one partner wants to quit something (a sport, an instrument, Chinese!). The other talks them out of it with 难道……吗？ questions.",
+      "How I learned it: tell your partner how you learned a skill using 通过 (通过看电影、通过跟朋友聊天……) and say what the 结果 was.",
+      "Comeback story: describe a time you failed and tried again — what happened 当时, how you 坚持, and what you 考上 / 赢 / 学会 in the end.",
+      "Course advice: your partner can't choose between two courses or jobs. Ask what the 区别 is, tell them not to choose 随便, and suggest a 主意."
+    ]
+  },
+  "saying": {
+    "hanzi": "失败是成功之母",
+    "pinyin": "Shībài shì chénggōng zhī mǔ",
+    "english": "Failure is the mother of success.",
+    "meaning": "Every failure teaches you something, and those lessons are what success grows out of. People say it to a friend who has just lost a match or failed an exam — not as a scolding but as encouragement to try again. 之 here is the old written form of 的, so the saying sounds a little formal and wise."
+  }
+}

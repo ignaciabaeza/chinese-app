@@ -1,0 +1,717 @@
+{
+  "id": "hsk3-10",
+  "level": 3,
+  "number": 10,
+  "title": {
+    "hanzi": "骑自行车比坐车方便",
+    "pinyin": "Qí zìxíngchē bǐ zuò chē fāngbiàn",
+    "english": "Cycling beats taking the bus"
+  },
+  "theme": "Getting Around Town",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "个子很高",
+        "pinyin": "gèzi hěn gāo",
+        "english": "tall"
+      },
+      {
+        "hanzi": "个子比较矮",
+        "pinyin": "gèzi bǐjiào ǎi",
+        "english": "rather short"
+      },
+      {
+        "hanzi": "历史课",
+        "pinyin": "lìshǐ kè",
+        "english": "history class"
+      },
+      {
+        "hanzi": "体育课",
+        "pinyin": "tǐyù kè",
+        "english": "PE class"
+      },
+      {
+        "hanzi": "数学考试",
+        "pinyin": "shùxué kǎoshì",
+        "english": "maths exam"
+      },
+      {
+        "hanzi": "骑自行车",
+        "pinyin": "qí zìxíngchē",
+        "english": "to ride a bike"
+      },
+      {
+        "hanzi": "换个地方",
+        "pinyin": "huàn ge dìfang",
+        "english": "to go somewhere else"
+      },
+      {
+        "hanzi": "学校附近",
+        "pinyin": "xuéxiào fùjìn",
+        "english": "near the school"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "谁的个子高",
+        "english": "Who's taller?"
+      },
+      "audioRef": "10-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "马克，你个子真高！你多高？",
+          "pinyin": "Mǎkè, nǐ gèzi zhēn gāo! Nǐ duō gāo?",
+          "english": "Mark, you're really tall! How tall are you?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "一米八五。你呢？",
+          "pinyin": "Yì mǐ bā wǔ. Nǐ ne?",
+          "english": "One eighty-five. And you?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "一米六五。你比我高多了。",
+          "pinyin": "Yì mǐ liù wǔ. Nǐ bǐ wǒ gāo duō le.",
+          "english": "One sixty-five. You're much taller than me."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我弟弟比我还高一点儿，一米八八。",
+          "pinyin": "Wǒ dìdi bǐ wǒ hái gāo yìdiǎnr, yì mǐ bā bā.",
+          "english": "My younger brother is a little taller than me — one eighty-eight."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你们家的人个子都这么高吗？",
+          "pinyin": "Nǐmen jiā de rén gèzi dōu zhème gāo ma?",
+          "english": "Is everyone in your family this tall?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "不是。我妈妈个子比较矮，比我弟弟矮得多！",
+          "pinyin": "Bú shì. Wǒ māma gèzi bǐjiào ǎi, bǐ wǒ dìdi ǎi de duō!",
+          "english": "No. My mom is rather short — much shorter than my brother!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_10_gezi",
+          "hanzi": "个子",
+          "pinyin": "gèzi",
+          "pos": "n.",
+          "english": "height, build"
+        },
+        {
+          "id": "hsk3_10_ai",
+          "hanzi": "矮",
+          "pinyin": "ǎi",
+          "pos": "adj.",
+          "english": "short (in height)"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_10_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "最喜欢的课",
+        "english": "Favorite subject"
+      },
+      "audioRef": "10-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，你上中学的时候最喜欢什么课？",
+          "pinyin": "Wáng Míng, nǐ shàng zhōngxué de shíhou zuì xǐhuan shénme kè?",
+          "english": "Wang Ming, which subject did you like best at secondary school?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "体育课！我每天都想去踢足球。你呢？",
+          "pinyin": "Tǐyù kè! Wǒ měi tiān dōu xiǎng qù tī zúqiú. Nǐ ne?",
+          "english": "PE! I wanted to play football every day. What about you?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我最喜欢历史课。我觉得历史比数学有意思多了。",
+          "pinyin": "Wǒ zuì xǐhuan lìshǐ kè. Wǒ juéde lìshǐ bǐ shùxué yǒu yìsi duō le.",
+          "english": "I liked history best. I think history is much more interesting than maths."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "数学也很有意思啊，就是比历史难一些。",
+          "pinyin": "Shùxué yě hěn yǒu yìsi a, jiùshì bǐ lìshǐ nán yìxiē.",
+          "english": "Maths is interesting too — it's just a bit harder than history."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "难一些？我觉得难得多！我的数学考试总是考得不好。",
+          "pinyin": "Nán yìxiē? Wǒ juéde nán de duō! Wǒ de shùxué kǎoshì zǒngshì kǎo de bù hǎo.",
+          "english": "A bit harder? I think it's much harder! I always did badly in maths exams."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "以后有不会的数学题，你可以来问我。",
+          "pinyin": "Yǐhòu yǒu bú huì de shùxué tí, nǐ kěyǐ lái wèn wǒ.",
+          "english": "From now on, if there's a maths problem you can't do, you can come and ask me."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_10_tiyu",
+          "hanzi": "体育",
+          "pinyin": "tǐyù",
+          "pos": "n.",
+          "english": "physical education, sports"
+        },
+        {
+          "id": "hsk3_10_lishi",
+          "hanzi": "历史",
+          "pinyin": "lìshǐ",
+          "pos": "n.",
+          "english": "history"
+        },
+        {
+          "id": "hsk3_10_shuxue",
+          "hanzi": "数学",
+          "pinyin": "shùxué",
+          "pos": "n.",
+          "english": "mathematics"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_10_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "骑车上学",
+        "english": "Cycling to school"
+      },
+      "audioRef": "10-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "马克，你每天怎么来学校？",
+          "pinyin": "Mǎkè, nǐ měi tiān zěnme lái xuéxiào?",
+          "english": "Mark, how do you get to school every day?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "以前坐公共汽车，现在骑自行车。",
+          "pinyin": "Yǐqián zuò gōnggòng qìchē, xiànzài qí zìxíngchē.",
+          "english": "I used to take the bus. Now I ride a bike."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "骑自行车比坐公共汽车方便吗？",
+          "pinyin": "Qí zìxíngchē bǐ zuò gōnggòng qìchē fāngbiàn ma?",
+          "english": "Is cycling more convenient than the bus?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "方便多了！坐公共汽车，有时候要等二三十分钟；骑车十几分钟就到了。",
+          "pinyin": "Fāngbiàn duō le! Zuò gōnggòng qìchē, yǒu shíhou yào děng èr-sānshí fēnzhōng; qí chē shí jǐ fēnzhōng jiù dào le.",
+          "english": "Much more! With the bus I sometimes have to wait twenty or thirty minutes; by bike I'm there in ten-odd minutes."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你的自行车是新买的吗？",
+          "pinyin": "Nǐ de zìxíngchē shì xīn mǎi de ma?",
+          "english": "Is your bike new?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "不是，是一个朋友送的旧车。我打算过几天换一辆新的。",
+          "pinyin": "Bú shì, shì yí ge péngyou sòng de jiù chē. Wǒ dǎsuan guò jǐ tiān huàn yí liàng xīn de.",
+          "english": "No, it's an old one a friend gave me. I'm planning to swap it for a new one in a few days."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_10_zixingche",
+          "hanzi": "自行车",
+          "pinyin": "zìxíngchē",
+          "pos": "n.",
+          "english": "bicycle"
+        },
+        {
+          "id": "hsk3_10_qi",
+          "hanzi": "骑",
+          "pinyin": "qí",
+          "pos": "v.",
+          "english": "to ride"
+        },
+        {
+          "id": "hsk3_10_fangbian",
+          "hanzi": "方便",
+          "pinyin": "fāngbiàn",
+          "pos": "adj.",
+          "english": "convenient"
+        },
+        {
+          "id": "hsk3_10_jiu",
+          "hanzi": "旧",
+          "pinyin": "jiù",
+          "pos": "adj.",
+          "english": "old, used, worn"
+        },
+        {
+          "id": "hsk3_10_huan",
+          "hanzi": "换",
+          "pinyin": "huàn",
+          "pos": "v.",
+          "english": "to change, to exchange"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "找房子",
+        "english": "Looking for a flat"
+      },
+      "audioRef": "10-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "小美，我想换个地方住。",
+          "pinyin": "Xiǎoměi, wǒ xiǎng huàn ge dìfang zhù.",
+          "english": "Xiaomei, I want to move somewhere else."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "为什么？你现在住的地方离学校很近啊。",
+          "pinyin": "Wèi shénme? Nǐ xiànzài zhù de dìfang lí xuéxiào hěn jìn a.",
+          "english": "Why? The place you live now is really close to school."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "近是近，可是环境不太好，附近没有超市，也没有公园。",
+          "pinyin": "Jìn shì jìn, kěshì huánjìng bú tài hǎo, fùjìn méiyǒu chāoshì, yě méiyǒu gōngyuán.",
+          "english": "It's close, all right, but the area isn't great — there's no supermarket nearby, and no park either."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "那你主要想找什么样的房子？",
+          "pinyin": "Nà nǐ zhǔyào xiǎng zhǎo shénmeyàng de fángzi?",
+          "english": "So what kind of place are you mainly looking for?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "安静一点儿的。比现在的远一些也没关系。我明天去问问中介。",
+          "pinyin": "Ānjìng yìdiǎnr de. Bǐ xiànzài de yuǎn yìxiē yě méi guānxi. Wǒ míngtiān qù wènwen zhōngjiè.",
+          "english": "Somewhere a bit quieter. It doesn't matter if it's a little further than now. I'll go and ask an agency tomorrow."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我跟你一起去吧，我对这儿比较了解。",
+          "pinyin": "Wǒ gēn nǐ yìqǐ qù ba, wǒ duì zhèr bǐjiào liǎojiě.",
+          "english": "I'll come with you — I know this area fairly well."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_10_difang",
+          "hanzi": "地方",
+          "pinyin": "dìfang",
+          "pos": "n.",
+          "english": "place"
+        },
+        {
+          "id": "hsk3_10_huanjing",
+          "hanzi": "环境",
+          "pinyin": "huánjìng",
+          "pos": "n.",
+          "english": "environment, surroundings"
+        },
+        {
+          "id": "hsk3_10_fujin",
+          "hanzi": "附近",
+          "pinyin": "fùjìn",
+          "pos": "n.",
+          "english": "nearby, vicinity"
+        },
+        {
+          "id": "hsk3_10_zhuyao",
+          "hanzi": "主要",
+          "pinyin": "zhǔyào",
+          "pos": "adj.",
+          "english": "main, major"
+        },
+        {
+          "id": "hsk3_10_zhongjie",
+          "hanzi": "中介",
+          "pinyin": "zhōngjiè",
+          "pos": "n.",
+          "english": "agent, agency"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_10_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk3_10_g_bi_degree",
+      "number": 1,
+      "title": {
+        "hanzi": "比较句2：A比B＋形容词＋一点儿/一些/得多/多了",
+        "english": "Comparing 2: How Much More — A 比 B + Adj + 一点儿 / 一些 / 得多 / 多了"
+      },
+      "explanation": {
+        "hanzi": "在\"A比B＋形容词\"后面可以加\"一点儿、一些\"，表示差别小；加\"得多、多了\"，表示差别大。\"比\"字句里不能用\"很、非常、太\"。",
+        "english": "You already know A 比 B + adjective: 他比我高 \"he's taller than me\". To say how big the difference is, add a word after the adjective. For a small difference use 一点儿 or 一些: 数学比历史难一点儿 \"maths is a bit harder than history\". For a big difference use 得多 or 多了: 骑车比坐公共汽车方便多了 \"cycling is much more convenient than the bus\", 他比我高得多. You can also give the exact amount: 我哥哥比我大三岁. Words like 很, 非常 and 太 can't go into a 比 sentence: say 他比我高得多, never 他比我很高. 还 before the adjective means \"even\": 我弟弟比我还高 \"my brother is even taller than me\"."
+      },
+      "examples": [
+        {
+          "hanzi": "骑自行车比坐公共汽车方便多了。",
+          "pinyin": "Qí zìxíngchē bǐ zuò gōnggòng qìchē fāngbiàn duō le.",
+          "english": "Cycling is much more convenient than taking the bus."
+        },
+        {
+          "hanzi": "数学比历史难一点儿。",
+          "pinyin": "Shùxué bǐ lìshǐ nán yìdiǎnr.",
+          "english": "Maths is a bit harder than history."
+        },
+        {
+          "hanzi": "我弟弟比我高得多。",
+          "pinyin": "Wǒ dìdi bǐ wǒ gāo de duō.",
+          "english": "My younger brother is much taller than me."
+        },
+        {
+          "hanzi": "这个房间比那个大一些，也贵一些。",
+          "pinyin": "Zhège fángjiān bǐ nàge dà yìxiē, yě guì yìxiē.",
+          "english": "This room is a little bigger than that one, and a little more expensive."
+        },
+        {
+          "hanzi": "我哥哥比我大三岁。",
+          "pinyin": "Wǒ gēge bǐ wǒ dà sān suì.",
+          "english": "My older brother is three years older than me."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "A",
+          "比",
+          "B",
+          "形容词 Adj",
+          "一点儿 / 一些 / 得多 / 多了"
+        ],
+        "rows": [
+          [
+            "数学",
+            "比",
+            "历史",
+            "难",
+            "一点儿"
+          ],
+          [
+            "这个房间",
+            "比",
+            "那个",
+            "大",
+            "一些"
+          ],
+          [
+            "我弟弟",
+            "比",
+            "我",
+            "高",
+            "得多"
+          ],
+          [
+            "骑自行车",
+            "比",
+            "坐公共汽车",
+            "方便",
+            "多了"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_10_g_approx_numbers",
+      "number": 2,
+      "title": {
+        "hanzi": "概数的表达1：相邻的两个数",
+        "english": "Approximate Numbers 1: Two Neighbouring Numbers"
+      },
+      "explanation": {
+        "hanzi": "把两个相邻的数字放在一起，小的在前，大的在后，可以表示大概的数目，比如\"一两个、三四天、十七八岁、二三十分钟\"。\"十几、几十\"也表示大概的数目。",
+        "english": "To give a rough number, say two neighbouring numbers together, smaller one first, with nothing in between: 一两个 \"one or two\", 三四天 \"three or four days\", 十七八岁 \"seventeen or eighteen years old\", 二三十分钟 \"twenty or thirty minutes\". The measure word follows the pair. 几 also makes a number rough: 十几 means somewhere from eleven to nineteen, 几十 means several dozen. Two exceptions: 九 and 十 aren't paired (九十 means ninety), and a pair of numbers doesn't also take 左右 (you'll meet it in the next lesson)."
+      },
+      "examples": [
+        {
+          "hanzi": "坐公共汽车，有时候要等二三十分钟。",
+          "pinyin": "Zuò gōnggòng qìchē, yǒu shíhou yào děng èr-sānshí fēnzhōng.",
+          "english": "With the bus you sometimes have to wait twenty or thirty minutes."
+        },
+        {
+          "hanzi": "这件衣服我只穿过一两次。",
+          "pinyin": "Zhè jiàn yīfu wǒ zhǐ chuānguo yì-liǎng cì.",
+          "english": "I've only worn this jacket once or twice."
+        },
+        {
+          "hanzi": "他今年十七八岁吧。",
+          "pinyin": "Tā jīnnián shíqī-bā suì ba.",
+          "english": "He must be seventeen or eighteen."
+        },
+        {
+          "hanzi": "我们班有十几个学生。",
+          "pinyin": "Wǒmen bān yǒu shí jǐ ge xuésheng.",
+          "english": "There are a dozen or so students in our class."
+        },
+        {
+          "hanzi": "我三四天以后回来。",
+          "pinyin": "Wǒ sān-sì tiān yǐhòu huílai.",
+          "english": "I'll be back in three or four days."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "相邻的数 Two numbers",
+          "量词 Measure",
+          "名词 Noun"
+        ],
+        "rows": [
+          [
+            "一两",
+            "个",
+            "人"
+          ],
+          [
+            "三四",
+            "本",
+            "书"
+          ],
+          [
+            "十七八",
+            "岁",
+            ""
+          ],
+          [
+            "二三十",
+            "辆",
+            "自行车"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据你的情况回答问题。",
+        "english": "Answer the questions about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你的个子高还是矮？你比你的朋友高吗？",
+          "pinyin": "Nǐ de gèzi gāo háishi ǎi? Nǐ bǐ nǐ de péngyou gāo ma?",
+          "english": "Are you tall or short? Are you taller than your friend?"
+        },
+        {
+          "hanzi": "上学的时候，你喜欢数学还是历史？",
+          "pinyin": "Shàng xué de shíhou, nǐ xǐhuan shùxué háishi lìshǐ?",
+          "english": "At school, did you prefer maths or history?"
+        },
+        {
+          "hanzi": "你每天怎么去学校或者公司？要多长时间？",
+          "pinyin": "Nǐ měi tiān zěnme qù xuéxiào huòzhě gōngsī? Yào duō cháng shíjiān?",
+          "english": "How do you get to school or work every day? How long does it take?"
+        },
+        {
+          "hanzi": "你家附近的环境怎么样？",
+          "pinyin": "Nǐ jiā fùjìn de huánjìng zěnmeyàng?",
+          "english": "What are the surroundings like near your home?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"方便、旧、换、主要、附近、历史\"填空。",
+        "english": "Fill in the blanks with 方便, 旧, 换, 主要, 附近 or 历史."
+      },
+      "items": [
+        {
+          "hanzi": "我家____有一个很大的超市。",
+          "english": "There's a big supermarket near my home.",
+          "blank": "附近"
+        },
+        {
+          "hanzi": "这个手机太____了，我想买个新的。",
+          "english": "This phone is too old. I want to buy a new one.",
+          "blank": "旧"
+        },
+        {
+          "hanzi": "这件衣服有点儿小，我能____一件大的吗？",
+          "english": "This top is a bit small. Can I swap it for a bigger one?",
+          "blank": "换"
+        },
+        {
+          "hanzi": "住在学校旁边，上课很____。",
+          "english": "Living next to the school makes getting to class very convenient.",
+          "blank": "方便"
+        },
+        {
+          "hanzi": "我来中国，____是想学汉语。",
+          "english": "I came to China mainly to learn Chinese.",
+          "blank": "主要"
+        },
+        {
+          "hanzi": "他很喜欢____，知道很多以前的事情。",
+          "english": "He loves history and knows a lot about the past.",
+          "blank": "历史"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "你跟你哥哥谁高？ — 他比我高一点儿。",
+          "pinyin": "Nǐ gēn nǐ gēge shéi gāo? — Tā bǐ wǒ gāo yìdiǎnr.",
+          "english": "Who's taller, you or your brother? — He's a bit taller than me."
+        },
+        {
+          "hanzi": "你们班有多少学生？ — 十几个。",
+          "pinyin": "Nǐmen bān yǒu duōshao xuésheng? — Shí jǐ ge.",
+          "english": "How many students are in your class? — A dozen or so."
+        },
+        {
+          "hanzi": "你怎么来学校？ — 骑自行车，比坐车方便多了。",
+          "pinyin": "Nǐ zěnme lái xuéxiào? — Qí zìxíngchē, bǐ zuò chē fāngbiàn duō le.",
+          "english": "How do you get to school? — By bike. It's much more convenient than the bus."
+        },
+        {
+          "hanzi": "今天比昨天冷吗？ — 冷多了，你多穿点儿衣服。",
+          "pinyin": "Jīntiān bǐ zuótiān lěng ma? — Lěng duō le, nǐ duō chuān diǎnr yīfu.",
+          "english": "Is it colder today than yesterday? — Much colder. Put on some more clothes."
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk3_10_c_zi_child",
+        "hanzi": "子",
+        "pinyin": "zǐ",
+        "meaning": "child; noun suffix",
+        "etymology": "A baby wrapped in swaddling cloth: a big head, arms reaching out, and the legs bundled into one line. As the second part of a word it is read in the neutral tone and often just marks a noun: 个子 (height), 桌子 (table), 房子 (house).",
+        "strokeCount": 3
+      },
+      {
+        "id": "hsk3_10_c_fang",
+        "hanzi": "方",
+        "pinyin": "fāng",
+        "meaning": "square; side, direction; place",
+        "etymology": "Often explained as a plough, or as two boats tied side by side. It came to mean \"square\", then \"side, direction\" and \"place\": 地方 (place), 北方 (the north), 方便 (convenient).",
+        "strokeCount": 4
+      },
+      {
+        "id": "hsk3_10_c_zi_self",
+        "hanzi": "自",
+        "pinyin": "zì",
+        "meaning": "self; from",
+        "etymology": "A picture of a nose. People point at their own nose when they mean \"me\", so 自 came to mean \"self\". It begins 自行车 (bicycle) — literally a \"self-moving vehicle\".",
+        "strokeCount": 6
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "⻊",
+        "pinyin": "zú zì páng",
+        "english": "foot (on the left; related to feet, walking and the legs)",
+        "examples": [
+          "跑 pǎo (to run)",
+          "跟 gēn (heel; to follow; with)",
+          "踢 tī (to kick)",
+          "路 lù (road)"
+        ]
+      },
+      {
+        "hanzi": "车",
+        "pinyin": "chē zì páng",
+        "english": "vehicle (on the left; related to carts, wheels and loads)",
+        "examples": [
+          "辆 liàng (measure word for vehicles)",
+          "较 jiào (to compare; 比较 fairly)",
+          "轻 qīng (light; 年轻 young)",
+          "输 shū (to lose; to transport)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，比一比你们的学校、交通和生活。",
+      "english": "In pairs, compare your schools, ways of getting around and daily life."
+    },
+    "activities": [
+      "Taller, older, faster: in groups, describe each other with 比 + 一点儿 / 一些 / 得多 / 多了 (马克比我高得多；我比她大一点儿).",
+      "Bus or bike?: compare two ways of getting to school or work — time, cost, convenience — and decide which is better (骑自行车比坐公共汽车方便多了).",
+      "Rough numbers: ask each other everyday questions and answer with neighbouring numbers or 几 (你每天睡几个小时？——七八个小时。你们班有多少人？——十几个。).",
+      "Flat hunting: one partner wants to move and explains what matters most (我主要想找……的房子). The other describes two flats and compares them (这个比那个安静一些，可是远多了)."
+    ]
+  },
+  "saying": {
+    "hanzi": "山外有山，人外有人",
+    "pinyin": "Shān wài yǒu shān, rén wài yǒu rén",
+    "english": "Beyond the mountain there are more mountains; beyond one person, more people.",
+    "meaning": "However good you are, there is always someone better — just as behind every mountain there is another, higher one. People say it to keep someone modest after a success, and also to comfort someone who has lost: being beaten by a stronger player is normal, and it shows you how far you can still go."
+  },
+  "culture": {
+    "title": {
+      "hanzi": "中国人结婚时穿什么",
+      "english": "What People Wear at Chinese Weddings"
+    },
+    "body": "For centuries the colour of a Chinese wedding was red, not white. Red (红色) stands for joy and good luck, so a traditional bride was dressed in red from head to toe, often with a red cloth covering her face until she reached her new home, and the groom wore a red silk flower across his chest. White, on the other hand, was the colour of mourning and belonged to funerals.\n\nToday many brides change clothes two or three times on the same day. For the photos and the ceremony a lot of couples choose a white Western-style gown and a dark suit, a fashion that spread from the 1980s and 1990s on. For the banquet the bride often changes into something red: a fitted qipao (旗袍) with a high collar, or a xiuhe (秀禾服), a loose two-piece outfit in red and gold embroidered with dragons and phoenixes. Later she may slip into a lighter 敬酒服 (\"toasting dress\") to walk from table to table and raise a glass with every guest.\n\nTraditional styles are coming back, too. Some couples now hold the whole wedding in hanfu (汉服), clothing modelled on the styles of earlier dynasties, and many of China's ethnic groups keep their own wedding dress — Miao brides in the southwest, for example, are known for their heavy silver headdresses and necklaces.\n\nWhat about the guests? There is no strict dress code, only a few unwritten rules: avoid all-white or all-black outfits, which can look like funeral clothes, and don't wear anything so striking that people look at you instead of the bride. Neat, cheerful colours are a safe choice. And whatever you wear, don't forget the one thing every guest brings: a red envelope (红包) with money for the new couple."
+  }
+}

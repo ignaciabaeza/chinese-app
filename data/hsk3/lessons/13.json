@@ -1,0 +1,749 @@
+{
+  "id": "hsk3-13",
+  "level": 3,
+  "number": 13,
+  "title": {
+    "hanzi": "从山上走下来",
+    "pinyin": "Cóng shān shang zǒu xiàlai",
+    "english": "Walking down the mountain"
+  },
+  "theme": "Family & Memories",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "爷爷和奶奶",
+        "pinyin": "yéye hé nǎinai",
+        "english": "grandpa and grandma"
+      },
+      {
+        "hanzi": "一个礼物",
+        "pinyin": "yí ge lǐwù",
+        "english": "a present"
+      },
+      {
+        "hanzi": "遇到朋友",
+        "pinyin": "yùdào péngyou",
+        "english": "to run into a friend"
+      },
+      {
+        "hanzi": "车坏了",
+        "pinyin": "chē huài le",
+        "english": "the car has broken down"
+      },
+      {
+        "hanzi": "走下来",
+        "pinyin": "zǒu xiàlai",
+        "english": "to walk down (towards the speaker)"
+      },
+      {
+        "hanzi": "站起来",
+        "pinyin": "zhàn qǐlai",
+        "english": "to stand up"
+      },
+      {
+        "hanzi": "一边吃一边说",
+        "pinyin": "yìbiān chī yìbiān shuō",
+        "english": "to talk while eating"
+      },
+      {
+        "hanzi": "学校的校长",
+        "pinyin": "xuéxiào de xiàozhǎng",
+        "english": "the school's principal"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "去爷爷奶奶家",
+        "english": "Visiting the grandparents"
+      },
+      "audioRef": "13-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "奶奶好！这是我给您和爷爷买的礼物。",
+          "pinyin": "Nǎinai hǎo! Zhè shì wǒ gěi nín hé yéye mǎi de lǐwù.",
+          "english": "Hello, Grandma! This is a present I bought for you and Grandpa."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "你太客气了！快进来坐。王明经常说起你，今天终于见到你了。",
+          "pinyin": "Nǐ tài kèqi le! Kuài jìnlai zuò. Wáng Míng jīngcháng shuōqǐ nǐ, jīntiān zhōngyú jiàndào nǐ le.",
+          "english": "You shouldn't have! Come in and sit down. Wang Ming often talks about you — at last we get to meet you."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "王明也经常说起你们。爷爷不在家吗？",
+          "pinyin": "Wáng Míng yě jīngcháng shuōqǐ nǐmen. Yéye bú zài jiā ma?",
+          "english": "Wang Ming often talks about you too. Isn't Grandpa at home?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "他在楼上，马上就下来。",
+          "pinyin": "Tā zài lóu shang, mǎshàng jiù xiàlai.",
+          "english": "He's upstairs. He'll be down in a moment."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这些茶是我从我们国家带回来的，希望你们喜欢。",
+          "pinyin": "Zhèxiē chá shì wǒ cóng wǒmen guójiā dài huílai de, xīwàng nǐmen xǐhuan.",
+          "english": "I brought this tea back from my country. I hope you like it."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "谢谢你！你看，爷爷已经从楼上走下来了。",
+          "pinyin": "Xièxie nǐ! Nǐ kàn, yéye yǐjīng cóng lóu shang zǒu xiàlai le.",
+          "english": "Thank you! Look, Grandpa's already coming down the stairs."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_13_nainai",
+          "hanzi": "奶奶",
+          "pinyin": "nǎinai",
+          "pos": "n.",
+          "english": "grandmother (father's mother)"
+        },
+        {
+          "id": "hsk3_13_yeye",
+          "hanzi": "爷爷",
+          "pinyin": "yéye",
+          "pos": "n.",
+          "english": "grandfather (father's father)"
+        },
+        {
+          "id": "hsk3_13_liwu",
+          "hanzi": "礼物",
+          "pinyin": "lǐwù",
+          "pos": "n.",
+          "english": "gift, present"
+        },
+        {
+          "id": "hsk3_13_jingchang",
+          "hanzi": "经常",
+          "pinyin": "jīngcháng",
+          "pos": "adv.",
+          "english": "often"
+        },
+        {
+          "id": "hsk3_13_zhongyu",
+          "hanzi": "终于",
+          "pinyin": "zhōngyú",
+          "pos": "adv.",
+          "english": "finally, at last"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_13_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "下山",
+        "english": "Coming down the mountain"
+      },
+      "audioRef": "13-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "马克，你怎么现在才回来？",
+          "pinyin": "Mǎkè, nǐ zěnme xiànzài cái huílai?",
+          "english": "Mark, why are you only getting back now?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "别说了！我们从山上下来的时候，遇到了大雨。",
+          "pinyin": "Bié shuō le! Wǒmen cóng shān shang xiàlai de shíhou, yùdàole dà yǔ.",
+          "english": "Don't ask! On our way down the mountain we got caught in a downpour."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你们不是开车去的吗？",
+          "pinyin": "Nǐmen bú shì kāi chē qù de ma?",
+          "english": "Didn't you drive there?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是啊，可是车坏了，我们只好从山上走下来。",
+          "pinyin": "Shì a, kěshì chē huài le, wǒmen zhǐhǎo cóng shān shang zǒu xiàlai.",
+          "english": "We did, but the car broke down, so we had to walk down the mountain."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你的腿怎么了？快坐下来休息一下。",
+          "pinyin": "Nǐ de tuǐ zěnme le? Kuài zuò xiàlai xiūxi yíxià.",
+          "english": "What's wrong with your leg? Sit down and have a rest."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我的脚很疼，坐下以后就站不起来了。",
+          "pinyin": "Wǒ de jiǎo hěn téng, zuòxia yǐhòu jiù zhàn bu qǐlái le.",
+          "english": "My feet really hurt. Once I sit down I won't be able to get up again."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你应该去医院看看。",
+          "pinyin": "Nǐ yīnggāi qù yīyuàn kànkan.",
+          "english": "You should go and get it checked at the hospital."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "没事儿，明天早上起来就好了。",
+          "pinyin": "Méi shìr, míngtiān zǎoshang qǐlai jiù hǎo le.",
+          "english": "It's nothing. It'll be fine when I get up tomorrow morning."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_13_yudao",
+          "hanzi": "遇到",
+          "pinyin": "yùdào",
+          "pos": "v.",
+          "english": "to run into, to come across"
+        },
+        {
+          "id": "hsk3_13_huai",
+          "hanzi": "坏",
+          "pinyin": "huài",
+          "pos": "adj.",
+          "english": "broken, bad"
+        },
+        {
+          "id": "hsk3_13_qilai",
+          "hanzi": "起来",
+          "pinyin": "qǐlai",
+          "pos": "v.",
+          "english": "to rise, to get up"
+        },
+        {
+          "id": "hsk3_13_yinggai",
+          "hanzi": "应该",
+          "pinyin": "yīnggāi",
+          "pos": "mod.",
+          "english": "should, ought to"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_13_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "校长的办公室",
+        "english": "The principal's office"
+      },
+      "audioRef": "13-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "小美，下个月校长想请几个学生给新同学介绍一下学校，你愿意参加吗？",
+          "pinyin": "Xiǎoměi, xià ge yuè xiàozhǎng xiǎng qǐng jǐ ge xuésheng gěi xīn tóngxué jièshào yíxià xuéxiào, nǐ yuànyì cānjiā ma?",
+          "english": "Xiaomei, next month the principal wants a few students to show the new students around the school. Would you like to take part?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我愿意！我应该准备些什么？",
+          "pinyin": "Wǒ yuànyì! Wǒ yīnggāi zhǔnbèi xiē shénme?",
+          "english": "I'd love to! What should I prepare?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "想想你刚来的时候遇到过什么问题，这些对新同学很有用。",
+          "pinyin": "Xiǎngxiang nǐ gāng lái de shíhou yùdàoguo shénme wèntí, zhèxiē duì xīn tóngxué hěn yǒu yòng.",
+          "english": "Think about the problems you ran into when you first arrived. That will be really useful for the new students."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好的。我们什么时候见校长？",
+          "pinyin": "Hǎo de. Wǒmen shénme shíhou jiàn xiàozhǎng?",
+          "english": "OK. When do we meet the principal?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你一般几点下课？",
+          "pinyin": "Nǐ yìbān jǐ diǎn xià kè?",
+          "english": "What time do you usually finish class?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我一般下午四点就下课了。",
+          "pinyin": "Wǒ yìbān xiàwǔ sì diǎn jiù xià kè le.",
+          "english": "I'm usually done by four in the afternoon."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那星期三下午四点半到校长办公室来吧。办公室在三楼，你走上来，左边第一个门就是。",
+          "pinyin": "Nà xīngqīsān xiàwǔ sì diǎn bàn dào xiàozhǎng bàngōngshì lái ba. Bàngōngshì zài sān lóu, nǐ zǒu shànglai, zuǒbian dì-yī ge mén jiù shì.",
+          "english": "Then come to the principal's office at half past four on Wednesday. It's on the third floor — come up the stairs, and it's the first door on the left."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好，我一定不迟到！",
+          "pinyin": "Hǎo, wǒ yídìng bù chídào!",
+          "english": "OK, I definitely won't be late!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_13_xiaozhang",
+          "hanzi": "校长",
+          "pinyin": "xiàozhǎng",
+          "pos": "n.",
+          "english": "principal, headmaster"
+        },
+        {
+          "id": "hsk3_13_yuanyi",
+          "hanzi": "愿意",
+          "pinyin": "yuànyì",
+          "pos": "mod.",
+          "english": "to be willing to"
+        },
+        {
+          "id": "hsk3_13_yiban",
+          "hanzi": "一般",
+          "pinyin": "yìbān",
+          "pos": "adj.",
+          "english": "general, ordinary; usually"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_13_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "我的爷爷",
+        "english": "My grandpa"
+      },
+      "audioRef": "13-4",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "我爷爷今年八十岁了，身体还很好。",
+          "pinyin": "Wǒ yéye jīnnián bāshí suì le, shēntǐ hái hěn hǎo.",
+          "english": "My grandpa is eighty this year, and he's still in good health."
+        },
+        {
+          "speaker": "",
+          "hanzi": "他经常一边喝茶，一边给我讲过去的事情。",
+          "pinyin": "Tā jīngcháng yìbiān hē chá, yìbiān gěi wǒ jiǎng guòqù de shìqing.",
+          "english": "He often tells me about the old days over a cup of tea."
+        },
+        {
+          "speaker": "",
+          "hanzi": "爷爷说，过去他们的生活很不容易，家里没有电视，也没有电话。",
+          "pinyin": "Yéye shuō, guòqù tāmen de shēnghuó hěn bù róngyì, jiā li méiyǒu diànshì, yě méiyǒu diànhuà.",
+          "english": "Grandpa says life used to be hard: there was no TV at home, and no phone either."
+        },
+        {
+          "speaker": "",
+          "hanzi": "他每天早上五点就起来了，要走一个多小时才能到学校。",
+          "pinyin": "Tā měi tiān zǎoshang wǔ diǎn jiù qǐlai le, yào zǒu yí ge duō xiǎoshí cái néng dào xuéxiào.",
+          "english": "He got up at five every morning and had to walk for over an hour to get to school."
+        },
+        {
+          "speaker": "",
+          "hanzi": "路上要爬上一个小山，再从山上走下去。",
+          "pinyin": "Lù shang yào pá shàng yí ge xiǎo shān, zài cóng shān shang zǒu xiàqu.",
+          "english": "On the way he had to climb up a small hill and then walk down the other side."
+        },
+        {
+          "speaker": "",
+          "hanzi": "那时候他最喜欢一边走路一边唱歌，所以路上一点儿也不觉得远。",
+          "pinyin": "Nà shíhou tā zuì xǐhuan yìbiān zǒu lù yìbiān chàng gē, suǒyǐ lù shang yìdiǎnr yě bù juéde yuǎn.",
+          "english": "Back then he loved to sing as he walked, so the road never felt long."
+        },
+        {
+          "speaker": "",
+          "hanzi": "现在爷爷的生活很舒服，可是他还是习惯每天早上出去走一走。",
+          "pinyin": "Xiànzài yéye de shēnghuó hěn shūfu, kěshì tā háishi xíguàn měi tiān zǎoshang chūqu zǒu yi zǒu.",
+          "english": "Grandpa's life is comfortable now, but he's still in the habit of going out for a walk every morning."
+        },
+        {
+          "speaker": "",
+          "hanzi": "他说：\"走路的时候，过去的很多事情就会想起来。\"",
+          "pinyin": "Tā shuō: \"Zǒu lù de shíhou, guòqù de hěn duō shìqing jiù huì xiǎng qǐlai.\"",
+          "english": "He says: \"When I walk, lots of things from the past come back to me.\""
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_13_guoqu",
+          "hanzi": "过去",
+          "pinyin": "guòqù",
+          "pos": "n.",
+          "english": "the past"
+        },
+        {
+          "id": "hsk3_13_yibian",
+          "hanzi": "一边",
+          "pinyin": "yìbiān",
+          "pos": "adv.",
+          "english": "(doing two things) at the same time"
+        },
+        {
+          "id": "hsk3_13_shenghuo",
+          "hanzi": "生活",
+          "pinyin": "shēnghuó",
+          "pos": "n.",
+          "english": "life"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk3_13_g_compound_direction",
+      "number": 1,
+      "title": {
+        "hanzi": "复合趋向补语",
+        "english": "Compound Direction Complements: Verb + 上/下/进/出/回/过/起 + 来/去"
+      },
+      "explanation": {
+        "hanzi": "动词后面先用\"上、下、进、出、回、过、起\"说明往哪个方向，再用\"来\"或\"去\"：动作向着说话人用\"来\"，离开说话人用\"去\"。表示地方的宾语要放在\"来/去\"的前面，比如\"走进教室来\"\"爬上山去\"。表示东西的宾语可以放在\"来/去\"的前面或者后面。",
+        "english": "In Lesson 2 you met verb + 来 / 去. Now put a second direction word in between: 上 up, 下 down, 进 in, 出 out, 回 back, 过 over / across, 起 up (from sitting or lying). The last part, 来 or 去, still says whether the movement comes towards the speaker (来) or goes away (去): 爷爷从楼上走下来了 \"Grandpa came down the stairs (to where I am)\", 我们爬上山去吧 \"let's climb up the mountain (away from here)\". A place object goes before 来 / 去: 走进教室来, 跑回家去. A thing object can go before or after it: 拿出一本书来 or 拿出来一本书. The second part is usually in the neutral tone (zǒu xiàlai). 起来 has no 起去 partner."
+      },
+      "examples": [
+        {
+          "hanzi": "爷爷从楼上走下来了。",
+          "pinyin": "Yéye cóng lóu shang zǒu xiàlai le.",
+          "english": "Grandpa came down the stairs."
+        },
+        {
+          "hanzi": "这是我从中国带回来的礼物。",
+          "pinyin": "Zhè shì wǒ cóng Zhōngguó dài huílai de lǐwù.",
+          "english": "This is a present I brought back from China."
+        },
+        {
+          "hanzi": "他从包里拿出来一本书。",
+          "pinyin": "Tā cóng bāo li ná chūlai yì běn shū.",
+          "english": "He took a book out of his bag."
+        },
+        {
+          "hanzi": "老师走进教室来了。",
+          "pinyin": "Lǎoshī zǒu jìn jiàoshì lái le.",
+          "english": "The teacher walked into the classroom."
+        },
+        {
+          "hanzi": "天气这么好，我们爬上山去吧！",
+          "pinyin": "Tiānqì zhème hǎo, wǒmen pá shàng shān qu ba!",
+          "english": "The weather's so nice — let's climb up the mountain!"
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "",
+          "上",
+          "下",
+          "进",
+          "出",
+          "回",
+          "过",
+          "起"
+        ],
+        "rows": [
+          [
+            "来",
+            "上来",
+            "下来",
+            "进来",
+            "出来",
+            "回来",
+            "过来",
+            "起来"
+          ],
+          [
+            "去",
+            "上去",
+            "下去",
+            "进去",
+            "出去",
+            "回去",
+            "过去",
+            "—"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_13_g_yibian",
+      "number": 2,
+      "title": {
+        "hanzi": "一边……一边……",
+        "english": "Doing Two Things at Once: 一边 A，一边 B"
+      },
+      "explanation": {
+        "hanzi": "\"一边＋动词1，一边＋动词2\"表示一个人同时做两件事。两个动词都应该是动作，不能是\"是、有、喜欢\"这样的词。两个动词短的时候，中间可以不用\"，\"。",
+        "english": "一边 + verb₁ (，) 一边 + verb₂ means one person does two things at the same time: 一边喝茶，一边讲 \"chat while drinking tea\". Both parts must be actions you can see someone doing — not states like 是, 有, 喜欢 or 觉得. The subject comes once, before the first 一边. With short verbs the comma is often left out: 一边吃一边说. Compare Lesson 4's V₁ 着 V₂, where the first action is just the background (笑着说); with 一边……一边…… the two actions are equally important."
+      },
+      "examples": [
+        {
+          "hanzi": "爷爷一边喝茶，一边讲过去的事情。",
+          "pinyin": "Yéye yìbiān hē chá, yìbiān jiǎng guòqù de shìqing.",
+          "english": "Grandpa talks about the old days while drinking tea."
+        },
+        {
+          "hanzi": "我们一边吃饭一边聊天吧。",
+          "pinyin": "Wǒmen yìbiān chī fàn yìbiān liáo tiān ba.",
+          "english": "Let's chat over dinner."
+        },
+        {
+          "hanzi": "他经常一边听音乐一边做作业。",
+          "pinyin": "Tā jīngcháng yìbiān tīng yīnyuè yìbiān zuò zuòyè.",
+          "english": "He often does his homework while listening to music."
+        },
+        {
+          "hanzi": "别一边走路一边看手机！",
+          "pinyin": "Bié yìbiān zǒu lù yìbiān kàn shǒujī!",
+          "english": "Don't look at your phone while you're walking!"
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "一边",
+          "动词1 Verb₁",
+          "一边",
+          "动词2 Verb₂"
+        ],
+        "rows": [
+          [
+            "爷爷",
+            "一边",
+            "喝茶",
+            "一边",
+            "聊天"
+          ],
+          [
+            "我",
+            "一边",
+            "听音乐",
+            "一边",
+            "做作业"
+          ],
+          [
+            "她",
+            "一边",
+            "走路",
+            "一边",
+            "唱歌"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据你的情况回答问题。",
+        "english": "Answer the questions about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你经常给家里人送礼物吗？送什么？",
+          "pinyin": "Nǐ jīngcháng gěi jiā li rén sòng lǐwù ma? Sòng shénme?",
+          "english": "Do you often give your family presents? What do you give them?"
+        },
+        {
+          "hanzi": "你一般几点起来？",
+          "pinyin": "Nǐ yìbān jǐ diǎn qǐlai?",
+          "english": "What time do you usually get up?"
+        },
+        {
+          "hanzi": "你喜欢一边做什么一边做什么？",
+          "pinyin": "Nǐ xǐhuan yìbiān zuò shénme yìbiān zuò shénme?",
+          "english": "Which two things do you like doing at the same time?"
+        },
+        {
+          "hanzi": "你爷爷奶奶过去的生活是什么样的？",
+          "pinyin": "Nǐ yéye nǎinai guòqù de shēnghuó shì shénme yàng de?",
+          "english": "What was your grandparents' life like in the past?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"终于、遇到、坏、愿意、应该、一般、校长、礼物\"填空。",
+        "english": "Fill in the blanks with 终于, 遇到, 坏, 愿意, 应该, 一般, 校长 or 礼物."
+      },
+      "items": [
+        {
+          "hanzi": "我等了一个小时，公共汽车____来了。",
+          "english": "I waited an hour, and the bus finally came.",
+          "blank": "终于"
+        },
+        {
+          "hanzi": "我在超市____了刘老师。",
+          "english": "I ran into Teacher Liu at the supermarket.",
+          "blank": "遇到"
+        },
+        {
+          "hanzi": "我的手机____了，不能打电话。",
+          "english": "My phone is broken, so I can't make calls.",
+          "blank": "坏"
+        },
+        {
+          "hanzi": "你____跟我一起去吗？",
+          "english": "Would you be willing to come with me?",
+          "blank": "愿意"
+        },
+        {
+          "hanzi": "你感冒了，____多喝水，多休息。",
+          "english": "You've got a cold, so you should drink lots of water and rest.",
+          "blank": "应该"
+        },
+        {
+          "hanzi": "我周末____在家休息。",
+          "english": "I usually rest at home at the weekend.",
+          "blank": "一般"
+        },
+        {
+          "hanzi": "学校的____明天要来我们班。",
+          "english": "The school principal is coming to our class tomorrow.",
+          "blank": "校长"
+        },
+        {
+          "hanzi": "这是我送给你的生日____。",
+          "english": "This is my birthday present for you.",
+          "blank": "礼物"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "你们是怎么下山的？ — 车坏了，我们是走下来的。",
+          "pinyin": "Nǐmen shì zěnme xià shān de? — Chē huài le, wǒmen shì zǒu xiàlai de.",
+          "english": "How did you get down the mountain? — The car broke down, so we walked down."
+        },
+        {
+          "hanzi": "你看见我的词典了吗？ — 在这儿，我给你拿过来。",
+          "pinyin": "Nǐ kànjiàn wǒ de cídiǎn le ma? — Zài zhèr, wǒ gěi nǐ ná guòlai.",
+          "english": "Have you seen my dictionary? — It's here, I'll bring it over to you."
+        },
+        {
+          "hanzi": "你一般怎么做作业？ — 我一边听音乐一边做。",
+          "pinyin": "Nǐ yìbān zěnme zuò zuòyè? — Wǒ yìbiān tīng yīnyuè yìbiān zuò.",
+          "english": "How do you usually do your homework? — I listen to music while I do it."
+        },
+        {
+          "hanzi": "你愿意帮我吗？ — 当然愿意！",
+          "pinyin": "Nǐ yuànyì bāng wǒ ma? — Dāngrán yuànyì!",
+          "english": "Would you be willing to help me? — Of course!"
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk3_13_c_fu",
+        "hanzi": "父",
+        "pinyin": "fù",
+        "meaning": "father",
+        "etymology": "The old form shows a hand holding a stone axe or a stick — the man of the family who works and leads. It sits on top of 爸 (dad) and 爷 (grandpa). 爸 is a pictophonetic character (形声字): 父 gives the meaning, 巴 bā gives the sound.",
+        "strokeCount": 4
+      },
+      {
+        "id": "hsk3_13_c_nv",
+        "hanzi": "女",
+        "pinyin": "nǚ",
+        "meaning": "woman, female",
+        "etymology": "A woman kneeling with her arms crossed in front of her. On the left of a character it means \"woman\", while the other half often gives the sound: 奶 (奶奶 grandma), 妈 (mum: 女 + 马 mǎ), 姐 (elder sister).",
+        "strokeCount": 3
+      },
+      {
+        "id": "hsk3_13_c_xin",
+        "hanzi": "心",
+        "pinyin": "xīn",
+        "meaning": "heart, mind",
+        "etymology": "A picture of the heart. Chinese saw the heart as the place where we think and feel, so 心 at the bottom of a character is about thoughts and wishes: 愿 and 意 (愿意 to be willing), 想 (to think), 您 (polite \"you\").",
+        "strokeCount": 4
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "礻",
+        "pinyin": "shì zì páng",
+        "english": "altar (related to ceremonies, blessings and showing respect)",
+        "examples": [
+          "礼 lǐ (ceremony; 礼物 gift)",
+          "视 shì (to look; 电视 TV)",
+          "祝 zhù (to wish)",
+          "福 fú (good fortune)"
+        ]
+      },
+      {
+        "hanzi": "土",
+        "pinyin": "tí tǔ páng",
+        "english": "earth (related to soil, ground and places)",
+        "examples": [
+          "坏 huài (bad, broken)",
+          "地 dì (ground, place)",
+          "场 chǎng (open space; 机场 airport)",
+          "块 kuài (piece, lump)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，说说家人和过去的事情。",
+      "english": "In pairs, talk about your family and the past."
+    },
+    "activities": [
+      "Visiting grandparents: one partner is a grandparent, the other a friend of the family arriving with a present. Greet, give the gift (这是我给您带来的礼物) and invite them in (快进来坐).",
+      "Act it out: give your partner orders with compound direction complements — 站起来、走过来、拿出来、走回去、坐下来 — and decide together whether 来 or 去 is right from where you stand.",
+      "Two things at once: mime a pair of actions (eating and watching TV, walking and singing…). The class guesses with 你一边……一边…….",
+      "Then and now: interview a partner about how life was in the past for their grandparents (过去的生活怎么样？) and how it is now. Report back to the class."
+    ]
+  },
+  "saying": {
+    "hanzi": "千里送鹅毛，礼轻情意重",
+    "pinyin": "Qiān lǐ sòng é máo, lǐ qīng qíngyì zhòng",
+    "english": "A goose feather sent from a thousand li away: the gift is light, but the feeling is deep.",
+    "meaning": "What makes a present precious is the thought behind it, not its price. Someone who carried even a feather all the way from far away clearly cares about you. People often say the second half, 礼轻情意重, when they hand over a small gift (so the other person doesn't feel they must refuse it) or when they thank someone for a modest but thoughtful present."
+  }
+}

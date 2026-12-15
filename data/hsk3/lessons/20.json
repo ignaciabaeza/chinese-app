@@ -1,0 +1,742 @@
+{
+  "id": "hsk3-20",
+  "level": 3,
+  "number": 20,
+  "title": {
+    "hanzi": "只有努力才有好成绩",
+    "pinyin": "Zhǐyǒu nǔlì cái yǒu hǎo chéngjì",
+    "english": "Only hard work brings good results"
+  },
+  "theme": "Growing Up",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "照相机",
+        "pinyin": "zhàoxiàngjī",
+        "english": "camera"
+      },
+      {
+        "hanzi": "信用卡",
+        "pinyin": "xìnyòngkǎ",
+        "english": "credit card"
+      },
+      {
+        "hanzi": "考试成绩",
+        "pinyin": "kǎoshì chéngjì",
+        "english": "exam results"
+      },
+      {
+        "hanzi": "一碗米饭",
+        "pinyin": "yì wǎn mǐfàn",
+        "english": "a bowl of rice"
+      },
+      {
+        "hanzi": "试一试",
+        "pinyin": "shì yi shì",
+        "english": "to give it a try"
+      },
+      {
+        "hanzi": "解决问题",
+        "pinyin": "jiějué wèntí",
+        "english": "to solve a problem"
+      },
+      {
+        "hanzi": "关心别人",
+        "pinyin": "guānxīn biérén",
+        "english": "to care about others"
+      },
+      {
+        "hanzi": "很难过",
+        "pinyin": "hěn nánguò",
+        "english": "very sad"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "照相机不见了",
+        "english": "The missing camera"
+      },
+      "audioRef": "20-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，我的照相机被人拿走了！",
+          "pinyin": "Wáng Míng, wǒ de zhàoxiàngjī bèi rén názǒu le!",
+          "english": "Wang Ming, someone's taken my camera!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "马克，别担心。什么时候的事？",
+          "pinyin": "Mǎkè, bié dānxīn. Shénme shíhou de shì?",
+          "english": "Don't worry, Mark. When did it happen?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "刚才在饭馆，我把包放在椅子上，去了一下洗手间，回来包就不见了。包里还有我的信用卡。",
+          "pinyin": "Gāngcái zài fànguǎn, wǒ bǎ bāo fàng zài yǐzi shang, qùle yíxià xǐshǒujiān, huílai bāo jiù bú jiàn le. Bāo li hái yǒu wǒ de xìnyòngkǎ.",
+          "english": "Just now in the restaurant. I put my bag on the chair, went to the restroom for a moment, and when I came back the bag was gone. My credit card was in it too."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "你先给银行打电话，把信用卡的问题解决了。",
+          "pinyin": "Nǐ xiān gěi yínháng dǎ diànhuà, bǎ xìnyòngkǎ de wèntí jiějué le.",
+          "english": "First call the bank and sort out the credit card."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好。照相机里有很多黄河的照片，我真难过。",
+          "pinyin": "Hǎo. Zhàoxiàngjī li yǒu hěn duō Huáng Hé de zhàopiàn, wǒ zhēn nánguò.",
+          "english": "OK. The camera had lots of photos of the Yellow River on it. I'm so upset."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我们回饭馆问问服务员吧，可能有人看到了。",
+          "pinyin": "Wǒmen huí fànguǎn wènwen fúwùyuán ba, kěnéng yǒu rén kàndào le.",
+          "english": "Let's go back to the restaurant and ask the staff. Maybe someone saw something."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_20_zhaoxiangji",
+          "hanzi": "照相机",
+          "pinyin": "zhàoxiàngjī",
+          "pos": "n.",
+          "english": "camera"
+        },
+        {
+          "id": "hsk3_20_bei",
+          "hanzi": "被",
+          "pinyin": "bèi",
+          "pos": "prep.",
+          "english": "used to mark the passive voice"
+        },
+        {
+          "id": "hsk3_20_xinyongka",
+          "hanzi": "信用卡",
+          "pinyin": "xìnyòngkǎ",
+          "pos": "n.",
+          "english": "credit card"
+        },
+        {
+          "id": "hsk3_20_jiejue",
+          "hanzi": "解决",
+          "pinyin": "jiějué",
+          "pos": "v.",
+          "english": "to solve"
+        },
+        {
+          "id": "hsk3_20_nanguo",
+          "hanzi": "难过",
+          "pinyin": "nánguò",
+          "pos": "adj.",
+          "english": "sad"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_20_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        },
+        {
+          "id": "hsk3_20_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "考试以后",
+        "english": "After the exam"
+      },
+      "audioRef": "20-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，这次考试你的成绩很好。",
+          "pinyin": "Ānnà, zhè cì kǎoshì nǐ de chéngjì hěn hǎo.",
+          "english": "Anna, you did very well in this exam."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "谢谢刘老师！我每天都练习写汉字。",
+          "pinyin": "Xièxie Liú lǎoshī! Wǒ měi tiān dōu liànxí xiě Hànzì.",
+          "english": "Thank you, Teacher Liu! I practise writing characters every day."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "还记得我们上课学过的\"只有……才……\"吗？",
+          "pinyin": "Hái jìde wǒmen shàng kè xuéguo de \"zhǐyǒu……cái……\" ma?",
+          "english": "Do you remember 只有……才……, which we learned in class?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "记得！只有每天努力，才能有好成绩。",
+          "pinyin": "Jìde! Zhǐyǒu měi tiān nǔlì, cái néng yǒu hǎo chéngjì.",
+          "english": "Yes! Only by working hard every day can you get good results."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "说得对。马克最近怎么样？他上课常常迟到，我很关心他。",
+          "pinyin": "Shuō de duì. Mǎkè zuìjìn zěnmeyàng? Tā shàng kè chángcháng chídào, wǒ hěn guānxīn tā.",
+          "english": "Exactly. How's Mark doing lately? He's often late for class, and I'm a bit worried about him."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "他最近晚上在饭馆工作，睡得很晚。他说以后一定早点儿来。",
+          "pinyin": "Tā zuìjìn wǎnshang zài fànguǎn gōngzuò, shuì de hěn wǎn. Tā shuō yǐhòu yídìng zǎo diǎnr lái.",
+          "english": "He's been working in a restaurant in the evenings lately, so he goes to bed very late. He says he'll definitely come earlier from now on."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_20_chengji",
+          "hanzi": "成绩",
+          "pinyin": "chéngjì",
+          "pos": "n.",
+          "english": "grade, result, achievement"
+        },
+        {
+          "id": "hsk3_20_zhiyou_cai",
+          "hanzi": "只有……才……",
+          "pinyin": "zhǐyǒu…cái…",
+          "pos": "conj.",
+          "english": "only if… then…"
+        },
+        {
+          "id": "hsk3_20_guanxin",
+          "hanzi": "关心",
+          "pinyin": "guānxīn",
+          "pos": "v.",
+          "english": "to care about"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_20_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        },
+        {
+          "id": "hsk3_20_pn_liulaoshi",
+          "hanzi": "刘老师",
+          "pinyin": "Liú lǎoshī",
+          "english": "Teacher Liu"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "一碗面条",
+        "english": "A bowl of noodles"
+      },
+      "audioRef": "20-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，这碗面条是我做的，你试试。",
+          "pinyin": "Ānnà, zhè wǎn miàntiáo shì wǒ zuò de, nǐ shìshi.",
+          "english": "Anna, I made this bowl of noodles. Have a taste."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "小美，真香！这面条多么好吃啊！",
+          "pinyin": "Xiǎoměi, zhēn xiāng! Zhè miàntiáo duōme hǎochī a!",
+          "english": "Xiaomei, it smells amazing! These noodles are so delicious!"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "还有一个蛋糕，我们两个人分一下吧。",
+          "pinyin": "Hái yǒu yí ge dàngāo, wǒmen liǎng ge rén fēn yíxià ba.",
+          "english": "There's a cake too. Let's split it between the two of us."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好，你来分。我分不好，每次分的都不一样大。",
+          "pinyin": "Hǎo, nǐ lái fēn. Wǒ fēn bu hǎo, měi cì fēn de dōu bù yíyàng dà.",
+          "english": "OK, you cut it. I'm no good at it — my pieces are never the same size."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那这样：我来分，你先选。",
+          "pinyin": "Nà zhèyàng: wǒ lái fēn, nǐ xiān xuǎn.",
+          "english": "Then let's do this: I'll cut, and you choose first."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "这个办法好！",
+          "pinyin": "Zhège bànfǎ hǎo!",
+          "english": "Good idea!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_20_wan",
+          "hanzi": "碗",
+          "pinyin": "wǎn",
+          "pos": "n.",
+          "english": "bowl"
+        },
+        {
+          "id": "hsk3_20_shi",
+          "hanzi": "试",
+          "pinyin": "shì",
+          "pos": "v.",
+          "english": "to try"
+        },
+        {
+          "id": "hsk3_20_duome",
+          "hanzi": "多么",
+          "pinyin": "duōme",
+          "pos": "adv.",
+          "english": "how (very), to such a great extent"
+        },
+        {
+          "id": "hsk3_20_fen",
+          "hanzi": "分",
+          "pinyin": "fēn",
+          "pos": "v.",
+          "english": "to divide, to distinguish"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_20_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "王明的日记：我被他影响了",
+        "english": "Wang Ming's diary: how he changed me"
+      },
+      "audioRef": "20-4",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "我小时候不太喜欢学习，考试成绩也很一般。",
+          "pinyin": "Wǒ xiǎo shíhou bú tài xǐhuan xuéxí, kǎoshì chéngjì yě hěn yìbān.",
+          "english": "When I was little I didn't much like studying, and my exam results were just average."
+        },
+        {
+          "speaker": "",
+          "hanzi": "那时候，我家东边住着一位老爷爷。他每天早上六点就起床，先锻炼身体，然后看书、写字。",
+          "pinyin": "Nà shíhou, wǒ jiā dōngbian zhùzhe yí wèi lǎo yéye. Tā měi tiān zǎoshang liù diǎn jiù qǐ chuáng, xiān duànliàn shēntǐ, ránhòu kàn shū, xiě zì.",
+          "english": "Back then, an old man lived to the east of our home. Every day he got up at six, exercised first, and then read and practised writing characters."
+        },
+        {
+          "speaker": "",
+          "hanzi": "有一次我问他：\"您都七十多岁了，为什么还每天学习？\"",
+          "pinyin": "Yǒu yí cì wǒ wèn tā: \"Nín dōu qīshí duō suì le, wèi shénme hái měi tiān xuéxí?\"",
+          "english": "Once I asked him, \"You're over seventy — why do you still study every day?\""
+        },
+        {
+          "speaker": "",
+          "hanzi": "他笑着说：\"学习不是为了考试，是为了让生活更有意思。\"",
+          "pinyin": "Tā xiàozhe shuō: \"Xuéxí bú shì wèile kǎoshì, shì wèile ràng shēnghuó gèng yǒu yìsi.\"",
+          "english": "He smiled and said, \"Learning isn't for passing exams. It's to make life more interesting.\""
+        },
+        {
+          "speaker": "",
+          "hanzi": "从那以后，我被他影响了，也开始每天看书。",
+          "pinyin": "Cóng nà yǐhòu, wǒ bèi tā yǐngxiǎng le, yě kāishǐ měi tiān kàn shū.",
+          "english": "From then on, he rubbed off on me, and I started reading every day too."
+        },
+        {
+          "speaker": "",
+          "hanzi": "现在我才真正明白：只有自己愿意学，才能学得好。",
+          "pinyin": "Xiànzài wǒ cái zhēnzhèng míngbai: zhǐyǒu zìjǐ yuànyì xué, cái néng xué de hǎo.",
+          "english": "Only now do I truly understand: you can only learn well if you want to learn yourself."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_20_dong",
+          "hanzi": "东",
+          "pinyin": "dōng",
+          "pos": "n.",
+          "english": "east"
+        },
+        {
+          "id": "hsk3_20_zhenzheng",
+          "hanzi": "真正",
+          "pinyin": "zhēnzhèng",
+          "pos": "adv.",
+          "english": "really, truly"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk3_20_g_bei",
+      "number": 1,
+      "title": {
+        "hanzi": "\"被\"字句",
+        "english": "The 被 Sentence: Saying What Happened to Something"
+      },
+      "explanation": {
+        "hanzi": "\"被\"字句把受到动作的人或东西放在句子前面：主语＋被＋（做动作的人）＋动词＋其他成分。动词后面一般要有别的成分，比如\"了\"、结果补语或者趋向补语。做动作的人不知道或者不用说的时候，可以说\"被人\"，也可以不说。否定的时候，把\"没\"放在\"被\"的前面。\"被\"字句常常说不太好的事情。",
+        "english": "A 被 sentence starts with the person or thing that something happened to, then 被, then (optionally) whoever did it, then the verb: 我的照相机被人拿走了 \"my camera was taken by someone\". Three rules: (1) the verb can't stand alone — it needs something after it, such as 了 or a complement (拿走了, 吃完了). (2) If the doer is unknown or unimportant, say 被人 or leave it out: 我的照相机被拿走了. (3) For the negative, put 没 before 被: 我的信用卡没被拿走. 被 sentences often describe something unwelcome or unexpected — losing things, getting caught in the rain — though they can also be neutral, like 我被他影响了 \"I was influenced by him\"."
+      },
+      "examples": [
+        {
+          "hanzi": "我的照相机被人拿走了。",
+          "pinyin": "Wǒ de zhàoxiàngjī bèi rén názǒu le.",
+          "english": "My camera was taken by someone."
+        },
+        {
+          "hanzi": "蛋糕被小狗吃了。",
+          "pinyin": "Dàngāo bèi xiǎo gǒu chī le.",
+          "english": "The cake was eaten by the puppy."
+        },
+        {
+          "hanzi": "我的自行车被朋友骑走了。",
+          "pinyin": "Wǒ de zìxíngchē bèi péngyou qízǒu le.",
+          "english": "My bike was ridden off by a friend."
+        },
+        {
+          "hanzi": "从那以后，我被他影响了。",
+          "pinyin": "Cóng nà yǐhòu, wǒ bèi tā yǐngxiǎng le.",
+          "english": "From then on, I was influenced by him."
+        },
+        {
+          "hanzi": "我的信用卡没被拿走。",
+          "pinyin": "Wǒ de xìnyòngkǎ méi bèi názǒu.",
+          "english": "My credit card wasn't taken."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Receiver",
+          "(没)被",
+          "做动作的人 Doer",
+          "动词 Verb",
+          "其他 Other"
+        ],
+        "rows": [
+          [
+            "我的照相机",
+            "被",
+            "人",
+            "拿",
+            "走了"
+          ],
+          [
+            "蛋糕",
+            "被",
+            "小狗",
+            "吃",
+            "了"
+          ],
+          [
+            "我的信用卡",
+            "没被",
+            "",
+            "拿",
+            "走"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_20_g_zhiyou_cai",
+      "number": 2,
+      "title": {
+        "hanzi": "只有……才……",
+        "english": "Only If …, Then …: 只有……才……"
+      },
+      "explanation": {
+        "hanzi": "\"只有\"后面说的是唯一的条件，没有这个条件，就不会有后面的结果。\"才\"放在后一个小句的动词前面。\"只有\"后面也可以是一个人、一个时间或者一个地方。和\"只要……就……\"比一比：\"只要\"说的条件不难，有了就够了；\"只有\"说的条件是必须要有的。",
+        "english": "只有 introduces the one and only condition: without it, the result won't happen. 才 goes right before the verb of the result clause: 只有每天努力，才能有好成绩 \"only by working hard every day can you get good results\". 只有 can also pick out a single person, time or place: 只有周末他才有时间 \"he only has time at weekends\", 这个问题只有你才能解决 \"only you can solve this\". Compare 只要……就…… (lesson 18): 只要 sets a low bar that is enough (as long as…), while 只有 sets a strict requirement that is necessary (only if…)."
+      },
+      "examples": [
+        {
+          "hanzi": "只有多练习，才能说好汉语。",
+          "pinyin": "Zhǐyǒu duō liànxí, cái néng shuōhǎo Hànyǔ.",
+          "english": "Only by practising a lot can you speak Chinese well."
+        },
+        {
+          "hanzi": "只有周末，他才有时间休息。",
+          "pinyin": "Zhǐyǒu zhōumò, tā cái yǒu shíjiān xiūxi.",
+          "english": "He only has time to rest at weekends."
+        },
+        {
+          "hanzi": "这个问题只有你才能解决。",
+          "pinyin": "Zhège wèntí zhǐyǒu nǐ cái néng jiějué.",
+          "english": "Only you can solve this problem."
+        },
+        {
+          "hanzi": "只有自己愿意学，才能学得好。",
+          "pinyin": "Zhǐyǒu zìjǐ yuànyì xué, cái néng xué de hǎo.",
+          "english": "You can only learn well if you want to learn yourself."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "只有",
+          "条件 Condition",
+          "(主语)",
+          "才",
+          "结果 Result"
+        ],
+        "rows": [
+          [
+            "只有",
+            "多练习",
+            "",
+            "才",
+            "能说好汉语"
+          ],
+          [
+            "只有",
+            "周末",
+            "他",
+            "才",
+            "有时间休息"
+          ],
+          [
+            "只有",
+            "你",
+            "",
+            "才",
+            "能解决这个问题"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据你的情况回答问题。",
+        "english": "Answer the questions about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你最近考试的成绩怎么样？",
+          "pinyin": "Nǐ zuìjìn kǎoshì de chéngjì zěnmeyàng?",
+          "english": "How did you do in your recent exams?"
+        },
+        {
+          "hanzi": "你的东西被人拿走过吗？",
+          "pinyin": "Nǐ de dōngxi bèi rén názǒuguo ma?",
+          "english": "Has anything of yours ever been taken?"
+        },
+        {
+          "hanzi": "你难过的时候喜欢做什么？",
+          "pinyin": "Nǐ nánguò de shíhou xǐhuan zuò shénme?",
+          "english": "What do you like to do when you're sad?"
+        },
+        {
+          "hanzi": "你觉得只有努力才能学好汉语吗？",
+          "pinyin": "Nǐ juéde zhǐyǒu nǔlì cái néng xuéhǎo Hànyǔ ma?",
+          "english": "Do you think you can only learn Chinese well by working hard?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"照相机、难过、关心、解决、碗、试\"填空。",
+        "english": "Fill in the blanks with 照相机, 难过, 关心, 解决, 碗 or 试."
+      },
+      "items": [
+        {
+          "hanzi": "我想买一个新____，去旅游的时候照照片。",
+          "english": "I want to buy a new camera to take photos when I travel.",
+          "blank": "照相机"
+        },
+        {
+          "hanzi": "他的小狗病了，他很____。",
+          "english": "His puppy is ill, and he's very sad.",
+          "blank": "难过"
+        },
+        {
+          "hanzi": "谢谢你这么____我。",
+          "english": "Thank you for caring about me so much.",
+          "blank": "关心"
+        },
+        {
+          "hanzi": "别担心，这个问题我们一起____。",
+          "english": "Don't worry, we'll solve this problem together.",
+          "blank": "解决"
+        },
+        {
+          "hanzi": "服务员，请再给我一____米饭。",
+          "english": "Excuse me, could I have another bowl of rice, please?",
+          "blank": "碗"
+        },
+        {
+          "hanzi": "这件衣服很漂亮，你____一下吧。",
+          "english": "This jacket is lovely — try it on.",
+          "blank": "试"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "你的自行车呢？ — 被我弟弟骑走了。",
+          "pinyin": "Nǐ de zìxíngchē ne? — Bèi wǒ dìdi qízǒu le.",
+          "english": "Where's your bike? — My little brother rode off on it."
+        },
+        {
+          "hanzi": "你的汉语怎么这么好？ — 只有每天练习，才能学好。",
+          "pinyin": "Nǐ de Hànyǔ zěnme zhème hǎo? — Zhǐyǒu měi tiān liànxí, cái néng xuéhǎo.",
+          "english": "How is your Chinese so good? — You can only learn it well by practising every day."
+        },
+        {
+          "hanzi": "这个蛋糕怎么分？ — 一人一半吧。",
+          "pinyin": "Zhège dàngāo zěnme fēn? — Yì rén yíbàn ba.",
+          "english": "How shall we split this cake? — Half each."
+        },
+        {
+          "hanzi": "我能用信用卡吗？ — 可以，没问题。",
+          "pinyin": "Wǒ néng yòng xìnyòngkǎ ma? — Kěyǐ, méi wèntí.",
+          "english": "Can I pay by credit card? — Yes, no problem."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"被、只有、才\"填空。",
+        "english": "Fill in the blanks with 被, 只有 or 才."
+      },
+      "items": [
+        {
+          "hanzi": "我的蛋糕____小狗吃了。",
+          "english": "My cake was eaten by the puppy.",
+          "blank": "被"
+        },
+        {
+          "hanzi": "____周末，他才有时间休息。",
+          "english": "He only has time to rest at weekends.",
+          "blank": "只有"
+        },
+        {
+          "hanzi": "只有多说，____能说好汉语。",
+          "english": "Only by speaking a lot can you speak Chinese well.",
+          "blank": "才"
+        },
+        {
+          "hanzi": "还好，他的照相机没____拿走。",
+          "english": "Luckily, his camera wasn't taken.",
+          "blank": "被"
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk3_20_c_shi",
+        "hanzi": "石",
+        "pinyin": "shí",
+        "meaning": "stone, rock",
+        "etymology": "A rock lying at the foot of a cliff: the slanting line is the cliff face and 口 is the stone. Things made of stone or clay often carry it, like 碗 (bowl), because early bowls were made of hard fired clay.",
+        "strokeCount": 5
+      },
+      {
+        "id": "hsk3_20_c_ba",
+        "hanzi": "八",
+        "pinyin": "bā",
+        "meaning": "eight; (as a part) to divide",
+        "etymology": "Two lines curving away from each other: something split into two halves. That old meaning \"to divide\" was later taken over by 分, which adds a knife 刀 below 八 — a knife cutting something into parts.",
+        "strokeCount": 2
+      },
+      {
+        "id": "hsk3_20_c_dong",
+        "hanzi": "东",
+        "pinyin": "dōng",
+        "meaning": "east",
+        "etymology": "The oldest form showed a sack tied at both ends. Its name sounded like the word for \"east\", so it was borrowed for that meaning. A later popular explanation reads the old full form 東 as the sun 日 rising behind a tree 木 — the direction where the sun comes up.",
+        "strokeCount": 5
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "石",
+        "pinyin": "shí zì páng",
+        "english": "stone (on the left; related to stone, hard materials)",
+        "examples": [
+          "碗 wǎn (bowl)",
+          "码 mǎ (number; 号码)",
+          "破 pò (broken)"
+        ]
+      },
+      {
+        "hanzi": "刂",
+        "pinyin": "lì dāo páng",
+        "english": "knife (standing on the right; related to cutting)",
+        "examples": [
+          "别 bié (don't; first meant to separate)",
+          "到 dào (to arrive)",
+          "刚 gāng (just now)",
+          "刻 kè (to carve; quarter hour)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，说说学习和成长。",
+      "english": "In pairs, talk about studying and growing up."
+    },
+    "activities": [
+      "Bad day: tell your partner about a day when everything went wrong, using 被 at least three times (我的手机被……；我被……).",
+      "Only if: complete these for yourself and compare with your partner — 只有……才能学好汉语 / 只有周末我才…… / 只有……才能解决这个问题.",
+      "Someone who changed me: talk about a person who influenced you (我被他影响了). Who were they, what did they do, and what do you do differently now?",
+      "Lost and found: one partner has lost their bag (camera, credit card inside) and is upset (很难过); the other asks questions and helps solve the problem step by step."
+    ]
+  },
+  "saying": {
+    "hanzi": "一分耕耘，一分收获",
+    "pinyin": "Yì fēn gēngyún, yì fēn shōuhuò",
+    "english": "Each portion of ploughing brings a portion of harvest.",
+    "meaning": "A farmer's saying: the crop you bring in matches the work you put into the field. People use it to encourage students before exams, or to explain someone's success — results come from steady effort, and there are no shortcuts. It is close in spirit to this lesson's title: only hard work brings good results."
+  },
+  "culture": {
+    "title": {
+      "hanzi": "送礼物要注意什么",
+      "english": "Gifts to Think Twice About"
+    },
+    "body": "Giving gifts is a big part of social life in China — for birthdays and festivals, when you visit someone's home, or to thank a teacher or colleague. But some presents that seem perfectly normal elsewhere can cause an awkward moment, almost always because of what their names sound like.\n\nThe best-known example is a clock. 送钟 (sòng zhōng, \"to give a clock\") sounds exactly like 送终 (sòngzhōng), which means being at a dying relative's side in their last hours. Handing an older person a clock can feel like counting down their days. Watches (手表) are usually fine among friends, but many people still avoid them for grandparents.\n\nUmbrellas are another one. 伞 (sǎn) sounds like 散 (sàn), \"to break up, to scatter\", so an umbrella from a partner or a close friend can hint at a parting. Pears work the same way: 梨 (lí) sounds like 离 (lí), \"to leave\", and people also avoid cutting a single pear to share, because 分梨 (fēn lí) sounds like 分离, \"to be separated\".\n\nNumbers and colours matter too. Even numbers are generally lucky — 好事成双, \"good things come in pairs\" — so gifts are often given in twos. Four is the exception: 四 (sì) is close to 死 (sǐ, \"to die\"). Red wrapping means happiness, while white and black are linked with funerals. And never give a man a green hat: 戴绿帽子 (\"to wear a green hat\") means his partner has been unfaithful.\n\nNone of this is a strict law, and many young people in big cities joke about it. But when you visit a Chinese family, a safe choice is good tea, a box of fruit (just not pears!) or something from your own country, wrapped in red. Give and receive it with both hands — and don't be surprised if your host politely says no once or twice before accepting. That's good manners, not a real \"no\"."
+  }
+}

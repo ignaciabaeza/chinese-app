@@ -1,0 +1,1095 @@
+{
+  "id": "hsk4-14",
+  "level": 4,
+  "number": 14,
+  "title": {
+    "hanzi": "保护地球母亲",
+    "pinyin": "Bǎohù dìqiú mǔqīn",
+    "english": "Protect our Mother Earth"
+  },
+  "theme": "Environment",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "保护环境",
+        "pinyin": "bǎohù huánjìng",
+        "english": "to protect the environment"
+      },
+      {
+        "hanzi": "节约用电",
+        "pinyin": "jiéyuē yòng diàn",
+        "english": "to save electricity"
+      },
+      {
+        "hanzi": "空气污染",
+        "pinyin": "kōngqì wūrǎn",
+        "english": "air pollution"
+      },
+      {
+        "hanzi": "扔垃圾",
+        "pinyin": "rēng lājī",
+        "english": "to throw away rubbish"
+      },
+      {
+        "hanzi": "坐火车出差",
+        "pinyin": "zuò huǒchē chū chāi",
+        "english": "to take the train on a business trip"
+      },
+      {
+        "hanzi": "空调的温度",
+        "pinyin": "kōngtiáo de wēndù",
+        "english": "the air conditioner's temperature"
+      },
+      {
+        "hanzi": "自己带包",
+        "pinyin": "zìjǐ dài bāo",
+        "english": "to bring your own bag"
+      },
+      {
+        "hanzi": "美丽的地球",
+        "pinyin": "měilì de dìqiú",
+        "english": "our beautiful earth"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "在超市",
+        "english": "At the supermarket"
+      },
+      "audioRef": "14-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "小美，你买了这么多东西，拿得动吗？",
+          "pinyin": "Xiǎoměi, nǐ mǎile zhème duō dōngxi, ná de dòng ma?",
+          "english": "Xiaomei, you've bought so much — can you carry it all?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是有点儿重。牙膏、毛巾、水果什么的，都是家里要用的。",
+          "pinyin": "Shì yǒudiǎnr zhòng. Yágāo, máojīn, shuǐguǒ shénmede, dōu shì jiā li yào yòng de.",
+          "english": "It is a bit heavy. Toothpaste, towels, fruit and so on — all things we need at home."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你要不要买个塑料袋？一个才几毛钱。",
+          "pinyin": "Nǐ yào bu yào mǎi ge sùliàodài? Yí ge cái jǐ máo qián.",
+          "english": "Do you want to buy a plastic bag? They're only a few mao each."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "不用，我自己带了一个大包。现在服务员问我要不要塑料袋，我都拒绝。",
+          "pinyin": "Bú yòng, wǒ zìjǐ dàile yí ge dà bāo. Xiànzài fúwùyuán wèn wǒ yào bu yào sùliàodài, wǒ dōu jùjué.",
+          "english": "No need, I brought a big bag of my own. These days, whenever the shop assistant asks if I want a plastic bag, I say no."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "为什么？几毛钱又不贵。",
+          "pinyin": "Wèi shénme? Jǐ máo qián yòu bú guì.",
+          "english": "Why? A few mao isn't expensive."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "不是钱的问题。塑料袋大部分只用一次，太浪费了。",
+          "pinyin": "Bú shì qián de wèntí. Sùliàodài dà bùfen zhǐ yòng yí cì, tài làngfèi le.",
+          "english": "It's not about the money. Most plastic bags are only used once — it's such a waste."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你的包够大吗？这么多东西放得下吗？",
+          "pinyin": "Nǐ de bāo gòu dà ma? Zhème duō dōngxi fàng de xià ma?",
+          "english": "Is your bag big enough? Will all these things fit?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "够大。我先放牙膏和毛巾，最后放这个蛋糕盒子。",
+          "pinyin": "Gòu dà. Wǒ xiān fàng yágāo hé máojīn, zuìhòu fàng zhège dàngāo hézi.",
+          "english": "It's big enough. I'll put the toothpaste and towels in first and the cake box on top last."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_14_zhong",
+          "hanzi": "重",
+          "pinyin": "zhòng",
+          "pos": "adj.",
+          "english": "heavy, weighty"
+        },
+        {
+          "id": "hsk4_14_yagao",
+          "hanzi": "牙膏",
+          "pinyin": "yágāo",
+          "pos": "n.",
+          "english": "toothpaste"
+        },
+        {
+          "id": "hsk4_14_maojin",
+          "hanzi": "毛巾",
+          "pinyin": "máojīn",
+          "pos": "n.",
+          "english": "towel"
+        },
+        {
+          "id": "hsk4_14_shenmede",
+          "hanzi": "什么的",
+          "pinyin": "shénmede",
+          "pos": "part.",
+          "english": "and so on, and what not"
+        },
+        {
+          "id": "hsk4_14_suliaodai",
+          "hanzi": "塑料袋",
+          "pinyin": "sùliàodài",
+          "pos": "n.",
+          "english": "plastic bag"
+        },
+        {
+          "id": "hsk4_14_jujue",
+          "hanzi": "拒绝",
+          "pinyin": "jùjué",
+          "pos": "v.",
+          "english": "to refuse, to reject"
+        },
+        {
+          "id": "hsk4_14_hezi",
+          "hanzi": "盒子",
+          "pinyin": "hézi",
+          "pos": "n.",
+          "english": "box, case"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_14_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "第一次出差",
+        "english": "The first business trip"
+      },
+      "audioRef": "14-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，听说你下个星期要去北京出差？",
+          "pinyin": "Wáng Míng, tīngshuō nǐ xià ge xīngqī yào qù Běijīng chū chāi?",
+          "english": "Wang Ming, I hear you're going to Beijing on a business trip next week?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是啊，公司让我去开一个会。这是我第一次出差，有点儿紧张。",
+          "pinyin": "Shì a, gōngsī ràng wǒ qù kāi yí ge huì. Zhè shì wǒ dì-yī cì chū chāi, yǒudiǎnr jǐnzhāng.",
+          "english": "Yes, the company is sending me to a meeting. It's my first business trip, so I'm a little nervous."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你打算乘坐飞机还是火车？",
+          "pinyin": "Nǐ dǎsuàn chéngzuò fēijī háishi huǒchē?",
+          "english": "Are you planning to fly or take the train?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "本来想坐飞机，因为速度快。可是现在的火车也很快，五个小时就到了。",
+          "pinyin": "Běnlái xiǎng zuò fēijī, yīnwèi sùdù kuài. Kěshì xiànzài de huǒchē yě hěn kuài, wǔ ge xiǎoshí jiù dào le.",
+          "english": "I was going to fly because it's fast. But trains are fast these days too — you get there in five hours."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "既然火车也这么快，那就坐火车吧。坐火车比坐飞机对环境好多了。",
+          "pinyin": "Jìrán huǒchē yě zhème kuài, nà jiù zuò huǒchē ba. Zuò huǒchē bǐ zuò fēijī duì huánjìng hǎo duō le.",
+          "english": "Since the train is that fast too, take the train. It's much better for the environment than flying."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "行，就这么决定了。对了，马克，真抱歉，下个星期六的足球比赛我去不了了。",
+          "pinyin": "Xíng, jiù zhème juédìng le. Duì le, Mǎkè, zhēn bàoqiàn, xià ge xīngqīliù de zúqiú bǐsài wǒ qù bu liǎo le.",
+          "english": "OK, that's decided. Oh, and Mark — I'm really sorry, but I can't make next Saturday's football match."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "没关系，工作更重要。等你回来，我们再一起踢。",
+          "pinyin": "Méi guānxi, gōngzuò gèng zhòngyào. Děng nǐ huílai, wǒmen zài yìqǐ tī.",
+          "english": "No problem, work comes first. We'll play together when you're back."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_14_chuchai",
+          "hanzi": "出差",
+          "pinyin": "chū chāi",
+          "pos": "v.",
+          "english": "to go on a business trip"
+        },
+        {
+          "id": "hsk4_14_chengzuo",
+          "hanzi": "乘坐",
+          "pinyin": "chéngzuò",
+          "pos": "v.",
+          "english": "to take (a vehicle), to ride (in a vehicle)"
+        },
+        {
+          "id": "hsk4_14_sudu",
+          "hanzi": "速度",
+          "pinyin": "sùdù",
+          "pos": "n.",
+          "english": "speed"
+        },
+        {
+          "id": "hsk4_14_jiran",
+          "hanzi": "既然",
+          "pinyin": "jìrán",
+          "pos": "conj.",
+          "english": "since, as, now that"
+        },
+        {
+          "id": "hsk4_14_xing",
+          "hanzi": "行",
+          "pinyin": "xíng",
+          "pos": "v.",
+          "english": "to be OK, to be all right"
+        },
+        {
+          "id": "hsk4_14_baoqian",
+          "hanzi": "抱歉",
+          "pinyin": "bàoqiàn",
+          "pos": "v.",
+          "english": "to be sorry"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_14_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        },
+        {
+          "id": "hsk4_14_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "空调开多少度",
+        "english": "How high should the heating be?"
+      },
+      "audioRef": "14-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "马克，你房间里怎么这么热？空调温度开了多少度？",
+          "pinyin": "Mǎkè, nǐ fángjiān li zěnme zhème rè? Kōngtiáo wēndù kāile duōshao dù?",
+          "english": "Mark, why is your room so hot? What temperature have you set the air conditioner to?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "二十八度。外面太冷了，我喜欢房间里暖暖的。",
+          "pinyin": "Èrshíbā dù. Wàimian tài lěng le, wǒ xǐhuan fángjiān li nuǎnnuǎn de.",
+          "english": "Twenty-eight degrees. It's freezing outside, and I like my room nice and warm."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "二十度就够暖了。温度开得太高，又费电，又容易感冒。",
+          "pinyin": "Èrshí dù jiù gòu nuǎn le. Wēndù kāi de tài gāo, yòu fèi diàn, yòu róngyì gǎnmào.",
+          "english": "Twenty degrees is warm enough. If you set it too high, it wastes electricity and it's easy to catch a cold."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好吧，我把温度调低一点儿。",
+          "pinyin": "Hǎo ba, wǒ bǎ wēndù tiáo dī yìdiǎnr.",
+          "english": "All right, I'll turn the temperature down a bit."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "还有，卫生间里没有人，灯怎么一直开着？",
+          "pinyin": "Hái yǒu, wèishēngjiān li méiyǒu rén, dēng zěnme yìzhí kāizhe?",
+          "english": "And there's nobody in the bathroom — why has the light been on all this time?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "啊，我又忘了关了。",
+          "pinyin": "À, wǒ yòu wàngle guān le.",
+          "english": "Oh, I forgot to turn it off again."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "房间空着的时候，一定要关灯。这样每个月能省不少电费呢。",
+          "pinyin": "Fángjiān kōngzhe de shíhou, yídìng yào guān dēng. Zhèyàng měi ge yuè néng shěng bù shǎo diànfèi ne.",
+          "english": "When a room is empty, always switch off the light. That way you save quite a bit on electricity every month."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "安娜，你说得对。外面的雪停了，我们关了空调，出去走走吧！",
+          "pinyin": "Ānnà, nǐ shuō de duì. Wàimian de xuě tíng le, wǒmen guānle kōngtiáo, chūqu zǒuzou ba!",
+          "english": "You're right, Anna. The snow has stopped — let's turn off the air conditioner and go out for a walk!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_14_wendu",
+          "hanzi": "温度",
+          "pinyin": "wēndù",
+          "pos": "n.",
+          "english": "temperature"
+        },
+        {
+          "id": "hsk4_14_nuan",
+          "hanzi": "暖",
+          "pinyin": "nuǎn",
+          "pos": "adj.",
+          "english": "warm"
+        },
+        {
+          "id": "hsk4_14_weishengjian",
+          "hanzi": "卫生间",
+          "pinyin": "wèishēngjiān",
+          "pos": "n.",
+          "english": "restroom, bathroom"
+        },
+        {
+          "id": "hsk4_14_kong",
+          "hanzi": "空",
+          "pinyin": "kōng",
+          "pos": "adj.",
+          "english": "empty"
+        },
+        {
+          "id": "hsk4_14_sheng",
+          "hanzi": "省",
+          "pinyin": "shěng",
+          "pos": "v.",
+          "english": "to save, to economize"
+        },
+        {
+          "id": "hsk4_14_ting",
+          "hanzi": "停",
+          "pinyin": "tíng",
+          "pos": "v.",
+          "english": "to stop, to cease"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_14_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "公园里的一件小事",
+        "english": "A small thing in the park"
+      },
+      "audioRef": "14-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "刘老师，您儿子今天怎么这么得意？",
+          "pinyin": "Liú lǎoshī, nín érzi jīntiān zěnme zhème déyì?",
+          "english": "Ms. Liu, why is your son so pleased with himself today?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "他今天在公园里做了一件好事。",
+          "pinyin": "Tā jīntiān zài gōngyuán li zuòle yí jiàn hǎo shì.",
+          "english": "He did a good deed in the park today."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "什么好事？快说说。",
+          "pinyin": "Shénme hǎo shì? Kuài shuōshuo.",
+          "english": "What good deed? Tell me!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "有个人把一个空瓶子丢在地上就走了。我儿子看见了，马上把瓶子拿起来，扔进了垃圾桶。",
+          "pinyin": "Yǒu ge rén bǎ yí ge kōng píngzi diū zài dì shang jiù zǒu le. Wǒ érzi kànjiàn le, mǎshàng bǎ píngzi ná qilai, rēngjìnle lājītǒng.",
+          "english": "Someone dropped an empty bottle on the ground and just walked off. My son saw it, picked the bottle up straight away and threw it in the bin."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "他真懂事！",
+          "pinyin": "Tā zhēn dǒngshì!",
+          "english": "What a thoughtful boy!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "他还说，公园这么美，地上脏了，大家看着也不舒服。于是我们俩把旁边的垃圾也扔进了垃圾桶。",
+          "pinyin": "Tā hái shuō, gōngyuán zhème měi, dì shang zāng le, dàjiā kànzhe yě bù shūfu. Yúshì wǒmen liǎ bǎ pángbiān de lājī yě rēngjìnle lājītǒng.",
+          "english": "He also said the park is so beautiful that when the ground gets dirty, nobody enjoys looking at it. So the two of us put the rubbish nearby in the bin as well."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "您一定鼓励他了吧？",
+          "pinyin": "Nín yídìng gǔlì tā le ba?",
+          "english": "I bet you encouraged him."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "对，我说他做得很好，以后也要这样。所以他现在这么得意。",
+          "pinyin": "Duì, wǒ shuō tā zuò de hěn hǎo, yǐhòu yě yào zhèyàng. Suǒyǐ tā xiànzài zhème déyì.",
+          "english": "Yes, I told him he did very well and should keep doing it. That's why he's so proud of himself now."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_14_deyi",
+          "hanzi": "得意",
+          "pinyin": "déyì",
+          "pos": "adj.",
+          "english": "complacent, pleased with oneself"
+        },
+        {
+          "id": "hsk4_14_diu",
+          "hanzi": "丢",
+          "pinyin": "diū",
+          "pos": "v.",
+          "english": "to throw, to cast"
+        },
+        {
+          "id": "hsk4_14_reng",
+          "hanzi": "扔",
+          "pinyin": "rēng",
+          "pos": "v.",
+          "english": "to throw away"
+        },
+        {
+          "id": "hsk4_14_lajitong",
+          "hanzi": "垃圾桶",
+          "pinyin": "lājītǒng",
+          "pos": "n.",
+          "english": "dustbin, trash can"
+        },
+        {
+          "id": "hsk4_14_zang",
+          "hanzi": "脏",
+          "pinyin": "zāng",
+          "pos": "adj.",
+          "english": "dirty"
+        },
+        {
+          "id": "hsk4_14_yushi",
+          "hanzi": "于是",
+          "pinyin": "yúshì",
+          "pos": "conj.",
+          "english": "hence, therefore"
+        },
+        {
+          "id": "hsk4_14_guli",
+          "hanzi": "鼓励",
+          "pinyin": "gǔlì",
+          "pos": "v.",
+          "english": "to encourage"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_14_pn_liulaoshi",
+          "hanzi": "刘老师",
+          "pinyin": "Liú lǎoshī",
+          "english": "Ms. Liu (teacher)"
+        }
+      ]
+    },
+    {
+      "situationNumber": 5,
+      "title": {
+        "hanzi": "安娜的博客：我们只有一个地球",
+        "english": "Anna's blog: we only have one earth"
+      },
+      "audioRef": "14-5",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "地球是我们大家共同的家。可是现在，空气污染、水污染越来越严重了。",
+          "pinyin": "Dìqiú shì wǒmen dàjiā gòngtóng de jiā. Kěshì xiànzài, kōngqì wūrǎn, shuǐ wūrǎn yuè lái yuè yánzhòng le.",
+          "english": "The earth is the home we all share. But today, air pollution and water pollution are getting worse and worse."
+        },
+        {
+          "speaker": "",
+          "hanzi": "很多人觉得，保护环境是国家的事，跟自己没什么关系。其实，每个人都能做一些小事。",
+          "pinyin": "Hěn duō rén juéde, bǎohù huánjìng shì guójiā de shì, gēn zìjǐ méi shénme guānxi. Qíshí, měi ge rén dōu néng zuò yìxiē xiǎo shì.",
+          "english": "Many people think protecting the environment is the government's job and has little to do with them. In fact, everyone can do small things."
+        },
+        {
+          "speaker": "",
+          "hanzi": "比如，少用塑料袋，就能减少垃圾的数量；出门多走路、多骑自行车，空气就会干净一些。",
+          "pinyin": "Bǐrú, shǎo yòng sùliàodài, jiù néng jiǎnshǎo lājī de shùliàng; chū mén duō zǒu lù, duō qí zìxíngchē, kōngqì jiù huì gānjìng yìxiē.",
+          "english": "For example, using fewer plastic bags reduces the amount of rubbish; walking and cycling more when you go out makes the air a little cleaner."
+        },
+        {
+          "speaker": "",
+          "hanzi": "上个月，我们学校举办了一次保护环境的活动，目的是让大家以自己的行动保护地球。",
+          "pinyin": "Shàng ge yuè, wǒmen xuéxiào jǔbànle yí cì bǎohù huánjìng de huódòng, mùdì shì ràng dàjiā yǐ zìjǐ de xíngdòng bǎohù dìqiú.",
+          "english": "Last month our school held an environmental event. Its aim was to get everyone to protect the earth through their own actions."
+        },
+        {
+          "speaker": "",
+          "hanzi": "那天，我们以最快的速度把学校旁边的河边打扫得干干净净。",
+          "pinyin": "Nà tiān, wǒmen yǐ zuì kuài de sùdù bǎ xuéxiào pángbiān de hébiān dǎsǎo de gāngānjìngjìng.",
+          "english": "That day we cleaned the riverside next to the school spotless, as fast as we could."
+        },
+        {
+          "speaker": "",
+          "hanzi": "我相信，只要每个人都做一点儿，我们的地球就会越来越美丽。",
+          "pinyin": "Wǒ xiāngxìn, zhǐyào měi ge rén dōu zuò yìdiǎnr, wǒmen de dìqiú jiù huì yuè lái yuè měilì.",
+          "english": "I believe that as long as everyone does a little, our earth will become more and more beautiful."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_14_diqiu",
+          "hanzi": "地球",
+          "pinyin": "dìqiú",
+          "pos": "n.",
+          "english": "earth, globe"
+        },
+        {
+          "id": "hsk4_14_wuran",
+          "hanzi": "污染",
+          "pinyin": "wūrǎn",
+          "pos": "v.",
+          "english": "to pollute; pollution"
+        },
+        {
+          "id": "hsk4_14_jianshao",
+          "hanzi": "减少",
+          "pinyin": "jiǎnshǎo",
+          "pos": "v.",
+          "english": "to reduce, to decrease"
+        },
+        {
+          "id": "hsk4_14_shuliang",
+          "hanzi": "数量",
+          "pinyin": "shùliàng",
+          "pos": "n.",
+          "english": "quantity, amount"
+        },
+        {
+          "id": "hsk4_14_mudi",
+          "hanzi": "目的",
+          "pinyin": "mùdì",
+          "pos": "n.",
+          "english": "aim, purpose"
+        },
+        {
+          "id": "hsk4_14_yi",
+          "hanzi": "以",
+          "pinyin": "yǐ",
+          "pos": "prep.",
+          "english": "via, by means of"
+        },
+        {
+          "id": "hsk4_14_meili",
+          "hanzi": "美丽",
+          "pinyin": "měilì",
+          "pos": "adj.",
+          "english": "beautiful"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk4_14_g_gou",
+      "number": 1,
+      "title": {
+        "hanzi": "够",
+        "english": "够: Enough"
+      },
+      "explanation": {
+        "hanzi": "“够”可以是动词，表示数量能满足需要，比如“时间够了”“钱不够”。“够”也可以是副词，用在形容词前面，表示达到了一定的程度，比如“够大”“够暖”。在肯定句里，“够 + 形容词”后面常常加“的”或者“了”。",
+        "english": "够 has two uses. As a verb it means \"to be enough\" in quantity: 时间够了 \"there's enough time\", 钱不够 \"there isn't enough money\", 够喝吗? \"is there enough to drink?\". As an adverb it goes before an adjective and means \"enough, sufficiently\": 够大 \"big enough\", 够暖 \"warm enough\". In a positive statement, 够 + adjective usually ends with 的 or 了 (这个房间够大的, 二十度就够暖了); in questions and negatives it doesn't need them (你的包够大吗? 不够好)."
+      },
+      "examples": [
+        {
+          "hanzi": "你的包够大吗？",
+          "pinyin": "Nǐ de bāo gòu dà ma?",
+          "english": "Is your bag big enough?"
+        },
+        {
+          "hanzi": "二十度就够暖了。",
+          "pinyin": "Èrshí dù jiù gòu nuǎn le.",
+          "english": "Twenty degrees is warm enough."
+        },
+        {
+          "hanzi": "这个房间够大的，放得下两张床。",
+          "pinyin": "Zhège fángjiān gòu dà de, fàng de xià liǎng zhāng chuáng.",
+          "english": "This room is big enough — two beds will fit."
+        },
+        {
+          "hanzi": "我们带的水够喝吗？",
+          "pinyin": "Wǒmen dài de shuǐ gòu hē ma?",
+          "english": "Have we brought enough water to drink?"
+        },
+        {
+          "hanzi": "一天睡七个小时就够了。",
+          "pinyin": "Yì tiān shuì qī ge xiǎoshí jiù gòu le.",
+          "english": "Seven hours of sleep a day is enough."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "（就 / 不）够",
+          "形容词 / 动词（的 / 了）"
+        ],
+        "rows": [
+          [
+            "这个房间",
+            "够",
+            "大的"
+          ],
+          [
+            "二十度",
+            "就够",
+            "暖了"
+          ],
+          [
+            "我们带的水",
+            "够不够",
+            "喝"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_14_g_yi",
+      "number": 2,
+      "title": {
+        "hanzi": "以",
+        "english": "以: By Means Of, As"
+      },
+      "explanation": {
+        "hanzi": "“以”是介词，意思跟“用、拿”差不多，常用格式是“以……+动词”，比如“以最快的速度完成”。“以A为B”的意思是“把A当作B”。“以”也可以用在后一个分句的开头，表示目的，意思是“为了”。“以”比较正式，多用在书面语里。",
+        "english": "以 is a formal, written-style preposition meaning \"by means of, with\": 以 + way/means + verb, e.g. 以最快的速度完成 \"finish at top speed\", 以自己的行动保护地球 \"protect the earth through your own actions\". The pattern 以A为B means \"to take A as B\": 以学习为主 \"to put study first\". At the start of a second clause, 以 can also show purpose, \"so as to\": 准备了一个小礼物，以表示感谢 \"prepared a small gift to say thank you\". In casual speech people use 用 or 为了 instead."
+      },
+      "examples": [
+        {
+          "hanzi": "我们以最快的速度把河边打扫干净了。",
+          "pinyin": "Wǒmen yǐ zuì kuài de sùdù bǎ hébiān dǎsǎo gānjìng le.",
+          "english": "We cleaned up the riverside as fast as we could."
+        },
+        {
+          "hanzi": "大家应该以自己的行动保护地球。",
+          "pinyin": "Dàjiā yīnggāi yǐ zìjǐ de xíngdòng bǎohù dìqiú.",
+          "english": "Everyone should protect the earth through their own actions."
+        },
+        {
+          "hanzi": "他现在以学习为主，很少出去玩儿。",
+          "pinyin": "Tā xiànzài yǐ xuéxí wéi zhǔ, hěn shǎo chūqu wánr.",
+          "english": "These days studying comes first for him; he rarely goes out to have fun."
+        },
+        {
+          "hanzi": "我们准备了一个小礼物，以表示感谢。",
+          "pinyin": "Wǒmen zhǔnbèile yí ge xiǎo lǐwù, yǐ biǎoshì gǎnxiè.",
+          "english": "We prepared a small gift to show our thanks."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "以 + 方式 Means",
+          "动词 Verb"
+        ],
+        "rows": [
+          [
+            "以最快的速度",
+            "完成作业"
+          ],
+          [
+            "以自己的行动",
+            "保护地球"
+          ],
+          [
+            "以学习",
+            "为主"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_14_g_jiran",
+      "number": 3,
+      "title": {
+        "hanzi": "既然……就……",
+        "english": "既然……就……: Since…, Then…"
+      },
+      "explanation": {
+        "hanzi": "“既然”是连词，用在前一个分句里，说出一个已经发生或者大家都知道的事实，后一个分句根据这个事实说出结论、建议或者问题，常常用“就、那就、也、还”。",
+        "english": "既然 means \"since, now that\". The first clause states a fact that is already true or that both speakers know; the second clause draws a conclusion from it — a suggestion, a decision or a question — often with 就, 那就, 也 or 还. 既然火车也这么快，那就坐火车吧 \"Since the train is just as fast, take the train\". Compare 因为: 因为 explains a cause, while 既然 starts from an accepted fact and says what should follow from it, so the second half is often advice or a question (既然你不喜欢，为什么不换一个?)."
+      },
+      "examples": [
+        {
+          "hanzi": "既然火车也这么快，那就坐火车吧。",
+          "pinyin": "Jìrán huǒchē yě zhème kuài, nà jiù zuò huǒchē ba.",
+          "english": "Since the train is that fast too, take the train."
+        },
+        {
+          "hanzi": "既然你不舒服，今天就早点儿休息吧。",
+          "pinyin": "Jìrán nǐ bù shūfu, jīntiān jiù zǎo diǎnr xiūxi ba.",
+          "english": "Since you're not feeling well, get some rest early today."
+        },
+        {
+          "hanzi": "既然已经决定了，就别后悔。",
+          "pinyin": "Jìrán yǐjīng juédìng le, jiù bié hòuhuǐ.",
+          "english": "Now that you've decided, don't have regrets."
+        },
+        {
+          "hanzi": "既然你不喜欢这个工作，为什么不换一个？",
+          "pinyin": "Jìrán nǐ bù xǐhuan zhège gōngzuò, wèi shénme bú huàn yí ge?",
+          "english": "If you don't like this job, why not change it?"
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "既然 + 事实 Known fact",
+          "（那）就 + 结论 / 建议 Conclusion"
+        ],
+        "rows": [
+          [
+            "既然火车也这么快",
+            "那就坐火车吧"
+          ],
+          [
+            "既然你不舒服",
+            "就早点儿休息吧"
+          ],
+          [
+            "既然已经决定了",
+            "就别后悔"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_14_g_yushi",
+      "number": 4,
+      "title": {
+        "hanzi": "于是",
+        "english": "于是: And So, Thereupon"
+      },
+      "explanation": {
+        "hanzi": "“于是”是连词，表示后一件事是因为前一件事发生的，而且是紧接着发生的。“于是”多用来说已经发生的事，可以放在主语前面，也可以放在主语后面。",
+        "english": "于是 means \"and so, thereupon\": the second event happens because of the first and right after it. 地上很脏，于是我们把垃圾扔进了垃圾桶 \"The ground was dirty, so we put the rubbish in the bin\". It's used to tell what actually happened, so it fits stories and past events; it can't introduce an order or suggestion (you can't say *于是你去吧). It can stand before or after the subject: 王明于是决定坐火车. Compare 所以, which simply marks any result and can also be used for advice."
+      },
+      "examples": [
+        {
+          "hanzi": "地上很脏，于是我们把垃圾扔进了垃圾桶。",
+          "pinyin": "Dì shang hěn zāng, yúshì wǒmen bǎ lājī rēngjìnle lājītǒng.",
+          "english": "The ground was dirty, so we put the rubbish in the bin."
+        },
+        {
+          "hanzi": "他想多练习口语，于是每天找中国朋友聊天。",
+          "pinyin": "Tā xiǎng duō liànxí kǒuyǔ, yúshì měi tiān zhǎo Zhōngguó péngyou liáo tiān.",
+          "english": "He wanted more speaking practice, so he chatted with Chinese friends every day."
+        },
+        {
+          "hanzi": "外面下雨了，于是我们决定不去公园了。",
+          "pinyin": "Wàimian xià yǔ le, yúshì wǒmen juédìng bú qù gōngyuán le.",
+          "english": "It started raining, so we decided not to go to the park."
+        },
+        {
+          "hanzi": "听说火车也很快，王明于是决定坐火车去出差。",
+          "pinyin": "Tīngshuō huǒchē yě hěn kuài, Wáng Míng yúshì juédìng zuò huǒchē qù chū chāi.",
+          "english": "Hearing that the train was fast too, Wang Ming decided to take the train on his business trip."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "前一件事 First event",
+          "于是 + 后一件事 What followed"
+        ],
+        "rows": [
+          [
+            "地上很脏",
+            "于是我们打扫了一下"
+          ],
+          [
+            "他想多练习口语",
+            "于是每天找朋友聊天"
+          ],
+          [
+            "外面下雨了",
+            "于是我们不去公园了"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_14_g_shenmede",
+      "number": 5,
+      "title": {
+        "hanzi": "什么的",
+        "english": "什么的: And So On"
+      },
+      "explanation": {
+        "hanzi": "“什么的”是助词，用在一个或几个并列的词语后面，表示“等等”，后面还有同样的东西没有说完。“什么的”多用在口语里。",
+        "english": "什么的 goes at the end of a list of one or more items and means \"and so on, and stuff like that\": 牙膏、毛巾、水果什么的 \"toothpaste, towels, fruit and so on\". It tells the listener there are more things of the same kind. It's colloquial — the written equivalent is 等. Don't put it after a list you have finished on purpose, and don't use it after people's names."
+      },
+      "examples": [
+        {
+          "hanzi": "牙膏、毛巾、水果什么的，都是家里要用的。",
+          "pinyin": "Yágāo, máojīn, shuǐguǒ shénmede, dōu shì jiā li yào yòng de.",
+          "english": "Toothpaste, towels, fruit and so on are all things we need at home."
+        },
+        {
+          "hanzi": "周末我喜欢看电影、打网球什么的。",
+          "pinyin": "Zhōumò wǒ xǐhuan kàn diànyǐng, dǎ wǎngqiú shénmede.",
+          "english": "At weekends I like watching films, playing tennis and that kind of thing."
+        },
+        {
+          "hanzi": "他的包里放着书、本子、笔什么的。",
+          "pinyin": "Tā de bāo li fàngzhe shū, běnzi, bǐ shénmede.",
+          "english": "His bag has books, notebooks, pens and so on in it."
+        },
+        {
+          "hanzi": "我们去超市买点儿面包、牛奶什么的吧。",
+          "pinyin": "Wǒmen qù chāoshì mǎi diǎnr miànbāo, niúnǎi shénmede ba.",
+          "english": "Let's go to the supermarket and get some bread, milk and stuff."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "A、B、C",
+          "什么的"
+        ],
+        "rows": [
+          [
+            "牙膏、毛巾、水果",
+            "什么的"
+          ],
+          [
+            "看电影、打网球",
+            "什么的"
+          ],
+          [
+            "面包、牛奶",
+            "什么的"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文1—4。",
+        "english": "In pairs, read Texts 1–4 aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据课文回答问题。",
+        "english": "Answer the questions about the texts."
+      },
+      "items": [
+        {
+          "hanzi": "小美为什么拒绝用塑料袋？",
+          "pinyin": "Xiǎoměi wèi shénme jùjué yòng sùliàodài?",
+          "english": "Why does Xiaomei refuse plastic bags?"
+        },
+        {
+          "hanzi": "王明为什么决定乘坐火车去出差？",
+          "pinyin": "Wáng Míng wèi shénme juédìng chéngzuò huǒchē qù chū chāi?",
+          "english": "Why does Wang Ming decide to take the train on his business trip?"
+        },
+        {
+          "hanzi": "安娜觉得空调开多少度就够了？为什么？",
+          "pinyin": "Ānnà juéde kōngtiáo kāi duōshao dù jiù gòu le? Wèi shénme?",
+          "english": "What temperature does Anna think is enough for the air conditioner? Why?"
+        },
+        {
+          "hanzi": "刘老师的儿子在公园里做了什么？",
+          "pinyin": "Liú lǎoshī de érzi zài gōngyuán li zuòle shénme?",
+          "english": "What did Ms. Liu's son do in the park?"
+        },
+        {
+          "hanzi": "安娜学校举办的活动，目的是什么？",
+          "pinyin": "Ānnà xuéxiào jǔbàn de huódòng, mùdì shì shénme?",
+          "english": "What was the aim of the event at Anna's school?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用“够、以、既然、于是、什么的、减少”填空。",
+        "english": "Fill in the blanks with 够, 以, 既然, 于是, 什么的 or 减少."
+      },
+      "items": [
+        {
+          "hanzi": "这个房间____大的，我们三个人都住得下。",
+          "english": "This room is big enough — all three of us can stay in it.",
+          "blank": "够"
+        },
+        {
+          "hanzi": "我们应该____实际行动保护环境。",
+          "english": "We should protect the environment through real action.",
+          "blank": "以"
+        },
+        {
+          "hanzi": "____你已经决定了，就快点儿去准备吧。",
+          "english": "Since you've already decided, hurry up and get ready.",
+          "blank": "既然"
+        },
+        {
+          "hanzi": "他觉得太累了，____在路边停下来休息了一会儿。",
+          "english": "He felt too tired, so he stopped by the road and rested for a while.",
+          "blank": "于是"
+        },
+        {
+          "hanzi": "我包里有牙膏、毛巾____，你需要就拿吧。",
+          "english": "I've got toothpaste, a towel and so on in my bag — take whatever you need.",
+          "blank": "什么的"
+        },
+        {
+          "hanzi": "少开车，多走路，能____空气污染。",
+          "english": "Driving less and walking more can reduce air pollution.",
+          "blank": "减少"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question or comment with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "你要塑料袋吗？ — 不用了，谢谢，我自己带包了。",
+          "pinyin": "Nǐ yào sùliàodài ma? — Bú yòng le, xièxie, wǒ zìjǐ dài bāo le.",
+          "english": "Do you want a plastic bag? — No thanks, I brought my own bag."
+        },
+        {
+          "hanzi": "你出差打算乘坐什么？ — 坐火车，速度快，对环境也好。",
+          "pinyin": "Nǐ chū chāi dǎsuàn chéngzuò shénme? — Zuò huǒchē, sùdù kuài, duì huánjìng yě hǎo.",
+          "english": "How are you travelling on your business trip? — By train: it's fast and better for the environment."
+        },
+        {
+          "hanzi": "卫生间里没有人，灯怎么开着？ — 真抱歉，我忘了关了。",
+          "pinyin": "Wèishēngjiān li méiyǒu rén, dēng zěnme kāizhe? — Zhēn bàoqiàn, wǒ wàngle guān le.",
+          "english": "There's nobody in the bathroom — why is the light on? — Sorry, I forgot to turn it off."
+        },
+        {
+          "hanzi": "地上这么脏，怎么办？ — 我们把垃圾扔进垃圾桶吧。",
+          "pinyin": "Dì shang zhème zāng, zěnme bàn? — Wǒmen bǎ lājī rēngjìn lājītǒng ba.",
+          "english": "The ground is so dirty — what shall we do? — Let's put the rubbish in the bin."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "说一说你自己。",
+        "english": "Talk about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你平时怎么做才能省电、省水？",
+          "pinyin": "Nǐ píngshí zěnme zuò cái néng shěng diàn, shěng shuǐ?",
+          "english": "What do you usually do to save electricity and water?"
+        },
+        {
+          "hanzi": "你去超市的时候用塑料袋吗？",
+          "pinyin": "Nǐ qù chāoshì de shíhou yòng sùliàodài ma?",
+          "english": "Do you use plastic bags when you go to the supermarket?"
+        },
+        {
+          "hanzi": "你觉得每个人能为保护地球做什么？",
+          "pinyin": "Nǐ juéde měi ge rén néng wèi bǎohù dìqiú zuò shénme?",
+          "english": "What do you think each person can do to protect the earth?"
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk4_14_c_shui",
+        "hanzi": "水",
+        "pinyin": "shuǐ",
+        "meaning": "water",
+        "etymology": "A picture of a flowing stream: the long stroke in the middle is the main current and the strokes on both sides are splashes or smaller streams. On the left of a character it becomes the three-dot 氵, as in 河 (river), 污 (dirty water, 污染 to pollute) and 洗 (to wash).",
+        "strokeCount": 4
+      },
+      {
+        "id": "hsk4_14_c_jin",
+        "hanzi": "巾",
+        "pinyin": "jīn",
+        "meaning": "cloth, towel",
+        "etymology": "A piece of cloth hanging down from a hook or a belt: the top is where it hangs and the vertical stroke is the cloth falling down. On its own it is now rare, but it lives on in 毛巾 (towel) and gives the \"cloth\" meaning to 布 (cloth), 帽 (hat) and 带 (belt, to carry).",
+        "strokeCount": 3
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "日",
+        "pinyin": "rì zì páng",
+        "english": "sun (related to sunlight, warmth and time)",
+        "examples": [
+          "暖 nuǎn (warm)",
+          "时 shí (time)",
+          "明 míng (bright; 明天 tomorrow)",
+          "晚 wǎn (late, evening)"
+        ]
+      },
+      {
+        "hanzi": "冫",
+        "pinyin": "liǎng diǎn shuǐ",
+        "english": "ice (related to cold and freezing)",
+        "examples": [
+          "冷 lěng (cold)",
+          "减 jiǎn (to reduce; 减少 to decrease)",
+          "冰 bīng (ice; 冰箱 fridge)",
+          "净 jìng (clean; 干净 clean)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，谈谈怎样保护我们的地球。",
+      "english": "In pairs, talk about how we can protect our planet."
+    },
+    "activities": [
+      "Green habits: each partner lists what they did yesterday (shopping, travel, electricity, rubbish). Together find three things you could change, and say what each change would reduce (减少……).",
+      "Since you say so…: one partner gives a fact (火车也很快 / 外面下雪了 / 你不喜欢塑料袋); the other answers with a suggestion using 既然……就…….",
+      "Shopping list: plan a weekend trip and list what to bring, ending each list with 什么的. Check together that the bag is 够大 and the food 够吃.",
+      "Event poster: design a poster for a school environment day. Say what the 目的 is, how people will help (以……的行动), and tell the story of what happened afterwards with 于是."
+    ]
+  },
+  "saying": {
+    "hanzi": "前人栽树，后人乘凉",
+    "pinyin": "Qiánrén zāi shù, hòurén chéng liáng",
+    "english": "Those who came before plant the trees; those who come after enjoy the shade.",
+    "meaning": "The work one generation does pays off for the next. People say it to thank parents, teachers or founders whose effort made life easier today, and to remind themselves that what we do now — planting trees, keeping rivers clean — is a gift to people we will never meet. The 乘 here is the same character as in 乘坐 (to ride): 乘凉 means to sit in the cool shade."
+  }
+}

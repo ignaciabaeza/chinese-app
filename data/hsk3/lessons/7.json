@@ -1,0 +1,823 @@
+{
+  "id": "hsk3-7",
+  "level": 3,
+  "number": 7,
+  "title": {
+    "hanzi": "我们认识很久了",
+    "pinyin": "Wǒmen rènshi hěn jiǔ le",
+    "english": "We've known each other a long time"
+  },
+  "theme": "Time & Friends",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "在银行工作",
+        "pinyin": "zài yínháng gōngzuò",
+        "english": "to work at a bank"
+      },
+      {
+        "hanzi": "以前的同事",
+        "pinyin": "yǐqián de tóngshì",
+        "english": "a former colleague"
+      },
+      {
+        "hanzi": "认识很久了",
+        "pinyin": "rènshi hěn jiǔ le",
+        "english": "to have known each other for a long time"
+      },
+      {
+        "hanzi": "对电影感兴趣",
+        "pinyin": "duì diànyǐng gǎn xìngqù",
+        "english": "to be interested in films"
+      },
+      {
+        "hanzi": "结婚两年了",
+        "pinyin": "jié hūn liǎng nián le",
+        "english": "to have been married for two years"
+      },
+      {
+        "hanzi": "上课迟到",
+        "pinyin": "shàng kè chídào",
+        "english": "to be late for class"
+      },
+      {
+        "hanzi": "去机场接人",
+        "pinyin": "qù jīchǎng jiē rén",
+        "english": "to pick someone up at the airport"
+      },
+      {
+        "hanzi": "三点一刻",
+        "pinyin": "sān diǎn yí kè",
+        "english": "a quarter past three"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "以前的同事",
+        "english": "A former colleague"
+      },
+      "audioRef": "7-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，那个穿白衬衫的人是谁？",
+          "pinyin": "Wáng Míng, nàge chuān bái chènshān de rén shì shéi?",
+          "english": "Wang Ming, who's that man in the white shirt?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "他是我以前的同事。我们以前都在银行工作。",
+          "pinyin": "Tā shì wǒ yǐqián de tóngshì. Wǒmen yǐqián dōu zài yínháng gōngzuò.",
+          "english": "He's a former colleague. We both used to work at a bank."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你们认识多长时间了？",
+          "pinyin": "Nǐmen rènshi duō cháng shíjiān le?",
+          "english": "How long have you known each other?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "认识很久了，已经八年了。",
+          "pinyin": "Rènshi hěn jiǔ le, yǐjīng bā nián le.",
+          "english": "A long time — eight years already."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你现在不在银行工作了吗？",
+          "pinyin": "Nǐ xiànzài bú zài yínháng gōngzuò le ma?",
+          "english": "You don't work at the bank any more?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "不在了。三年以前我离开了银行，现在在一个公司上班。",
+          "pinyin": "Bú zài le. Sān nián yǐqián wǒ líkāile yínháng, xiànzài zài yí ge gōngsī shàng bān.",
+          "english": "No. I left the bank three years ago — now I work for a company."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那你们还常常一起吃饭吗？",
+          "pinyin": "Nà nǐmen hái chángcháng yìqǐ chī fàn ma?",
+          "english": "So do you two still eat together often?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "对，我们每个月都一起吃一次饭。",
+          "pinyin": "Duì, wǒmen měi ge yuè dōu yìqǐ chī yí cì fàn.",
+          "english": "Yes, we have a meal together once a month."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_7_tongshi",
+          "hanzi": "同事",
+          "pinyin": "tóngshì",
+          "pos": "n.",
+          "english": "colleague"
+        },
+        {
+          "id": "hsk3_7_yiqian",
+          "hanzi": "以前",
+          "pinyin": "yǐqián",
+          "pos": "n.",
+          "english": "before, in the past"
+        },
+        {
+          "id": "hsk3_7_yinhang",
+          "hanzi": "银行",
+          "pinyin": "yínháng",
+          "pos": "n.",
+          "english": "bank"
+        },
+        {
+          "id": "hsk3_7_jiu",
+          "hanzi": "久",
+          "pinyin": "jiǔ",
+          "pos": "adj.",
+          "english": "long (time)"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_7_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "为什么学汉语",
+        "english": "Why learn Chinese?"
+      },
+      "audioRef": "7-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "马克，你学汉语多长时间了？",
+          "pinyin": "Mǎkè, nǐ xué Hànyǔ duō cháng shíjiān le?",
+          "english": "Mark, how long have you been learning Chinese?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "学了两年多了。",
+          "pinyin": "Xuéle liǎng nián duō le.",
+          "english": "A bit over two years."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你为什么学汉语？",
+          "pinyin": "Nǐ wèi shénme xué Hànyǔ?",
+          "english": "Why are you learning Chinese?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我对中国电影特别感兴趣，每个星期都看两三个。",
+          "pinyin": "Wǒ duì Zhōngguó diànyǐng tèbié gǎn xìngqù, měi ge xīngqī dōu kàn liǎng sān ge.",
+          "english": "I'm really interested in Chinese films — I watch two or three every week."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我姐姐也是！她和她丈夫就是在电影院认识的。",
+          "pinyin": "Wǒ jiějie yě shì! Tā hé tā zhàngfu jiù shì zài diànyǐngyuàn rènshi de.",
+          "english": "So is my sister! She actually met her husband at the cinema."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "真的吗？他们结婚多久了？",
+          "pinyin": "Zhēn de ma? Tāmen jié hūn duō jiǔ le?",
+          "english": "Really? How long have they been married?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "他们认识六年了，已经结婚两年了。",
+          "pinyin": "Tāmen rènshi liù nián le, yǐjīng jié hūn liǎng nián le.",
+          "english": "They've known each other for six years, and they've been married for two."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_7_ganxingqu",
+          "hanzi": "感兴趣",
+          "pinyin": "gǎn xìngqù",
+          "pos": "phrase",
+          "english": "to be interested in"
+        },
+        {
+          "id": "hsk3_7_jiehun",
+          "hanzi": "结婚",
+          "pinyin": "jié hūn",
+          "pos": "v.",
+          "english": "to get married"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_7_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "在小美家",
+        "english": "At Xiaomei's place"
+      },
+      "audioRef": "7-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "安娜，欢迎欢迎！快进来！",
+          "pinyin": "Ānnà, huānyíng huānyíng! Kuài jìnlai!",
+          "english": "Anna, welcome! Come on in!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "对不起，我迟到了。路上车太多了。",
+          "pinyin": "Duìbuqǐ, wǒ chídào le. Lù shang chē tài duō le.",
+          "english": "Sorry I'm late. There was so much traffic."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "没关系，你只迟到了十分钟。",
+          "pinyin": "Méi guānxi, nǐ zhǐ chídàole shí fēnzhōng.",
+          "english": "No worries, you're only ten minutes late."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "大家等了很长时间吧？",
+          "pinyin": "Dàjiā děngle hěn cháng shíjiān ba?",
+          "english": "Have you all been waiting long?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "没有，马克还没到呢。",
+          "pinyin": "Méiyǒu, Mǎkè hái méi dào ne.",
+          "english": "No, Mark isn't here yet."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "他每次都迟到！上次我们等了他一个小时。",
+          "pinyin": "Tā měi cì dōu chídào! Shàng cì wǒmen děngle tā yí ge xiǎoshí.",
+          "english": "He's late every time! Last time we waited an hour for him."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "是啊。我给他打个电话吧。",
+          "pinyin": "Shì a. Wǒ gěi tā dǎ ge diànhuà ba.",
+          "english": "True. I'll give him a call."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_7_huanying",
+          "hanzi": "欢迎",
+          "pinyin": "huānyíng",
+          "pos": "v.",
+          "english": "to welcome"
+        },
+        {
+          "id": "hsk3_7_chidao",
+          "hanzi": "迟到",
+          "pinyin": "chídào",
+          "pos": "v.",
+          "english": "to be late"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk3_7_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "去机场接人",
+        "english": "Picking someone up at the airport"
+      },
+      "audioRef": "7-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，我妈妈明天来北京。你能开车跟我去机场接她吗？",
+          "pinyin": "Wáng Míng, wǒ māma míngtiān lái Běijīng. Nǐ néng kāi chē gēn wǒ qù jīchǎng jiē tā ma?",
+          "english": "Wang Ming, my mom's coming to Beijing tomorrow. Could you drive me to the airport to pick her up?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "没问题。飞机几点到？",
+          "pinyin": "Méi wèntí. Fēijī jǐ diǎn dào?",
+          "english": "No problem. What time does the plane land?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "下午三点一刻。",
+          "pinyin": "Xiàwǔ sān diǎn yí kè.",
+          "english": "A quarter past three in the afternoon."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "那我们两点半从学校走吧。",
+          "pinyin": "Nà wǒmen liǎng diǎn bàn cóng xuéxiào zǒu ba.",
+          "english": "Then let's leave school at half past two."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "两点半有点儿晚吧？路上车多，我们差一刻两点走吧。",
+          "pinyin": "Liǎng diǎn bàn yǒudiǎnr wǎn ba? Lù shang chē duō, wǒmen chà yí kè liǎng diǎn zǒu ba.",
+          "english": "Isn't half past two a bit late? There'll be traffic — let's leave at a quarter to two."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好，明天差一刻两点，我在楼下等你。",
+          "pinyin": "Hǎo, míngtiān chà yí kè liǎng diǎn, wǒ zài lóu xià děng nǐ.",
+          "english": "OK — tomorrow at a quarter to two, I'll wait for you downstairs."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "太谢谢你了！",
+          "pinyin": "Tài xièxie nǐ le!",
+          "english": "Thanks so much!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk3_7_ban",
+          "hanzi": "半",
+          "pinyin": "bàn",
+          "pos": "num.",
+          "english": "half"
+        },
+        {
+          "id": "hsk3_7_jie",
+          "hanzi": "接",
+          "pinyin": "jiē",
+          "pos": "v.",
+          "english": "to meet, to pick up (sb.)"
+        },
+        {
+          "id": "hsk3_7_ke",
+          "hanzi": "刻",
+          "pinyin": "kè",
+          "pos": "m.",
+          "english": "quarter (of an hour)"
+        },
+        {
+          "id": "hsk3_7_cha",
+          "hanzi": "差",
+          "pinyin": "chà",
+          "pos": "v.",
+          "english": "to fall short of"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk3_7_g_duration",
+      "number": 1,
+      "title": {
+        "hanzi": "时段的表达",
+        "english": "Saying How Long: Duration After the Verb"
+      },
+      "explanation": {
+        "hanzi": "说一个动作有多长时间，时段放在动词后面：\"V了＋时段\"。句子最后再用\"了\"，表示到现在还在继续。有宾语的时候，可以说\"V＋宾语＋V了＋时段\"或者\"V了＋时段＋（的）宾语\"；宾语是人的时候，说\"V了＋人＋时段\"。\"结婚、来、离开\"这样的动词，说\"V（＋宾语）＋时段＋了\"，表示从那时候到现在有多长时间。",
+        "english": "In Chinese, \"how long\" comes after the verb, not before it: 我等了二十分钟 \"I waited twenty minutes\". Add 了 at the very end too and the action is still going on now: 我学了两年了 \"I've been learning for two years (and still am)\". With an object, either repeat the verb — 他学汉语学了两年 — or put the duration before the object: 他学了两年（的）汉语. If the object is a person or pronoun, it goes before the duration: 我们等了他一个小时. Verbs that happen in a moment (结婚, 来, 离开) work differently: verb (+ object) + duration + 了 tells you how long it has been since: 他们结婚两年了 \"they've been married for two years\", 我来中国半年了 \"I came to China half a year ago\"."
+      },
+      "examples": [
+        {
+          "hanzi": "我们认识八年了。",
+          "pinyin": "Wǒmen rènshi bā nián le.",
+          "english": "We've known each other for eight years."
+        },
+        {
+          "hanzi": "马克学汉语学了两年了。",
+          "pinyin": "Mǎkè xué Hànyǔ xuéle liǎng nián le.",
+          "english": "Mark has been learning Chinese for two years."
+        },
+        {
+          "hanzi": "上次我们等了他一个小时。",
+          "pinyin": "Shàng cì wǒmen děngle tā yí ge xiǎoshí.",
+          "english": "Last time we waited an hour for him."
+        },
+        {
+          "hanzi": "他们结婚两年了。",
+          "pinyin": "Tāmen jié hūn liǎng nián le.",
+          "english": "They've been married for two years."
+        },
+        {
+          "hanzi": "安娜来中国半年了。",
+          "pinyin": "Ānnà lái Zhōngguó bàn nián le.",
+          "english": "Anna came to China half a year ago."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "动词（＋宾语）Verb (+ Object)",
+          "时段 Duration",
+          "（了）"
+        ],
+        "rows": [
+          [
+            "我",
+            "等了",
+            "二十分钟",
+            ""
+          ],
+          [
+            "他",
+            "学汉语学了",
+            "两年",
+            "了"
+          ],
+          [
+            "我们",
+            "等了他",
+            "一个小时",
+            ""
+          ],
+          [
+            "他们",
+            "结婚",
+            "两年",
+            "了"
+          ],
+          [
+            "我",
+            "来中国",
+            "半年",
+            "了"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_7_g_ganxingqu",
+      "number": 2,
+      "title": {
+        "hanzi": "表达兴趣：对……感兴趣",
+        "english": "Talking About Interests: 对……感兴趣"
+      },
+      "explanation": {
+        "hanzi": "说对什么有兴趣，用\"对＋名词/动词＋感兴趣\"。\"感兴趣\"前面可以用\"很、特别、非常、不、不太\"。问别人可以说\"你对什么感兴趣？\"。",
+        "english": "To say what you're interested in, put the thing between 对 and 感兴趣: 我对中国电影感兴趣 \"I'm interested in Chinese films\". The thing can be a noun or an activity (对做饭感兴趣). Degree words and negatives go right before 感兴趣: 很 / 特别 / 非常感兴趣, 不 / 不太感兴趣. To ask someone, say 你对什么感兴趣？ Note the word order — in English the interest comes after (\"interested in X\"), in Chinese 对 X comes first."
+      },
+      "examples": [
+        {
+          "hanzi": "我对中国电影特别感兴趣。",
+          "pinyin": "Wǒ duì Zhōngguó diànyǐng tèbié gǎn xìngqù.",
+          "english": "I'm especially interested in Chinese films."
+        },
+        {
+          "hanzi": "王明对音乐不太感兴趣。",
+          "pinyin": "Wáng Míng duì yīnyuè bú tài gǎn xìngqù.",
+          "english": "Wang Ming isn't very interested in music."
+        },
+        {
+          "hanzi": "你对什么感兴趣？",
+          "pinyin": "Nǐ duì shénme gǎn xìngqù?",
+          "english": "What are you interested in?"
+        },
+        {
+          "hanzi": "小美对做饭很感兴趣，每个周末都做中国菜。",
+          "pinyin": "Xiǎoměi duì zuò fàn hěn gǎn xìngqù, měi ge zhōumò dōu zuò Zhōngguó cài.",
+          "english": "Xiaomei is very interested in cooking — she makes Chinese food every weekend."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "对",
+          "名词 / 动词 Noun / Verb",
+          "（很 / 不）感兴趣"
+        ],
+        "rows": [
+          [
+            "我",
+            "对",
+            "中国电影",
+            "特别感兴趣"
+          ],
+          [
+            "王明",
+            "对",
+            "音乐",
+            "不太感兴趣"
+          ],
+          [
+            "小美",
+            "对",
+            "做饭",
+            "很感兴趣"
+          ],
+          [
+            "你",
+            "对",
+            "什么",
+            "感兴趣？"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk3_7_g_ban_ke_cha",
+      "number": 3,
+      "title": {
+        "hanzi": "用\"半、刻、差\"表示时间",
+        "english": "Telling the Time with 半, 刻 and 差"
+      },
+      "explanation": {
+        "hanzi": "\"半\"是三十分钟，\"一刻\"是十五分钟，\"三刻\"是四十五分钟。\"差＋分钟＋点\"表示还有几分钟到那个时间。",
+        "english": "Besides plain numbers (两点三十), Chinese has three handy time words. 半 is half an hour: 两点半 = 2:30. 刻 is a quarter of an hour: 三点一刻 = 3:15, 七点三刻 = 7:45 (there's no 两刻 — say 半). 差 means \"short of\": 差 + minutes + hour is \"X minutes to\": 差五分八点 = 7:55, 差一刻两点 = 1:45. Notice that with 差 the minutes come first, before the hour."
+      },
+      "examples": [
+        {
+          "hanzi": "飞机下午三点一刻到。",
+          "pinyin": "Fēijī xiàwǔ sān diǎn yí kè dào.",
+          "english": "The plane lands at a quarter past three in the afternoon."
+        },
+        {
+          "hanzi": "我们两点半从学校走。",
+          "pinyin": "Wǒmen liǎng diǎn bàn cóng xuéxiào zǒu.",
+          "english": "We'll leave school at half past two."
+        },
+        {
+          "hanzi": "现在差五分八点，快去上课吧！",
+          "pinyin": "Xiànzài chà wǔ fēn bā diǎn, kuài qù shàng kè ba!",
+          "english": "It's five to eight — hurry to class!"
+        },
+        {
+          "hanzi": "电影七点三刻开始。",
+          "pinyin": "Diànyǐng qī diǎn sān kè kāishǐ.",
+          "english": "The film starts at a quarter to eight."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "时间 Time",
+          "说法 How to say it"
+        ],
+        "rows": [
+          [
+            "2:30",
+            "两点半"
+          ],
+          [
+            "3:15",
+            "三点一刻"
+          ],
+          [
+            "7:45",
+            "七点三刻 / 差一刻八点"
+          ],
+          [
+            "7:55",
+            "七点五十五（分）/ 差五分八点"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文。",
+        "english": "In pairs, read the dialogues aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据你的情况回答问题。",
+        "english": "Answer the questions about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你学汉语多长时间了？",
+          "pinyin": "Nǐ xué Hànyǔ duō cháng shíjiān le?",
+          "english": "How long have you been learning Chinese?"
+        },
+        {
+          "hanzi": "你对什么感兴趣？",
+          "pinyin": "Nǐ duì shénme gǎn xìngqù?",
+          "english": "What are you interested in?"
+        },
+        {
+          "hanzi": "你跟你最好的朋友认识多久了？",
+          "pinyin": "Nǐ gēn nǐ zuì hǎo de péngyou rènshi duō jiǔ le?",
+          "english": "How long have you known your best friend?"
+        },
+        {
+          "hanzi": "你上课迟到过吗？为什么？",
+          "pinyin": "Nǐ shàng kè chídàoguo ma? Wèi shénme?",
+          "english": "Have you ever been late for class? Why?"
+        },
+        {
+          "hanzi": "你每天几点起床？几点睡觉？",
+          "pinyin": "Nǐ měi tiān jǐ diǎn qǐ chuáng? Jǐ diǎn shuì jiào?",
+          "english": "What time do you get up and go to bed every day?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"同事、以前、银行、欢迎、迟到、接、结婚、久\"填空。",
+        "english": "Fill in the blanks with 同事, 以前, 银行, 欢迎, 迟到, 接, 结婚 or 久."
+      },
+      "items": [
+        {
+          "hanzi": "他是我的____，我们在一个办公室工作。",
+          "english": "He's my colleague — we work in the same office.",
+          "blank": "同事"
+        },
+        {
+          "hanzi": "我____不喜欢喝茶，现在很喜欢。",
+          "english": "I didn't like tea before, but now I love it.",
+          "blank": "以前"
+        },
+        {
+          "hanzi": "我要去____拿点儿钱。",
+          "english": "I need to go to the bank to get some money.",
+          "blank": "银行"
+        },
+        {
+          "hanzi": "____你来我们家！",
+          "english": "Welcome to our home!",
+          "blank": "欢迎"
+        },
+        {
+          "hanzi": "快走吧，要不然上课会____的。",
+          "english": "Let's hurry, or we'll be late for class.",
+          "blank": "迟到"
+        },
+        {
+          "hanzi": "明天我去火车站____我妈妈。",
+          "english": "Tomorrow I'm going to the train station to pick up my mom.",
+          "blank": "接"
+        },
+        {
+          "hanzi": "他们是去年____的。",
+          "english": "They got married last year.",
+          "blank": "结婚"
+        },
+        {
+          "hanzi": "对不起，让你等了这么____。",
+          "english": "Sorry to keep you waiting so long.",
+          "blank": "久"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用\"半、刻、差\"说时间。",
+        "english": "Say the times using 半, 刻 or 差."
+      },
+      "items": [
+        {
+          "hanzi": "8:30 — 八点____",
+          "english": "half past eight",
+          "blank": "半"
+        },
+        {
+          "hanzi": "10:15 — 十点一____",
+          "english": "a quarter past ten",
+          "blank": "刻"
+        },
+        {
+          "hanzi": "5:45 — 五点三____",
+          "english": "a quarter to six",
+          "blank": "刻"
+        },
+        {
+          "hanzi": "8:55 — ____五分九点",
+          "english": "five to nine",
+          "blank": "差"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "你们认识多长时间了？ — 认识很久了，十年了。",
+          "pinyin": "Nǐmen rènshi duō cháng shíjiān le? — Rènshi hěn jiǔ le, shí nián le.",
+          "english": "How long have you known each other? — A long time, ten years."
+        },
+        {
+          "hanzi": "你对什么感兴趣？ — 我对音乐感兴趣。",
+          "pinyin": "Nǐ duì shénme gǎn xìngqù? — Wǒ duì yīnyuè gǎn xìngqù.",
+          "english": "What are you interested in? — Music."
+        },
+        {
+          "hanzi": "现在几点了？ — 差一刻九点。",
+          "pinyin": "Xiànzài jǐ diǎn le? — Chà yí kè jiǔ diǎn.",
+          "english": "What time is it now? — A quarter to nine."
+        },
+        {
+          "hanzi": "你怎么又来晚了？ — 对不起，路上车太多了。",
+          "pinyin": "Nǐ zěnme yòu lái wǎn le? — Duìbuqǐ, lù shang chē tài duō le.",
+          "english": "Why are you late again? — Sorry, the traffic was terrible."
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk3_7_c_qian",
+        "hanzi": "欠",
+        "pinyin": "qiàn",
+        "meaning": "to yawn; to owe",
+        "etymology": "A person with a wide-open mouth, yawning. As a component it often has to do with the mouth and breath: it is the right side of 欢 (欢迎 to welcome), 次 (time, occurrence) and 歌 (song).",
+        "strokeCount": 4
+      },
+      {
+        "id": "hsk3_7_c_ban",
+        "hanzi": "半",
+        "pinyin": "bàn",
+        "meaning": "half",
+        "etymology": "Traditionally explained as 八 (to split apart) on top of 牛 (an ox): cutting an ox in two, so \"half\". Today you meet it in 两点半 (half past two) and 半年 (half a year).",
+        "strokeCount": 5
+      },
+      {
+        "id": "hsk3_7_c_zhi",
+        "hanzi": "至",
+        "pinyin": "zhì",
+        "meaning": "to reach, to arrive",
+        "etymology": "An arrow coming down and landing on the ground (the bottom line), so \"to reach\". It is the left side of 到 (to arrive), where 刂 (from 刀 dāo) hints at the sound.",
+        "strokeCount": 6
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "女",
+        "pinyin": "nǚ zì páng",
+        "english": "woman (related to women, family and marriage)",
+        "examples": [
+          "婚 hūn (marriage — 结婚 to get married)",
+          "姐 jiě (older sister)",
+          "妹 mèi (younger sister)",
+          "妈 mā (mom)"
+        ]
+      },
+      {
+        "hanzi": "心",
+        "pinyin": "xīn zì dǐ",
+        "english": "heart (at the bottom; related to feelings and thinking)",
+        "examples": [
+          "感 gǎn (to feel — 感兴趣 to be interested)",
+          "意 yì (meaning, idea)",
+          "想 xiǎng (to think, to want)",
+          "您 nín (you, polite)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，说说时间、朋友和兴趣。",
+      "english": "In pairs, talk about time, friends and interests."
+    },
+    "activities": [
+      "Old friends: describe a friend or colleague to your partner — where you met, how long you've known each other (我们认识……了) and what you used to do together (以前……).",
+      "Interest survey: ask three classmates 你对什么感兴趣？ and 你对……感兴趣吗？ Report back with 对……很感兴趣 / 不太感兴趣.",
+      "Airport pickup: one partner is arriving by plane. Agree on a time using 半, 刻 and 差, and decide who will 接 whom.",
+      "Sorry I'm late: act out arriving late to a friend's party. Apologise (我迟到了), explain why, and say how long you were stuck (等了……)."
+    ]
+  },
+  "saying": {
+    "hanzi": "路遥知马力，日久见人心",
+    "pinyin": "Lù yáo zhī mǎ lì, rì jiǔ jiàn rén xīn",
+    "english": "A long road shows a horse's strength; a long time shows a person's heart.",
+    "meaning": "You can't judge a horse on a short ride, and you can't judge a friend after one meeting. Only time shows who is really reliable. People say it about friendships that last for years, or to suggest patience before deciding whether to trust someone. Notice 久 (a long time), from this lesson."
+  }
+}

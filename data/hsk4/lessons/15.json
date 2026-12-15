@@ -1,0 +1,1077 @@
+{
+  "id": "hsk4-15",
+  "level": 4,
+  "number": 15,
+  "title": {
+    "hanzi": "教育孩子的艺术",
+    "pinyin": "Jiàoyù háizi de yìshù",
+    "english": "The art of educating children"
+  },
+  "theme": "Parenting",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "闹钟响了",
+        "pinyin": "nàozhōng xiǎng le",
+        "english": "the alarm clock is ringing"
+      },
+      {
+        "hanzi": "表扬孩子",
+        "pinyin": "biǎoyáng háizi",
+        "english": "to praise a child"
+      },
+      {
+        "hanzi": "批评学生",
+        "pinyin": "pīpíng xuésheng",
+        "english": "to criticize a student"
+      },
+      {
+        "hanzi": "整理房间",
+        "pinyin": "zhěnglǐ fángjiān",
+        "english": "to tidy up a room"
+      },
+      {
+        "hanzi": "去医院打针",
+        "pinyin": "qù yīyuàn dǎ zhēn",
+        "english": "to go to hospital for an injection"
+      },
+      {
+        "hanzi": "弹钢琴",
+        "pinyin": "tán gāngqín",
+        "english": "to play the piano"
+      },
+      {
+        "hanzi": "放寒假",
+        "pinyin": "fàng hánjià",
+        "english": "to start the winter holidays"
+      },
+      {
+        "hanzi": "害羞的孩子",
+        "pinyin": "hàixiū de háizi",
+        "english": "a shy child"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "闹钟没响",
+        "english": "The alarm didn't go off"
+      },
+      "audioRef": "15-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "马克！马克！我敲了半天门，你怎么还没醒？",
+          "pinyin": "Mǎkè! Mǎkè! Wǒ qiāole bàntiān mén, nǐ zěnme hái méi xǐng?",
+          "english": "Mark! Mark! I've been knocking on the door for ages — how are you still not awake?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "几点了？我的闹钟怎么没响？",
+          "pinyin": "Jǐ diǎn le? Wǒ de nàozhōng zěnme méi xiǎng?",
+          "english": "What time is it? Why didn't my alarm go off?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "已经八点了！你忘了今天上午有考试吗？",
+          "pinyin": "Yǐjīng bā diǎn le! Nǐ wàngle jīntiān shàngwǔ yǒu kǎoshì ma?",
+          "english": "It's already eight! Have you forgotten we've got an exam this morning?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我想起来了！昨天晚上我把闹钟关了，想再睡五分钟……",
+          "pinyin": "Wǒ xiǎng qilai le! Zuótiān wǎnshang wǒ bǎ nàozhōng guān le, xiǎng zài shuì wǔ fēnzhōng……",
+          "english": "Now I remember! Last night I switched the alarm off — I wanted five more minutes of sleep…"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你真是太懒了！快起来，我们得赶时间了。",
+          "pinyin": "Nǐ zhēn shì tài lǎn le! Kuài qǐlai, wǒmen děi gǎn shíjiān le.",
+          "english": "You're so lazy! Get up, we have to hurry."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "从这儿到考场要多长时间？",
+          "pinyin": "Cóng zhèr dào kǎochǎng yào duō cháng shíjiān?",
+          "english": "How long does it take to get from here to the exam room?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "坐车二十分钟左右。你快点儿，我在楼下等你！",
+          "pinyin": "Zuò chē èrshí fēnzhōng zuǒyòu. Nǐ kuài diǎnr, wǒ zài lóu xià děng nǐ!",
+          "english": "About twenty minutes by bus. Be quick — I'll wait for you downstairs!"
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_15_qiao",
+          "hanzi": "敲",
+          "pinyin": "qiāo",
+          "pos": "v.",
+          "english": "to knock, to beat, to strike"
+        },
+        {
+          "id": "hsk4_15_xing",
+          "hanzi": "醒",
+          "pinyin": "xǐng",
+          "pos": "v.",
+          "english": "to wake up, to be awake"
+        },
+        {
+          "id": "hsk4_15_naozhong",
+          "hanzi": "闹钟",
+          "pinyin": "nàozhōng",
+          "pos": "n.",
+          "english": "alarm clock"
+        },
+        {
+          "id": "hsk4_15_xiang",
+          "hanzi": "响",
+          "pinyin": "xiǎng",
+          "pos": "v.",
+          "english": "to sound, to ring"
+        },
+        {
+          "id": "hsk4_15_lan",
+          "hanzi": "懒",
+          "pinyin": "lǎn",
+          "pos": "adj.",
+          "english": "lazy"
+        },
+        {
+          "id": "hsk4_15_gan",
+          "hanzi": "赶",
+          "pinyin": "gǎn",
+          "pos": "v.",
+          "english": "to rush for, to hurry"
+        },
+        {
+          "id": "hsk4_15_zuoyou",
+          "hanzi": "左右",
+          "pinyin": "zuǒyòu",
+          "pos": "n.",
+          "english": "around, or so"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_15_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "打针",
+        "english": "The injection"
+      },
+      "audioRef": "15-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，听说你昨天带你姐姐的儿子去儿童医院了？",
+          "pinyin": "Wáng Míng, tīngshuō nǐ zuótiān dài nǐ jiějie de érzi qù értóng yīyuàn le?",
+          "english": "Wang Ming, I hear you took your sister's son to the children's hospital yesterday?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是啊，他发烧了，医生说要打针。",
+          "pinyin": "Shì a, tā fā shāo le, yīshēng shuō yào dǎ zhēn.",
+          "english": "Yes, he had a fever and the doctor said he needed an injection."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "他怕不怕？",
+          "pinyin": "Tā pà bu pà?",
+          "english": "Was he scared?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "特别怕！一位护士对他说：“打针一点儿也不疼。”可是打完以后，他哭着说护士骗他。",
+          "pinyin": "Tèbié pà! Yí wèi hùshi duì tā shuō: “Dǎ zhēn yìdiǎnr yě bù téng.” Kěshì dǎwán yǐhòu, tā kūzhe shuō hùshi piàn tā.",
+          "english": "Terrified! A nurse told him, \"An injection doesn't hurt at all.\" But afterwards he cried and said the nurse had lied to him."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "看来不应该骗孩子。最好告诉他们：会有一点儿疼，但是很快就好了。",
+          "pinyin": "Kànlái bù yīnggāi piàn háizi. Zuì hǎo gàosu tāmen: huì yǒu yìdiǎnr téng, dànshì hěn kuài jiù hǎo le.",
+          "english": "So you shouldn't fool children. It's best to tell them: it'll hurt a little, but it'll be over quickly."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是啊。后来护士送了他一张小画儿，他很害羞，小声地说了句“谢谢”。",
+          "pinyin": "Shì a. Hòulái hùshi sòngle tā yì zhāng xiǎo huàr, tā hěn hàixiū, xiǎoshēng de shuōle jù “xièxie”.",
+          "english": "True. Later the nurse gave him a little picture, and he shyly whispered \"thank you\"."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "真可爱！你以后千万别骗他，要不然他就不相信大人了。",
+          "pinyin": "Zhēn kě'ài! Nǐ yǐhòu qiānwàn bié piàn tā, yàoburán tā jiù bù xiāngxìn dàrén le.",
+          "english": "How sweet! Whatever you do, never lie to him, or he'll stop trusting grown-ups."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_15_ertong",
+          "hanzi": "儿童",
+          "pinyin": "értóng",
+          "pos": "n.",
+          "english": "children"
+        },
+        {
+          "id": "hsk4_15_dazhen",
+          "hanzi": "打针",
+          "pinyin": "dǎ zhēn",
+          "pos": "v.",
+          "english": "to give or have an injection"
+        },
+        {
+          "id": "hsk4_15_hushi",
+          "hanzi": "护士",
+          "pinyin": "hùshi",
+          "pos": "n.",
+          "english": "nurse"
+        },
+        {
+          "id": "hsk4_15_pian",
+          "hanzi": "骗",
+          "pinyin": "piàn",
+          "pos": "v.",
+          "english": "to cheat, to deceive"
+        },
+        {
+          "id": "hsk4_15_haixiu",
+          "hanzi": "害羞",
+          "pinyin": "hàixiū",
+          "pos": "v.",
+          "english": "to be shy, to be timid"
+        },
+        {
+          "id": "hsk4_15_qianwan",
+          "hanzi": "千万",
+          "pinyin": "qiānwàn",
+          "pos": "adv.",
+          "english": "must, to be sure to"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_15_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "作文写得真棒",
+        "english": "A great essay"
+      },
+      "audioRef": "15-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "刘老师，我这次考试又粗心了，把好几个字都写错了。我是不是太笨了？",
+          "pinyin": "Liú lǎoshī, wǒ zhè cì kǎoshì yòu cūxīn le, bǎ hǎo jǐ ge zì dōu xiěcuò le. Wǒ shì bu shì tài bèn le?",
+          "english": "Ms. Liu, I was careless again in this exam — I wrote quite a few characters wrong. Am I just too stupid?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "安娜，你一点儿也不笨！你这次的作文写得特别棒，我还在班上表扬了你呢。",
+          "pinyin": "Ānnà, nǐ yìdiǎnr yě bú bèn! Nǐ zhè cì de zuòwén xiě de tèbié bàng, wǒ hái zài bān shang biǎoyángle nǐ ne.",
+          "english": "Anna, you're not stupid at all! Your essay this time was excellent — I even praised you in front of the class."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "可是我写错了那么多字，您为什么不批评我？",
+          "pinyin": "Kěshì wǒ xiěcuòle nàme duō zì, nín wèi shénme bù pīpíng wǒ?",
+          "english": "But I wrote so many characters wrong — why didn't you criticize me?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "写错字是小问题，多练习就行了。批评太多的话，学生会没有信心的。",
+          "pinyin": "Xiěcuò zì shì xiǎo wèntí, duō liànxí jiù xíng le. Pīpíng tài duō dehuà, xuésheng huì méiyǒu xìnxīn de.",
+          "english": "Wrong characters are a small problem — more practice will fix it. Too much criticism and students lose confidence."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "那您常常表扬我，我会不会变得骄傲？",
+          "pinyin": "Nà nín chángcháng biǎoyáng wǒ, wǒ huì bu huì biàn de jiāo'ào?",
+          "english": "But if you praise me all the time, won't I become arrogant?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "不会的。只要你知道自己的问题在哪儿，就不会骄傲。",
+          "pinyin": "Bú huì de. Zhǐyào nǐ zhīdao zìjǐ de wèntí zài nǎr, jiù bú huì jiāo'ào.",
+          "english": "You won't. As long as you know where your weak points are, you won't become arrogant."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_15_cuxin",
+          "hanzi": "粗心",
+          "pinyin": "cūxīn",
+          "pos": "adj.",
+          "english": "careless, thoughtless"
+        },
+        {
+          "id": "hsk4_15_ben",
+          "hanzi": "笨",
+          "pinyin": "bèn",
+          "pos": "adj.",
+          "english": "stupid, foolish"
+        },
+        {
+          "id": "hsk4_15_bang",
+          "hanzi": "棒",
+          "pinyin": "bàng",
+          "pos": "adj.",
+          "english": "excellent, amazing"
+        },
+        {
+          "id": "hsk4_15_biaoyang",
+          "hanzi": "表扬",
+          "pinyin": "biǎoyáng",
+          "pos": "v.",
+          "english": "to praise, to commend"
+        },
+        {
+          "id": "hsk4_15_piping",
+          "hanzi": "批评",
+          "pinyin": "pīpíng",
+          "pos": "v.",
+          "english": "to criticize"
+        },
+        {
+          "id": "hsk4_15_jiaoao",
+          "hanzi": "骄傲",
+          "pinyin": "jiāo'ào",
+          "pos": "adj.",
+          "english": "arrogant, conceited"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_15_pn_liulaoshi",
+          "hanzi": "刘老师",
+          "pinyin": "Liú lǎoshī",
+          "english": "Ms. Liu (teacher)"
+        },
+        {
+          "id": "hsk4_15_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "爷爷教孙子弹钢琴",
+        "english": "Grandpa teaches piano"
+      },
+      "audioRef": "15-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "刘老师，寒假的时候您儿子做什么了？",
+          "pinyin": "Liú lǎoshī, hánjià de shíhou nín érzi zuò shénme le?",
+          "english": "Ms. Liu, what did your son do over the winter holidays?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "他去了他爷爷家。我父亲以前是音乐老师，就每天教他孙子弹钢琴。",
+          "pinyin": "Tā qùle tā yéye jiā. Wǒ fùqīn yǐqián shì yīnyuè lǎoshī, jiù měi tiān jiāo tā sūnzi tán gāngqín.",
+          "english": "He went to his grandpa's. My father used to be a music teacher, so he taught his grandson the piano every day."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "他喜欢弹钢琴吗？",
+          "pinyin": "Tā xǐhuan tán gāngqín ma?",
+          "english": "Does he like playing the piano?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "刚开始不喜欢，每天都说手疼。我怀疑他手疼是假的，他就是不想练习。",
+          "pinyin": "Gāng kāishǐ bù xǐhuan, měi tiān dōu shuō shǒu téng. Wǒ huáiyí tā shǒu téng shì jiǎ de, tā jiù shì bù xiǎng liànxí.",
+          "english": "Not at first — every day he said his hands hurt. I suspected the sore hands were fake and he just didn't want to practise."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "小孩子都这样。那后来呢？",
+          "pinyin": "Xiǎo háizi dōu zhèyàng. Nà hòulái ne?",
+          "english": "All little kids are like that. So what happened next?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我父亲想了一个办法：每天只练半个小时，练完了就带他出去玩儿。",
+          "pinyin": "Wǒ fùqīn xiǎngle yí ge bànfǎ: měi tiān zhǐ liàn bàn ge xiǎoshí, liànwánle jiù dài tā chūqu wánr.",
+          "english": "My father came up with an idea: just half an hour of practice a day, and afterwards he'd take him out to play."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这个办法真合适！时间不长，孩子就不会觉得累。",
+          "pinyin": "Zhège bànfǎ zhēn héshì! Shíjiān bù cháng, háizi jiù bú huì juéde lèi.",
+          "english": "That's just the right approach! If it's not too long, the child won't get tired of it."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "是啊。小美，你知道吗？现在他每天都主动说：“爷爷，我来弹一首新的！”",
+          "pinyin": "Shì a. Xiǎoměi, nǐ zhīdao ma? Xiànzài tā měi tiān dōu zhǔdòng shuō: “Yéye, wǒ lái tán yì shǒu xīn de!”",
+          "english": "Exactly. And guess what, Xiaomei? Now he says on his own every day, \"Grandpa, let me play a new one!\""
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_15_hanjia",
+          "hanzi": "寒假",
+          "pinyin": "hánjià",
+          "pos": "n.",
+          "english": "winter vacation"
+        },
+        {
+          "id": "hsk4_15_fuqin",
+          "hanzi": "父亲",
+          "pinyin": "fùqīn",
+          "pos": "n.",
+          "english": "father"
+        },
+        {
+          "id": "hsk4_15_sunzi",
+          "hanzi": "孙子",
+          "pinyin": "sūnzi",
+          "pos": "n.",
+          "english": "grandson"
+        },
+        {
+          "id": "hsk4_15_tangangqin",
+          "hanzi": "弹钢琴",
+          "pinyin": "tán gāngqín",
+          "pos": "phrase",
+          "english": "to play the piano"
+        },
+        {
+          "id": "hsk4_15_huaiyi",
+          "hanzi": "怀疑",
+          "pinyin": "huáiyí",
+          "pos": "v.",
+          "english": "to suspect, to doubt"
+        },
+        {
+          "id": "hsk4_15_jia",
+          "hanzi": "假",
+          "pinyin": "jiǎ",
+          "pos": "adj.",
+          "english": "false, fake"
+        },
+        {
+          "id": "hsk4_15_heshi",
+          "hanzi": "合适",
+          "pinyin": "héshì",
+          "pos": "adj.",
+          "english": "fit, suitable"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_15_pn_xiaomei",
+          "hanzi": "小美",
+          "pinyin": "Xiǎoměi",
+          "english": "Xiaomei"
+        }
+      ]
+    },
+    {
+      "situationNumber": 5,
+      "title": {
+        "hanzi": "王明的作文：妈妈的办法",
+        "english": "Wang Ming's essay: Mum's way"
+      },
+      "audioRef": "15-5",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "现在想起来，我妈妈教育孩子的办法真的很特别。",
+          "pinyin": "Xiànzài xiǎng qilai, wǒ māma jiàoyù háizi de bànfǎ zhēn de hěn tèbié.",
+          "english": "Looking back now, my mum had a really unusual way of bringing up children."
+        },
+        {
+          "speaker": "",
+          "hanzi": "小时候，我常常把房间弄得很乱，书和衣服到处都是。",
+          "pinyin": "Xiǎo shíhou, wǒ chángcháng bǎ fángjiān nòng de hěn luàn, shū hé yīfu dàochù dōu shì.",
+          "english": "When I was little, I often made a real mess of my room, with books and clothes everywhere."
+        },
+        {
+          "speaker": "",
+          "hanzi": "妈妈从来不帮我整理。她说：“这是你的房间，你自己来整理。”",
+          "pinyin": "Māma cónglái bù bāng wǒ zhěnglǐ. Tā shuō: “Zhè shì nǐ de fángjiān, nǐ zìjǐ lái zhěnglǐ.”",
+          "english": "Mum never tidied it up for me. She said, \"This is your room — you tidy it.\""
+        },
+        {
+          "speaker": "",
+          "hanzi": "有一次，为了不写作业，我故意在厕所里坐了半个多小时。",
+          "pinyin": "Yǒu yí cì, wèile bù xiě zuòyè, wǒ gùyì zài cèsuǒ li zuòle bàn ge duō xiǎoshí.",
+          "english": "Once, to get out of doing my homework, I deliberately sat in the toilet for over half an hour."
+        },
+        {
+          "speaker": "",
+          "hanzi": "妈妈没有批评我，只是笑着说：“作业早晚都要写，什么时候写，你自己决定。”",
+          "pinyin": "Māma méiyǒu pīpíng wǒ, zhǐshì xiàozhe shuō: “Zuòyè zǎowǎn dōu yào xiě, shénme shíhou xiě, nǐ zìjǐ juédìng.”",
+          "english": "Mum didn't scold me. She just smiled and said, \"The homework has to be done sooner or later. When you do it is up to you.\""
+        },
+        {
+          "speaker": "",
+          "hanzi": "那天我写作业写到了晚上十一点。从那以后，我慢慢学会了管理自己的时间。",
+          "pinyin": "Nà tiān wǒ xiě zuòyè xiědàole wǎnshang shíyī diǎn. Cóng nà yǐhòu, wǒ mànmàn xuéhuìle guǎnlǐ zìjǐ de shíjiān.",
+          "english": "That day I was doing homework until eleven at night. From then on, I slowly learned to manage my own time."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_15_nong",
+          "hanzi": "弄",
+          "pinyin": "nòng",
+          "pos": "v.",
+          "english": "to do, to make"
+        },
+        {
+          "id": "hsk4_15_zhengli",
+          "hanzi": "整理",
+          "pinyin": "zhěnglǐ",
+          "pos": "v.",
+          "english": "to tidy up, to arrange"
+        },
+        {
+          "id": "hsk4_15_guyi",
+          "hanzi": "故意",
+          "pinyin": "gùyì",
+          "pos": "adv.",
+          "english": "intentionally, on purpose"
+        },
+        {
+          "id": "hsk4_15_cesuo",
+          "hanzi": "厕所",
+          "pinyin": "cèsuǒ",
+          "pos": "n.",
+          "english": "lavatory, toilet"
+        },
+        {
+          "id": "hsk4_15_guanli",
+          "hanzi": "管理",
+          "pinyin": "guǎnlǐ",
+          "pos": "v.",
+          "english": "to manage, to administer"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk4_15_g_xiangqilai",
+      "number": 1,
+      "title": {
+        "hanzi": "想起来",
+        "english": "想起来: To Remember, To Recall"
+      },
+      "explanation": {
+        "hanzi": "“想起来”表示以前知道、后来忘了的事情又回到了脑子里。宾语可以放在“想起来”后面，也可以放在“想起”和“来”中间。否定形式是“想不起来”。“现在想起来”的意思是“现在回想过去的事”。",
+        "english": "想起来 means \"to remember\" something you knew but had forgotten — it comes back to mind: 我想起来了! \"Now I remember!\". The object can follow it (我想起来今天是妈妈的生日) or sit between 想起 and 来 (想起一件事来). The negative is 想不起来 \"can't remember\". 现在想起来 at the start of a sentence means \"looking back now\". Don't mix it up with 想出来, which means to come up with something new (an idea, a plan)."
+      },
+      "examples": [
+        {
+          "hanzi": "我想起来了！昨天晚上我把闹钟关了。",
+          "pinyin": "Wǒ xiǎng qilai le! Zuótiān wǎnshang wǒ bǎ nàozhōng guān le.",
+          "english": "Now I remember! I switched the alarm off last night."
+        },
+        {
+          "hanzi": "这个人我见过，可是想不起来他叫什么名字了。",
+          "pinyin": "Zhège rén wǒ jiànguo, kěshì xiǎng bu qǐlái tā jiào shénme míngzi le.",
+          "english": "I've met this person, but I can't remember his name."
+        },
+        {
+          "hanzi": "我突然想起来，今天是妈妈的生日。",
+          "pinyin": "Wǒ tūrán xiǎng qilai, jīntiān shì māma de shēngrì.",
+          "english": "I suddenly remembered that today is Mum's birthday."
+        },
+        {
+          "hanzi": "现在想起来，小时候的生活真快乐。",
+          "pinyin": "Xiànzài xiǎng qilai, xiǎo shíhou de shēnghuó zhēn kuàilè.",
+          "english": "Looking back now, life as a child was really happy."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "想起来 / 想不起来",
+          "宾语 Object"
+        ],
+        "rows": [
+          [
+            "我",
+            "想起来了",
+            ""
+          ],
+          [
+            "我",
+            "突然想起来",
+            "今天是妈妈的生日"
+          ],
+          [
+            "我",
+            "想不起来",
+            "他叫什么名字"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_15_g_nong",
+      "number": 2,
+      "title": {
+        "hanzi": "弄",
+        "english": "弄: To Do, To Make, To Handle"
+      },
+      "explanation": {
+        "hanzi": "“弄”是一个意思很多的动词，可以代替很多具体的动词，比如“做、拿、修、打”等。“弄”后面常常带结果补语或者“得”，比如“弄脏、弄坏、弄丢、弄清楚、弄得很乱”，也常常跟“把”一起用。",
+        "english": "弄 is an all-purpose verb meaning \"to do, to make, to handle\". It stands in for a more specific verb when the exact action doesn't matter or is obvious, especially in speech. It's very often followed by a result: 弄脏 \"to get something dirty\", 弄坏 \"to break\", 弄丢 \"to lose\", 弄清楚 \"to figure out\", 弄错 \"to get wrong\", or by 得 + description (弄得很乱 \"to make a mess of\"). With an object it usually appears in a 把 sentence: 我把你的书弄脏了 \"I got your book dirty\"."
+      },
+      "examples": [
+        {
+          "hanzi": "小时候我常常把房间弄得很乱。",
+          "pinyin": "Xiǎo shíhou wǒ chángcháng bǎ fángjiān nòng de hěn luàn.",
+          "english": "As a child I often made a mess of my room."
+        },
+        {
+          "hanzi": "对不起，我把你的书弄脏了。",
+          "pinyin": "Duìbuqǐ, wǒ bǎ nǐ de shū nòngzāng le.",
+          "english": "Sorry, I got your book dirty."
+        },
+        {
+          "hanzi": "这个问题我还没弄清楚，你再给我讲讲吧。",
+          "pinyin": "Zhège wèntí wǒ hái méi nòng qīngchu, nǐ zài gěi wǒ jiǎngjiang ba.",
+          "english": "I still haven't figured this question out — could you explain it to me again?"
+        },
+        {
+          "hanzi": "我把手机弄丢了。",
+          "pinyin": "Wǒ bǎ shǒujī nòngdiū le.",
+          "english": "I've lost my phone."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "把 + 宾语 Object",
+          "弄 + 结果 Result"
+        ],
+        "rows": [
+          [
+            "我",
+            "把房间",
+            "弄得很乱"
+          ],
+          [
+            "我",
+            "把你的书",
+            "弄脏了"
+          ],
+          [
+            "我",
+            "把手机",
+            "弄丢了"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_15_g_qianwan",
+      "number": 3,
+      "title": {
+        "hanzi": "千万",
+        "english": "千万: Be Sure To, Whatever You Do"
+      },
+      "explanation": {
+        "hanzi": "“千万”是副词，用在请求、提醒或者让别人做什么的句子里，表示一定要这样做，语气很重。常常说“千万要……”“千万别……”“千万不要……”。“千万”不能用来说已经发生的事。",
+        "english": "千万 is a strong \"be sure to / whatever you do\" used in requests, warnings and advice: 千万要带护照 \"be sure to bring your passport\", 千万别骗孩子 \"whatever you do, don't lie to children\". It appears mostly with 要, 别 or 不要. Compare 一定: 一定 can also describe a certainty or a past fact (他一定很累 \"he must be tired\"), but 千万 only tells someone what to do or not do — it never describes what happened."
+      },
+      "examples": [
+        {
+          "hanzi": "你以后千万别骗孩子。",
+          "pinyin": "Nǐ yǐhòu qiānwàn bié piàn háizi.",
+          "english": "Whatever you do, don't lie to children in future."
+        },
+        {
+          "hanzi": "明天的考试很重要，你千万别迟到。",
+          "pinyin": "Míngtiān de kǎoshì hěn zhòngyào, nǐ qiānwàn bié chídào.",
+          "english": "Tomorrow's exam is important — make sure you're not late."
+        },
+        {
+          "hanzi": "出门的时候千万要带好护照。",
+          "pinyin": "Chū mén de shíhou qiānwàn yào dàihǎo hùzhào.",
+          "english": "Be sure to take your passport when you go out."
+        },
+        {
+          "hanzi": "这件事你千万不要告诉别人。",
+          "pinyin": "Zhè jiàn shì nǐ qiānwàn búyào gàosu biérén.",
+          "english": "Whatever you do, don't tell anyone about this."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "千万",
+          "要 / 别 / 不要 + 动词"
+        ],
+        "rows": [
+          [
+            "你",
+            "千万",
+            "别骗孩子"
+          ],
+          [
+            "你",
+            "千万",
+            "别迟到"
+          ],
+          [
+            "大家",
+            "千万",
+            "要带好护照"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_15_g_lai",
+      "number": 4,
+      "title": {
+        "hanzi": "来 + 动词",
+        "english": "来 + Verb: To Take On a Task"
+      },
+      "explanation": {
+        "hanzi": "“来”用在另一个动词前面，表示要做某件事，常常是主动去做或者负责去做，多用在口语里。去掉“来”，句子的意思基本不变，可是有了“来”，语气更积极。",
+        "english": "In spoken Chinese, 来 placed before another verb means \"to go ahead and do it, to take it on\": 我来弹一首 \"let me play one\", 你自己来整理 \"you do the tidying yourself\", 我来介绍一下 \"let me introduce…\". Taking 来 out doesn't change the basic meaning, but with 来 the speaker sounds more active and willing — it marks who is taking charge of the job. Here 来 has nothing to do with coming towards the speaker."
+      },
+      "examples": [
+        {
+          "hanzi": "这是你的房间，你自己来整理。",
+          "pinyin": "Zhè shì nǐ de fángjiān, nǐ zìjǐ lái zhěnglǐ.",
+          "english": "This is your room — you tidy it yourself."
+        },
+        {
+          "hanzi": "这个箱子太重了，我来帮你拿吧。",
+          "pinyin": "Zhège xiāngzi tài zhòng le, wǒ lái bāng nǐ ná ba.",
+          "english": "This suitcase is too heavy — let me carry it for you."
+        },
+        {
+          "hanzi": "你们休息一下，盘子我来洗。",
+          "pinyin": "Nǐmen xiūxi yíxià, pánzi wǒ lái xǐ.",
+          "english": "You all have a rest — I'll do the dishes."
+        },
+        {
+          "hanzi": "我来介绍一下，这是我的父亲。",
+          "pinyin": "Wǒ lái jièshào yíxià, zhè shì wǒ de fùqīn.",
+          "english": "Let me introduce you — this is my father."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "主语 Subject",
+          "来",
+          "动词 Verb"
+        ],
+        "rows": [
+          [
+            "你自己",
+            "来",
+            "整理"
+          ],
+          [
+            "我",
+            "来",
+            "帮你拿吧"
+          ],
+          [
+            "我",
+            "来",
+            "介绍一下"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_15_g_zuoyou",
+      "number": 5,
+      "title": {
+        "hanzi": "左右",
+        "english": "左右: About, Or So"
+      },
+      "explanation": {
+        "hanzi": "“左右”用在数量词后面，表示比这个数量多一点儿或者少一点儿。“左右”只能放在数量后面，不能放在前面；也不要跟“多”一起用。",
+        "english": "左右 literally means \"left and right\". After a number + measure word it means \"about, or so\" — a little more or a little less: 二十分钟左右 \"about twenty minutes\", 三十岁左右 \"around thirty years old\". It always comes after the quantity, never before (not *左右二十分钟). Since it already means \"roughly\", don't combine it with 多 (*二十多分钟左右). Compare 大概, which goes before the number: 大概二十分钟."
+      },
+      "examples": [
+        {
+          "hanzi": "坐车二十分钟左右就到了。",
+          "pinyin": "Zuò chē èrshí fēnzhōng zuǒyòu jiù dào le.",
+          "english": "It takes about twenty minutes by bus."
+        },
+        {
+          "hanzi": "那位护士看起来三十岁左右。",
+          "pinyin": "Nà wèi hùshi kàn qilai sānshí suì zuǒyòu.",
+          "english": "That nurse looks about thirty."
+        },
+        {
+          "hanzi": "这种钢琴一万块左右。",
+          "pinyin": "Zhè zhǒng gāngqín yí wàn kuài zuǒyòu.",
+          "english": "This kind of piano costs around ten thousand yuan."
+        },
+        {
+          "hanzi": "我每天晚上十一点左右睡觉。",
+          "pinyin": "Wǒ měi tiān wǎnshang shíyī diǎn zuǒyòu shuì jiào.",
+          "english": "I go to bed at about eleven every night."
+        }
+      ],
+      "patternTable": {
+        "columns": [
+          "数量 Number + measure",
+          "左右"
+        ],
+        "rows": [
+          [
+            "二十分钟",
+            "左右"
+          ],
+          [
+            "三十岁",
+            "左右"
+          ],
+          [
+            "晚上十一点",
+            "左右"
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文1—4。",
+        "english": "In pairs, read Texts 1–4 aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据课文回答问题。",
+        "english": "Answer the questions about the texts."
+      },
+      "items": [
+        {
+          "hanzi": "马克的闹钟为什么没响？",
+          "pinyin": "Mǎkè de nàozhōng wèi shénme méi xiǎng?",
+          "english": "Why didn't Mark's alarm go off?"
+        },
+        {
+          "hanzi": "打完针以后，王明姐姐的儿子为什么哭了？",
+          "pinyin": "Dǎwán zhēn yǐhòu, Wáng Míng jiějie de érzi wèi shénme kū le?",
+          "english": "Why did Wang Ming's nephew cry after the injection?"
+        },
+        {
+          "hanzi": "刘老师为什么不批评安娜？",
+          "pinyin": "Liú lǎoshī wèi shénme bù pīpíng Ānnà?",
+          "english": "Why doesn't Ms. Liu criticize Anna?"
+        },
+        {
+          "hanzi": "刘老师的父亲用什么办法教孙子弹钢琴？",
+          "pinyin": "Liú lǎoshī de fùqīn yòng shénme bànfǎ jiāo sūnzi tán gāngqín?",
+          "english": "How does Ms. Liu's father teach his grandson the piano?"
+        },
+        {
+          "hanzi": "王明的妈妈是怎么教育他的？",
+          "pinyin": "Wáng Míng de māma shì zěnme jiàoyù tā de?",
+          "english": "How did Wang Ming's mother bring him up?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用“想起来、弄、千万、来、左右、表扬”填空。",
+        "english": "Fill in the blanks with 想起来, 弄, 千万, 来, 左右 or 表扬."
+      },
+      "items": [
+        {
+          "hanzi": "你____别告诉他，这是给他的生日礼物。",
+          "english": "Whatever you do, don't tell him — it's his birthday present.",
+          "blank": "千万"
+        },
+        {
+          "hanzi": "对不起，我把你的衣服____脏了。",
+          "english": "Sorry, I got your clothes dirty.",
+          "blank": "弄"
+        },
+        {
+          "hanzi": "我突然____，今天是我父亲的生日。",
+          "english": "I suddenly remembered that today is my father's birthday.",
+          "blank": "想起来"
+        },
+        {
+          "hanzi": "你们休息一会儿吧，这些盘子我____洗。",
+          "english": "You have a rest — I'll wash these plates.",
+          "blank": "来"
+        },
+        {
+          "hanzi": "从学校到机场要一个小时____。",
+          "english": "It takes about an hour from the school to the airport.",
+          "blank": "左右"
+        },
+        {
+          "hanzi": "孩子做得好的时候，父母应该多____他们。",
+          "english": "When children do well, parents should praise them more.",
+          "blank": "表扬"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question or comment with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "你今天怎么起晚了？ — 我的闹钟没响。",
+          "pinyin": "Nǐ jīntiān zěnme qǐwǎn le? — Wǒ de nàozhōng méi xiǎng.",
+          "english": "Why did you get up late today? — My alarm didn't go off."
+        },
+        {
+          "hanzi": "这个孩子怎么不说话？ — 他有点儿害羞。",
+          "pinyin": "Zhège háizi zěnme bù shuō huà? — Tā yǒudiǎnr hàixiū.",
+          "english": "Why isn't this child saying anything? — He's a bit shy."
+        },
+        {
+          "hanzi": "我是不是太笨了？ — 你一点儿也不笨，只是有点儿粗心。",
+          "pinyin": "Wǒ shì bu shì tài bèn le? — Nǐ yìdiǎnr yě bú bèn, zhǐshì yǒudiǎnr cūxīn.",
+          "english": "Am I too stupid? — You're not stupid at all, just a bit careless."
+        },
+        {
+          "hanzi": "你的房间怎么这么乱？ — 真抱歉，我马上整理。",
+          "pinyin": "Nǐ de fángjiān zěnme zhème luàn? — Zhēn bàoqiàn, wǒ mǎshàng zhěnglǐ.",
+          "english": "Why is your room such a mess? — Sorry, I'll tidy it up right away."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "说一说你自己。",
+        "english": "Talk about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你小时候，父母常常表扬你还是批评你？",
+          "pinyin": "Nǐ xiǎo shíhou, fùmǔ chángcháng biǎoyáng nǐ háishi pīpíng nǐ?",
+          "english": "When you were small, did your parents usually praise you or criticize you?"
+        },
+        {
+          "hanzi": "你早上需要闹钟才能醒吗？",
+          "pinyin": "Nǐ zǎoshang xūyào nàozhōng cái néng xǐng ma?",
+          "english": "Do you need an alarm clock to wake up in the morning?"
+        },
+        {
+          "hanzi": "你觉得教育孩子最重要的是什么？",
+          "pinyin": "Nǐ juéde jiàoyù háizi zuì zhòngyào de shì shénme?",
+          "english": "What do you think matters most in bringing up children?"
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk4_15_c_zi",
+        "hanzi": "子",
+        "pinyin": "zǐ",
+        "meaning": "child, son",
+        "etymology": "A baby wrapped in swaddling clothes: a big head on top, two arms stretched out, and the legs bundled together into one stroke. Its first meaning is \"child\", as in 孙子 (grandson) and 儿子 (son); read in the neutral tone it is also a common noun suffix (盒子 box, 瓶子 bottle). 孟子 (Mencius) uses it as a title of respect, \"Master\".",
+        "strokeCount": 3
+      },
+      {
+        "id": "hsk4_15_c_fu",
+        "hanzi": "父",
+        "pinyin": "fù",
+        "meaning": "father",
+        "etymology": "The oldest form shows a hand holding a stone axe or a stick — the tool of the man who works and leads the family. From \"the one with the tool\" it came to mean \"father\": 父亲 (father), 父母 (parents). It sits on top of 爸 (dad), where 巴 gives the sound.",
+        "strokeCount": 4
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "钅",
+        "pinyin": "jīn zì páng",
+        "english": "metal (related to metals and metal objects)",
+        "examples": [
+          "钟 zhōng (bell, clock; 闹钟 alarm clock)",
+          "钢 gāng (steel; 钢琴 piano)",
+          "针 zhēn (needle; 打针 injection)",
+          "错 cuò (wrong — first meant inlaying metal)"
+        ]
+      },
+      {
+        "hanzi": "攵",
+        "pinyin": "fǎn wén páng",
+        "english": "a hand holding a stick (related to actions, striking, teaching)",
+        "examples": [
+          "教 jiāo / jiào (to teach; 教育 education)",
+          "敲 qiāo (to knock)",
+          "故 gù (reason; 故意 on purpose)",
+          "整 zhěng (whole, to put in order; 整理 to tidy)"
+        ]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "小组讨论：怎样教育孩子？",
+      "english": "Group discussion: how should children be brought up?"
+    },
+    "activities": [
+      "Praise or criticism?: in groups, read out situations (a child breaks a cup, gets full marks, won't practise the piano, says a nurse lied). Decide together whether to 表扬 or 批评 and act out what the parent says.",
+      "Whatever you do…: write five pieces of advice for a new parent or babysitter with 千万要 / 千万别, then compare lists and choose the best three.",
+      "Looking back: tell your group about something your family did when you were a child, starting with 现在想起来…… and using 弄 and 来 + verb at least once.",
+      "Good habits plan: design a winter-holiday timetable for a lazy ten-year-old, with times given as ……点左右, and explain why your plan is 合适."
+    ]
+  },
+  "saying": {
+    "hanzi": "养不教，父之过",
+    "pinyin": "Yǎng bú jiào, fù zhī guò",
+    "english": "To raise a child without teaching them is the father's fault.",
+    "meaning": "A line from the 三字经 (Three-Character Classic), the rhyming primer that Chinese children memorized for centuries — the same book that tells the story of Mencius's mother a few lines earlier. Feeding and clothing a child is not enough: parents are also responsible for teaching them how to behave. Today people quote it, often half-jokingly, when a badly behaved child's parents just look on, or to remind themselves that example and guidance are part of a parent's job."
+  },
+  "culture": {
+    "title": {
+      "hanzi": "孟母三迁",
+      "english": "Mencius's mother moves house three times"
+    },
+    "body": "孟母三迁 (Mèng mǔ sān qiān), \"Mencius's mother moved three times\", is probably the best-known parenting story in China. Mencius (孟子, Mèngzǐ, roughly 372–289 BC) grew up to be the most important Confucian thinker after Confucius himself, but as a small boy he lost his father and was brought up by his mother alone. The story was first written down in the Han dynasty, in Liu Xiang's Biographies of Exemplary Women (列女传).\n\nAt first, the story goes, mother and son lived next to a graveyard. The boy watched the funerals and soon his favourite game was digging little graves and copying the mourners' cries. His mother decided this was no place to raise a child and moved next to a market. Before long he was playing shopkeeper, shouting prices like the traders and butchers around him. So she moved a third time, to a house beside a school. Now the boy imitated the students and teachers: bowing politely, reading aloud, practising the rites. \"This is a place where my son can live,\" she said, and there they stayed.\n\nThe point people take from it is simple: children copy what they see far more than they follow what they are told, so choosing their surroundings is one of the most important things a parent does. The story became part of every child's education through the 三字经, whose famous lines run 昔孟母，择邻处 — \"long ago, Mencius's mother chose her neighbours.\" The very next lines tell a second story about her: when the young Mencius came home from school early, she cut through the cloth she had been weaving, to show him that dropping out halfway wastes all the work done so far.\n\nThe idea is very much alive today. Many Chinese families move, or pay a high price for a small flat, just so their child can attend a good school; such homes even have their own name, 学区房 (xuéqūfáng, \"school-district housing\"). Parents also think carefully about a child's friends, classes and neighbourhood for the same reason. When a family moves for the sake of a child's education, someone is bound to smile and call it a modern 孟母三迁."
+  }
+}

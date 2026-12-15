@@ -1,0 +1,1005 @@
+{
+  "id": "hsk4-13",
+  "level": 4,
+  "number": 13,
+  "title": {
+    "hanzi": "喝着茶看京剧",
+    "pinyin": "Hēzhe chá kàn jīngjù",
+    "english": "Drinking tea while watching Peking opera"
+  },
+  "theme": "Traditional Arts",
+  "warmUp": {
+    "instruction": {
+      "hanzi": "读一读，说说这些词语是什么意思。",
+      "english": "Read the words and phrases aloud and say what they mean."
+    },
+    "items": [
+      {
+        "hanzi": "看京剧",
+        "pinyin": "kàn jīngjù",
+        "english": "to watch Peking opera"
+      },
+      {
+        "hanzi": "著名的演员",
+        "pinyin": "zhùmíng de yǎnyuán",
+        "english": "a famous actor"
+      },
+      {
+        "hanzi": "精彩的表演",
+        "pinyin": "jīngcǎi de biǎoyǎn",
+        "english": "a wonderful performance"
+      },
+      {
+        "hanzi": "台下的观众",
+        "pinyin": "tái xià de guānzhòng",
+        "english": "the audience below the stage"
+      },
+      {
+        "hanzi": "申请参加",
+        "pinyin": "shēnqǐng cānjiā",
+        "english": "to apply to take part"
+      },
+      {
+        "hanzi": "进行讨论",
+        "pinyin": "jìnxíng tǎolùn",
+        "english": "to hold a discussion"
+      },
+      {
+        "hanzi": "上互联网",
+        "pinyin": "shàng hùliánwǎng",
+        "english": "to go on the Internet"
+      },
+      {
+        "hanzi": "在餐厅吃饭",
+        "pinyin": "zài cāntīng chī fàn",
+        "english": "to eat at a restaurant"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "situationNumber": 1,
+      "title": {
+        "hanzi": "两张京剧票",
+        "english": "Two tickets to the opera"
+      },
+      "audioRef": "13-1",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，这个周末你有空儿吗？我有两张京剧票。",
+          "pinyin": "Wáng Míng, zhège zhōumò nǐ yǒu kòngr ma? Wǒ yǒu liǎng zhāng jīngjù piào.",
+          "english": "Wang Ming, are you free this weekend? I've got two tickets to the Peking opera."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "京剧？安娜，你也喜欢看京剧？",
+          "pinyin": "Jīngjù? Ānnà, nǐ yě xǐhuan kàn jīngjù?",
+          "english": "Peking opera? You like it too, Anna?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "当然！刘老师说，这次的演出十分精彩，几个演员都很有名。",
+          "pinyin": "Dāngrán! Liú lǎoshī shuō, zhè cì de yǎnchū shífēn jīngcǎi, jǐ ge yǎnyuán dōu hěn yǒumíng.",
+          "english": "Of course! Ms. Liu says this performance is excellent, and several of the actors are well known."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "说实话，我只是偶尔陪爷爷看看，很多地方都听不懂。",
+          "pinyin": "Shuō shíhuà, wǒ zhǐshì ǒu'ěr péi yéye kànkan, hěn duō dìfang dōu tīng bu dǒng.",
+          "english": "To be honest, I only watch it now and then with my grandpa, and there's a lot I don't understand."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "没关系，我已经在网上读了故事的内容，大概知道它在讲什么。",
+          "pinyin": "Méi guānxi, wǒ yǐjīng zài wǎng shang dúle gùshi de nèiróng, dàgài zhīdào tā zài jiǎng shénme.",
+          "english": "Never mind — I've read the story online, so I roughly know what it's about."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "演出几点开始？",
+          "pinyin": "Yǎnchū jǐ diǎn kāishǐ?",
+          "english": "What time does the show start?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "晚上七点半开始，大概十点结束。",
+          "pinyin": "Wǎnshang qī diǎn bàn kāishǐ, dàgài shí diǎn jiéshù.",
+          "english": "Half past seven in the evening, and it finishes around ten."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好吧，我陪你去。我也想看看，这次自己能听懂多少。",
+          "pinyin": "Hǎo ba, wǒ péi nǐ qù. Wǒ yě xiǎng kànkan, zhè cì zìjǐ néng tīngdǒng duōshao.",
+          "english": "All right, I'll come with you. I want to see how much I can understand this time."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_13_jingju",
+          "hanzi": "京剧",
+          "pinyin": "jīngjù",
+          "pos": "n.",
+          "english": "Beijing opera, Peking opera"
+        },
+        {
+          "id": "hsk4_13_yanchu",
+          "hanzi": "演出",
+          "pinyin": "yǎnchū",
+          "pos": "v.",
+          "english": "to perform, to put on (a show); performance"
+        },
+        {
+          "id": "hsk4_13_shifen",
+          "hanzi": "十分",
+          "pinyin": "shífēn",
+          "pos": "adv.",
+          "english": "very, extremely"
+        },
+        {
+          "id": "hsk4_13_yanyuan",
+          "hanzi": "演员",
+          "pinyin": "yǎnyuán",
+          "pos": "n.",
+          "english": "actor/actress"
+        },
+        {
+          "id": "hsk4_13_ouer",
+          "hanzi": "偶尔",
+          "pinyin": "ǒu'ěr",
+          "pos": "adv.",
+          "english": "occasionally, once in a while"
+        },
+        {
+          "id": "hsk4_13_dagai",
+          "hanzi": "大概",
+          "pinyin": "dàgài",
+          "pos": "adv.",
+          "english": "roughly, approximately; probably"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_13_pn_wangming",
+          "hanzi": "王明",
+          "pinyin": "Wáng Míng",
+          "english": "Wang Ming"
+        },
+        {
+          "id": "hsk4_13_pn_anna",
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "english": "Anna"
+        },
+        {
+          "id": "hsk4_13_pn_liulaoshi",
+          "hanzi": "刘老师",
+          "pinyin": "Liú lǎoshī",
+          "english": "Ms. Liu (teacher)"
+        }
+      ]
+    },
+    {
+      "situationNumber": 2,
+      "title": {
+        "hanzi": "在餐厅看变脸",
+        "english": "Face-changing at the restaurant"
+      },
+      "audioRef": "13-2",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "马克，这家餐厅很有特色，吃饭的时候还能看表演。",
+          "pinyin": "Mǎkè, zhè jiā cāntīng hěn yǒu tèsè, chī fàn de shíhou hái néng kàn biǎoyǎn.",
+          "english": "Mark, this restaurant is really special — you can watch a show while you eat."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "真的吗？什么表演？",
+          "pinyin": "Zhēn de ma? Shénme biǎoyǎn?",
+          "english": "Really? What kind of show?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "变脸。你看那个演员，一下子就换了一张脸！",
+          "pinyin": "Biàn liǎn. Nǐ kàn nàge yǎnyuán, yíxiàzi jiù huànle yì zhāng liǎn!",
+          "english": "Face-changing. Look at that actor — he changed his face in a flash!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "太厉害了！他是怎么做到的？我真的很吃惊。",
+          "pinyin": "Tài lìhai le! Tā shì zěnme zuòdào de? Wǒ zhēn de hěn chī jīng.",
+          "english": "Amazing! How did he do that? I'm genuinely astonished."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这个方法他们从来不告诉别人。你看，观众都站起来了。",
+          "pinyin": "Zhège fāngfǎ tāmen cónglái bú gàosu biérén. Nǐ kàn, guānzhòng dōu zhàn qilai le.",
+          "english": "They never tell anyone how it's done. Look, the whole audience is on its feet."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "对了，这个茶怎么有点儿苦？",
+          "pinyin": "Duì le, zhège chá zěnme yǒudiǎnr kǔ?",
+          "english": "By the way, why is this tea a bit bitter?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这是绿茶，第一口有点儿苦，后面就甜了。你再喝一口试试。",
+          "pinyin": "Zhè shì lǜchá, dì yī kǒu yǒudiǎnr kǔ, hòumiàn jiù tián le. Nǐ zài hē yì kǒu shìshi.",
+          "english": "It's green tea. The first sip is a little bitter, then it turns sweet. Try another sip."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "真的！还有，菜太多了，我们吃不完怎么办？",
+          "pinyin": "Zhēn de! Hái yǒu, cài tài duō le, wǒmen chī bu wán zěnme bàn?",
+          "english": "It's true! Also, there's too much food — what do we do if we can't finish it?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "没关系，我请服务员给我们一个纸袋，带回去吃。",
+          "pinyin": "Méi guānxi, wǒ qǐng fúwùyuán gěi wǒmen yí ge zhǐdài, dài huiqu chī.",
+          "english": "No problem — I'll ask the waiter for a paper bag and we'll take it home."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_13_canting",
+          "hanzi": "餐厅",
+          "pinyin": "cāntīng",
+          "pos": "n.",
+          "english": "restaurant, dining room"
+        },
+        {
+          "id": "hsk4_13_biaoyan",
+          "hanzi": "表演",
+          "pinyin": "biǎoyǎn",
+          "pos": "v.",
+          "english": "to act, to perform; performance, show"
+        },
+        {
+          "id": "hsk4_13_chijing",
+          "hanzi": "吃惊",
+          "pinyin": "chī jīng",
+          "pos": "v.",
+          "english": "to be surprised, to be shocked"
+        },
+        {
+          "id": "hsk4_13_guanzhong",
+          "hanzi": "观众",
+          "pinyin": "guānzhòng",
+          "pos": "n.",
+          "english": "audience"
+        },
+        {
+          "id": "hsk4_13_ku",
+          "hanzi": "苦",
+          "pinyin": "kǔ",
+          "pos": "adj.",
+          "english": "bitter; hard (life)"
+        },
+        {
+          "id": "hsk4_13_zhidai",
+          "hanzi": "纸袋",
+          "pinyin": "zhǐdài",
+          "pos": "n.",
+          "english": "paper bag"
+        }
+      ],
+      "properNouns": [
+        {
+          "id": "hsk4_13_pn_make",
+          "hanzi": "马克",
+          "pinyin": "Mǎkè",
+          "english": "Mark"
+        }
+      ]
+    },
+    {
+      "situationNumber": 3,
+      "title": {
+        "hanzi": "申请京剧班",
+        "english": "Applying for the opera class"
+      },
+      "audioRef": "13-3",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "刘老师，听说学校有一个京剧班，我想申请，可以吗？",
+          "pinyin": "Liú lǎoshī, tīngshuō xuéxiào yǒu yí ge jīngjù bān, wǒ xiǎng shēnqǐng, kěyǐ ma?",
+          "english": "Ms. Liu, I hear the school has a Peking opera class. Can I apply?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "当然可以。安娜，你学过京剧吗？有没有基础？",
+          "pinyin": "Dāngrán kěyǐ. Ānnà, nǐ xuéguo jīngjù ma? Yǒu méiyǒu jīchǔ?",
+          "english": "Of course. Have you studied opera before, Anna? Do you have any grounding?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "没有，我只看过几次演出。",
+          "pinyin": "Méiyǒu, wǒ zhǐ kànguo jǐ cì yǎnchū.",
+          "english": "No, I've only seen a few performances."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "没关系，这个班不要求有基础，大部分学生都是第一次学。",
+          "pinyin": "Méi guānxi, zhège bān bù yāoqiú yǒu jīchǔ, dà bùfen xuésheng dōu shì dì yī cì xué.",
+          "english": "That's fine — the class doesn't require any background. Most of the students are learning for the first time."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "班里大约有多少人？",
+          "pinyin": "Bān li dàyuē yǒu duōshao rén?",
+          "english": "About how many people are in the class?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "大约二十个。他们来自不同的国家，也有从别的省来的中国学生。",
+          "pinyin": "Dàyuē èrshí ge. Tāmen láizì bù tóng de guójiā, yě yǒu cóng bié de shěng lái de Zhōngguó xuésheng.",
+          "english": "About twenty. They come from different countries, and there are also Chinese students from other provinces."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "太好了！那我怎么申请呢？",
+          "pinyin": "Tài hǎo le! Nà wǒ zěnme shēnqǐng ne?",
+          "english": "Great! So how do I apply?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "你先在网上填一张表，下个星期一以前交给我就行。",
+          "pinyin": "Nǐ xiān zài wǎng shang tián yì zhāng biǎo, xià ge xīngqīyī yǐqián jiāo gěi wǒ jiù xíng.",
+          "english": "Fill in a form online first, and hand it to me before next Monday."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_13_shenqing",
+          "hanzi": "申请",
+          "pinyin": "shēnqǐng",
+          "pos": "v.",
+          "english": "to apply for"
+        },
+        {
+          "id": "hsk4_13_jichu",
+          "hanzi": "基础",
+          "pinyin": "jīchǔ",
+          "pos": "n.",
+          "english": "basis, foundation"
+        },
+        {
+          "id": "hsk4_13_bufen",
+          "hanzi": "部分",
+          "pinyin": "bùfen",
+          "pos": "n.",
+          "english": "part"
+        },
+        {
+          "id": "hsk4_13_dayue",
+          "hanzi": "大约",
+          "pinyin": "dàyuē",
+          "pos": "adv.",
+          "english": "approximately, about"
+        },
+        {
+          "id": "hsk4_13_laizi",
+          "hanzi": "来自",
+          "pinyin": "láizì",
+          "pos": "v.",
+          "english": "to be from, to come from"
+        },
+        {
+          "id": "hsk4_13_sheng",
+          "hanzi": "省",
+          "pinyin": "shěng",
+          "pos": "n.",
+          "english": "province"
+        }
+      ]
+    },
+    {
+      "situationNumber": 4,
+      "title": {
+        "hanzi": "改报告",
+        "english": "Revising the report"
+      },
+      "audioRef": "13-4",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "hanzi": "王明，我们的报告怎么样了？下午要跟刘老师讨论。",
+          "pinyin": "Wáng Míng, wǒmen de bàogào zěnmeyàng le? Xiàwǔ yào gēn Liú lǎoshī tǎolùn.",
+          "english": "Wang Ming, how's our report going? We're discussing it with Ms. Liu this afternoon."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我已经看了两遍了。内容不错，就是还有几个错误。",
+          "pinyin": "Wǒ yǐjīng kànle liǎng biàn le. Nèiróng búcuò, jiùshì hái yǒu jǐ ge cuòwù.",
+          "english": "I've read it through twice. The content is good — there are just a few mistakes."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "什么错误？我昨天晚上检查到十二点呢。",
+          "pinyin": "Shénme cuòwù? Wǒ zuótiān wǎnshang jiǎnchá dào shí'èr diǎn ne.",
+          "english": "What mistakes? I was checking it until midnight last night."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "有两个句子的顺序不对，另外，这个数字也是错误的。",
+          "pinyin": "Yǒu liǎng ge jùzi de shùnxù bú duì, lìngwài, zhège shùzì yě shì cuòwù de.",
+          "english": "Two sentences are in the wrong order, and this number is wrong too."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我真不小心！",
+          "pinyin": "Wǒ zhēn bù xiǎoxīn!",
+          "english": "How careless of me!"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "别担心，写报告有几个错误很正常。我们稍微改一改就行了。",
+          "pinyin": "Bié dānxīn, xiě bàogào yǒu jǐ ge cuòwù hěn zhèngcháng. Wǒmen shāowēi gǎi yi gǎi jiù xíng le.",
+          "english": "Don't worry, a few mistakes in a report are normal. We just need to fix it up a little."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你觉得我们的题目有趣吗？",
+          "pinyin": "Nǐ juéde wǒmen de tímù yǒuqù ma?",
+          "english": "Do you think our topic is interesting?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "很有趣！“年轻人和京剧”，老师一定会喜欢。我们的调查也进行得很顺利。",
+          "pinyin": "Hěn yǒuqù! “Niánqīngrén hé jīngjù”, lǎoshī yídìng huì xǐhuan. Wǒmen de diàochá yě jìnxíng de hěn shùnlì.",
+          "english": "Very! \"Young people and Peking opera\" — the teacher's sure to like it. And our survey went smoothly."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_13_taolun",
+          "hanzi": "讨论",
+          "pinyin": "tǎolùn",
+          "pos": "v.",
+          "english": "to discuss, to talk over"
+        },
+        {
+          "id": "hsk4_13_bian",
+          "hanzi": "遍",
+          "pinyin": "biàn",
+          "pos": "m.",
+          "english": "(denoting an action from beginning to end) time"
+        },
+        {
+          "id": "hsk4_13_cuowu",
+          "hanzi": "错误",
+          "pinyin": "cuòwù",
+          "pos": "adj.",
+          "english": "wrong; mistake"
+        },
+        {
+          "id": "hsk4_13_zhengchang",
+          "hanzi": "正常",
+          "pinyin": "zhèngcháng",
+          "pos": "adj.",
+          "english": "normal, regular"
+        },
+        {
+          "id": "hsk4_13_shaowei",
+          "hanzi": "稍微",
+          "pinyin": "shāowēi",
+          "pos": "adv.",
+          "english": "a little, slightly"
+        },
+        {
+          "id": "hsk4_13_youqu",
+          "hanzi": "有趣",
+          "pinyin": "yǒuqù",
+          "pos": "adj.",
+          "english": "interesting, fun"
+        },
+        {
+          "id": "hsk4_13_jinxing",
+          "hanzi": "进行",
+          "pinyin": "jìnxíng",
+          "pos": "v.",
+          "english": "to conduct, to carry out"
+        }
+      ]
+    },
+    {
+      "situationNumber": 5,
+      "title": {
+        "hanzi": "京剧和互联网",
+        "english": "Peking opera and the Internet"
+      },
+      "audioRef": "13-5",
+      "dialogue": [
+        {
+          "speaker": "",
+          "hanzi": "京剧有两百多年的历史，是中国最著名的艺术之一。",
+          "pinyin": "Jīngjù yǒu liǎngbǎi duō nián de lìshǐ, shì Zhōngguó zuì zhùmíng de yìshù zhī yī.",
+          "english": "Peking opera has a history of more than two hundred years and is one of China's most famous art forms."
+        },
+        {
+          "speaker": "",
+          "hanzi": "以前，看京剧的大部分是老人。很多年轻人觉得京剧太慢，也太难懂。",
+          "pinyin": "Yǐqián, kàn jīngjù de dà bùfen shì lǎorén. Hěn duō niánqīngrén juéde jīngjù tài màn, yě tài nán dǒng.",
+          "english": "In the past, most of the people who watched Peking opera were elderly. Many young people found it too slow and too hard to understand."
+        },
+        {
+          "speaker": "",
+          "hanzi": "然而，随着互联网的发展，情况发生了变化。现在，在网上看京剧已经很普遍了。",
+          "pinyin": "Rán'ér, suízhe hùliánwǎng de fāzhǎn, qíngkuàng fāshēngle biànhuà. Xiànzài, zài wǎng shang kàn jīngjù yǐjīng hěn pǔbiàn le.",
+          "english": "However, as the Internet has developed, things have changed. Watching Peking opera online is now very common."
+        },
+        {
+          "speaker": "",
+          "hanzi": "有的学校还请京剧演员来上课。这些课由演员和老师一起上，学生们都学得很开心。",
+          "pinyin": "Yǒude xuéxiào hái qǐng jīngjù yǎnyuán lái shàng kè. Zhèxiē kè yóu yǎnyuán hé lǎoshī yìqǐ shàng, xuéshengmen dōu xué de hěn kāixīn.",
+          "english": "Some schools even invite opera performers to teach. These classes are taught by performers together with teachers, and the students love them."
+        },
+        {
+          "speaker": "",
+          "hanzi": "王明的爷爷说，京剧的文化基础很厚，年轻人越了解，就越会喜欢。他希望京剧能继续发展下去。",
+          "pinyin": "Wáng Míng de yéye shuō, jīngjù de wénhuà jīchǔ hěn hòu, niánqīngrén yuè liǎojiě, jiù yuè huì xǐhuan. Tā xīwàng jīngjù néng jìxù fāzhǎn xiaqu.",
+          "english": "Wang Ming's grandfather says Peking opera has deep cultural roots: the more young people learn about it, the more they'll like it. He hopes it will keep on growing."
+        }
+      ],
+      "newWords": [
+        {
+          "id": "hsk4_13_suizhe",
+          "hanzi": "随着",
+          "pinyin": "suízhe",
+          "pos": "prep.",
+          "english": "along with, as"
+        },
+        {
+          "id": "hsk4_13_hulianwang",
+          "hanzi": "互联网",
+          "pinyin": "hùliánwǎng",
+          "pos": "n.",
+          "english": "Internet"
+        },
+        {
+          "id": "hsk4_13_pubian",
+          "hanzi": "普遍",
+          "pinyin": "pǔbiàn",
+          "pos": "adj.",
+          "english": "universal, common, widespread"
+        },
+        {
+          "id": "hsk4_13_you",
+          "hanzi": "由",
+          "pinyin": "yóu",
+          "pos": "prep.",
+          "english": "by (sb.)"
+        },
+        {
+          "id": "hsk4_13_kaixin",
+          "hanzi": "开心",
+          "pinyin": "kāixīn",
+          "pos": "adj.",
+          "english": "happy, glad"
+        },
+        {
+          "id": "hsk4_13_hou",
+          "hanzi": "厚",
+          "pinyin": "hòu",
+          "pos": "adj.",
+          "english": "thick; deep, profound"
+        },
+        {
+          "id": "hsk4_13_jixu",
+          "hanzi": "继续",
+          "pinyin": "jìxù",
+          "pos": "v.",
+          "english": "to go on, to continue"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "hsk4_13_g_dagai",
+      "number": 1,
+      "title": {
+        "hanzi": "大概",
+        "english": "大概: Roughly, Probably"
+      },
+      "explanation": {
+        "hanzi": "“大概”是副词，有两个意思：一是表示对数量、时间不太准确的估计，意思跟“大约”差不多；二是表示对情况的猜测，意思是“可能”。“大概”也可以作形容词，比如“大概的意思”。",
+        "english": "大概 has two meanings. (1) \"roughly, about\" with numbers and times: 大概十点结束 \"It finishes around ten\" — here it's like 大约. (2) \"probably\", a guess about a situation: 他大概不来了 \"He's probably not coming\". 大约 only has meaning (1). 大概 can also be an adjective, \"general, rough\": 我大概知道它在讲什么 / 大概的意思 \"the general idea\"."
+      },
+      "examples": [
+        {
+          "hanzi": "演出晚上七点半开始，大概十点结束。",
+          "pinyin": "Yǎnchū wǎnshang qī diǎn bàn kāishǐ, dàgài shí diǎn jiéshù.",
+          "english": "The show starts at 7:30 p.m. and finishes around ten."
+        },
+        {
+          "hanzi": "已经八点了，王明大概不来了。",
+          "pinyin": "Yǐjīng bā diǎn le, Wáng Míng dàgài bù lái le.",
+          "english": "It's already eight — Wang Ming probably isn't coming."
+        },
+        {
+          "hanzi": "这篇文章我没全部看懂，可是大概的意思我明白。",
+          "pinyin": "Zhè piān wénzhāng wǒ méi quánbù kàndǒng, kěshì dàgài de yìsi wǒ míngbai.",
+          "english": "I didn't understand all of this article, but I get the general idea."
+        },
+        {
+          "hanzi": "从这儿到剧院，大概要半个小时。",
+          "pinyin": "Cóng zhèr dào jùyuàn, dàgài yào bàn ge xiǎoshí.",
+          "english": "It takes about half an hour from here to the theatre."
+        }
+      ],
+      "patternTable": {
+        "columns": ["用法 Use", "例子 Example"],
+        "rows": [
+          ["大概 + 数量/时间", "大概十点结束"],
+          ["大概 + 猜（可能）", "他大概不来了"],
+          ["大概的 + 名词", "大概的意思"]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_13_g_ouer",
+      "number": 2,
+      "title": {
+        "hanzi": "偶尔",
+        "english": "偶尔: Once in a While"
+      },
+      "explanation": {
+        "hanzi": "“偶尔”是副词，表示次数很少，不经常发生，意思跟“经常、常常”相反。“偶尔”放在动词前面，也可以放在主语前面。",
+        "english": "偶尔 means \"occasionally, once in a while\" — the opposite of 经常 / 常常. It goes before the verb, or at the start of the sentence: 我只是偶尔陪爷爷看看京剧 \"I only watch opera with my grandpa now and then\". It's often softened with 只是 or 也: 他不常喝酒，偶尔也喝一点儿 \"He doesn't drink often, though he has a little once in a while\"."
+      },
+      "examples": [
+        {
+          "hanzi": "我只是偶尔陪爷爷看看京剧。",
+          "pinyin": "Wǒ zhǐshì ǒu'ěr péi yéye kànkan jīngjù.",
+          "english": "I only watch Peking opera with my grandpa once in a while."
+        },
+        {
+          "hanzi": "他平时不喝咖啡，偶尔喝一杯。",
+          "pinyin": "Tā píngshí bù hē kāfēi, ǒu'ěr hē yì bēi.",
+          "english": "He doesn't usually drink coffee — just a cup now and then."
+        },
+        {
+          "hanzi": "我经常在家做饭，偶尔去餐厅吃。",
+          "pinyin": "Wǒ jīngcháng zài jiā zuò fàn, ǒu'ěr qù cāntīng chī.",
+          "english": "I usually cook at home and only occasionally eat out."
+        },
+        {
+          "hanzi": "偶尔休息一天，对身体有好处。",
+          "pinyin": "Ǒu'ěr xiūxi yì tiān, duì shēntǐ yǒu hǎochu.",
+          "english": "Taking a day off now and then is good for your health."
+        }
+      ],
+      "patternTable": {
+        "columns": ["主语 Subject", "（只是/也）偶尔", "动词 Verb"],
+        "rows": [
+          ["我", "只是偶尔", "陪爷爷看京剧"],
+          ["他", "偶尔", "喝一杯咖啡"],
+          ["我", "偶尔", "去餐厅吃饭"]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_13_g_you",
+      "number": 3,
+      "title": {
+        "hanzi": "由",
+        "english": "由: By (Who Does It)"
+      },
+      "explanation": {
+        "hanzi": "“由”是介词，引出做某件事的人，表示这件事是谁负责的、谁来做的。格式是“A由B + 动词”，意思是“A这件事是B来做的”。常常跟“来”一起用。",
+        "english": "由 means \"by\": it introduces the person responsible for doing something. Pattern: thing + 由 + person + verb — 这些课由演员和老师一起上 \"These classes are taught by performers and teachers together\". It's often followed by 来: 这件事由我来做 \"I'll take care of this\". Unlike 被, 由 isn't about something happening TO the subject; it just says whose job it is. It also appears in 由……组成 \"made up of\"."
+      },
+      "examples": [
+        {
+          "hanzi": "这些课由演员和老师一起上。",
+          "pinyin": "Zhèxiē kè yóu yǎnyuán hé lǎoshī yìqǐ shàng.",
+          "english": "These classes are taught by performers and teachers together."
+        },
+        {
+          "hanzi": "这次的报告由我来写，你来检查。",
+          "pinyin": "Zhè cì de bàogào yóu wǒ lái xiě, nǐ lái jiǎnchá.",
+          "english": "I'll write this report, and you check it."
+        },
+        {
+          "hanzi": "京剧班的事情由刘老师负责。",
+          "pinyin": "Jīngjù bān de shìqing yóu Liú lǎoshī fùzé.",
+          "english": "Ms. Liu is in charge of the opera class."
+        },
+        {
+          "hanzi": "晚饭由谁来做？",
+          "pinyin": "Wǎnfàn yóu shéi lái zuò?",
+          "english": "Who's going to make dinner?"
+        }
+      ],
+      "patternTable": {
+        "columns": ["事情 Task", "由 + 人 Person", "（来）+ 动词 Verb"],
+        "rows": [
+          ["这些课", "由演员和老师", "一起上"],
+          ["这次的报告", "由我", "来写"],
+          ["京剧班的事情", "由刘老师", "负责"]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_13_g_jinxing",
+      "number": 4,
+      "title": {
+        "hanzi": "进行",
+        "english": "进行: To Carry Out"
+      },
+      "explanation": {
+        "hanzi": "“进行”是动词，表示做某种正式的、要用一段时间的活动。后面常常加两个字的动词，比如“进行讨论、进行调查、进行比赛”。“进行”后面不能加一个字的动词，也不能加“了”以后再加宾语。",
+        "english": "进行 means \"to carry out, to conduct\". It's used with formal activities that take time, and is followed by a two-character verb used like a noun: 进行讨论 \"hold a discussion\", 进行调查 \"carry out a survey\", 进行比赛 \"hold a match\". It can't take a one-character verb (✗进行看) or everyday actions (✗进行吃饭). Without an object it means \"to go, to be in progress\": 调查进行得很顺利 \"The survey went smoothly\"."
+      },
+      "examples": [
+        {
+          "hanzi": "下午我们要跟刘老师进行讨论。",
+          "pinyin": "Xiàwǔ wǒmen yào gēn Liú lǎoshī jìnxíng tǎolùn.",
+          "english": "This afternoon we're having a discussion with Ms. Liu."
+        },
+        {
+          "hanzi": "我们的调查进行得很顺利。",
+          "pinyin": "Wǒmen de diàochá jìnxíng de hěn shùnlì.",
+          "english": "Our survey went very smoothly."
+        },
+        {
+          "hanzi": "比赛正在进行，观众都很兴奋。",
+          "pinyin": "Bǐsài zhèngzài jìnxíng, guānzhòng dōu hěn xīngfèn.",
+          "english": "The match is under way and the spectators are very excited."
+        },
+        {
+          "hanzi": "学校对学生的阅读习惯进行了调查。",
+          "pinyin": "Xuéxiào duì xuésheng de yuèdú xíguàn jìnxíngle diàochá.",
+          "english": "The school carried out a survey of students' reading habits."
+        }
+      ],
+      "patternTable": {
+        "columns": ["主语 Subject", "进行", "双音节动词 Two-character verb"],
+        "rows": [
+          ["我们要跟老师", "进行", "讨论"],
+          ["学校对学生", "进行了", "调查"],
+          ["两个班", "进行", "比赛"]
+        ]
+      }
+    },
+    {
+      "id": "hsk4_13_g_suizhe",
+      "number": 5,
+      "title": {
+        "hanzi": "随着",
+        "english": "随着: Along With, As"
+      },
+      "explanation": {
+        "hanzi": "“随着”是介词，表示一个情况跟着另一个情况的变化而变化。常用格式是“随着……的发展/变化/提高，……”，一般放在句子的开头。",
+        "english": "随着 means \"along with, as (something changes)\": the main clause changes as a result of the change in the 随着 phrase. It usually starts the sentence and is followed by a noun phrase, often ending in 的发展, 的变化, 的提高 or 的增加: 随着互联网的发展，在网上看京剧已经很普遍了 \"As the Internet has developed, watching opera online has become common\". The second clause often contains 越来越 or 了 to show change."
+      },
+      "examples": [
+        {
+          "hanzi": "随着互联网的发展，在网上看京剧已经很普遍了。",
+          "pinyin": "Suízhe hùliánwǎng de fāzhǎn, zài wǎng shang kàn jīngjù yǐjīng hěn pǔbiàn le.",
+          "english": "As the Internet has developed, watching Peking opera online has become very common."
+        },
+        {
+          "hanzi": "随着汉语水平的提高，我能看懂的书越来越多了。",
+          "pinyin": "Suízhe Hànyǔ shuǐpíng de tígāo, wǒ néng kàndǒng de shū yuè lái yuè duō le.",
+          "english": "As my Chinese improves, I can read more and more books."
+        },
+        {
+          "hanzi": "随着经济的发展，人们的生活越来越好了。",
+          "pinyin": "Suízhe jīngjì de fāzhǎn, rénmen de shēnghuó yuè lái yuè hǎo le.",
+          "english": "With economic development, people's lives keep getting better."
+        },
+        {
+          "hanzi": "随着年龄的增加，爷爷越来越喜欢安静了。",
+          "pinyin": "Suízhe niánlíng de zēngjiā, yéye yuè lái yuè xǐhuan ānjìng le.",
+          "english": "As he gets older, Grandpa likes peace and quiet more and more."
+        }
+      ],
+      "patternTable": {
+        "columns": ["随着 + 名词 + 的 + 变化", "结果 Result"],
+        "rows": [
+          ["随着互联网的发展", "在网上看京剧很普遍了"],
+          ["随着汉语水平的提高", "我能看懂的书越来越多了"],
+          ["随着经济的发展", "人们的生活越来越好了"]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "number": 1,
+      "type": "role_play",
+      "prompt": {
+        "hanzi": "两人一组，分角色读课文1—4。",
+        "english": "In pairs, read Texts 1–4 aloud, taking one role each."
+      }
+    },
+    {
+      "number": 2,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "根据课文回答问题。",
+        "english": "Answer the questions about the texts."
+      },
+      "items": [
+        {
+          "hanzi": "王明经常看京剧吗？他跟谁一起看？",
+          "pinyin": "Wáng Míng jīngcháng kàn jīngjù ma? Tā gēn shéi yìqǐ kàn?",
+          "english": "Does Wang Ming often watch Peking opera? Who does he watch it with?"
+        },
+        {
+          "hanzi": "马克在餐厅看到了什么表演？他觉得怎么样？",
+          "pinyin": "Mǎkè zài cāntīng kàndàole shénme biǎoyǎn? Tā juéde zěnmeyàng?",
+          "english": "What show did Mark see at the restaurant? What did he think of it?"
+        },
+        {
+          "hanzi": "京剧班的学生来自哪儿？申请要有基础吗？",
+          "pinyin": "Jīngjù bān de xuésheng láizì nǎr? Shēnqǐng yào yǒu jīchǔ ma?",
+          "english": "Where do the opera class students come from? Do you need experience to apply?"
+        },
+        {
+          "hanzi": "王明和马克的报告有什么问题？",
+          "pinyin": "Wáng Míng hé Mǎkè de bàogào yǒu shénme wèntí?",
+          "english": "What's wrong with Wang Ming and Mark's report?"
+        },
+        {
+          "hanzi": "随着互联网的发展，看京剧的人发生了什么变化？",
+          "pinyin": "Suízhe hùliánwǎng de fāzhǎn, kàn jīngjù de rén fāshēngle shénme biànhuà?",
+          "english": "How has the opera audience changed as the Internet has developed?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "type": "fill_blanks",
+      "prompt": {
+        "hanzi": "用“大概、偶尔、由、进行、随着、遍”填空。",
+        "english": "Fill in the blanks with 大概, 偶尔, 由, 进行, 随着 or 遍."
+      },
+      "items": [
+        {
+          "hanzi": "天这么黑，____要下雨了。",
+          "english": "It's so dark — it's probably going to rain.",
+          "blank": "大概"
+        },
+        {
+          "hanzi": "我不常看电视，只是____看看新闻。",
+          "english": "I don't watch much TV — only the news once in a while.",
+          "blank": "偶尔"
+        },
+        {
+          "hanzi": "这次的晚会____小美来准备。",
+          "english": "Xiaomei will organise this party.",
+          "blank": "由"
+        },
+        {
+          "hanzi": "明天上午，两个班要____篮球比赛。",
+          "english": "Tomorrow morning the two classes are holding a basketball match.",
+          "blank": "进行"
+        },
+        {
+          "hanzi": "____天气越来越冷，公园里的人越来越少了。",
+          "english": "As the weather gets colder, there are fewer and fewer people in the park.",
+          "blank": "随着"
+        },
+        {
+          "hanzi": "这个电影太有意思了，我看了三____。",
+          "english": "This film is so good — I've watched it three times.",
+          "blank": "遍"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "type": "match",
+      "prompt": {
+        "hanzi": "找出合适的回答。",
+        "english": "Match each question or comment with a suitable answer."
+      },
+      "items": [
+        {
+          "hanzi": "你来自哪个省？ — 我是山东人。",
+          "pinyin": "Nǐ láizì nǎge shěng? — Wǒ shì Shāndōng rén.",
+          "english": "Which province are you from? — I'm from Shandong."
+        },
+        {
+          "hanzi": "这个茶怎么这么苦？ — 你稍微等一会儿再喝，就不苦了。",
+          "pinyin": "Zhège chá zěnme zhème kǔ? — Nǐ shāowēi děng yíhuìr zài hē, jiù bù kǔ le.",
+          "english": "Why is this tea so bitter? — Wait a little before you drink it and it won't be."
+        },
+        {
+          "hanzi": "听说他考了第一名？ — 是啊，大家都很吃惊。",
+          "pinyin": "Tīngshuō tā kǎole dì yī míng? — Shì a, dàjiā dōu hěn chī jīng.",
+          "english": "I hear he came first in the exam? — Yes, everyone was amazed."
+        },
+        {
+          "hanzi": "第一次做报告就有很多错误，怎么办？ — 别担心，这很正常。",
+          "pinyin": "Dì yī cì zuò bàogào jiù yǒu hěn duō cuòwù, zěnme bàn? — Bié dānxīn, zhè hěn zhèngcháng.",
+          "english": "My first report is full of mistakes — what do I do? — Don't worry, that's quite normal."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "type": "answer_questions",
+      "prompt": {
+        "hanzi": "说一说你自己。",
+        "english": "Talk about yourself."
+      },
+      "items": [
+        {
+          "hanzi": "你看过京剧或者别的表演吗？你觉得怎么样？",
+          "pinyin": "Nǐ kànguo jīngjù huòzhě bié de biǎoyǎn ma? Nǐ juéde zěnmeyàng?",
+          "english": "Have you seen Peking opera or another kind of show? What did you think?"
+        },
+        {
+          "hanzi": "有什么事你经常做？有什么事你只是偶尔做？",
+          "pinyin": "Yǒu shénme shì nǐ jīngcháng zuò? Yǒu shénme shì nǐ zhǐshì ǒu'ěr zuò?",
+          "english": "What do you do often? What do you only do once in a while?"
+        },
+        {
+          "hanzi": "随着互联网的发展，你的生活发生了什么变化？",
+          "pinyin": "Suízhe hùliánwǎng de fāzhǎn, nǐ de shēnghuó fāshēngle shénme biànhuà?",
+          "english": "How has your life changed with the development of the Internet?"
+        }
+      ]
+    }
+  ],
+  "characters": {
+    "singleComponentChars": [
+      {
+        "id": "hsk4_13_c_wang",
+        "hanzi": "网",
+        "pinyin": "wǎng",
+        "meaning": "net",
+        "etymology": "A fishing or hunting net: two posts with criss-cross strings between them. The old meaning \"net\" stretched easily to any network — 网球 (tennis, the \"net ball\"), 上网 (to go online) and 互联网 (the Internet, \"the mutually-linked net\").",
+        "strokeCount": 6
+      },
+      {
+        "id": "hsk4_13_c_zi",
+        "hanzi": "自",
+        "pinyin": "zì",
+        "meaning": "self; from",
+        "etymology": "A picture of a nose. When Chinese people point to themselves they point at their nose, so the character came to mean \"self\" (自己). It also means \"from\", as in 来自 (to come from). The old meaning \"nose\" survives inside 鼻 (bí, nose), which has 自 on top.",
+        "strokeCount": 6
+      }
+    ],
+    "radicals": [
+      {
+        "hanzi": "刂",
+        "pinyin": "lì dāo páng",
+        "english": "knife, standing (related to cutting and sharp edges)",
+        "examples": ["剧 jù (drama, opera; 京剧)", "别 bié (to separate; other)", "刻 kè (to carve; quarter of an hour)", "刚 gāng (just now)"]
+      },
+      {
+        "hanzi": "亻",
+        "pinyin": "dān rén páng",
+        "english": "person, standing (related to people and what they do)",
+        "examples": ["偶 ǒu (by chance; 偶尔 occasionally)", "们 men (plural suffix for people)", "休 xiū (to rest — a person leaning on a tree)", "住 zhù (to live)"]
+      }
+    ]
+  },
+  "application": {
+    "prompt": {
+      "hanzi": "两人一组，谈谈传统艺术和现代生活。",
+      "english": "In pairs, talk about traditional arts and modern life."
+    },
+    "activities": [
+      "Invitation: invite your partner to a show (京剧, a concert, a play). Say when it starts and roughly when it ends (大概……结束); your partner says how often they go (经常 / 偶尔).",
+      "Restaurant review: describe a restaurant with a performance or something special. Say what surprised you (吃惊) and how the audience reacted.",
+      "Join the club: one partner wants to apply (申请) for a class; the other is the teacher and answers questions about 基础, how many students there are (大约) and where they come from (来自).",
+      "Then and now: pick a hobby or tradition and explain how it has changed 随着互联网的发展. Say who does what with 由."
+    ]
+  },
+  "saying": {
+    "hanzi": "台上一分钟，台下十年功",
+    "pinyin": "Tái shang yì fēnzhōng, tái xià shí nián gōng",
+    "english": "One minute on stage takes ten years of work off stage.",
+    "meaning": "Opera performers say it about their training: a flawless minute in front of the audience rests on years of daily practice nobody sees. Today it's used for any skill that looks easy — a musician, an athlete, a fluent speaker of Chinese. When someone is amazed (吃惊) at how easy you make something look, this is the modest way to explain it."
+  }
+}
