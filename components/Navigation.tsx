@@ -4,8 +4,8 @@
 // Phones: a top bar (logo, streak, goal ring; HSK picker on Learn) and a
 // fixed 68 px bottom tab bar, active tab in lime. From md up: one top bar
 // with the tabs in the middle, the active one in a white pill.
-// Study screens (lesson, review, drills) show no navigation: they have
-// their own close button and progress bar (components/ui StudyTopBar).
+// The navigation shows on every page, study screens included (they add their
+// own close button and progress bar under it: components/ui StudyTopBar).
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -25,12 +25,6 @@ const links: { href: string; label: string; icon: IconName; match: string[] }[] 
   { href: "/library",  label: "Library",  icon: "library",  match: ["/library", "/vocab", "/reader", "/grammar", "/guide"] },
   { href: "/me",       label: "Me",       icon: "me",       match: ["/me", "/auth"] },
 ];
-
-/** Routes that are study screens: no app navigation. /review keeps the nav. */
-export function isStudyRoute(pathname: string): boolean {
-  return /^\/course\/\d+\/lesson\//.test(pathname)
-    || ["/writing", "/listening", "/shadowing"].some((p) => pathname === p || pathname.startsWith(p + "/"));
-}
 
 function isActive(pathname: string, match: string[]): boolean {
   return match.some((prefix) =>
@@ -94,8 +88,6 @@ export default function Navigation() {
     return () => document.removeEventListener("touchstart", noop);
   }, []);
 
-  // Lessons and drills show only close + progress (their own StudyTopBar).
-  if (isStudyRoute(pathname)) return null;
   // Sign in: the logo only.
   if (pathname === "/auth") {
     return (

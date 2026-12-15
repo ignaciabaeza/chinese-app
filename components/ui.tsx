@@ -67,8 +67,8 @@ export function StepProgress({ step, total, fill = "bg-lime" }: { step: number; 
 
 /**
  * Top bar of a study screen: close (×), progress, and "n/total". Close goes
- * back to the previous page (closeHref when there is none). No app
- * navigation is shown on study screens. `onColor` = the screen has a
+ * back to the previous page (closeHref when there is none). It sits under
+ * the app navigation. `onColor` = the screen has a
  * coloured background (review): dark close button and a white rail.
  */
 export function StudyTopBar({ closeHref, step, total, fill = "bg-lime", onColor = false, onClose, title }: {
@@ -113,8 +113,8 @@ const SHELL_BG = {
 
 /**
  * Frame of a study screen (lesson, review, drills): the whole page takes the
- * screen's colour and the content is a centred column, 560 px (680 for review).
- * The navigation is hidden on these routes (Navigation / isStudyRoute).
+ * screen's colour and the content is a centred column, 560 px (680 for review)
+ * on phones, full width on desktop. The app navigation stays visible.
  */
 export function StudyShell({ bg = "paper", width = 560, children }: {
   bg?: keyof typeof SHELL_BG; width?: number; children: ReactNode;
