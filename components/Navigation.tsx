@@ -91,6 +91,9 @@ export default function Navigation() {
     return () => document.removeEventListener("touchstart", noop);
   }, []);
 
+  // Lessons, review and drills show only close + progress (their own StudyTopBar).
+  if (isStudyRoute(pathname)) return null;
+
   return (
     <>
       <header className="sticky top-0 z-50 bg-paper">

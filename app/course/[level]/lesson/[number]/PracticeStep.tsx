@@ -11,13 +11,11 @@ import type { Lesson, Exercise } from "@/lib/types";
 
 export type LessonExtras = Pick<Lesson, "exercises" | "pinyinSection" | "characters" | "application" | "saying" | "culture">;
 
-const INK = "var(--text-parchment)";
-const SOFT = "var(--ink-soft)";
 
 export default function PracticeStep({ extras }: { extras: LessonExtras | null }) {
   const [showPinyin, setShowPinyin] = useState(true);
   if (!extras) {
-    return <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>No extra practice for this lesson yet.</p>;
+    return <p className="text-sm text-ink-soft">No extra practice for this lesson yet.</p>;
   }
   const { exercises, pinyinSection, characters, application, saying, culture } = extras;
   const hasChars = Boolean(characters?.strokes?.length || characters?.singleComponentChars?.length || characters?.radicals?.length);
@@ -27,7 +25,7 @@ export default function PracticeStep({ extras }: { extras: LessonExtras | null }
       {exercises && exercises.length > 0 && (
         <Section title="Exercises" hanzi="练习"
           action={
-            <button onClick={() => setShowPinyin((v) => !v)} className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
+            <button onClick={() => setShowPinyin((v) => !v)} className="inline-flex min-h-[44px] items-center text-[14px] font-bold text-lilac">
               {showPinyin ? "Hide pinyin" : "Show pinyin"}
             </button>
           }
@@ -41,21 +39,21 @@ export default function PracticeStep({ extras }: { extras: LessonExtras | null }
           {pinyinSection.drills.map((d) => (
             <Card key={d.number}>
               <CardTitle hanzi={d.title.hanzi} english={d.title.english} />
-              {d.explanation && <p className="text-sm mb-2" style={{ color: SOFT, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{d.explanation.english}</p>}
+              {d.explanation && <p className="text-sm mb-2 text-ink-soft">{d.explanation.english}</p>}
               {d.syllables && d.syllables.length > 0 && (
                 <div className="flex flex-wrap gap-2">
                   {d.syllables.map((s, i) => (
-                    <span key={i} className="font-pinyin px-2 py-1 rounded-md text-sm" style={{ background: "var(--bg-secondary)", color: INK }}>{s}</span>
+                    <span key={i} className="rounded-full bg-paper px-3 py-1 font-pinyin text-[15px] font-semibold text-lilac">{s}</span>
                   ))}
                 </div>
               )}
               {d.subRules?.map((r, i) => (
                 <div key={i} className="mt-3">
-                  <p className="text-sm" style={{ color: INK, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{r.rule.english}</p>
+                  <p className="text-sm text-ink">{r.rule.english}</p>
                   <div className="flex flex-wrap gap-2 mt-1">
                     {r.examples.map((e, j) => (
-                      <span key={j} className="text-xs" style={{ color: SOFT }}>
-                        <span className="font-pinyin">{e.pinyin}</span>{e.english ? ` (${e.english})` : ""}
+                      <span key={j} className="text-xs text-ink-soft">
+                        <span className="font-pinyin font-semibold text-lilac">{e.pinyin}</span>{e.english ? ` (${e.english})` : ""}
                       </span>
                     ))}
                   </div>
@@ -75,12 +73,12 @@ export default function PracticeStep({ extras }: { extras: LessonExtras | null }
                   <div className="flex gap-3 items-start">
                     <HanziAnimation char={c.hanzi} size={88} />
                     <div className="min-w-0">
-                      <div className="font-hanzi text-2xl" style={{ color: INK }}>{c.hanzi}</div>
-                      <div className="text-xs" style={{ color: SOFT }}>
-                        <span className="font-pinyin">{c.pinyin}</span> · {c.meaning}
+                      <div lang="zh-CN" className="font-hanzi text-2xl text-ink">{c.hanzi}</div>
+                      <div className="text-xs text-ink-soft">
+                        <span className="font-pinyin font-semibold text-lilac">{c.pinyin}</span> · {c.meaning}
                         {c.strokeCount ? ` · ${c.strokeCount} strokes` : ""}
                       </div>
-                      {c.etymology && <p className="text-xs mt-1" style={{ color: SOFT, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{c.etymology}</p>}
+                      {c.etymology && <p className="text-xs mt-1 text-ink-soft">{c.etymology}</p>}
                     </div>
                   </div>
                 </Card>
@@ -89,16 +87,16 @@ export default function PracticeStep({ extras }: { extras: LessonExtras | null }
           )}
           {characters.strokes && characters.strokes.length > 0 && (
             <Card>
-              <div className="text-xs uppercase tracking-widest mb-2" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>Strokes</div>
+              <div className="mb-2 text-[14px] font-bold text-lilac">Strokes</div>
               <div className="space-y-2">
                 {characters.strokes.map((s, i) => (
                   <div key={i} className="flex items-baseline gap-3 flex-wrap">
-                    <span className="font-hanzi text-2xl w-8 text-center" style={{ color: INK }}>{s.shape}</span>
-                    <span className="text-sm" style={{ color: INK }}>{s.name.hanzi}</span>
-                    <span className="text-xs" style={{ color: SOFT }}>
-                      <span className="font-pinyin">{s.name.pinyin}</span> · {s.name.english}
+                    <span lang="zh-CN" className="font-hanzi text-2xl w-8 text-center text-ink">{s.shape}</span>
+                    <span className="text-sm text-ink">{s.name.hanzi}</span>
+                    <span className="text-xs text-ink-soft">
+                      <span className="font-pinyin font-semibold text-lilac">{s.name.pinyin}</span> · {s.name.english}
                     </span>
-                    <span className="text-xs" style={{ color: SOFT }}>e.g. {s.examples.map((e) => e.hanzi).join(" ")}</span>
+                    <span className="text-xs text-ink-soft">e.g. {s.examples.map((e) => e.hanzi).join(" ")}</span>
                   </div>
                 ))}
               </div>
@@ -106,15 +104,15 @@ export default function PracticeStep({ extras }: { extras: LessonExtras | null }
           )}
           {characters.radicals && characters.radicals.length > 0 && (
             <Card>
-              <div className="text-xs uppercase tracking-widest mb-2" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>Radicals</div>
+              <div className="mb-2 text-[14px] font-bold text-lilac">Radicals</div>
               <div className="space-y-2">
                 {characters.radicals.map((r, i) => (
                   <div key={i} className="flex items-baseline gap-3 flex-wrap">
-                    <span className="font-hanzi text-2xl w-8 text-center" style={{ color: INK }}>{r.hanzi}</span>
-                    <span className="text-xs" style={{ color: SOFT }}>
-                      <span className="font-pinyin">{r.pinyin}</span> · {r.english}
+                    <span lang="zh-CN" className="font-hanzi text-2xl w-8 text-center text-ink">{r.hanzi}</span>
+                    <span className="text-xs text-ink-soft">
+                      <span className="font-pinyin font-semibold text-lilac">{r.pinyin}</span> · {r.english}
                     </span>
-                    <span className="font-hanzi text-sm" style={{ color: INK }}>{r.examples.join(" ")}</span>
+                    <span lang="zh-CN" className="font-hanzi text-sm text-ink">{r.examples.join(" ")}</span>
                   </div>
                 ))}
               </div>
@@ -126,9 +124,9 @@ export default function PracticeStep({ extras }: { extras: LessonExtras | null }
       {application && (
         <Section title="Use it" hanzi="运用">
           <Card>
-            <p className="text-sm" style={{ color: INK, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{application.prompt.english}</p>
+            <p className="text-sm text-ink">{application.prompt.english}</p>
             {application.activities && application.activities.length > 0 && (
-              <ul className="mt-2 space-y-1 list-disc pl-5 text-sm" style={{ color: SOFT, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
+              <ul className="mt-2 space-y-1 list-disc pl-5 text-sm text-ink-soft">
                 {application.activities.map((a, i) => <li key={i}>{a}</li>)}
               </ul>
             )}
@@ -139,10 +137,10 @@ export default function PracticeStep({ extras }: { extras: LessonExtras | null }
       {saying && (
         <Section title="Saying" hanzi="俗语">
           <Card>
-            <div className="font-hanzi text-xl" style={{ color: INK }}>{saying.hanzi}</div>
-            <div className="font-pinyin text-base" style={{ color: SOFT }}>{saying.pinyin}</div>
-            <div className="text-xs mt-1" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>“{saying.english}”</div>
-            <p className="text-sm mt-2" style={{ color: SOFT, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{saying.meaning}</p>
+            <div lang="zh-CN" className="font-hanzi text-xl text-ink">{saying.hanzi}</div>
+            <div className="font-pinyin text-[16px] font-semibold text-lilac">{saying.pinyin}</div>
+            <div className="text-xs mt-1 font-bold text-lilac">“{saying.english}”</div>
+            <p className="text-sm mt-2 text-ink-soft">{saying.meaning}</p>
           </Card>
         </Section>
       )}
@@ -153,7 +151,7 @@ export default function PracticeStep({ extras }: { extras: LessonExtras | null }
             <CardTitle hanzi={culture.title.hanzi} english={culture.title.english} />
             <div className="space-y-2">
               {culture.body.split(/\n\s*\n/).map((para, i) => (
-                <p key={i} className="text-sm whitespace-pre-line" style={{ color: SOFT, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{para}</p>
+                <p key={i} className="text-sm whitespace-pre-line text-ink-soft">{para}</p>
               ))}
             </div>
           </Card>
@@ -176,11 +174,11 @@ function ExerciseCard({ ex, showPinyin }: { ex: Exercise; showPinyin: boolean })
   return (
     <Card>
       <div className="flex items-baseline gap-2 mb-2">
-        <span className="text-xs font-bold" style={{ color: "var(--accent-gold)" }}>{ex.number}.</span>
-        <span className="text-sm" style={{ color: INK, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{ex.prompt.english}</span>
+        <span className="text-xs font-bold text-lilac">{ex.number}.</span>
+        <span className="text-sm text-ink">{ex.prompt.english}</span>
       </div>
       {ex.type === "role_play" && items.length === 0 && (
-        <p className="text-xs" style={{ color: SOFT, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
+        <p className="text-xs text-ink-soft">
           Use the Read step: take turns reading speaker A and B aloud, then swap.
         </p>
       )}
@@ -204,9 +202,9 @@ type Item = NonNullable<Exercise["items"]>[number];
 function PlainItem({ item, showPinyin }: { item: Item; showPinyin: boolean }) {
   return (
     <div className="flex flex-col">
-      {item.hanzi && <span className="font-hanzi" style={{ color: INK }}>{item.hanzi}</span>}
-      {showPinyin && item.pinyin && <span className="text-xs font-pinyin" style={{ color: SOFT }}>{item.pinyin}</span>}
-      {item.english && <span className="text-xs" style={{ color: SOFT }}>{item.english}</span>}
+      {item.hanzi && <span lang="zh-CN" className="font-hanzi text-ink">{item.hanzi}</span>}
+      {showPinyin && item.pinyin && <span className="font-pinyin text-[14px] font-semibold text-lilac">{item.pinyin}</span>}
+      {item.english && <span className="text-xs text-ink-soft">{item.english}</span>}
     </div>
   );
 }
@@ -216,7 +214,7 @@ function FillBlank({ item, showPinyin }: { item: Item; showPinyin: boolean }) {
   const parts = (item.hanzi ?? "").split(/_{2,}/);
   return (
     <div className="flex flex-col">
-      <span className="font-hanzi" style={{ color: INK }}>
+      <span lang="zh-CN" className="font-hanzi text-ink">
         {parts.map((p, i) => (
           <span key={i}>
             {p}
@@ -225,13 +223,7 @@ function FillBlank({ item, showPinyin }: { item: Item; showPinyin: boolean }) {
                 type="button"
                 onClick={() => setRevealed((v) => !v)}
                 disabled={!item.blank}
-                className="inline-block mx-1 px-2 rounded align-baseline"
-                style={{
-                  minWidth: "2.5em",
-                  borderBottom: "1.5px solid var(--accent-gold)",
-                  color: revealed ? "var(--accent-rose)" : "transparent",
-                  cursor: item.blank ? "pointer" : "default",
-                }}
+                className={`mx-1 inline-flex min-h-[40px] min-w-[2.5em] items-center justify-center rounded-[12px] px-2 align-middle ${revealed ? "bg-lime text-on-color" : "border-2 border-ink text-transparent"}`}
                 aria-label={revealed ? `Answer: ${item.blank}` : "Reveal answer"}
               >
                 {item.blank ?? "＿"}
@@ -240,8 +232,8 @@ function FillBlank({ item, showPinyin }: { item: Item; showPinyin: boolean }) {
           </span>
         ))}
       </span>
-      {showPinyin && item.pinyin && <span className="text-xs font-pinyin" style={{ color: SOFT }}>{item.pinyin}</span>}
-      {item.english && <span className="text-xs" style={{ color: SOFT }}>{item.english}</span>}
+      {showPinyin && item.pinyin && <span className="font-pinyin text-[14px] font-semibold text-lilac">{item.pinyin}</span>}
+      {item.english && <span className="text-xs text-ink-soft">{item.english}</span>}
     </div>
   );
 }
@@ -253,18 +245,18 @@ function MatchPair({ item, showPinyin }: { item: Item; showPinyin: boolean }) {
   const [qe, ae] = splitPair(item.english ?? "");
   if (a === null) return <PlainItem item={item} showPinyin={showPinyin} />;
   return (
-    <button type="button" onClick={() => setRevealed((v) => !v)} className="w-full text-left flex flex-col" style={{ cursor: "pointer" }}>
-      <span className="font-hanzi" style={{ color: INK }}>{q}</span>
-      {showPinyin && item.pinyin && <span className="text-xs font-pinyin" style={{ color: SOFT }}>{qp}</span>}
-      {qe && <span className="text-xs" style={{ color: SOFT }}>{qe}</span>}
+    <button type="button" onClick={() => setRevealed((v) => !v)} className="flex w-full flex-col text-left">
+      <span lang="zh-CN" className="font-hanzi text-ink">{q}</span>
+      {showPinyin && item.pinyin && <span className="font-pinyin text-[14px] font-semibold text-lilac">{qp}</span>}
+      {qe && <span className="text-xs text-ink-soft">{qe}</span>}
       {revealed ? (
-        <span className="mt-1 pl-3" style={{ borderLeft: "2px solid var(--accent-gold)" }}>
-          <span className="font-hanzi block" style={{ color: "var(--accent-rose)" }}>{a}</span>
-          {showPinyin && ap && <span className="text-xs font-pinyin block" style={{ color: SOFT }}>{ap}</span>}
-          {ae && <span className="text-xs block" style={{ color: SOFT }}>{ae}</span>}
+        <span className="mt-1 border-l-[3px] border-lime pl-3">
+          <span lang="zh-CN" className="block font-hanzi text-lime">{a}</span>
+          {showPinyin && ap && <span className="block font-pinyin text-[14px] font-semibold text-lilac">{ap}</span>}
+          {ae && <span className="text-xs block text-ink-soft">{ae}</span>}
         </span>
       ) : (
-        <span className="text-xs mt-1" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>Think of a reply, then tap to check →</span>
+        <span className="text-xs mt-1 font-bold text-lilac">Think of a reply, then tap to check →</span>
       )}
     </button>
   );
@@ -275,9 +267,9 @@ function MatchPair({ item, showPinyin }: { item: Item; showPinyin: boolean }) {
 function Section({ title, hanzi, action, children }: { title: string; hanzi: string; action?: React.ReactNode; children: React.ReactNode }) {
   return (
     <section className="space-y-3">
-      <div className="flex items-baseline justify-between">
-        <h3 className="text-base" style={{ color: "var(--text-primary)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.06em" }}>
-          <span className="font-hanzi mr-2" style={{ color: "var(--accent-gold)" }}>{hanzi}</span>{title}
+      <div className="flex items-center justify-between gap-3">
+        <h3 className="font-display text-[22px] text-ink">
+          <span lang="zh-CN" className="mr-2 font-hanzi font-bold text-lime">{hanzi}</span>{title}
         </h3>
         {action}
       </div>
@@ -287,18 +279,14 @@ function Section({ title, hanzi, action, children }: { title: string; hanzi: str
 }
 
 function Card({ children }: { children: React.ReactNode }) {
-  return (
-    <div className="rounded-xl p-4" style={{ background: "var(--bg-parchment)", border: "1px solid var(--border-subtle)" }}>
-      {children}
-    </div>
-  );
+  return <div className="rounded-tile bg-surface p-5">{children}</div>;
 }
 
 function CardTitle({ hanzi, english }: { hanzi: string; english: string }) {
   return (
     <div className="mb-2">
-      <div className="font-hanzi text-lg" style={{ color: INK }}>{hanzi}</div>
-      <div className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{english}</div>
+      <p lang="zh-CN" className="font-hanzi text-[19px] font-bold text-ink">{hanzi}</p>
+      <p className="font-display text-[16px] text-ink-soft">{english}</p>
     </div>
   );
 }

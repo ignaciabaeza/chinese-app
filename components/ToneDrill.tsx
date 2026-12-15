@@ -6,6 +6,9 @@ import BoxMoveNote from "@/components/BoxMoveNote";
 import { formatTonePattern } from "@/lib/pinyin";
 import { submitGrade, type GradeOutcome } from "@/lib/review-client";
 import type { LevelChoice } from "@/components/LevelTabs";
+import ListenStage from "@/components/ListenStage";
+import { Notice } from "@/components/StudyScreens";
+import { Arrow, Button, CheckIcon, CrossIcon } from "@/components/ui";
 
 interface Drill {
   word_id: number;
@@ -85,100 +88,75 @@ export default function ToneDrill({ deckId = null, level = "all" }: { deckId?: n
   }
 
   return (
-    <div className="space-y-5">
-      <div className="flex items-center justify-between text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-        <span>Listen, then pick the matching tone pattern.</span>
-        {score.total > 0 && (
-          <span>{score.correct}/{score.total} · {Math.round((score.correct / score.total) * 100)}%</span>
-        )}
-      </div>
+    <div className="space-y-4">
+      {error && <Notice kind="error">{error}</Notice>}
 
-      {error && (
-        <div className="rounded-xl p-4" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
-          <p className="text-sm" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{error}</p>
-        </div>
-      )}
-
-      {loading && !drill && (
-        <div className="text-center text-xs" style={{ color: "var(--text-muted)" }}>Loading…</div>
-      )}
+      {loading && !drill && <div className="skeleton h-[300px] rounded-card" />}
 
       {drill && (
         <>
           <audio ref={audioRef} src={drill.audio_path} preload="auto" className="hidden" />
+          <ListenStage onPlay={replay} />
 
-          <button
-            onClick={replay}
-            className="w-full py-4 rounded-xl text-sm"
-            style={{ background: "transparent", border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}
-          >
-            ▶ Replay
-          </button>
-
-          <div className="grid grid-cols-2 gap-3">
+          <div role="group" aria-label="Tone pattern" className="grid grid-cols-2 gap-3">
             {drill.options.map((opt, i) => {
               const isAnswer = i === drill.answerIndex;
               const isPicked = i === picked;
               const showResult = picked !== null;
-              let color = "var(--accent-gold)";
-              let bg = "transparent";
-              if (showResult) {
-                if (isAnswer) { color = "var(--accent-gold)"; bg = "var(--seal-tint)"; }
-                else if (isPicked) { color = "var(--accent-rose)"; bg = "var(--wave-tint)"; }
-                else { color = "var(--text-muted)"; }
-              }
+              let cls = "bg-surface text-ink";
+              if (showResult && isAnswer) cls = "bg-lime text-on-color";
+              else if (showResult && isPicked) cls = "bg-orange text-on-color";
+              else if (showResult) cls = "bg-surface text-ink-soft";
               return (
                 <button
                   key={i}
                   onClick={() => pick(i)}
                   disabled={picked !== null}
-                  className="py-4 rounded-xl flex flex-col items-center gap-1"
-                  style={{
-                    background: bg,
-                    border: `1.5px solid ${color}`,
-                    color,
-                    fontFamily: "var(--font-raleway), Verdana, sans-serif",
-                    letterSpacing: "0.08em",
-                    cursor: picked === null ? "pointer" : "default",
-                  }}
+                  aria-pressed={isPicked}
+                  className={`relative flex min-h-[96px] items-center justify-center gap-3 rounded-tile px-3 disabled:[filter:none] ${cls}`}
                 >
-                  <div className="flex items-center gap-1">
-                    {opt.map((t, ti) => (
-                      <ToneBar key={ti} tone={t} />
-                    ))}
-                  </div>
-                  <div className="text-base font-bold">{formatTonePattern(opt)}</div>
+                  <span className="flex items-center gap-1">
+                    {opt.map((t, ti) => <ToneBar key={ti} tone={t} />)}
+                  </span>
+                  <span className="font-pinyin text-[22px] font-semibold">{formatTonePattern(opt)}</span>
+                  {showResult && (isAnswer || isPicked) && (
+                    <span className="absolute right-3 top-3">{isAnswer ? <CheckIcon size={16} /> : <CrossIcon size={16} />}</span>
+                  )}
                 </button>
               );
             })}
           </div>
 
           {picked !== null && (
-            <div className="rounded-2xl p-5 space-y-2" style={{ background: "var(--bg-parchment)", border: "1px solid var(--accent-gold)" }}>
-              <div className="text-xs uppercase tracking-widest" style={{ color: picked === drill.answerIndex ? "var(--accent-gold)" : "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-                {picked === drill.answerIndex ? "✓ Correct" : "✗ Not quite"}
+            <div className="space-y-2 rounded-card bg-surface p-5">
+              <p className={`inline-flex items-center gap-2 text-[16px] font-bold ${picked === drill.answerIndex ? "text-lime" : "text-orange"}`}>
+                {picked === drill.answerIndex ? <CheckIcon /> : <CrossIcon />}
+                {picked === drill.answerIndex ? "Correct" : "Not quite"}
+              </p>
+              <div className="flex flex-wrap items-baseline gap-3">
+                <span lang="zh-CN" className="font-hanzi text-[28px] font-bold text-ink">{drill.simplified}</span>
+                <span className="font-pinyin text-[18px] font-semibold text-lilac">{drill.pinyin}</span>
               </div>
-              <div className="flex items-baseline gap-3 flex-wrap">
-                <span className="font-hanzi text-2xl" style={{ color: "var(--text-parchment)" }}>{drill.simplified}</span>
-                <span className="font-pinyin text-base" style={{ color: "var(--ink-soft)" }}>{drill.pinyin}</span>
-              </div>
-              <div className="text-sm" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{drill.english}</div>
+              <p className="text-[15px] font-semibold text-ink-soft">{drill.english}</p>
               {saveError ? (
-                <p className="text-xs" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
+                <p className="text-[14px] font-semibold text-orange">
                   {saveError}{" "}
-                  <button onClick={() => void save(drill, picked === drill.answerIndex)} className="underline">Retry</button>
+                  <button onClick={() => void save(drill, picked === drill.answerIndex)} className="min-h-[44px] underline">Retry</button>
                 </p>
               ) : (
                 lastMove?.word === drill.simplified && <BoxMoveNote word={lastMove.word} outcome={lastMove.outcome} />
               )}
-              <button
-                onClick={() => loadNext(drill.word_id)}
-                className="mt-2 w-full py-2 rounded-lg text-sm"
-                style={{ background: "transparent", border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}
-              >
-                Next →
-              </button>
             </div>
+          )}
+
+          {picked !== null && (
+            <Button onClick={() => loadNext(drill.word_id)} className="w-full">Next <Arrow /></Button>
+          )}
+
+          {score.total > 0 && (
+            <p className="text-center text-[14px] font-semibold text-ink-soft">
+              {score.correct} of {score.total} right this session
+            </p>
           )}
         </>
       )}
@@ -196,8 +174,8 @@ function ToneBar({ tone }: { tone: number }) {
     5: "M2 11 L18 11",       // neutral (mid flat)
   };
   return (
-    <svg width="20" height="18" viewBox="0 0 20 18" aria-hidden="true">
-      <path d={PATHS[tone] ?? PATHS[5]} stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round" />
+    <svg width="28" height="24" viewBox="0 0 20 18" aria-hidden="true">
+      <path d={PATHS[tone] ?? PATHS[5]} stroke="currentColor" strokeWidth="2.4" fill="none" strokeLinecap="round" />
     </svg>
   );
 }

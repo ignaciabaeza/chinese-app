@@ -2,6 +2,9 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { LevelChoice } from "@/components/LevelTabs";
+import ListenStage from "@/components/ListenStage";
+import { Notice } from "@/components/StudyScreens";
+import { Arrow, Button, CheckIcon, CrossIcon } from "@/components/ui";
 
 interface Sentence {
   id: number;
@@ -76,91 +79,53 @@ export default function DictationDrill({ deckId = null, level = "all" }: { deckI
     }
   }
 
+  const correct = sentence != null && stripPunct(input) === stripPunct(sentence.simplified);
   return (
-    <div className="space-y-5">
-      <div className="flex items-center justify-between text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-        <span>Listen, then type what you heard (Chinese characters).</span>
-        {streak.total > 0 && (
-          <span>{streak.correct}/{streak.total} · {Math.round((streak.correct / streak.total) * 100)}%</span>
-        )}
-      </div>
+    <div className="space-y-4">
+      {error && <Notice kind="error">{error}</Notice>}
 
-      {error && (
-        <div className="rounded-xl p-4" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
-          <p className="text-sm" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{error}</p>
-        </div>
-      )}
-
-      {loading && !sentence && (
-        <div className="text-center text-xs" style={{ color: "var(--text-muted)" }}>Loading…</div>
-      )}
+      {loading && !sentence && <div className="skeleton h-[300px] rounded-card" />}
 
       {sentence && (
         <>
           <audio ref={audioRef} src={sentence.audio_path} preload="auto" className="hidden" />
+          <ListenStage onPlay={replay} />
 
-          <div className="grid grid-cols-2 gap-3">
-            <button
-              onClick={replay}
-              className="py-3 rounded-xl text-sm"
-              style={{ background: "transparent", border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}
-            >
-              ▶ Replay
-            </button>
-            {!revealed ? (
-              <button
-                onClick={check}
-                disabled={input.trim().length === 0}
-                className="py-3 rounded-xl text-sm"
-                style={{
-                  background: "transparent",
-                  border: "1.5px solid var(--accent-gold)",
-                  color: "var(--accent-gold)",
-                  fontFamily: "var(--font-raleway), Verdana, sans-serif",
-                  letterSpacing: "0.05em",
-                  filter: input.trim().length === 0 ? "var(--dim-filter)" : undefined,
-                }}
-              >
-                Check
-              </button>
-            ) : (
-              <button
-                onClick={() => loadNext(sentence.id)}
-                className="py-3 rounded-xl text-sm"
-                style={{ background: "transparent", border: "1.5px solid var(--accent-rose)", color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}
-              >
-                Next →
-              </button>
-            )}
-          </div>
-
-          <input
-            ref={inputRef}
-            value={input}
-            onChange={(e) => setInput(e.target.value)}
-            onKeyDown={onKey}
-            disabled={revealed}
-            placeholder="Type what you heard…"
-            className="w-full px-4 py-3 rounded-xl text-lg"
-            style={{
-              background: "var(--bg-secondary)",
-              border: "1px solid var(--border-subtle)",
-              color: "var(--text-primary)",
-              fontFamily: "var(--font-noto-serif-sc), serif",
-            }}
-          />
+          <label className="block">
+            <span className="mb-2 block text-[16px] font-bold text-ink">Type what you hear</span>
+            <input
+              ref={inputRef}
+              value={input}
+              onChange={(e) => setInput(e.target.value)}
+              onKeyDown={onKey}
+              disabled={revealed}
+              placeholder="汉字"
+              lang="zh-CN"
+              className="input-parchment min-h-[64px] w-full !rounded-tile font-hanzi !text-[26px]"
+            />
+          </label>
 
           {revealed && (
-            <div className="rounded-2xl p-5 space-y-3" style={{ background: "var(--bg-parchment)", border: "1px solid var(--accent-gold)" }}>
-              <div className="text-xs uppercase tracking-widest" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-                {stripPunct(input) === stripPunct(sentence.simplified) ? "✓ Correct" : "Compared"}
-              </div>
+            <div className="space-y-3 rounded-card bg-surface p-5">
+              <p className={`inline-flex items-center gap-2 text-[16px] font-bold ${correct ? "text-lime" : "text-orange"}`}>
+                {correct ? <CheckIcon /> : <CrossIcon />}{correct ? "Correct" : "Not quite: compare"}
+              </p>
               <CharDiff expected={sentence.simplified} got={input} />
-              {sentence.pinyin && (
-                <div className="text-sm font-pinyin" style={{ color: "var(--ink-soft)" }}>{sentence.pinyin}</div>
-              )}
-              <div className="text-sm" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{sentence.english}</div>
+              {sentence.pinyin && <p className="font-pinyin text-[17px] font-semibold text-lilac">{sentence.pinyin}</p>}
+              <p className="text-[15px] font-semibold text-ink-soft">{sentence.english}</p>
             </div>
+          )}
+
+          {!revealed ? (
+            <Button onClick={check} disabled={input.trim().length === 0} className="w-full">Check</Button>
+          ) : (
+            <Button onClick={() => loadNext(sentence.id)} className="w-full">Next <Arrow /></Button>
+          )}
+
+          {streak.total > 0 && (
+            <p className="text-center text-[14px] font-semibold text-ink-soft">
+              {streak.correct} of {streak.total} right this session
+            </p>
           )}
         </>
       )}
@@ -179,26 +144,24 @@ function CharDiff({ expected, got }: { expected: string; got: string }) {
   const expChars = Array.from(expected);
   let gi = 0;
   return (
-    <div className="font-hanzi text-xl flex flex-wrap" style={{ color: "var(--text-parchment)" }}>
+    <div lang="zh-CN" className="flex flex-wrap gap-y-1 font-hanzi text-[26px] text-ink">
       {expChars.map((ec, i) => {
         const isPunct = stripPunct(ec) === "";
         if (isPunct) {
-          return <span key={i} style={{ color: "var(--ink-soft)" }}>{ec}</span>;
+          return <span key={i} className="text-ink-soft">{ec}</span>;
         }
         const guess = gotClean[gi];
         gi++;
         const match = guess === ec;
+        // A wrong character is orange, underlined and labelled (not colour alone).
         return (
           <span
             key={i}
-            style={{
-              color: match ? "var(--accent-gold)" : "var(--accent-rose)",
-              borderBottom: match ? "2px solid var(--accent-gold)" : "2px solid var(--accent-rose)",
-              padding: "0 2px",
-            }}
+            className={match ? "px-0.5" : "border-b-[3px] border-orange px-0.5 text-orange"}
             title={match ? "" : `you typed: ${guess ?? "—"}`}
           >
             {ec}
+            {!match && <span className="sr-only"> (you typed {guess ?? "nothing"})</span>}
           </span>
         );
       })}

@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { cookies } from "next/headers";
 import { verifyToken } from "@/lib/auth";
@@ -59,28 +58,14 @@ export default async function LessonPage({
   ]);
 
   return (
-    <div className="max-w-4xl mx-auto animate-fade-up">
-      <Link href={`/course/${lvl}`} className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-        ← HSK {lvl}
-      </Link>
-      <h1 className="text-2xl sm:text-3xl mt-2 font-hanzi" style={{ color: "var(--text-primary)" }}>
-        第{num}课 · {detail.lesson.title_hanzi}
-      </h1>
-      {detail.lesson.title_english && (
-        <p className="text-sm mt-1" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}>
-          {detail.lesson.title_english}
-        </p>
-      )}
-
-      <LessonStepper
-        level={lvl}
-        number={num}
-        detail={detail}
-        initialProgress={progress.steps_completed}
-        signedIn={Boolean(userId)}
-        readerTextId={readerTextId}
-        extras={extrasFor(lvl as HSKLevel, num)}
-      />
-    </div>
+    <LessonStepper
+      level={lvl}
+      number={num}
+      detail={detail}
+      initialProgress={progress.steps_completed}
+      signedIn={Boolean(userId)}
+      readerTextId={readerTextId}
+      extras={extrasFor(lvl as HSKLevel, num)}
+    />
   );
 }

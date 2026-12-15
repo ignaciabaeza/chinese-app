@@ -7,6 +7,7 @@ import DeckPicker from "@/components/DeckPicker";
 import LevelTabs, { type LevelChoice } from "@/components/LevelTabs";
 import DictationDrill from "@/components/DictationDrill";
 import ToneDrill from "@/components/ToneDrill";
+import { Segmented, StudyShell, StudyTopBar } from "@/components/ui";
 
 type Mode = "dictation" | "tones";
 
@@ -31,48 +32,28 @@ function ListeningInner() {
   const [level, setLevel] = useState<LevelChoice>("all");
 
   return (
-    <div className="max-w-xl mx-auto space-y-6 animate-fade-up">
-      <div className="text-center">
-        <h1 className="text-2xl" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-orelega), Rockwell, serif", letterSpacing: "0.08em" }}>
-          Listening
-        </h1>
-        <p className="text-xs mt-1" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
+    <StudyShell>
+      <StudyTopBar closeHref="/practice" title="Listening" />
+      <div className="mt-3 space-y-4 animate-fade-up">
+        <Segmented
+          label="Drill"
+          value={mode}
+          onChange={setMode}
+          options={[{ value: "dictation", label: "Dictation" }, { value: "tones", label: "Tones" }]}
+        />
+        <p className="text-[14px] font-semibold text-ink-soft">
           {mode === "dictation"
-            ? deck != null ? "Hear sentences that use your deck's words, write them back" : "Hear it, write it back"
-            : "Hear the tones — identify the pattern. Answers update the word's listening progress."}
+            ? deck != null ? "Hear sentences that use your deck's words, write them back." : "Hear a sentence, write it back in characters."
+            : "Hear a word, pick its tones. Answers update the word's listening progress."}
         </p>
+
+        {user && <DeckPicker value={deckId} onChange={setDeckId} />}
+        {deck == null && <LevelTabs value={level} onChange={setLevel} />}
+
+        {mode === "dictation"
+          ? <DictationDrill key={`d-${deck ?? level}`} deckId={deck} level={level} />
+          : <ToneDrill key={`t-${deck ?? level}`} deckId={deck} level={level} />}
       </div>
-
-      {user && <DeckPicker value={deckId} onChange={setDeckId} />}
-      {deck == null && <LevelTabs value={level} onChange={setLevel} />}
-
-      {/* Mode tabs */}
-      <div className="grid grid-cols-2 gap-1 p-1 rounded-xl" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
-        {(["dictation", "tones"] as const).map((m) => {
-          const active = m === mode;
-          return (
-            <button
-              key={m}
-              onClick={() => setMode(m)}
-              className="py-2 rounded-lg text-xs"
-              style={{
-                background: active ? "var(--seal-soft)" : "transparent",
-                color: active ? "var(--accent-gold)" : "var(--text-muted)",
-                fontFamily: "var(--font-raleway), Verdana, sans-serif",
-                letterSpacing: "0.08em",
-                textTransform: "uppercase",
-                cursor: "pointer",
-              }}
-            >
-              {m === "dictation" ? "Dictation" : "Tone Drill"}
-            </button>
-          );
-        })}
-      </div>
-
-      {mode === "dictation"
-        ? <DictationDrill key={`d-${deck ?? level}`} deckId={deck} level={level} />
-        : <ToneDrill key={`t-${deck ?? level}`} deckId={deck} level={level} />}
-    </div>
+    </StudyShell>
   );
 }

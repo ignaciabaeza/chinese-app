@@ -10,16 +10,20 @@
  */
 
 import { Suspense, useCallback, useEffect, useRef, useState } from "react";
-import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
 import HanziQuiz from "@/components/HanziQuiz";
+import AudioButton from "@/components/AudioButton";
 import KnowButtons from "@/components/KnowButtons";
 import DeckPicker from "@/components/DeckPicker";
 import BoxStrip from "@/components/BoxStrip";
 import BoxMoveNote from "@/components/BoxMoveNote";
 import { submitGrade, type GradeOutcome } from "@/lib/review-client";
-import { STUDY_LEVELS, type StudyLevel } from "@/lib/leitner-rules";
+import { type StudyLevel } from "@/lib/leitner-rules";
+import LevelTabs from "@/components/LevelTabs";
+import { BrushIllustration } from "@/components/Illustrations";
+import { Notice, SessionFinished, SignedOutStudy } from "@/components/StudyScreens";
+import { Arrow, Button, CheckIcon, CrossIcon, StudyShell, StudyTopBar } from "@/components/ui";
 
 interface WritingCard {
   id: number;
@@ -34,6 +38,7 @@ interface WritingCard {
   meanings: string[];
   hsk2_level: number | null;
   hsk3_level: number | null;
+  audio_path: string | null;
 }
 
 type SessionStats = { missed: number; known: number };
@@ -181,22 +186,15 @@ function WritingInner() {
     return () => window.removeEventListener("keydown", onKey);
   }, [phase, allCharsDone, grade]);
 
-  if (loading || phase === "loading") return null;
+  if (loading || phase === "loading") return (
+    <StudyShell>
+      <StudyTopBar closeHref="/practice" title="Writing" />
+      <div className="skeleton mt-6 h-[420px] rounded-card" />
+    </StudyShell>
+  );
 
   if (!user) {
-    return (
-      <div className="max-w-md mx-auto text-center pt-10 space-y-4 animate-fade-up">
-        <h1 className="text-2xl" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-orelega), Rockwell, serif", letterSpacing: "0.08em" }}>
-          Writing
-        </h1>
-        <p style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-          Sign in to track stroke-order practice across sessions.
-        </p>
-        <Link href="/auth" className="inline-block px-4 py-2 rounded-lg text-sm" style={{ border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-          Sign In
-        </Link>
-      </div>
-    );
+    return <SignedOutStudy title="Writing" text="Sign in to track stroke-order practice across sessions." illustration={<BrushIllustration label="" />} />;
   }
 
   if (phase === "setup") return (
@@ -227,58 +225,51 @@ function WritingInner() {
   // phase === "review"
   if (!current) return null;
 
+  const quizSize = typeof window !== "undefined" ? Math.min(528, window.innerWidth - 32) : 358;
   return (
-    <div className="max-w-xl mx-auto space-y-5 animate-fade-up">
-      <div className="flex items-center gap-3">
-        <div className="flex-1 progress-ink">
-          <div className="progress-ink-fill" style={{ width: `${(index / queue.length) * 100}%` }} />
+    <StudyShell>
+      <StudyTopBar onClose={() => { setPhase("loading"); void loadQueue(level, deckId); }} step={index + 1} total={queue.length} fill="bg-lilac" />
+      <div className="mt-4 animate-fade-up">
+        <div className="flex items-center justify-between gap-3">
+          <p className="min-w-0">
+            <span className="font-pinyin text-[28px] font-semibold text-lilac">{current.pinyin}</span>{" "}
+            <span className="font-display text-[22px] text-ink">{current.meanings[0]}</span>
+          </p>
+          {current.audio_path && <AudioButton key={current.id} src={current.audio_path} label="Play word" />}
         </div>
-        <span className="text-xs shrink-0" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-          {index + 1} / {queue.length}
-        </span>
-      </div>
-      {lastMove && <BoxMoveNote word={lastMove.word} outcome={lastMove.outcome} />}
-
-      <div className="text-center space-y-1">
-        <div className="font-pinyin text-xl" style={{ color: "var(--text-muted)" }}>
-          {current.pinyin}
-        </div>
-        <div className="text-base" style={{ color: "var(--text-primary)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-          {current.meanings.slice(0, 2).join("; ")}
-        </div>
-        {chars.length > 1 && !allCharsDone && (
-          <div className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-            character {charIndex + 1} of {chars.length}
-          </div>
+        {current.meanings.length > 1 && (
+          <p className="mt-1 text-[14px] font-semibold text-ink-soft">{current.meanings.slice(1, 3).join("; ")}</p>
         )}
-      </div>
+        {chars.length > 1 && !allCharsDone && (
+          <p className="mt-1 text-[14px] font-bold text-ink-soft">Character {charIndex + 1} of {chars.length}</p>
+        )}
+        {lastMove && <div className="mt-2"><BoxMoveNote word={lastMove.word} outcome={lastMove.outcome} /></div>}
 
-      {!allCharsDone ? (
-        <div className="flex justify-center">
-          <HanziQuiz
-            char={chars[charIndex]}
-            size={Math.min(320, typeof window !== "undefined" ? window.innerWidth - 64 : 320)}
-            resetKey={resetKey}
-            onComplete={handleCharComplete}
-          />
-        </div>
-      ) : (
-        <>
-          {gradeError && (
-            <div className="rounded-xl p-3" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
-              <p className="text-sm text-center" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{gradeError}</p>
+        <div className="mt-4">
+          {!allCharsDone ? (
+            <div className="flex justify-center">
+              <HanziQuiz
+                char={chars[charIndex]}
+                size={quizSize}
+                resetKey={resetKey}
+                onComplete={handleCharComplete}
+              />
+            </div>
+          ) : (
+            <div className="space-y-3">
+              {gradeError && <Notice kind="error">{gradeError}</Notice>}
+              <GradeButtons
+                mistakes={perCharMistakes.reduce((a, b) => a + b, 0)}
+                totalChars={chars.length}
+                word={current.simplified}
+                disabled={submitting}
+                onGrade={grade}
+              />
             </div>
           )}
-          <GradeButtons
-            mistakes={perCharMistakes.reduce((a, b) => a + b, 0)}
-            totalChars={chars.length}
-            word={current.simplified}
-            disabled={submitting}
-            onGrade={grade}
-          />
-        </>
-      )}
-    </div>
+        </div>
+      </div>
+    </StudyShell>
   );
 }
 
@@ -297,91 +288,38 @@ function Setup({
   error: string | null;
   onStart: () => void;
 }) {
-  const items: { key: "all" | StudyLevel; label: string }[] = [
-    { key: "all", label: "All" },
-    ...STUDY_LEVELS.map((l) => ({ key: l, label: `HSK ${l}` })),
-  ];
+  const due = stats?.due_now ?? 0;
   return (
-    <div className="max-w-md mx-auto space-y-6 animate-fade-up">
-      <div className="text-center">
-        <h1 className="text-2xl" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-orelega), Rockwell, serif", letterSpacing: "0.08em" }}>
-          Writing
-        </h1>
-        <p className="text-xs mt-1" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-          Stroke-order practice · saves your progress
-        </p>
+    <StudyShell>
+      <StudyTopBar closeHref="/practice" title="Writing" />
+      <div className="mt-4 space-y-5">
+        <div className="relative overflow-hidden rounded-card bg-lilac p-6 text-on-color sm:p-8">
+          <div className="relative z-[1] max-w-[58%]">
+            <p className="font-display text-[56px] leading-none">{due}</p>
+            <p className="mt-1 text-[17px] font-bold">{due === 1 ? "card due now" : "cards due now"}</p>
+            <p className="mt-2 text-[14px] font-semibold">Stroke-order practice · saves your progress</p>
+          </div>
+          <div className="absolute bottom-0 right-2 w-[44%] max-w-[220px]"><BrushIllustration label="" /></div>
+        </div>
+
+        <DeckPicker value={deckId} onChange={onDeckChange} />
+
+        {/* HSK level tabs (the HSK list only) */}
+        {deckId == null && <LevelTabs value={level} onChange={onLevelChange} />}
+
+        {error && <Notice kind="error">{error}</Notice>}
+
+        {seeded > 0 && (
+          <Notice kind="ok">Added {seeded.toLocaleString()} new card{seeded === 1 ? "" : "s"} for HSK 1–5 words.</Notice>
+        )}
+
+        {stats && <BoxStrip boxes={stats.boxes} newCount={stats.new_total} />}
+
+        <Button onClick={onStart} disabled={queue.length === 0} className="w-full">
+          {queue.length === 0 ? "Nothing due right now" : <>Begin · {queue.length} card{queue.length === 1 ? "" : "s"} <Arrow /></>}
+        </Button>
       </div>
-
-      <DeckPicker value={deckId} onChange={onDeckChange} />
-
-      {/* HSK level tabs (the HSK list only) */}
-      {deckId == null && <div className="grid grid-cols-6 gap-1 p-1 rounded-xl" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
-        {items.map(({ key, label }) => {
-          const active = key === level;
-          return (
-            <button
-              key={String(key)}
-              onClick={() => onLevelChange(key)}
-              className="py-2 rounded-lg text-xs"
-              style={{
-                background: active ? "var(--seal-soft)" : "transparent",
-                color: active ? "var(--accent-gold)" : "var(--text-muted)",
-                fontFamily: "var(--font-raleway), Verdana, sans-serif",
-                letterSpacing: "0.08em",
-                textTransform: "uppercase",
-                cursor: "pointer",
-              }}
-            >
-              {label}
-            </button>
-          );
-        })}
-      </div>}
-
-      {error && (
-        <div className="rounded-xl p-4" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
-          <p className="text-sm" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{error}</p>
-        </div>
-      )}
-
-      {seeded > 0 && (
-        <div className="rounded-xl p-4 text-sm" style={{ background: "var(--seal-tint)", border: "1px solid var(--seal-line)", color: "var(--text-primary)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-          ✦ Seeded {seeded.toLocaleString()} new card{seeded === 1 ? "" : "s"} for HSK 1–5 words.
-        </div>
-      )}
-
-      {stats && (
-        <div className="space-y-3">
-          <Stat label="Due now" value={stats.due_now} color="var(--accent-rose)" highlight={stats.due_now > 0} />
-          <BoxStrip boxes={stats.boxes} newCount={stats.new_total} />
-        </div>
-      )}
-
-      <button
-        onClick={onStart}
-        disabled={queue.length === 0}
-        className="w-full py-4 rounded-xl text-sm font-semibold"
-        style={{
-          background: "transparent",
-          border: "1.5px solid var(--accent-gold)",
-          color: "var(--accent-gold)",
-          fontFamily: "var(--font-raleway), Verdana, sans-serif",
-          letterSpacing: "0.1em",
-          filter: queue.length === 0 ? "var(--dim-filter)" : undefined,
-        }}
-      >
-        {queue.length === 0 ? "Nothing due right now" : `Begin · ${queue.length} card${queue.length === 1 ? "" : "s"}`}
-      </button>
-    </div>
-  );
-}
-
-function Stat({ label, value, color, highlight }: { label: string; value: number; color: string; highlight?: boolean }) {
-  return (
-    <div className="rounded-xl p-4" style={{ background: highlight ? "var(--wave-tint)" : "var(--bg-secondary)", border: highlight ? "1px solid var(--wave-line)" : "1px solid var(--border-subtle)" }}>
-      <div className="text-3xl font-bold mb-1" style={{ color, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{value}</div>
-      <div className="text-xs" style={{ color: "var(--text-muted)" }}>{label}</div>
-    </div>
+    </StudyShell>
   );
 }
 
@@ -399,12 +337,13 @@ function GradeButtons({
   const suggested = mistakes <= 2 ? "know" : "miss";
 
   return (
-    <div className="rounded-2xl p-5 space-y-4" style={{ background: "var(--bg-parchment)", border: "1px solid var(--accent-gold)" }}>
-      <div className="text-center space-y-1">
-        <div className="font-hanzi" style={{ fontSize: "3rem", color: "var(--text-parchment)", lineHeight: 1 }}>{word}</div>
-        <div className="text-sm" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
+    <div className="space-y-4 rounded-card bg-surface p-5">
+      <div className="space-y-2 text-center">
+        <div lang="zh-CN" className="font-hanzi text-[56px] font-bold leading-none text-ink">{word}</div>
+        <p className="inline-flex items-center gap-2 text-[15px] font-semibold text-ink-soft">
+          <span className={mistakes <= 2 ? "text-lime" : "text-orange"}>{mistakes <= 2 ? <CheckIcon /> : <CrossIcon />}</span>
           {mistakes === 0 ? "Perfect — no mistakes" : `${mistakes} mistake${mistakes === 1 ? "" : "s"} across ${totalChars} character${totalChars === 1 ? "" : "s"}`}
-        </div>
+        </p>
       </div>
       <KnowButtons
         onMiss={() => onGrade(false)}
@@ -418,41 +357,6 @@ function GradeButtons({
 
 // ─── Finished ────────────────────────────────────────────────────────────────
 
-function Finished({
-  stats, onAgain,
-}: {
-  stats: SessionStats;
-  onAgain: () => void;
-}) {
-  const total = stats.missed + stats.known;
-  const acc = total > 0 ? Math.round((stats.known / total) * 100) : 0;
-
-  return (
-    <div className="max-w-md mx-auto text-center space-y-6 animate-fade-up">
-      <div className="text-5xl py-3" style={{ color: acc >= 80 ? "var(--accent-gold)" : "var(--accent-rose)" }}>
-        {acc >= 90 ? "✦" : acc >= 70 ? "◈" : "◉"}
-      </div>
-      <h2 style={{ color: "var(--accent-gold)", fontFamily: "var(--font-orelega), Rockwell, serif", fontSize: "1.4rem", letterSpacing: "0.08em" }}>
-        Writing Session Complete
-      </h2>
-      <div className="rounded-2xl p-6 grid grid-cols-2 gap-3" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
-        {([
-          { label: "Don't know", value: stats.missed, color: "var(--accent-rose)" },
-          { label: "Know it",    value: stats.known,  color: "var(--accent-gold)" },
-        ] as const).map((s) => (
-          <div key={s.label}>
-            <div className="text-2xl font-bold" style={{ color: s.color, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{s.value}</div>
-            <div className="text-xs mt-1" style={{ color: "var(--text-muted)" }}>{s.label}</div>
-          </div>
-        ))}
-      </div>
-      <button
-        onClick={onAgain}
-        className="w-full py-3 rounded-xl text-sm font-semibold"
-        style={{ background: "transparent", border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.08em" }}
-      >
-        Check Queue Again
-      </button>
-    </div>
-  );
+function Finished({ stats, onAgain }: { stats: SessionStats; onAgain: () => void }) {
+  return <SessionFinished known={stats.known} missed={stats.missed} onAgain={onAgain} />;
 }

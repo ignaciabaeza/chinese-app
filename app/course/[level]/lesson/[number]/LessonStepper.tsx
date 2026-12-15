@@ -5,6 +5,9 @@ import Link from "next/link";
 import AudioButton from "@/components/AudioButton";
 import type { LessonDetail, LessonWord, StepKey, Dialogue, DialogueLine } from "@/lib/lessons";
 import PracticeStep, { type LessonExtras } from "./PracticeStep";
+import { PainterIllustration } from "@/components/Illustrations";
+import { Notice } from "@/components/StudyScreens";
+import { Arrow, Button, ButtonLink, CheckIcon, StudyShell, StudyTopBar } from "@/components/ui";
 
 const STEPS: { key: StepKey; label: string; description: string }[] = [
   { key: "listen",  label: "Listen",  description: "Hear the dialogue first, text hidden." },
@@ -68,71 +71,51 @@ export default function LessonStepper({ level, number, detail, initialProgress, 
   }
 
   const step = STEPS[activeIdx];
+  const last = activeIdx === STEPS.length - 1;
 
   return (
-    <div className="space-y-6 mt-6">
-      {saveError && (
-        <p className="text-xs text-center" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-          Couldn&apos;t save your lesson progress — check your connection or sign in again.
-        </p>
-      )}
+    <StudyShell>
+      <StudyTopBar closeHref="/" step={activeIdx + 1} total={STEPS.length} />
 
-      {/* Stepper rail */}
-      <ol className="grid grid-cols-3 sm:grid-cols-6 gap-1.5">
+      {/* Step chips: jump to any step; done steps carry a check (not colour alone). */}
+      <ol className="-mx-4 mt-3 flex gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:px-0">
         {STEPS.map((s, i) => {
           const isActive = i === activeIdx;
           const isDone = completed.has(s.key);
-          // Three visual states mirroring the nav language:
-          //   active  → solid accent-gold background + cream text
-          //   done    → cream background + gold border + gold text (a "stamped" look)
-          //   pending → cream 80% background + muted text + subtle border
-          const bg = isActive
-            ? "var(--accent-gold)"
-            : isDone
-              ? "var(--paper-3)"
-              : "var(--paper-3)";
-          const fg = isActive
-            ? "var(--accent-crane-white)"
-            : isDone
-              ? "var(--accent-gold)"
-              : "var(--text-muted)";
-          const border = isActive || isDone
-            ? "1px solid var(--accent-gold)"
-            : "1px solid var(--border-subtle)";
           return (
-            <li key={s.key}>
+            <li key={s.key} className="flex-none">
               <button
                 type="button"
                 onClick={() => goTo(i)}
-                className="w-full rounded-md px-2 py-2 transition-all text-left"
-                style={{
-                  background: bg,
-                  border,
-                  cursor: "pointer",
-                }}
+                aria-current={isActive ? "step" : undefined}
+                className={`inline-flex min-h-[40px] items-center gap-1.5 rounded-full px-4 text-[14px] font-bold ${isActive ? "bg-ink text-on-color" : "bg-surface text-ink-soft"}`}
               >
-                <div
-                  className="text-[10px] uppercase tracking-widest flex items-center gap-1"
-                  style={{ color: fg, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}
-                >
-                  <span>{String(i + 1).padStart(2, "0")} · {s.label}</span>
-                  {isDone && !isActive && <span aria-hidden>✓</span>}
-                </div>
+                {isDone && <span className={isActive ? "" : "text-lime"}><CheckIcon size={14} /></span>}
+                {s.label}
+                {isDone && <span className="sr-only"> (done)</span>}
               </button>
             </li>
           );
         })}
       </ol>
 
-      {/* Step body */}
-      <div className="rounded-2xl p-5 sm:p-6" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
-        <div className="flex items-baseline justify-between mb-4">
-          <h2 className="text-lg" style={{ color: "var(--text-primary)", fontFamily: "var(--font-orelega), Rockwell, serif", letterSpacing: "0.06em" }}>
-            {step.label}
-          </h2>
-          <p className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{step.description}</p>
-        </div>
+      {saveError && (
+        <div className="mt-3"><Notice kind="error">Couldn&apos;t save your lesson progress — check your connection or sign in again.</Notice></div>
+      )}
 
+      {/* Lesson hero */}
+      <div className="relative mt-4 overflow-hidden rounded-card bg-lime text-on-color">
+        <div className="relative z-[1] p-6 pb-5">
+          <p className="text-[14px] font-bold">HSK {level} · Lesson {number} · {step.label}</p>
+          <h1 lang="zh-CN" className="mt-2 font-hanzi text-[36px] font-bold leading-[1.15] sm:text-[44px]">{detail.lesson.title_hanzi}</h1>
+          {detail.lesson.title_english && <p className="mt-1 font-display text-[20px] leading-tight">{detail.lesson.title_english}</p>}
+          <p className="mt-2 text-[14px] font-semibold">{step.description}</p>
+        </div>
+        {activeIdx === 0 && <div className="mx-auto -mb-px w-[260px]"><PainterIllustration label="" /></div>}
+      </div>
+
+      {/* Step body */}
+      <div className="mt-4">
         {step.key === "listen"  && <ListenStep detail={detail} />}
         {step.key === "read"    && <ReadStep detail={detail} readerTextId={readerTextId} />}
         {step.key === "vocab"   && <VocabStep level={level} number={number} words={words} setWords={setWords} signedIn={signedIn} />}
@@ -141,27 +124,19 @@ export default function LessonStepper({ level, number, detail, initialProgress, 
         {step.key === "done"    && <DoneStep detail={detail} completed={completed} words={words} />}
       </div>
 
-      {/* Nav */}
-      <div className="flex items-center justify-between gap-2">
-        <button
-          onClick={() => goTo(activeIdx - 1)}
-          disabled={activeIdx === 0}
-          className="px-4 py-2 rounded-lg text-sm"
-          style={{ background: "transparent", border: "1px solid var(--border-subtle)", color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}
-        >
-          ← Previous
-        </button>
-        {activeIdx < STEPS.length - 1 && (
-          <button
-            onClick={advance}
-            className="px-5 py-2 rounded-lg text-sm"
-            style={{ background: "transparent", border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.06em" }}
-          >
-            {step.key === "done" ? "Finish" : "Continue →"}
-          </button>
+      {/* Previous / Continue */}
+      <div className="mt-6 flex items-center gap-3">
+        <Button tone="quiet" onClick={() => goTo(activeIdx - 1)} disabled={activeIdx === 0} aria-label="Previous step" className="!px-5">
+          <span className="rotate-180"><Arrow /></span>
+        </Button>
+        {!last && (
+          <Button onClick={advance} className="flex-1">Continue <Arrow /></Button>
+        )}
+        {last && (
+          <ButtonLink href="/" className="flex-1">Back to Learn <Arrow /></ButtonLink>
         )}
       </div>
-    </div>
+    </StudyShell>
   );
 }
 
@@ -226,7 +201,7 @@ function ListenStep({ detail }: { detail: LessonDetail }) {
 
   return (
     <div className="space-y-4">
-      <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
+      <p className="text-[15px] font-semibold text-ink-soft">
         Try to follow the dialogue by ear. The lines are masked until you reveal them.
       </p>
 
@@ -234,35 +209,14 @@ function ListenStep({ detail }: { detail: LessonDetail }) {
       <audio ref={audioRef} className="hidden" />
 
       {allPlayable.length > 0 && (
-        <div className="flex gap-2 flex-wrap">
-          <button
-            onClick={() => playSequence(allPlayable)}
-            disabled={playingLineId !== null}
-            className="px-3 py-2 rounded-lg text-xs"
-            style={{
-              background: "transparent",
-              border: "1.5px solid var(--accent-gold)",
-              color: "var(--accent-gold)",
-              fontFamily: "var(--font-raleway), Verdana, sans-serif",
-              letterSpacing: "0.05em",
-            }}
-          >
-            ▶ Play full dialogue
-          </button>
+        <div className="flex flex-wrap gap-2">
+          <Button tone="lime" onClick={() => playSequence(allPlayable)} disabled={playingLineId !== null}>
+            <PlayIcon /> Play full dialogue
+          </Button>
           {playingLineId !== null && (
-            <button
-              onClick={stop}
-              className="px-3 py-2 rounded-lg text-xs"
-              style={{
-                background: "transparent",
-                border: "1.5px solid var(--accent-rose)",
-                color: "var(--accent-rose)",
-                fontFamily: "var(--font-raleway), Verdana, sans-serif",
-                letterSpacing: "0.05em",
-              }}
-            >
-              ■ Stop
-            </button>
+            <Button tone="orange" onClick={stop}>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2" /></svg> Stop
+            </Button>
           )}
         </div>
       )}
@@ -279,17 +233,13 @@ function ListenStep({ detail }: { detail: LessonDetail }) {
         ))}
       </div>
 
-      <button
-        onClick={() => setRevealed((r) => !r)}
-        className="w-full py-2 rounded-lg text-sm"
-        style={{ background: "transparent", border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}
-      >
+      <Button tone="quiet" onClick={() => setRevealed((r) => !r)} className="w-full" aria-pressed={revealed}>
         {revealed ? "Hide text" : "Reveal text"}
-      </button>
+      </Button>
 
       {allPlayable.length === 0 && (
-        <p className="text-xs text-center" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-          No per-line audio yet — re-run <code style={{ color: "var(--accent-gold)" }}>npm run db:generate-audio</code> to populate it.
+        <p className="text-center text-[14px] font-semibold text-ink-soft">
+          No per-line audio yet — re-run <code className="text-lilac">npm run db:generate-audio</code> to populate it.
         </p>
       )}
     </div>
@@ -306,41 +256,33 @@ function DialogueListenCard({
 }) {
   const hasAudio = dialogue.lines.some((l) => l.audio_path);
   return (
-    <div className="rounded-xl p-3 space-y-2" style={{ background: "var(--bg-parchment)", border: "1px solid var(--border-subtle)" }}>
+    <div className="space-y-2 rounded-tile bg-surface p-4">
       <div className="flex items-center justify-between gap-2">
-        <div className="text-xs uppercase tracking-widest" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-          Situation {dialogue.position}{dialogue.title_hanzi ? ` · ${dialogue.title_hanzi}` : ""}
-        </div>
+        <p className="text-[14px] font-bold text-ink-soft">
+          Situation {dialogue.position}{dialogue.title_hanzi ? <> · <span lang="zh-CN" className="font-hanzi">{dialogue.title_hanzi}</span></> : ""}
+        </p>
         {hasAudio && (
-          <button
-            onClick={onPlaySituation}
-            className="text-xs px-2 py-0.5 rounded"
-            style={{ color: "var(--accent-gold)", border: "1px solid var(--accent-gold)", background: "transparent", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}
-          >
-            ▶
+          <button onClick={onPlaySituation} aria-label={`Play situation ${dialogue.position}`} className="flex h-11 w-11 items-center justify-center rounded-full bg-lilac text-on-color">
+            <PlayIcon />
           </button>
         )}
       </div>
       {dialogue.lines.map((l) => {
         const isPlaying = playingLineId === l.id;
         return (
-          <div
-            key={l.id}
-            className="flex items-center gap-3 rounded px-1 py-0.5"
-            style={isPlaying ? { background: "var(--seal-tint)" } : undefined}
-          >
+          <div key={l.id} className={`flex items-center gap-3 rounded-tile px-2 py-1 ${isPlaying ? "bg-line" : ""}`}>
             <SpeakerBadge speaker={l.speaker ?? ""} />
             {revealed ? (
-              <span className="font-hanzi text-lg" style={{ color: "var(--text-parchment)" }}>{l.simplified}</span>
+              <span lang="zh-CN" className="font-hanzi text-[19px] text-ink">{l.simplified}</span>
             ) : (
               // Wraps like the revealed text, so long lines don't widen the page on phones.
-              <span className="flex flex-wrap gap-1 min-w-0">
+              <span className="flex min-w-0 flex-wrap gap-1" aria-label="Hidden line">
                 {Array.from(l.simplified).map((_, i) => (
-                  <span key={i} className="inline-block rounded-sm" style={{ width: 16, height: 16, background: "var(--paper-edge)" }} />
+                  <span key={i} className="inline-block h-4 w-4 rounded-[4px] bg-line" />
                 ))}
               </span>
             )}
-            {l.audio_path && <AudioButton src={l.audio_path} size="sm" label="Play line" />}
+            {l.audio_path && <span className="ml-auto"><AudioButton src={l.audio_path} size="sm" label="Play line" /></span>}
           </div>
         );
       })}
@@ -356,36 +298,28 @@ function ReadStep({ detail, readerTextId }: { detail: LessonDetail; readerTextId
   }
   return (
     <div className="space-y-4">
-      <div className="flex items-center gap-4 text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-        <label className="inline-flex items-center gap-1.5 cursor-pointer">
-          <input type="checkbox" checked={showPinyin} onChange={(e) => setShowPinyin(e.target.checked)} />Pinyin
-        </label>
-        <label className="inline-flex items-center gap-1.5 cursor-pointer">
-          <input type="checkbox" checked={showEnglish} onChange={(e) => setShowEnglish(e.target.checked)} />English
-        </label>
+      <div className="flex flex-wrap items-center gap-2">
+        <Chip on={showPinyin} onChange={setShowPinyin}>Pinyin</Chip>
+        <Chip on={showEnglish} onChange={setShowEnglish}>English</Chip>
         {readerTextId && (
-          <Link href={`/reader/${readerTextId}`} className="ml-auto" style={{ color: "var(--accent-gold)" }}>
-            Open in Reader (tap-to-read) →
+          <Link href={`/reader/${readerTextId}`} className="ml-auto inline-flex min-h-[44px] items-center gap-1 text-[14px] font-bold text-lilac">
+            Open in Reader <Arrow size={16} />
           </Link>
         )}
       </div>
-      <div className="space-y-4">
+      <div className="space-y-3">
         {detail.dialogues.map((d) => (
-          <div key={d.id} className="rounded-xl p-4 space-y-2" style={{ background: "var(--bg-parchment)", border: "1px solid var(--border-subtle)" }}>
-            <div className="text-xs uppercase tracking-widest mb-2" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-              Situation {d.position}{d.title_hanzi ? ` · ${d.title_hanzi}` : ""}{d.title_english ? ` — ${d.title_english}` : ""}
-            </div>
+          <div key={d.id} className="space-y-2 rounded-tile bg-surface p-4">
+            <p className="mb-1 text-[14px] font-bold text-ink-soft">
+              Situation {d.position}{d.title_hanzi ? <> · <span lang="zh-CN" className="font-hanzi">{d.title_hanzi}</span></> : ""}{d.title_english ? ` — ${d.title_english}` : ""}
+            </p>
             {d.lines.map((l) => (
-              <div key={l.id} className="grid grid-cols-[auto_minmax(0,1fr)_auto] gap-3 items-start py-1">
+              <div key={l.id} className="grid grid-cols-[auto_minmax(0,1fr)_auto] items-start gap-3 py-1">
                 <SpeakerBadge speaker={l.speaker ?? ""} />
                 <div className="min-w-0">
-                  <div className="font-hanzi text-lg" style={{ color: "var(--text-parchment)" }}>{l.simplified}</div>
-                  {showPinyin && l.pinyin && (
-                    <div className="text-sm font-pinyin" style={{ color: "var(--ink-soft)" }}>{l.pinyin}</div>
-                  )}
-                  {showEnglish && l.english && (
-                    <div className="text-sm" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{l.english}</div>
-                  )}
+                  <p lang="zh-CN" className="font-hanzi text-[19px] text-ink">{l.simplified}</p>
+                  {showPinyin && l.pinyin && <p className="font-pinyin text-[15px] font-semibold text-lilac">{l.pinyin}</p>}
+                  {showEnglish && l.english && <p className="text-[15px] font-medium text-ink-soft">{l.english}</p>}
                 </div>
                 {l.audio_path && <AudioButton src={l.audio_path} size="sm" label="Play line" />}
               </div>
@@ -426,69 +360,34 @@ function VocabStep({
 
   return (
     <div className="space-y-4">
-      <div className="flex items-baseline justify-between gap-3 flex-wrap">
-        <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-          {words.length} word{words.length === 1 ? "" : "s"}{unseen > 0 ? ` · ${unseen} not yet in your deck` : ""}
-        </p>
-        <div className="flex items-center gap-2 flex-wrap">
-          <Link
-            href={`/flashcards?lesson=hsk${level}-${number}`}
-            className="px-3 py-1.5 rounded-lg text-xs"
-            style={{
-              background: "transparent",
-              border: "1.5px solid var(--accent-gold)",
-              color: "var(--accent-gold)",
-              fontFamily: "var(--font-raleway), Verdana, sans-serif",
-              letterSpacing: "0.05em",
-            }}
-          >
-            ▷ Practice as flashcards
-          </Link>
-          {signedIn && (
-            <button
-              onClick={addAll}
-              disabled={adding || unseen === 0}
-              className="px-3 py-1.5 rounded-lg text-xs"
-              style={{
-                background: "transparent",
-                border: "1.5px solid var(--accent-gold)",
-                color: "var(--accent-gold)",
-                fontFamily: "var(--font-raleway), Verdana, sans-serif",
-                letterSpacing: "0.05em",
-                filter: unseen === 0 ? "var(--dim-filter)" : undefined,
-              }}
-            >
-              {adding ? "Adding…" : unseen === 0 ? "All in deck" : `+ Add ${unseen} to deck`}
-            </button>
-          )}
-        </div>
+      <p className="text-[15px] font-semibold text-ink-soft">
+        {words.length} word{words.length === 1 ? "" : "s"}{unseen > 0 ? ` · ${unseen} not yet in your deck` : ""}
+      </p>
+      <div className="flex flex-wrap gap-2">
+        <ButtonLink href={`/flashcards?lesson=hsk${level}-${number}`} tone="quiet">Practice as flashcards</ButtonLink>
+        {signedIn && (
+          <Button tone="lime" onClick={addAll} disabled={adding || unseen === 0}>
+            {adding ? "Adding…" : unseen === 0 ? <><CheckIcon /> All in deck</> : `Add ${unseen} to deck`}
+          </Button>
+        )}
       </div>
 
       {added !== null && (
-        <p className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-          ✓ {added.toLocaleString()} card{added === 1 ? "" : "s"} added to your recognition deck.
-        </p>
+        <Notice kind="ok">{added.toLocaleString()} card{added === 1 ? "" : "s"} added to your recognition deck.</Notice>
       )}
 
-      <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+      <ul className="grid grid-cols-1 gap-2">
         {words.map((w) => (
-          <li key={w.word_id} className="rounded-lg px-3 py-2 flex items-start gap-3"
-              style={{ background: "var(--bg-parchment)", border: "1px solid var(--border-subtle)" }}>
-            <div className="flex-1 min-w-0">
-              <div className="flex items-baseline gap-2 flex-wrap">
-                <Link href={`/vocab/${encodeURIComponent(w.simplified)}`}
-                      target="_blank"
-                      rel="noopener"
-                      className="font-hanzi text-base"
-                      style={{ color: "var(--text-parchment)" }}>
+          <li key={w.word_id} className="flex items-center gap-3 rounded-tile bg-surface px-4 py-3">
+            <div className="min-w-0 flex-1">
+              <div className="flex flex-wrap items-baseline gap-2">
+                <Link href={`/vocab/${encodeURIComponent(w.simplified)}`} target="_blank" rel="noopener" lang="zh-CN" className="font-hanzi text-[22px] font-bold text-ink">
                   {w.simplified}
                 </Link>
-                <span className="font-pinyin text-sm" style={{ color: "var(--ink-soft)" }}>{w.pinyin}</span>
+                <span className="font-pinyin text-[16px] font-semibold text-lilac">{w.pinyin}</span>
                 <StateBadge state={w.state} />
               </div>
-              <div className="text-xs truncate" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-                {w.meanings?.slice(0, 2).join("; ")}
-              </div>
+              <p className="truncate text-[14px] font-medium text-ink-soft">{w.meanings?.slice(0, 2).join("; ")}</p>
             </div>
             {w.audio_path && <AudioButton src={w.audio_path} size="sm" label={`Play ${w.simplified}`} />}
           </li>
@@ -503,29 +402,27 @@ function GrammarStep({ detail }: { detail: LessonDetail }) {
     return <Empty message="No grammar points in this lesson." />;
   }
   return (
-    <div className="space-y-4">
+    <div className="space-y-3">
       {detail.grammar.map((g) => (
-        <div key={g.gpId} className="rounded-xl p-4" style={{ background: "var(--bg-parchment)", border: "1px solid var(--border-subtle)" }}>
-          <div className="flex items-baseline justify-between gap-3 flex-wrap mb-2">
+        <div key={g.gpId} className="rounded-tile bg-surface p-5">
+          <div className="mb-2 flex flex-wrap items-start justify-between gap-3">
             <div>
-              <div className="font-hanzi text-lg" style={{ color: "var(--text-parchment)" }}>{g.title_hanzi}</div>
-              <div className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{g.title_english}</div>
+              <p lang="zh-CN" className="font-hanzi text-[20px] font-bold text-ink">{g.title_hanzi}</p>
+              <p className="font-display text-[17px] text-ink-soft">{g.title_english}</p>
             </div>
-            <Link href={`/grammar/${encodeURIComponent(g.gpId)}`} className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-              Practice scramble →
+            <Link href={`/grammar/${encodeURIComponent(g.gpId)}`} className="inline-flex min-h-[44px] items-center gap-1 text-[14px] font-bold text-lilac">
+              Practice <Arrow size={16} />
             </Link>
           </div>
-          {g.pattern && (
-            <div className="text-sm font-pinyin mb-2" style={{ color: "var(--ink-soft)" }}>{g.pattern}</div>
-          )}
-          <p className="text-sm" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{g.point.explanation.english}</p>
+          {g.pattern && <p className="mb-2 rounded-full bg-paper px-4 py-2 font-pinyin text-[15px] font-semibold text-lime">{g.pattern}</p>}
+          <p className="text-[15px] font-medium text-ink-soft">{g.point.explanation.english}</p>
           {g.point.examples && g.point.examples.length > 0 && (
-            <ul className="mt-2 space-y-1 text-sm" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
+            <ul className="mt-3 space-y-2">
               {g.point.examples.slice(0, 3).map((ex, i) => (
                 <li key={i} className="flex flex-col">
-                  <span className="font-hanzi" style={{ color: "var(--text-parchment)" }}>{ex.hanzi}</span>
-                  <span className="text-xs font-pinyin" style={{ color: "var(--ink-soft)" }}>{ex.pinyin}</span>
-                  {ex.english && <span className="text-xs" style={{ color: "var(--ink-soft)" }}>{ex.english}</span>}
+                  <span lang="zh-CN" className="font-hanzi text-[18px] text-ink">{ex.hanzi}</span>
+                  <span className="font-pinyin text-[14px] font-semibold text-lilac">{ex.pinyin}</span>
+                  {ex.english && <span className="text-[14px] text-ink-soft">{ex.english}</span>}
                 </li>
               ))}
             </ul>
@@ -541,34 +438,28 @@ function DoneStep({ detail, completed, words }: { detail: LessonDetail; complete
   const done = STEPS.filter((s) => completed.has(s.key)).length;
   const inDeck = words.filter((w) => w.state !== "unseen").length;
   return (
-    <div className="space-y-5 text-center">
-      <div className="text-4xl py-3" style={{ color: "var(--accent-gold)" }}>✦</div>
-      <h3 className="text-xl" style={{ color: "var(--text-primary)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.08em" }}>
-        Lesson complete
-      </h3>
-      <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-        {done}/{total} steps · {inDeck}/{words.length} vocab in your deck
-      </p>
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+    <div className="space-y-4">
+      <div className="overflow-hidden rounded-card bg-lime p-6 text-on-color">
+        <p lang="zh-CN" className="font-hanzi text-[56px] font-bold leading-none">好!</p>
+        <p className="mt-2 font-display text-[26px] leading-tight">Lesson complete</p>
+        <p className="mt-2 text-[15px] font-semibold">{done} of {total} steps · {inDeck} of {words.length} words in your deck</p>
+      </div>
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
         {detail.prev && (
-          <Link href={`/course/${detail.prev.level}/lesson/${detail.prev.number}`}
-                className="block rounded-xl p-4 text-left"
-                style={{ background: "var(--bg-parchment)", border: "1px solid var(--border-subtle)" }}>
-            <div className="text-xs" style={{ color: "var(--text-muted)" }}>← Previous lesson</div>
-            <div className="font-hanzi" style={{ color: "var(--text-parchment)" }}>第{detail.prev.number}课 · {detail.prev.title}</div>
+          <Link href={`/course/${detail.prev.level}/lesson/${detail.prev.number}`} className="block rounded-tile bg-surface p-4">
+            <p className="text-[14px] font-bold text-ink-soft">Previous lesson</p>
+            <p lang="zh-CN" className="font-hanzi text-[18px] text-ink">第{detail.prev.number}课 · {detail.prev.title}</p>
           </Link>
         )}
         {detail.next && (
-          <Link href={`/course/${detail.next.level}/lesson/${detail.next.number}`}
-                className="block rounded-xl p-4 text-left"
-                style={{ background: "var(--bg-parchment)", border: "1px solid var(--accent-gold)" }}>
-            <div className="text-xs" style={{ color: "var(--accent-gold)" }}>Next lesson →</div>
-            <div className="font-hanzi" style={{ color: "var(--text-parchment)" }}>第{detail.next.number}课 · {detail.next.title}</div>
+          <Link href={`/course/${detail.next.level}/lesson/${detail.next.number}`} className="block rounded-tile bg-lilac p-4 text-on-color">
+            <p className="inline-flex items-center gap-1 text-[14px] font-bold">Next lesson <Arrow size={16} /></p>
+            <p lang="zh-CN" className="font-hanzi text-[18px]">第{detail.next.number}课 · {detail.next.title}</p>
           </Link>
         )}
       </div>
-      <Link href="/review" className="inline-block text-sm" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-        Go review your new cards →
+      <Link href="/review" className="inline-flex min-h-[44px] items-center gap-1 text-[15px] font-bold text-lilac">
+        Go review your new cards <Arrow size={16} />
       </Link>
     </div>
   );
@@ -576,43 +467,48 @@ function DoneStep({ detail, completed, words }: { detail: LessonDetail; complete
 
 // ─── Atoms ───────────────────────────────────────────────────────────────────
 
-function SpeakerBadge({ speaker }: { speaker: string }) {
-  const palette: Record<string, { bg: string; fg: string }> = {
-    A: { bg: "var(--seal-tint)",  fg: "var(--accent-gold)" },
-    B: { bg: "var(--wave-tint)", fg: "var(--wave-deep)" },
-    C: { bg: "var(--paper-2)",fg: "var(--ink-soft)" },
-  };
-  const colors = palette[speaker] ?? palette.A;
+function PlayIcon() {
+  return <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" /></svg>;
+}
+
+function Chip({ on, onChange, children }: { on: boolean; onChange: (v: boolean) => void; children: React.ReactNode }) {
   return (
-    <span
-      className="inline-flex shrink-0 items-center justify-center rounded-full text-xs font-bold"
-      style={{ background: colors.bg, color: colors.fg, width: 24, height: 24, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}
+    <button
+      role="switch"
+      aria-checked={on}
+      onClick={() => onChange(!on)}
+      className={`inline-flex min-h-[44px] items-center gap-2 rounded-full px-4 text-[14px] font-bold ${on ? "bg-ink text-on-color" : "bg-surface text-ink-soft"}`}
     >
+      {on && <CheckIcon size={14} />}{children}
+    </button>
+  );
+}
+
+function SpeakerBadge({ speaker }: { speaker: string }) {
+  const palette: Record<string, string> = {
+    A: "bg-lilac text-on-color",
+    B: "bg-orange text-on-color",
+    C: "bg-lime text-on-color",
+  };
+  return (
+    <span className={`inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-[13px] font-bold ${palette[speaker] ?? "bg-line text-ink"}`}>
       {speaker || "·"}
     </span>
   );
 }
 
 function StateBadge({ state }: { state: LessonWord["state"] }) {
-  const palette: Record<LessonWord["state"], { color: string; label: string }> = {
-    unseen:   { color: "var(--text-muted)",   label: "—" },
-    new:      { color: "var(--accent-gold)",  label: "new" },
-    learning: { color: "var(--wave)",         label: "learning" },
-    review:   { color: "var(--ink-soft)",     label: "known" },
-    mature:   { color: "var(--ink)",          label: "mastered" },
+  const palette: Record<LessonWord["state"], { cls: string; label: string }> = {
+    unseen:   { cls: "bg-paper text-ink-soft", label: "not in deck" },
+    new:      { cls: "bg-lilac text-on-color", label: "new" },
+    learning: { cls: "bg-orange text-on-color", label: "learning" },
+    review:   { cls: "bg-white text-on-color", label: "known" },
+    mature:   { cls: "bg-lime text-on-color", label: "mastered" },
   };
   const p = palette[state];
-  return (
-    <span className="badge-gold" style={{ background: "transparent", borderColor: p.color, color: p.color }}>
-      {p.label}
-    </span>
-  );
+  return <span className={`rounded-full px-2.5 py-0.5 text-[12px] font-bold ${p.cls}`}>{p.label}</span>;
 }
 
 function Empty({ message }: { message: string }) {
-  return (
-    <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
-      {message}
-    </p>
-  );
+  return <p className="rounded-tile bg-surface p-4 text-[15px] font-semibold text-ink-soft">{message}</p>;
 }

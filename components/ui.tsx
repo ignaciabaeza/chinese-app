@@ -69,27 +69,61 @@ export function StepProgress({ step, total, fill = "bg-lime" }: { step: number; 
  * navigation is shown on study screens. `onColor` = the screen has a
  * coloured background (review): dark close button and a white rail.
  */
-export function StudyTopBar({ closeHref, step, total, fill = "bg-lime", onColor = false, onClose }: {
-  closeHref?: string; step: number; total: number; fill?: string; onColor?: boolean; onClose?: () => void;
+export function StudyTopBar({ closeHref, step, total, fill = "bg-lime", onColor = false, onClose, title }: {
+  closeHref?: string; step?: number; total?: number; fill?: string; onColor?: boolean; onClose?: () => void;
+  /** Shown instead of the progress bar on screens before a session starts. */
+  title?: string;
 }) {
   const close = onColor ? "bg-paper text-ink" : "bg-ink text-on-color";
   const icon = (
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
   );
+  const hasProgress = step != null && total != null && total > 0;
   return (
-    <div className="flex items-center gap-3">
+    <div className="flex min-h-[60px] items-center gap-3">
       {onClose
         ? <button onClick={onClose} aria-label="Close" className={`flex h-11 w-11 flex-none items-center justify-center rounded-full ${close}`}>{icon}</button>
         : <Link href={closeHref ?? "/"} aria-label="Close" className={`flex h-11 w-11 flex-none items-center justify-center rounded-full ${close}`}>{icon}</Link>}
-      {onColor ? (
-        <div className="h-2.5 flex-1 rounded-full bg-white" role="img" aria-label={`${step} of ${total}`}>
-          <div className="h-2.5 rounded-full bg-paper" style={{ width: `${total > 0 ? Math.min(100, (step / total) * 100) : 0}%` }} />
-        </div>
+      {hasProgress ? (
+        <>
+          {onColor ? (
+            <div className="h-2.5 flex-1 rounded-full bg-white" role="img" aria-label={`${step} of ${total}`}>
+              <div className="h-2.5 rounded-full bg-paper" style={{ width: `${Math.min(100, (step / total) * 100)}%` }} />
+            </div>
+          ) : (
+            <StepProgress step={step} total={total} fill={fill} />
+          )}
+          <span className={`flex-none text-[15px] font-bold ${onColor ? "text-on-color" : "text-ink"}`}>{step}/{total}</span>
+        </>
       ) : (
-        <StepProgress step={step} total={total} fill={fill} />
+        title && <span className={`text-[17px] font-bold ${onColor ? "text-on-color" : "text-ink"}`}>{title}</span>
       )}
-      <span className={`flex-none text-[15px] font-bold ${onColor ? "text-on-color" : "text-ink"}`}>{step}/{total}</span>
     </div>
+  );
+}
+
+const SHELL_BG = {
+  paper: "bg-paper",
+  lilac: "bg-lilac",
+  lime: "bg-lime",
+  orange: "bg-orange",
+} as const;
+
+/**
+ * Frame of a study screen (lesson, review, drills): the whole page takes the
+ * screen's colour and the content is a centred column, 560 px (680 for review).
+ * The navigation is hidden on these routes (Navigation / isStudyRoute).
+ */
+export function StudyShell({ bg = "paper", width = 560, children }: {
+  bg?: keyof typeof SHELL_BG; width?: number; children: ReactNode;
+}) {
+  return (
+    <>
+      <div aria-hidden="true" className={`fixed inset-0 -z-10 ${SHELL_BG[bg]}`} />
+      <div className={`mx-auto -mt-3 w-full sm:-mt-5 ${bg === "paper" ? "" : "text-on-color"}`} style={{ maxWidth: width }}>
+        {children}
+      </div>
+    </>
   );
 }
 
