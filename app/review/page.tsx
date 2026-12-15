@@ -10,12 +10,12 @@ import KnowButtons from "@/components/KnowButtons";
 import DeckPicker from "@/components/DeckPicker";
 import BoxStrip from "@/components/BoxStrip";
 import BoxMoveNote from "@/components/BoxMoveNote";
-import { boxName } from "@/lib/leitner-rules";
+import { boxName, STUDY_LEVELS, type StudyLevel } from "@/lib/leitner-rules";
 import { useBackFace } from "@/lib/use-back-face";
 import { submitGrade, type GradeOutcome } from "@/lib/review-client";
 
 type Mode = "recognition" | "listening";
-type Level = "all" | 1 | 2 | 3 | 4;
+type Level = "all" | StudyLevel;
 
 interface ReviewCard {
   id: number;
@@ -338,7 +338,7 @@ function Setup({
 
       {seeded > 0 && (
         <div className="rounded-xl p-4 text-sm" style={{ background: "rgba(201,168,76,0.08)", border: "1px solid rgba(201,168,76,0.4)", color: "var(--text-primary)", fontFamily: "Spectral, serif" }}>
-          ✦ Seeded {seeded.toLocaleString()} new card{seeded === 1 ? "" : "s"} for HSK 1–4 words.
+          ✦ Seeded {seeded.toLocaleString()} new card{seeded === 1 ? "" : "s"} for HSK 1–5 words.
         </div>
       )}
 
@@ -380,13 +380,10 @@ function Setup({
 function LevelTabs({ level, onChange }: { level: Level; onChange: (l: Level) => void }) {
   const items: { key: Level; label: string }[] = [
     { key: "all", label: "All" },
-    { key: 1,     label: "HSK 1" },
-    { key: 2,     label: "HSK 2" },
-    { key: 3,     label: "HSK 3" },
-    { key: 4,     label: "HSK 4" },
+    ...STUDY_LEVELS.map((l) => ({ key: l, label: `HSK ${l}` })),
   ];
   return (
-    <div className="grid grid-cols-5 gap-1 p-1 rounded-xl" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
+    <div className="grid grid-cols-6 gap-1 p-1 rounded-xl" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
       {items.map(({ key, label }) => {
         const active = key === level;
         return (

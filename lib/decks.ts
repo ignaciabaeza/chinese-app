@@ -5,6 +5,7 @@
 import "server-only";
 import { pool } from "@/lib/db";
 import { attachExamples, type Flashcard } from "@/lib/flashcards";
+import { badgeLevelSql } from "@/lib/leitner";
 
 export const MAX_DECKS_PER_USER = 100;
 export const MAX_CARDS_PER_DECK = 1000;
@@ -99,7 +100,7 @@ export async function getDeck(userId: string, deckId: number): Promise<DeckDetai
     simplified: string | null; pinyin: string | null; meaning: string | null;
   }>(
     `SELECT c.id, c.word_id,
-            w.simplified AS w_simplified, w.pinyin AS w_pinyin, w.meanings AS w_meanings, w.hsk2_level,
+            w.simplified AS w_simplified, w.pinyin AS w_pinyin, w.meanings AS w_meanings, ${badgeLevelSql()} AS hsk2_level,
             c.simplified, c.pinyin, c.meaning
      FROM user_deck_cards c
      LEFT JOIN words w ON w.id = c.word_id
@@ -158,7 +159,7 @@ export async function addCard(userId: string, deckId: number, input: AddCardInpu
     let card: DeckCard;
     if ("wordId" in input) {
       const { rows: wordRows } = await client.query<WordSearchResult>(
-        "SELECT id, simplified, pinyin, meanings, hsk2_level FROM words WHERE id = $1",
+        `SELECT id, simplified, pinyin, meanings, ${badgeLevelSql("words")} AS hsk2_level FROM words WHERE id = $1`,
         [input.wordId],
       );
       const word = wordRows[0];
@@ -231,7 +232,7 @@ export async function getDeckFlashcards(userId: string, deckId: number): Promise
       id: number; simplified: string; pinyin: string;
       meanings: string[]; hsk2_level: number | null; audio_path: string | null;
     }>(
-      "SELECT id, simplified, pinyin, meanings, hsk2_level, audio_path FROM words WHERE id = ANY($1::int[])",
+      `SELECT id, simplified, pinyin, meanings, ${badgeLevelSql("words")} AS hsk2_level, audio_path FROM words WHERE id = ANY($1::int[])`,
       [wordIds],
     );
     for (const card of await attachExamples(rows)) wordCards.set(card.word_id!, card);

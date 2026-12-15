@@ -4,7 +4,7 @@
 
 import "server-only";
 import { pool } from "@/lib/db";
-import { STUDY_WORD_SQL, studyLevelSql } from "@/lib/leitner";
+import { STUDY_WORD_SQL, studyLevelSql, badgeLevelSql } from "@/lib/leitner";
 import type { StudyLevel } from "@/lib/leitner-rules";
 
 export interface FlashcardSentence {
@@ -56,7 +56,7 @@ export async function getLessonFlashcardDeck(book: string, lessonNumber: number)
     id: number; simplified: string; pinyin: string;
     meanings: string[]; hsk2_level: number | null; audio_path: string | null;
   }>(
-    `SELECT w.id, w.simplified, w.pinyin, w.meanings, w.hsk2_level, w.audio_path
+    `SELECT w.id, w.simplified, w.pinyin, w.meanings, ${badgeLevelSql()} AS hsk2_level, w.audio_path
      FROM lesson_words lw
      JOIN words w ON w.id = lw.word_id
      WHERE lw.lesson_id = $1
@@ -108,7 +108,7 @@ export async function getFlashcardDeck(level: DeckLevel, size: DeckSize): Promis
     id: number; simplified: string; pinyin: string;
     meanings: string[]; hsk2_level: number | null; audio_path: string | null;
   }>(
-    `SELECT w.id, w.simplified, w.pinyin, w.meanings, w.hsk2_level, w.audio_path
+    `SELECT w.id, w.simplified, w.pinyin, w.meanings, ${badgeLevelSql()} AS hsk2_level, w.audio_path
      FROM words w
      WHERE ${levelClause}
      ORDER BY random()

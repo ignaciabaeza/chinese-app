@@ -15,7 +15,7 @@ interface DeckSummary {
  * with the same Leitner boxes.
  */
 export default function DeckPicker({
-  value, onChange, hskLabel = "HSK 1–4 words",
+  value, onChange, hskLabel = "HSK 1–5 words",
 }: {
   value: number | null;
   onChange: (deckId: number | null) => void;

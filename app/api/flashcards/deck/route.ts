@@ -14,7 +14,7 @@ import {
  *
  *   ?deck=12[&size=10|20|all]  one of the signed-in user's own decks (shuffled; default all)
  *   ?lesson=hsk1-3           lesson-scoped deck (all of that lesson's vocab)
- *   ?level=1|2|3|4|all&size=...  general deck (default level=all, size=10)
+ *   ?level=1|2|3|4|5|all&size=...  general deck (default level=all, size=10)
  *
  * deck > lesson > general. Only ?deck= needs auth.
  */

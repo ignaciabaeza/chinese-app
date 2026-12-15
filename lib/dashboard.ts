@@ -5,6 +5,7 @@ import "server-only";
 import { pool } from "@/lib/db";
 import { getUserDay, type UserDay } from "@/lib/user-time";
 import { TOP_BOX, STUDY_LEVELS } from "@/lib/leitner-rules";
+import { wordLevelSql, badgeLevelSql } from "@/lib/leitner";
 
 export interface TypeStats {
   due_now: number;
@@ -36,12 +37,8 @@ export interface DashboardData {
   writing: TypeStats;
   streak: number;
   reviews_today: number;
-  coverage: {
-    hsk1: CoverageBlock;
-    hsk2: CoverageBlock;
-    hsk3: CoverageBlock;
-    hsk4: CoverageBlock;
-  };
+  /** Keyed by study level: hsk1 … hsk5. */
+  coverage: Record<`hsk${(typeof STUDY_LEVELS)[number]}`, CoverageBlock>;
   weakest: WeakestWord[];
 }
 
@@ -105,13 +102,13 @@ async function getStreak(userId: string, day: UserDay): Promise<number> {
 
 async function getCoverage(userId: string): Promise<DashboardData["coverage"]> {
   const { rows } = await pool.query<{
-    hsk2_level: number;
+    level: number;
     mature: number;
     studied: number;
     total: number;
   }>(
     `SELECT
-       w.hsk2_level,
+       ${wordLevelSql()} AS level,
        COUNT(*) FILTER (WHERE c.box = ${TOP_BOX})::int AS mature,
        COUNT(*) FILTER (WHERE c.box > 0)::int AS studied,
        COUNT(*)::int AS total
@@ -120,12 +117,12 @@ async function getCoverage(userId: string): Promise<DashboardData["coverage"]> {
        ON c.word_id = w.id
       AND c.user_id = $1
       AND c.card_type = 'recognition'
-     WHERE w.hsk2_level IN (${STUDY_LEVELS.join(", ")})
-     GROUP BY w.hsk2_level`,
+     WHERE ${wordLevelSql()} IN (${STUDY_LEVELS.join(", ")})
+     GROUP BY 1`,
     [userId],
   );
   const blank: CoverageBlock = { mature: 0, studied: 0, total: 0, pct: 0 };
-  const out = { hsk1: { ...blank }, hsk2: { ...blank }, hsk3: { ...blank }, hsk4: { ...blank } };
+  const out = Object.fromEntries(STUDY_LEVELS.map((l) => [`hsk${l}`, { ...blank }])) as DashboardData["coverage"];
   for (const r of rows) {
     const block: CoverageBlock = {
       mature: r.mature,
@@ -133,17 +130,14 @@ async function getCoverage(userId: string): Promise<DashboardData["coverage"]> {
       total: r.total,
       pct: r.total > 0 ? Math.round((r.mature / r.total) * 100) : 0,
     };
-    if (r.hsk2_level === 1) out.hsk1 = block;
-    else if (r.hsk2_level === 2) out.hsk2 = block;
-    else if (r.hsk2_level === 3) out.hsk3 = block;
-    else if (r.hsk2_level === 4) out.hsk4 = block;
+    out[`hsk${r.level}` as keyof DashboardData["coverage"]] = block;
   }
   return out;
 }
 
 async function getWeakest(userId: string, limit = 8): Promise<WeakestWord[]> {
   const { rows } = await pool.query<WeakestWord>(
-    `SELECT c.word_id, w.simplified, w.pinyin, w.hsk2_level, c.lapses, c.card_type
+    `SELECT c.word_id, w.simplified, w.pinyin, ${badgeLevelSql()} AS hsk2_level, c.lapses, c.card_type
      FROM cards c
      JOIN words w ON w.id = c.word_id
      WHERE c.user_id = $1 AND c.lapses > 0

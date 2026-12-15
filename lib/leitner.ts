@@ -5,21 +5,38 @@
 import "server-only";
 import { pool } from "@/lib/db";
 import { getUserDay } from "@/lib/user-time";
-import { nextBox, TOP_BOX, STUDY_LEVELS, type StudyLevel } from "@/lib/leitner-rules";
+import { nextBox, TOP_BOX, STUDY_LEVELS, HSK2_LIST_TOP, type StudyLevel } from "@/lib/leitner-rules";
+
+/**
+ * SQL: the study level of a `words` row (alias `a`) by its list — HSK 2.0
+ * level for 1–4, else its New HSK (2025) level; NULL when on neither list.
+ */
+export function wordLevelSql(a = "w"): string {
+  return `(CASE WHEN ${a}.hsk2_level BETWEEN 1 AND ${HSK2_LIST_TOP} THEN ${a}.hsk2_level
+    ELSE ${a}.hsk2025_level END)`;
+}
+
+/**
+ * SQL: the level to show on a word's "HSK N" badge — its study level, else
+ * its HSK 2.0 level (dictionary words beyond the study lists).
+ */
+export function badgeLevelSql(a = "w"): string {
+  return `COALESCE(${wordLevelSql(a)}, ${a}.hsk2_level)`;
+}
 
 /**
  * SQL condition on `words` alias `w`: the word is on the study list — an
- * HSK 1–4 word (HSK 2.0 level) or a word taught in a course lesson.
+ * HSK 1–5 list word (see STUDY_LEVELS) or a word taught in a course lesson.
  */
-export const STUDY_WORD_SQL = `(w.hsk2_level IN (${STUDY_LEVELS.join(", ")})
+export const STUDY_WORD_SQL = `(${wordLevelSql()} IN (${STUDY_LEVELS.join(", ")})
   OR w.id IN (SELECT word_id FROM lesson_words))`;
 
 /**
  * SQL condition on `words` alias `w` for one level whose number is parameter
- * `$n`: the level's HSK 2.0 list plus the words of that level's lessons.
+ * `$n`: the level's word list plus the words of that level's lessons.
  */
 export function studyLevelSql(n: number): string {
-  return `(w.hsk2_level = $${n}::int
+  return `(${wordLevelSql()} = $${n}::int
     OR w.id IN (SELECT lw.word_id FROM lesson_words lw
                 JOIN lessons l ON l.id = lw.lesson_id
                 WHERE l.book = 'hsk' || $${n}::int))`;
@@ -62,7 +79,7 @@ export interface Scope {
 
 /**
  * Create the cards of one type for every study-list word (STUDY_WORD_SQL:
- * HSK 1–4 + course lesson words) and every word in the user's decks. Idempotent (ON CONFLICT), so it runs on every queue fetch and
+ * HSK 1–5 + course lesson words) and every word in the user's decks. Idempotent (ON CONFLICT), so it runs on every queue fetch and
  * picks up new words, new audio and new deck entries. Listening cards need
  * audio, so custom deck words get none; writing cards need a Chinese character.
  */
@@ -164,7 +181,7 @@ export async function getDueQueue(userId: string, opts: QueueOptions): Promise<R
               w.traditional,
               COALESCE(w.pinyin, dc.pinyin, '') AS pinyin,
               COALESCE(w.meanings, jsonb_build_array(dc.meaning)) AS meanings,
-              w.hsk2_level, w.hsk3_level, w.audio_path, w.frequency_rank
+              ${badgeLevelSql()} AS hsk2_level, w.hsk3_level, w.audio_path, w.frequency_rank
        ${SCOPED_CARDS}
      ),
      due_now AS (

@@ -98,7 +98,7 @@ chinese_app/
 │   ├── course/                   # Course tab: levels → lessons → guided LessonStepper
 │   ├── workbook/                 # HSK 2 workbook quiz (components/HSK2Quiz.jsx + data/quizData.js)
 │   ├── practice/page.tsx         # Practice tab hub
-│   ├── review/                   # Leitner review (recognition + listening cards)
+│   ├── review/                   # Leitner review (recognition + listening cards), HSK 1–5 level tabs
 │   ├── writing/                  # Leitner stroke-order cards (HanziWriter)
 │   ├── listening/                # Dictation + tone drills
 │   ├── shadowing/                # Listen / record / compare
@@ -119,7 +119,7 @@ chinese_app/
 │   ├── rate-limit.ts             # In-memory auth rate limiter
 │   ├── content.ts / types.ts     # JSON lesson content lookups + content types
 │   └── auth.ts / db.ts           # JWT + bcrypt helpers; pg pool
-└── scripts/                      # Data pipeline 01–05, migrations/, deploy.sh, auto-deploy.sh,
+└── scripts/                      # Data pipeline 01–06, migrations/, deploy.sh, auto-deploy.sh,
                                   # backup.sh, harden.sh, setup.sh
 ```
 
@@ -177,8 +177,9 @@ interface Lesson {
 - **Still textbook-derived:** the `/workbook` page (`data/quizData.js` questions + `public/hsk2/images/` illustrations from the HSK 2 workbook).
 - HSK 3: lessons 1–5 authored (original, same cast); 6–20 are stubs. Official per-lesson list `scripts/content/hsk3-vocab.json` (transcribed from the textbook glossary, cross-checked against the 300-word HSK 3 list; the book's 13 starred extra words are `optional`, textbook character names are left out). HSK 3 lessons also have a `saying` (俗语) shown in the Practice step. From lesson 11 the book's 4th situation is a short prose text.
 - HSK 4: lessons 1–8 authored (original, same cast); 9–20 are stubs with the book's titles. Official per-lesson list `scripts/content/hsk4-vocab.json` (4上 glossary, lessons 1–10, 30 words each; textbook character names left out; grammar-point words not in the glossary — 并 L4, 再说 L5, 既 L7 — are `optional`). Each HSK 4 lesson has **5** situations: 4 dialogues + a short prose text (lines with speaker `""`). Culture note in L5. Proper nouns are listed once per lesson (first text that uses them).
-- HSK 5, HSK 6: not started.
-- **Study system covers HSK 1–4:** `STUDY_LEVELS` in `lib/leitner-rules.ts`. The study list is `STUDY_WORD_SQL` in `lib/leitner.ts` (HSK 2.0 level 1–4 **or** any course `lesson_words` word); a level filter (`studyLevelSql`) is that level's HSK 2.0 list plus its lessons' words. Used by Leitner seeding/queue, flashcards, the listening tone drill and dashboard coverage. Word audio (`04-generate-audio.py`) covers the same words.
+- HSK 5: **word list only, no course lessons** (no textbook). The list is the New HSK (2025 syllabus) level 5 list, 1600 entries / 1595 distinct words, transcribed from the user's PDF into `scripts/content/hsk5-list.json`. It goes into `words.hsk2025_level` (migration 013) via `npm run db:import-word-lists` (scripts/06), which also adds the ~30 list words missing from complete-hsk.json (点赞, 电商, 充值…) from CC-CEDICT with the list's reading. Existing rows keep their reading: polyphones read differently in the list (行 háng, 好 hào, 看 kān, 量 liàng…) still have one row with the earlier-level reading.
+- HSK 6: not started.
+- **Study system covers HSK 1–5:** `STUDY_LEVELS` in `lib/leitner-rules.ts`. A word's study level is `wordLevelSql()` in `lib/leitner.ts`: its HSK 2.0 level if 1–4 (`HSK2_LIST_TOP`), else its `hsk2025_level`. So a word on both lists counts once, at its HSK 2.0 level, and HSK 5 = the 2025 list minus the ~70 words already in HSK 2.0 1–4. The study list is `STUDY_WORD_SQL` (a study level **or** any course `lesson_words` word); a level filter (`studyLevelSql`) is that level's words plus its lessons' words. Used by Leitner seeding/queue, flashcards, the listening tone drill and dashboard coverage. "HSK N" badges on study pages come from `badgeLevelSql()` (study level, else HSK 2.0 level), selected **as `hsk2_level`** so client types didn't change. Word audio (`04-generate-audio.py`) covers the same words.
 
 **Content lookups** via `lib/content.ts`:
 - `getLessonsByLevel(level)` — full Lesson[] for a level
@@ -193,12 +194,12 @@ interface Lesson {
 
 ## Data Model (Postgres)
 
-Schema lives in `scripts/migrations/` (001 baseline → 012). Key tables:
+Schema lives in `scripts/migrations/` (001 baseline → 013). Key tables:
 
 | Table | Purpose |
 |---|---|
 | `users` | id (UUID text), email (lowercased, unique), password_hash, **timezone** (IANA, default `'UTC'`) |
-| `words` / `sentences` / `sentence_words` / `characters` | Open-data vocabulary, example sentences, stroke data |
+| `words` / `sentences` / `sentence_words` / `characters` | Open-data vocabulary, example sentences, stroke data. `hsk2_level` = HSK 2.0 list, `hsk3_level` = HSK 3.0 (2021) band, `hsk2025_level` = New HSK (2025) list, only level 5 imported |
 | `cards` | Leitner state per (user_id, word_id or deck_card_id, card_type): box (0–5), due, reps, lapses, last_review. `deck_card_id` = a custom word in a user deck |
 | `review_log` | One row per grade (card_id, rating 1–4, reviewed_at, elapsed_ms) — source for streaks and "reviewed today" |
 | `lessons` / `lesson_dialogues` / `dialogue_lines` / `lesson_words` | Course stepper content (imported from JSON) |
@@ -275,6 +276,8 @@ for m in scripts/migrations/*.sql; do psql $DATABASE_URL -f "$m"; done
 npm run db:tunnel
 npm run dev
 ```
+
+**HSK 5 word list:** after the deploy that applies migration 013, on the server run `npm run db:import-word-lists` (add `-- --dry-run` first to see what it adds and which readings differ), then `npm run db:generate-audio` for the new words' MP3s.
 
 **Deploys:** `scripts/deploy.sh` detects pending migrations under `scripts/migrations/`, takes a `pg_dump` backup to `/var/backups/chinese-app/`, briefly stops the app, applies them all in **one transaction** (`psql -1`), records each in `schema_migrations`, and restarts. deploy.sh builds into `.next-build` (via `NEXT_DIST_DIR`, read in `next.config.ts`) while the live app keeps serving `.next`, then swaps and health-checks; build/migration/health failures roll back to the previous commit. It also installs `/etc/cron.d/chinese-app-backup` (nightly `scripts/backup.sh`, optional S3 copy via `/etc/chinese-app-backup.env`). **Deploys are pull-based:** CI (`.github/workflows/deploy.yml`, job `check`) only runs `tsc --noEmit`; the server's `chinese-app-autodeploy.timer` runs `scripts/auto-deploy.sh` every 2 min, which deploys a new `origin/main` commit once its `check` run succeeded (a failed deploy is skipped until the next push). Logs: `journalctl -u chinese-app-autodeploy`. Server hardening (fail2ban, sshd, nginx) lives in idempotent `scripts/harden.sh`.
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-04-generate-audio.py — batch TTS for HSK 1-4 + course words and matched sentences.
+04-generate-audio.py — batch TTS for HSK 1-5 study words + course words and matched sentences.
 
 Connects to DATABASE_URL (read from .env or environment), pulls every
 HSK 1-4 or course-lesson word and every kept Tatoeba sentence (max_hsk_level <= 2) whose
@@ -192,7 +192,7 @@ async def main() -> None:
         label="words",
         select_sql=(
             "SELECT id, simplified FROM words "
-            "WHERE (hsk2_level IN (1, 2, 3, 4) OR hsk3_level IN (1, 2) "
+            "WHERE (hsk2_level IN (1, 2, 3, 4) OR hsk3_level IN (1, 2) OR hsk2025_level = 5 "
             "       OR id IN (SELECT word_id FROM lesson_words)) "
             "AND audio_path IS NULL ORDER BY id"
         ),

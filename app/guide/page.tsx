@@ -51,7 +51,7 @@ export default function GuidePage() {
           <Step n={6} title="Done">Your summary for the lesson.</Step>
         </ol>
         <Callout>
-          The HSK 1–4 words are already waiting as New words when you sign in. <b>Add to deck</b> is useful
+          The HSK 1–5 words are already waiting as New words when you sign in. <b>Add to deck</b> is useful
           for words from other levels or to make sure a lesson&apos;s words are included.
         </Callout>
       </Section>

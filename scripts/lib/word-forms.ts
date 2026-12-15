@@ -138,7 +138,8 @@ export function loadTaught(root: string): Map<string, Taught[]> {
  * (闺女 "guī ˙nu:"), and a tone mark that slid off a capital (欧洲 "Oū zhōu").
  */
 export function cleanSourcePinyin(p: string): string {
-  let out = p.normalize("NFC").replace(/u:/g, "ü").replace(/˙/g, "");
+  // A leftover neutral-tone digit: 没法儿 "méi fǎr5".
+  let out = p.normalize("NFC").replace(/u:/g, "ü").replace(/˙/g, "").replace(/(\p{L})5(?=\s|$)/gu, "$1");
   const m = /^([AEO])([āáǎàēéěèīíǐìōóǒòūúǔù])/.exec(out);
   if (m) {
     const marks = ["\u0304", "\u0301", "\u030C", "\u0300"];
@@ -147,6 +148,33 @@ export function cleanSourcePinyin(p: string): string {
     out = (m[1] + mark).normalize("NFC") + bare + out.slice(2);
   }
   return out;
+}
+
+const TONE_MARKS: Record<string, string[]> = {
+  a: ["ā", "á", "ǎ", "à"], e: ["ē", "é", "ě", "è"], i: ["ī", "í", "ǐ", "ì"],
+  o: ["ō", "ó", "ǒ", "ò"], u: ["ū", "ú", "ǔ", "ù"], ü: ["ǖ", "ǘ", "ǚ", "ǜ"],
+};
+
+/** "shang4 chuan2" → "shàng chuán"; "lu:4" → "lǜ"; tone 5 = no mark. */
+export function numericToMarks(numeric: string): string {
+  return numeric.split(/\s+/).map((syl) => {
+    const m = /^([a-zü:v]+)([1-5])$/i.exec(syl);
+    if (!m) return syl;
+    const s = m[1].replace(/u:|v/gi, "ü");
+    const tone = Number(m[2]);
+    if (tone === 5) return s;
+    const lower = s.toLowerCase();
+    let idx = lower.search(/[ae]/);
+    if (idx < 0) idx = lower.indexOf("ou");
+    if (idx < 0) {
+      for (let i = lower.length - 1; i >= 0; i--) if ("aeiouü".includes(lower[i])) { idx = i; break; }
+    }
+    if (idx < 0) return s;
+    const v = lower[idx];
+    let marked = TONE_MARKS[v][tone - 1];
+    if (s[idx] !== v) marked = marked.toUpperCase();
+    return s.slice(0, idx) + marked + s.slice(idx + 1);
+  }).join(" ");
 }
 
 /** CC-CEDICT lookup key: simplified + numbered pinyin, case kept (Bai2 ≠ bai2). */

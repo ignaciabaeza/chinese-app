@@ -51,10 +51,14 @@ export function knowledgeFromBox(box: number): KnowledgeState {
 
 /**
  * HSK levels the study pages (review, writing, listening, flashcards,
- * dashboard) cover. A level's words are its HSK 2.0 list (`words.hsk2_level`)
- * plus every word taught in that level's course lessons.
+ * dashboard) cover. Levels 1–4 are the HSK 2.0 lists (`words.hsk2_level`),
+ * level 5 is the New HSK (2025) list (`words.hsk2025_level`, imported by
+ * scripts/06-import-word-lists.ts); a word on both counts at its HSK 2.0
+ * level. Each level also gets every word taught in its course lessons.
  */
-export const STUDY_LEVELS = [1, 2, 3, 4] as const;
+export const STUDY_LEVELS = [1, 2, 3, 4, 5] as const;
+/** Highest level taken from the HSK 2.0 list; above it, the 2025 list. */
+export const HSK2_LIST_TOP = 4;
 export type StudyLevel = (typeof STUDY_LEVELS)[number];
 
 /** "3" → 3; anything that isn't a study level → null. */

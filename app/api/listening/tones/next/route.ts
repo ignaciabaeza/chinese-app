@@ -6,7 +6,7 @@ import { pickToneWord } from "@/lib/listening";
 /**
  * GET /api/listening/tones/next?exclude=42&deck=12
  * A word with audio plus four tone-pattern options (correct + 3 distractors,
- * shuffled): a multi-syllable HSK 1–4 word, or a word from one of the
+ * shuffled): a multi-syllable HSK 1–5 word, or a word from one of the
  * signed-in user's decks. Words whose listening card is due come first.
  */
 export async function GET(request: NextRequest) {

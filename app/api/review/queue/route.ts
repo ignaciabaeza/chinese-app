@@ -14,7 +14,7 @@ import {
  * GET /api/review/queue?type=recognition&limit=30&level=1&deck=12
  *
  * Up to `limit` cards to study now for one card type, optionally limited to an
- * HSK level (1–4) or to one of the user's decks (deck wins). Every call re-seeds
+ * HSK level (1–5) or to one of the user's decks (deck wins). Every call re-seeds
  * all card types idempotently, so new words, audio and deck entries get cards.
  */
 export async function GET(request: NextRequest) {

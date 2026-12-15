@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useAuth } from "@/components/AuthProvider";
 import BoxStrip from "@/components/BoxStrip";
 import { getLessonSummaries } from "@/lib/content";
+import { STUDY_LEVELS } from "@/lib/leitner-rules";
 import type { HSKLevel } from "@/lib/types";
 
 const LEVELS: HSKLevel[] = [1, 2, 3, 4];
@@ -33,7 +34,7 @@ interface DashboardData {
   writing: TypeStats;
   streak: number;
   reviews_today: number;
-  coverage: { hsk1: CoverageBlock; hsk2: CoverageBlock; hsk3: CoverageBlock; hsk4: CoverageBlock };
+  coverage: Record<string, CoverageBlock>;
   weakest: WeakestWord[];
 }
 
@@ -158,10 +159,9 @@ function SignedInStats({ data, fetching, totalDue }: { data: DashboardData; fetc
       {/* Coverage */}
       <Section title="Mastery">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <CoverageCard level={1} block={data.coverage.hsk1} />
-          <CoverageCard level={2} block={data.coverage.hsk2} />
-          <CoverageCard level={3} block={data.coverage.hsk3} />
-          <CoverageCard level={4} block={data.coverage.hsk4} />
+          {STUDY_LEVELS.map((l) => data.coverage[`hsk${l}`] && (
+            <CoverageCard key={l} level={l} block={data.coverage[`hsk${l}`]} />
+          ))}
         </div>
       </Section>
 

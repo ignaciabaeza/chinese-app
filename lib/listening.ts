@@ -69,7 +69,7 @@ export interface ToneDrill {
 
 /**
  * A word with audio for the tone drill, with its tone pattern + 3 distractors
- * shuffled and the index of the correct one. HSK mode: multi-syllable HSK 1–4
+ * shuffled and the index of the correct one. HSK mode: multi-syllable HSK 1–5
  * words (single characters are too easy to guess). Deck mode: any deck word
  * with audio. Signed in, words whose listening card is due come first, since
  * the answer grades that card. Deck ownership is the caller's job.
