@@ -5,6 +5,7 @@
 
 import Link from "next/link";
 import type { ButtonHTMLAttributes, CSSProperties, ReactNode } from "react";
+import { BackLink } from "@/components/BackLink";
 
 const TONES = {
   lilac: "bg-lilac text-on-color hover:bg-lilac-hover active:bg-lilac-deep",
@@ -65,7 +66,8 @@ export function StepProgress({ step, total, fill = "bg-lime" }: { step: number; 
 }
 
 /**
- * Top bar of a study screen: close (×), progress, and "n/total". No app
+ * Top bar of a study screen: close (×), progress, and "n/total". Close goes
+ * back to the previous page (closeHref when there is none). No app
  * navigation is shown on study screens. `onColor` = the screen has a
  * coloured background (review): dark close button and a white rail.
  */
@@ -83,7 +85,7 @@ export function StudyTopBar({ closeHref, step, total, fill = "bg-lime", onColor 
     <div className="flex min-h-[60px] items-center gap-3">
       {onClose
         ? <button onClick={onClose} aria-label="Close" className={`flex h-11 w-11 flex-none items-center justify-center rounded-full ${close}`}>{icon}</button>
-        : <Link href={closeHref ?? "/"} aria-label="Close" className={`flex h-11 w-11 flex-none items-center justify-center rounded-full ${close}`}>{icon}</Link>}
+        : <BackLink fallback={closeHref ?? "/"} aria-label="Close" className={`flex h-11 w-11 flex-none items-center justify-center rounded-full ${close}`}>{icon}</BackLink>}
       {hasProgress ? (
         <>
           {onColor ? (

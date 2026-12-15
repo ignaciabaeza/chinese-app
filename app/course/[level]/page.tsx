@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { getLessonSummaries } from "@/lib/content";
 import type { HSKLevel } from "@/lib/types";
 import { Arrow } from "@/components/ui";
+import { BackLink } from "@/components/BackLink";
 
 export default async function LevelPage({ params }: { params: Promise<{ level: string }> }) {
   const { level: levelParam } = await params;
@@ -18,9 +19,9 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
   return (
     <div className="mx-auto flex w-full flex-col gap-5 animate-fade-up md:gap-8">
       <div>
-        <Link href="/course" className="inline-flex min-h-[44px] items-center gap-2 text-[15px] font-bold text-ink-soft">
-          <span className="rotate-180"><Arrow size={16} /></span> All levels
-        </Link>
+        <BackLink fallback="/course" className="inline-flex min-h-[44px] items-center gap-2 text-[15px] font-bold text-ink-soft">
+          <span className="rotate-180"><Arrow size={16} /></span> Back
+        </BackLink>
         <h1 className="font-display text-[36px] leading-[1.1] md:text-[56px]">HSK {level}</h1>
         <p className="mt-1 text-[16px] text-ink-soft md:text-[18px]">{summaries.length} lessons</p>
       </div>

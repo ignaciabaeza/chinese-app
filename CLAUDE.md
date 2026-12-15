@@ -83,7 +83,7 @@ chinese_app/
 │   ├── reader/                   # Tap-to-read texts + paste importer
 │   ├── grammar/                  # Grammar points + sentence scramble
 │   └── api/                      # auth/*, review/*, dashboard, cards, lessons/*, flashcards, …
-├── components/                   # Navigation (4 tabs), AuthProvider, ui.tsx (Neón pieces), Illustrations, drills, …
+├── components/                   # Navigation (5 tabs), AuthProvider, ui.tsx (Neón pieces), Illustrations, drills, …
 ├── data/hsk{1,2,3,4}/            # Authored lesson JSON + registries
 ├── lib/
 │   ├── leitner.ts                # Leitner seeding, queue, grading (row-locked), stats
@@ -98,7 +98,7 @@ chinese_app/
                                   # backup.sh, harden.sh, setup.sh
 ```
 
-**Navigation** (`components/Navigation.tsx`) has four tabs — Learn (`/`, also lights for `/course`), Practice, Library, Me (`/me`: stats + account). Phones get a fixed 68 px bottom tab bar (active tab lime; the layout pads `main` for it), md+ shows the tabs in the top bar (active tab in a light pill). Study routes (`isStudyRoute()`: lessons, /review, /writing, /listening, /shadowing) show **no** navigation, only their own `StudyTopBar`; `/auth` shows the logo only. Each tool keeps its own URL; a tab's `match` prefixes decide when it's highlighted. New tools go into a hub page (`/practice` tiles in `components/PracticeTiles.tsx`, `/library`), not into the nav. Learn = level picker, streak + daily-goal ring, a "Continue" card for the first unfinished authored lesson (`GET /api/lessons/[level]/progress`), and the lessons as a path in units of 5.
+**Navigation** (`components/Navigation.tsx`) has five tabs — Learn (`/`), Lessons (`/course`, also lights for `/workbook`), Practice, Library, Me (`/me`: stats + account). Phones get a fixed 68 px bottom tab bar (active tab lime; the layout pads `main` for it), md+ shows the tabs in the top bar (active tab in a light pill). Study routes (`isStudyRoute()`: lessons, /review, /writing, /listening, /shadowing) show **no** navigation, only their own `StudyTopBar`; `/auth` shows the logo only. Each tool keeps its own URL; a tab's `match` prefixes decide when it's highlighted. New tools go into a hub page (`/practice` tiles in `components/PracticeTiles.tsx`, `/library`), not into the nav. Learn = level picker, streak + daily-goal ring, the Practice tiles (desktop), a "Continue" card for the first unfinished authored lesson (`GET /api/lessons/[level]/progress`) and a Lessons card linking to the selected level's list (`/course/N`) and to all levels (`/course`).
 
 **Source PDFs** (not in repo): `/Users/ignaciabaeza/Documents/chino/hsk{1,2,3,4}/HSK-N-Textbook.pdf` and `…Workbook.pdf`. HSK 4 ships as 4A and 4B.
 
@@ -303,5 +303,6 @@ The lesson page is a stepper: Listen → Read → Vocab → Grammar → **Practi
 - **JSON imports:** `tsconfig.json` has `resolveJsonModule: true`. Lesson JSON files are imported directly: `import lesson3 from "./lessons/3.json"`.
 - **Async route params:** in Next.js 16, route segment params are a Promise. `LessonPage` does `const { level, number } = await params;`.
 - **Stub lessons render cleanly:** lessons marked `stub: true` show a small "Outline" notice + the word-hint chips from the warm-up array. Do not render any other section for stub lessons.
+- **Back / close controls go back:** use `BackLink` (or `useGoBack`) from `components/BackLink.tsx` with a fallback route, never a fixed `Link`; `StudyTopBar`'s `closeHref` is that fallback. `NavHistoryTracker` (layout) keeps the tab's in-app page stack in sessionStorage. The lesson step is kept in `?step=` (history.replaceState) so coming back reopens it.
 - **Double-tap guards:** grading pages guard with a `useRef` flag, not state — two taps in the same tick both see stale state.
 - **No server components reading cookies directly** — auth is handled entirely in API routes + client context.

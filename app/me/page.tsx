@@ -21,7 +21,7 @@ export default function MePage() {
 
   async function signOut() {
     await logout();
-    router.push("/");
+    router.replace("/");
   }
 
   return (

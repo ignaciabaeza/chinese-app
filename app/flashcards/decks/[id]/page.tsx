@@ -8,7 +8,7 @@
  */
 
 import { useCallback, useEffect, useState } from "react";
-import Link from "next/link";
+import { BackLink } from "@/components/BackLink";
 import { useParams, useRouter } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
 import { CardsIllustration } from "@/components/Illustrations";
@@ -111,7 +111,7 @@ export default function DeckEditorPage() {
     if (!deck || !window.confirm(`Delete “${deck.name}” and its ${deck.cards.length} word${deck.cards.length === 1 ? "" : "s"}?`)) return;
     const res = await fetch(`/api/decks/${encodeURIComponent(id)}`, { method: "DELETE" }).catch(() => null);
     if (!res?.ok) { setError("Couldn't delete the deck — try again."); return; }
-    router.push("/flashcards");
+    router.replace("/flashcards");
   }
 
   if (loading) return null;
@@ -133,7 +133,7 @@ export default function DeckEditorPage() {
     return (
       <div className="mx-auto max-w-[680px] md:max-w-none space-y-4 animate-fade-up">
         <Notice kind="error">{loadError}</Notice>
-        <Link href="/flashcards" className={LINK}><span className="rotate-180"><Arrow size={16} /></span> Back to flashcards</Link>
+        <BackLink fallback="/flashcards" className={LINK}><span className="rotate-180"><Arrow size={16} /></span> Back</BackLink>
       </div>
     );
   }
@@ -207,7 +207,7 @@ function Header({ deck, onRename, onDelete }: {
 
   return (
     <div className="space-y-4">
-      <Link href="/flashcards" className={LINK}><span className="rotate-180"><Arrow size={16} /></span> Flashcards</Link>
+      <BackLink fallback="/flashcards" className={LINK}><span className="rotate-180"><Arrow size={16} /></span> Back</BackLink>
       {editing ? (
         <form onSubmit={save} className="flex flex-wrap gap-2">
           <input

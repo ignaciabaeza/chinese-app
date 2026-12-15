@@ -3,6 +3,8 @@ import "./globals.css";
 import Navigation from "@/components/Navigation";
 import AuthProvider from "@/components/AuthProvider";
 import { CJK_FONTS_HREF, fontVariables } from "@/lib/fonts";
+import { Suspense } from "react";
+import { NavHistoryTracker } from "@/components/BackLink";
 
 export const metadata: Metadata = {
   title: "汉语学习 · Chinese Learning",
@@ -30,6 +32,7 @@ export default function RootLayout({
       </head>
       <body className="min-h-screen">
         <AuthProvider>
+          <Suspense fallback={null}><NavHistoryTracker /></Suspense>
           <Navigation />
           <main className="w-full px-4 sm:px-6 pt-6 sm:pt-8 pb-28 md:pb-10">{children}</main>
         </AuthProvider>

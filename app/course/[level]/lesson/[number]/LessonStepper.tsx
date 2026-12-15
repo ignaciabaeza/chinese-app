@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import AudioButton from "@/components/AudioButton";
 import type { LessonDetail, LessonWord, StepKey, Dialogue, DialogueLine } from "@/lib/lessons";
@@ -30,7 +31,10 @@ interface Props {
 }
 
 export default function LessonStepper({ level, number, detail, initialProgress, signedIn, readerTextId, extras }: Props) {
-  const [activeIdx, setActiveIdx] = useState(0);
+  // The step lives in ?step= too, so coming back from a word or grammar page
+  // (browser back or a Back button) reopens the same step.
+  const searchParams = useSearchParams();
+  const [activeIdx, setActiveIdx] = useState(() => Math.max(0, STEPS.findIndex((s) => s.key === searchParams.get("step"))));
   const [completed, setCompleted] = useState<Set<StepKey>>(new Set(initialProgress));
   const [words, setWords] = useState<LessonWord[]>(detail.words);
   const [saveError, setSaveError] = useState(false);
@@ -68,6 +72,9 @@ export default function LessonStepper({ level, number, detail, initialProgress, 
   function goTo(idx: number) {
     if (idx < 0 || idx >= STEPS.length) return;
     setActiveIdx(idx);
+    const url = new URL(window.location.href);
+    if (idx === 0) url.searchParams.delete("step"); else url.searchParams.set("step", STEPS[idx].key);
+    window.history.replaceState(null, "", url);
   }
 
   function advance() {
@@ -393,7 +400,7 @@ function VocabStep({
           <li key={w.word_id} className="flex items-center gap-3 rounded-tile bg-surface px-4 py-3">
             <div className="min-w-0 flex-1">
               <div className="flex flex-wrap items-baseline gap-2">
-                <Link href={`/vocab/${encodeURIComponent(w.simplified)}`} target="_blank" rel="noopener" lang="zh-CN" className="font-hanzi text-[22px] font-bold text-ink">
+                <Link href={`/vocab/${encodeURIComponent(w.simplified)}`} lang="zh-CN" className="font-hanzi text-[22px] font-bold text-ink">
                   {w.simplified}
                 </Link>
                 {showPinyin && <span className="font-pinyin text-[16px] font-semibold text-lilac">{w.pinyin}</span>}

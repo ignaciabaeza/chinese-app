@@ -1,9 +1,9 @@
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getWordBySimplified, getSentencesForWord, getCharacters } from "@/lib/vocab";
 import HanziAnimation from "@/components/HanziAnimation";
 import AudioButton from "@/components/AudioButton";
 import { Arrow } from "@/components/ui";
+import { BackLink } from "@/components/BackLink";
 
 export const dynamic = "force-dynamic";
 
@@ -27,9 +27,9 @@ export default async function WordDetailPage({
   const chip = "rounded-full px-3 py-1 text-[13px] font-bold";
   return (
     <div className="mx-auto w-full space-y-8 animate-fade-up">
-      <Link href="/vocab" className="inline-flex min-h-[44px] items-center gap-2 text-[15px] font-bold text-ink-soft hover:text-ink">
-        <span className="rotate-180"><Arrow size={16} /></span> Dictionary
-      </Link>
+      <BackLink fallback="/vocab" className="inline-flex min-h-[44px] items-center gap-2 text-[15px] font-bold text-ink-soft hover:text-ink">
+        <span className="rotate-180"><Arrow size={16} /></span> Back
+      </BackLink>
 
       {/* hero */}
       <div className="rounded-card bg-lime p-6 text-on-color sm:p-8">

@@ -1,9 +1,9 @@
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getGrammarPoint, pickScrambleExample } from "@/lib/grammar";
 import { segmentTokens } from "@/lib/segment";
 import SentenceScramble from "@/components/SentenceScramble";
 import { Arrow } from "@/components/ui";
+import { BackLink } from "@/components/BackLink";
 
 export const dynamic = "force-dynamic";
 
@@ -26,9 +26,9 @@ export default async function GrammarDetailPage({
   return (
     <div className="mx-auto w-full space-y-8 animate-fade-up">
       <div>
-        <Link href="/grammar" className="inline-flex min-h-[44px] items-center gap-2 text-[15px] font-bold text-ink-soft hover:text-ink">
-          <span className="rotate-180"><Arrow size={16} /></span> Grammar
-        </Link>
+        <BackLink fallback="/grammar" className="inline-flex min-h-[44px] items-center gap-2 text-[15px] font-bold text-ink-soft hover:text-ink">
+          <span className="rotate-180"><Arrow size={16} /></span> Back
+        </BackLink>
         <div className="mt-2 rounded-card bg-lilac p-6 text-on-color sm:p-8">
           <div className="flex flex-wrap gap-2">
             <span className="rounded-full bg-paper px-3 py-1 text-[13px] font-bold text-ink">HSK {detail.level}</span>

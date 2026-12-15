@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
+import { canGoBack } from "@/components/BackLink";
 import { useAuth } from "@/components/AuthProvider";
 import { PainterIllustration } from "@/components/Illustrations";
 import { Arrow, Button, CrossIcon, Segmented } from "@/components/ui";
@@ -28,7 +29,8 @@ export default function AuthPage() {
     if (result.error) {
       setError(result.error);
     } else {
-      router.push("/");
+      // Back to the page that sent the user here (a lesson, review…), else Learn.
+      if (canGoBack()) router.back(); else router.replace("/");
       router.refresh();
     }
   }
