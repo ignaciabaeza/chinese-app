@@ -75,7 +75,7 @@ export default function PracticeStep({ extras }: { extras: LessonExtras | null }
                   <div className="flex gap-3 items-start">
                     <HanziAnimation char={c.hanzi} size={88} />
                     <div className="min-w-0">
-                      <div className="font-display text-2xl" style={{ color: INK }}>{c.hanzi}</div>
+                      <div className="font-hanzi text-2xl" style={{ color: INK }}>{c.hanzi}</div>
                       <div className="text-xs" style={{ color: SOFT }}>
                         <span className="font-pinyin" style={{ fontStyle: "italic" }}>{c.pinyin}</span> · {c.meaning}
                         {c.strokeCount ? ` · ${c.strokeCount} strokes` : ""}
@@ -93,7 +93,7 @@ export default function PracticeStep({ extras }: { extras: LessonExtras | null }
               <div className="space-y-2">
                 {characters.strokes.map((s, i) => (
                   <div key={i} className="flex items-baseline gap-3 flex-wrap">
-                    <span className="font-display text-2xl w-8 text-center" style={{ color: INK }}>{s.shape}</span>
+                    <span className="font-hanzi text-2xl w-8 text-center" style={{ color: INK }}>{s.shape}</span>
                     <span className="text-sm" style={{ color: INK }}>{s.name.hanzi}</span>
                     <span className="text-xs" style={{ color: SOFT }}>
                       <span className="font-pinyin" style={{ fontStyle: "italic" }}>{s.name.pinyin}</span> · {s.name.english}
@@ -110,11 +110,11 @@ export default function PracticeStep({ extras }: { extras: LessonExtras | null }
               <div className="space-y-2">
                 {characters.radicals.map((r, i) => (
                   <div key={i} className="flex items-baseline gap-3 flex-wrap">
-                    <span className="font-display text-2xl w-8 text-center" style={{ color: INK }}>{r.hanzi}</span>
+                    <span className="font-hanzi text-2xl w-8 text-center" style={{ color: INK }}>{r.hanzi}</span>
                     <span className="text-xs" style={{ color: SOFT }}>
                       <span className="font-pinyin" style={{ fontStyle: "italic" }}>{r.pinyin}</span> · {r.english}
                     </span>
-                    <span className="font-display text-sm" style={{ color: INK }}>{r.examples.join(" ")}</span>
+                    <span className="font-hanzi text-sm" style={{ color: INK }}>{r.examples.join(" ")}</span>
                   </div>
                 ))}
               </div>
@@ -139,7 +139,7 @@ export default function PracticeStep({ extras }: { extras: LessonExtras | null }
       {saying && (
         <Section title="Saying" hanzi="俗语">
           <Card>
-            <div className="font-display text-xl" style={{ color: INK }}>{saying.hanzi}</div>
+            <div className="font-hanzi text-xl" style={{ color: INK }}>{saying.hanzi}</div>
             <div className="font-pinyin text-base" style={{ color: SOFT }}>{saying.pinyin}</div>
             <div className="text-xs mt-1" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>“{saying.english}”</div>
             <p className="text-sm mt-2" style={{ color: SOFT, fontFamily: "Spectral, serif" }}>{saying.meaning}</p>
@@ -204,7 +204,7 @@ type Item = NonNullable<Exercise["items"]>[number];
 function PlainItem({ item, showPinyin }: { item: Item; showPinyin: boolean }) {
   return (
     <div className="flex flex-col">
-      {item.hanzi && <span className="font-display" style={{ color: INK }}>{item.hanzi}</span>}
+      {item.hanzi && <span className="font-hanzi" style={{ color: INK }}>{item.hanzi}</span>}
       {showPinyin && item.pinyin && <span className="text-xs font-pinyin" style={{ color: SOFT, fontStyle: "italic" }}>{item.pinyin}</span>}
       {item.english && <span className="text-xs" style={{ color: SOFT }}>{item.english}</span>}
     </div>
@@ -216,7 +216,7 @@ function FillBlank({ item, showPinyin }: { item: Item; showPinyin: boolean }) {
   const parts = (item.hanzi ?? "").split(/_{2,}/);
   return (
     <div className="flex flex-col">
-      <span className="font-display" style={{ color: INK }}>
+      <span className="font-hanzi" style={{ color: INK }}>
         {parts.map((p, i) => (
           <span key={i}>
             {p}
@@ -254,12 +254,12 @@ function MatchPair({ item, showPinyin }: { item: Item; showPinyin: boolean }) {
   if (a === null) return <PlainItem item={item} showPinyin={showPinyin} />;
   return (
     <button type="button" onClick={() => setRevealed((v) => !v)} className="w-full text-left flex flex-col" style={{ cursor: "pointer" }}>
-      <span className="font-display" style={{ color: INK }}>{q}</span>
+      <span className="font-hanzi" style={{ color: INK }}>{q}</span>
       {showPinyin && item.pinyin && <span className="text-xs font-pinyin" style={{ color: SOFT, fontStyle: "italic" }}>{qp}</span>}
       {qe && <span className="text-xs" style={{ color: SOFT }}>{qe}</span>}
       {revealed ? (
         <span className="mt-1 pl-3" style={{ borderLeft: "2px solid var(--accent-gold)" }}>
-          <span className="font-display block" style={{ color: "var(--accent-rose)" }}>{a}</span>
+          <span className="font-hanzi block" style={{ color: "var(--accent-rose)" }}>{a}</span>
           {showPinyin && ap && <span className="text-xs font-pinyin block" style={{ color: SOFT, fontStyle: "italic" }}>{ap}</span>}
           {ae && <span className="text-xs block" style={{ color: SOFT }}>{ae}</span>}
         </span>
@@ -277,7 +277,7 @@ function Section({ title, hanzi, action, children }: { title: string; hanzi: str
     <section className="space-y-3">
       <div className="flex items-baseline justify-between">
         <h3 className="text-base" style={{ color: "var(--text-primary)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.06em" }}>
-          <span className="font-display mr-2" style={{ color: "var(--accent-gold)" }}>{hanzi}</span>{title}
+          <span className="font-hanzi mr-2" style={{ color: "var(--accent-gold)" }}>{hanzi}</span>{title}
         </h3>
         {action}
       </div>
@@ -297,7 +297,7 @@ function Card({ children }: { children: React.ReactNode }) {
 function CardTitle({ hanzi, english }: { hanzi: string; english: string }) {
   return (
     <div className="mb-2">
-      <div className="font-display text-lg" style={{ color: INK }}>{hanzi}</div>
+      <div className="font-hanzi text-lg" style={{ color: INK }}>{hanzi}</div>
       <div className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>{english}</div>
     </div>
   );

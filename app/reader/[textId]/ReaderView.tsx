@@ -263,7 +263,7 @@ function WordPopover({
       {word && (
         <div className="space-y-2">
           <div className="flex items-center gap-2 flex-wrap">
-            <span className="font-display text-3xl" style={{ color: "var(--ink)" }}>{word.simplified}</span>
+            <span className="font-hanzi text-3xl" style={{ color: "var(--ink)" }}>{word.simplified}</span>
             <span className="font-pinyin text-lg" style={{ color: "#7A6855", fontStyle: "italic" }}>{word.pinyin}</span>
             {word.audio_path && (
               <AudioButton src={word.audio_path} size="sm" label={`Play ${word.simplified}`} />

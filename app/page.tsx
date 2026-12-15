@@ -168,7 +168,7 @@ function ContinueCard({ level, lesson, steps }: { level: HSKLevel; lesson: Lesso
       <div className="text-xs uppercase tracking-widest" style={{ color: "var(--ink-soft)", fontFamily: "Cormorant Garamond, serif" }}>
         HSK {level} · Lesson {lesson.number}{started ? ` · Step ${Math.min(done + 1, STEPS.length)} of ${STEPS.length}` : ""}
       </div>
-      <div className="font-display" style={{ fontSize: "2rem", lineHeight: 1.2, color: "var(--ink)", fontWeight: 700 }}>{lesson.title.hanzi}</div>
+      <div className="font-hanzi" style={{ fontSize: "2rem", lineHeight: 1.2, color: "var(--ink)", fontWeight: 700 }}>{lesson.title.hanzi}</div>
       <div className="text-sm" style={{ color: "var(--ink-soft)", fontFamily: "Spectral, serif", marginTop: 2 }}>{lesson.title.english}</div>
       <div className="h-1.5 rounded-full" style={{ background: "var(--paper-edge)" }}>
         <div className="h-1.5 rounded-full" style={{ width: `${(done / STEPS.length) * 100}%`, background: "var(--seal)" }} />
@@ -189,7 +189,7 @@ function LevelDone({ level, onNext }: { level: HSKLevel; onNext: (l: HSKLevel) =
   const next = COURSE_LEVELS.find((l) => l > level);
   return (
     <section className="rounded-3xl p-5 space-y-3 text-center" style={{ background: "var(--paper-3)", border: "1px solid var(--paper-edge)" }}>
-      <div className="font-display" style={{ fontSize: "1.6rem", color: "var(--ink)" }}>完成了！</div>
+      <div className="font-hanzi" style={{ fontSize: "1.6rem", color: "var(--ink)" }}>完成了！</div>
       <p className="text-sm" style={{ color: "var(--ink-soft)" }}>You&apos;ve finished every lesson written so far for HSK {level}.</p>
       {next && (
         <button onClick={() => onNext(next)} className="w-full rounded-2xl" style={{ minHeight: 52, background: "var(--seal)", color: "var(--paper-3)", fontFamily: "Cormorant Garamond, serif", fontWeight: 600, fontSize: "1.15rem", boxShadow: "0 5px 0 var(--seal-deep)" }}>
@@ -210,13 +210,13 @@ function PathNode({ level, lesson, state }: { level: HSKLevel; lesson: LessonSum
     : { background: "var(--paper-2)", color: "var(--ink-faint)", border: "2px dashed var(--paper-edge)" };
   return (
     <Link href={`/course/${level}/lesson/${lesson.number}`} className="inline-flex items-center gap-3 max-w-full" aria-label={`Lesson ${lesson.number}: ${lesson.title.english}${state === "done" ? " (done)" : state === "outline" ? " (outline only)" : ""}`}>
-      <span className="shrink-0 rounded-full flex items-center justify-center font-display" style={{ width: size, height: size, fontSize: big ? 24 : 18, fontWeight: 700, ...circle }}>
+      <span className="shrink-0 rounded-full flex items-center justify-center font-hanzi" style={{ width: size, height: size, fontSize: big ? 24 : 18, fontWeight: 700, ...circle }}>
         {state === "done"
           ? <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" aria-hidden="true"><path d="M5 12l5 5 9-10" /></svg>
           : NUMERALS[lesson.number] ?? lesson.number}
       </span>
       <span className="min-w-0">
-        <span className="block font-display truncate" style={{ fontSize: "1rem", color: state === "outline" ? "var(--ink-soft)" : "var(--ink)" }}>{lesson.title.hanzi}</span>
+        <span className="block font-hanzi truncate" style={{ fontSize: "1rem", color: state === "outline" ? "var(--ink-soft)" : "var(--ink)" }}>{lesson.title.hanzi}</span>
         <span className="block text-xs" style={{ color: state === "current" ? "var(--seal)" : "var(--ink-soft)", fontWeight: state === "current" ? 600 : 400 }}>
           {state === "current" ? "Up next" : state === "outline" ? `Lesson ${lesson.number} · outline` : `Lesson ${lesson.number}`}
         </span>

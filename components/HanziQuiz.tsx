@@ -68,7 +68,7 @@ export default function HanziQuiz({ char, size = 280, onComplete, resetKey = 0 }
         className="rounded-lg flex flex-col items-center justify-center gap-2 p-4"
         style={{ width: size, height: size, background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}
       >
-        <div className="font-display" style={{ fontSize: size * 0.4, color: "var(--text-muted)" }}>{char}</div>
+        <div className="font-hanzi" style={{ fontSize: size * 0.4, color: "var(--text-muted)" }}>{char}</div>
         <div className="text-xs text-center" style={{ color: "var(--text-muted)" }}>
           stroke data unavailable
         </div>

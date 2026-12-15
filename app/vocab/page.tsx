@@ -108,7 +108,7 @@ export default async function VocabPage({
               className="rounded-xl p-3 flex items-baseline gap-3 transition-all"
               style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}
             >
-              <span className="font-display text-2xl shrink-0" style={{ color: "var(--text-primary)", minWidth: "3rem" }}>
+              <span className="font-hanzi text-2xl shrink-0" style={{ color: "var(--text-primary)", minWidth: "3rem" }}>
                 {w.simplified}
               </span>
               <div className="flex-1 min-w-0">

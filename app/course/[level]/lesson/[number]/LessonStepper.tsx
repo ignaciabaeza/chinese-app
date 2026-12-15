@@ -331,7 +331,7 @@ function DialogueListenCard({
           >
             <SpeakerBadge speaker={l.speaker ?? ""} />
             {revealed ? (
-              <span className="font-display text-lg" style={{ color: "var(--text-parchment)" }}>{l.simplified}</span>
+              <span className="font-hanzi text-lg" style={{ color: "var(--text-parchment)" }}>{l.simplified}</span>
             ) : (
               // Wraps like the revealed text, so long lines don't widen the page on phones.
               <span className="flex flex-wrap gap-1 min-w-0">
@@ -379,7 +379,7 @@ function ReadStep({ detail, readerTextId }: { detail: LessonDetail; readerTextId
               <div key={l.id} className="grid grid-cols-[auto_minmax(0,1fr)_auto] gap-3 items-start py-1">
                 <SpeakerBadge speaker={l.speaker ?? ""} />
                 <div className="min-w-0">
-                  <div className="font-display text-lg" style={{ color: "var(--text-parchment)" }}>{l.simplified}</div>
+                  <div className="font-hanzi text-lg" style={{ color: "var(--text-parchment)" }}>{l.simplified}</div>
                   {showPinyin && l.pinyin && (
                     <div className="text-sm font-pinyin" style={{ color: "#7A6855", fontStyle: "italic" }}>{l.pinyin}</div>
                   )}
@@ -479,7 +479,7 @@ function VocabStep({
                 <Link href={`/vocab/${encodeURIComponent(w.simplified)}`}
                       target="_blank"
                       rel="noopener"
-                      className="font-display text-base"
+                      className="font-hanzi text-base"
                       style={{ color: "var(--text-parchment)" }}>
                   {w.simplified}
                 </Link>
@@ -508,7 +508,7 @@ function GrammarStep({ detail }: { detail: LessonDetail }) {
         <div key={g.gpId} className="rounded-xl p-4" style={{ background: "var(--bg-parchment)", border: "1px solid var(--border-subtle)" }}>
           <div className="flex items-baseline justify-between gap-3 flex-wrap mb-2">
             <div>
-              <div className="font-display text-lg" style={{ color: "var(--text-parchment)" }}>{g.title_hanzi}</div>
+              <div className="font-hanzi text-lg" style={{ color: "var(--text-parchment)" }}>{g.title_hanzi}</div>
               <div className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>{g.title_english}</div>
             </div>
             <Link href={`/grammar/${encodeURIComponent(g.gpId)}`} className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>
@@ -523,7 +523,7 @@ function GrammarStep({ detail }: { detail: LessonDetail }) {
             <ul className="mt-2 space-y-1 text-sm" style={{ fontFamily: "Spectral, serif" }}>
               {g.point.examples.slice(0, 3).map((ex, i) => (
                 <li key={i} className="flex flex-col">
-                  <span className="font-display" style={{ color: "var(--text-parchment)" }}>{ex.hanzi}</span>
+                  <span className="font-hanzi" style={{ color: "var(--text-parchment)" }}>{ex.hanzi}</span>
                   <span className="text-xs font-pinyin" style={{ color: "#7A6855", fontStyle: "italic" }}>{ex.pinyin}</span>
                   {ex.english && <span className="text-xs" style={{ color: "#7A6855" }}>{ex.english}</span>}
                 </li>
@@ -555,7 +555,7 @@ function DoneStep({ detail, completed, words }: { detail: LessonDetail; complete
                 className="block rounded-xl p-4 text-left"
                 style={{ background: "var(--bg-parchment)", border: "1px solid var(--border-subtle)" }}>
             <div className="text-xs" style={{ color: "var(--text-muted)" }}>← Previous lesson</div>
-            <div className="font-display" style={{ color: "var(--text-parchment)" }}>第{detail.prev.number}课 · {detail.prev.title}</div>
+            <div className="font-hanzi" style={{ color: "var(--text-parchment)" }}>第{detail.prev.number}课 · {detail.prev.title}</div>
           </Link>
         )}
         {detail.next && (
@@ -563,7 +563,7 @@ function DoneStep({ detail, completed, words }: { detail: LessonDetail; complete
                 className="block rounded-xl p-4 text-left"
                 style={{ background: "var(--bg-parchment)", border: "1px solid var(--accent-gold)" }}>
             <div className="text-xs" style={{ color: "var(--accent-gold)" }}>Next lesson →</div>
-            <div className="font-display" style={{ color: "var(--text-parchment)" }}>第{detail.next.number}课 · {detail.next.title}</div>
+            <div className="font-hanzi" style={{ color: "var(--text-parchment)" }}>第{detail.next.number}课 · {detail.next.title}</div>
           </Link>
         )}
       </div>

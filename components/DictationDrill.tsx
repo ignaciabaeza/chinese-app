@@ -179,7 +179,7 @@ function CharDiff({ expected, got }: { expected: string; got: string }) {
   const expChars = Array.from(expected);
   let gi = 0;
   return (
-    <div className="font-display text-xl flex flex-wrap" style={{ color: "var(--text-parchment)" }}>
+    <div className="font-hanzi text-xl flex flex-wrap" style={{ color: "var(--text-parchment)" }}>
       {expChars.map((ec, i) => {
         const isPunct = stripPunct(ec) === "";
         if (isPunct) {

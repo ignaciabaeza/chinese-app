@@ -171,7 +171,7 @@ function SignedInStats({ data, fetching, totalDue }: { data: DashboardData; fetc
                 style={{ borderColor: "var(--border-subtle)" }}
               >
                 <div className="flex items-baseline gap-3 min-w-0">
-                  <span className="font-display text-lg" style={{ color: "var(--text-primary)" }}>{w.simplified}</span>
+                  <span className="font-hanzi text-lg" style={{ color: "var(--text-primary)" }}>{w.simplified}</span>
                   <span className="font-pinyin text-sm truncate" style={{ color: "var(--text-muted)", fontStyle: "italic" }}>{w.pinyin}</span>
                 </div>
                 <div className="flex items-center gap-3 text-xs shrink-0">

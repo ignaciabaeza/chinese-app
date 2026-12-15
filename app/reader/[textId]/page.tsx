@@ -44,7 +44,7 @@ export default async function TextPage({
           ← Reader
         </Link>
         <h1
-          className="text-xl sm:text-2xl mt-2 mb-1 font-display"
+          className="text-xl sm:text-2xl mt-2 mb-1 font-hanzi"
           style={{ color: "var(--text-primary)" }}
         >
           {text.title}

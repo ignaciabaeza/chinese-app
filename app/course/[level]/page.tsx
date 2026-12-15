@@ -64,7 +64,7 @@ export default async function LevelPage({ params }: { params: Promise<{ level: s
                   </div>
                   <div className="flex-1 min-w-0">
                     <div className="flex items-baseline gap-2 flex-wrap">
-                      <span className="font-display text-lg" style={{ color: "var(--text-primary)" }}>
+                      <span className="font-hanzi text-lg" style={{ color: "var(--text-primary)" }}>
                         {s.title.hanzi}
                       </span>
                       <span className="text-xs font-pinyin" style={{ color: "var(--text-muted)", fontStyle: "italic" }}>

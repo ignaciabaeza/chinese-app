@@ -31,12 +31,12 @@ export default async function WordDetailPage({
 
       {/* hero */}
       <div className="space-y-2">
-        <div className="font-display" style={{ fontSize: "clamp(4rem, 12vw, 6.5rem)", lineHeight: 1, color: "var(--text-primary)" }}>
+        <div className="font-hanzi" style={{ fontSize: "clamp(4rem, 12vw, 6.5rem)", lineHeight: 1, color: "var(--text-primary)" }}>
           {word.simplified}
         </div>
         {word.traditional && word.traditional !== word.simplified && (
           <div className="text-sm" style={{ color: "var(--text-muted)" }}>
-            繁體 <span className="font-display text-lg" style={{ color: "var(--text-primary)" }}>{word.traditional}</span>
+            繁體 <span className="font-hanzi text-lg" style={{ color: "var(--text-primary)" }}>{word.traditional}</span>
           </div>
         )}
         <div className="flex items-center gap-3 flex-wrap">
@@ -111,13 +111,13 @@ export default async function WordDetailPage({
                     {info?.radical && (
                       <div>
                         <span style={{ color: "var(--accent-gold)" }}>radical:</span>{" "}
-                        <span className="font-display text-base" style={{ color: "var(--text-primary)" }}>{info.radical}</span>
+                        <span className="font-hanzi text-base" style={{ color: "var(--text-primary)" }}>{info.radical}</span>
                       </div>
                     )}
                     {info?.decomposition && info.decomposition !== "？" && (
                       <div>
                         <span style={{ color: "var(--accent-gold)" }}>decomp:</span>{" "}
-                        <span className="font-display" style={{ color: "var(--text-primary)" }}>{info.decomposition}</span>
+                        <span className="font-hanzi" style={{ color: "var(--text-primary)" }}>{info.decomposition}</span>
                       </div>
                     )}
                     {!info && (
@@ -152,7 +152,7 @@ export default async function WordDetailPage({
               >
                 <div className="flex items-start gap-3">
                   <div className="flex-1 min-w-0">
-                    <div className="font-display text-lg" style={{ color: "var(--text-primary)" }}>
+                    <div className="font-hanzi text-lg" style={{ color: "var(--text-primary)" }}>
                       {highlightTarget(s.simplified, word.simplified)}
                     </div>
                     {s.pinyin && (
@@ -185,7 +185,7 @@ export default async function WordDetailPage({
 function SectionHeader({ chinese, english }: { chinese: string; english: string }) {
   return (
     <div className="flex items-baseline gap-3 mb-3">
-      <span className="font-display text-xl" style={{ color: "var(--accent-gold)" }}>
+      <span className="font-hanzi text-xl" style={{ color: "var(--accent-gold)" }}>
         {chinese}
       </span>
       <span className="text-sm tracking-widest uppercase" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>

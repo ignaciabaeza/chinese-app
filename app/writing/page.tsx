@@ -401,7 +401,7 @@ function GradeButtons({
   return (
     <div className="rounded-2xl p-5 space-y-4" style={{ background: "var(--bg-parchment)", border: "1px solid var(--accent-gold)" }}>
       <div className="text-center space-y-1">
-        <div className="font-display" style={{ fontSize: "3rem", color: "var(--text-parchment)", lineHeight: 1 }}>{word}</div>
+        <div className="font-hanzi" style={{ fontSize: "3rem", color: "var(--text-parchment)", lineHeight: 1 }}>{word}</div>
         <div className="text-sm" style={{ color: "#7A6855", fontFamily: "Spectral, serif" }}>
           {mistakes === 0 ? "Perfect — no mistakes" : `${mistakes} mistake${mistakes === 1 ? "" : "s"} across ${totalChars} character${totalChars === 1 ? "" : "s"}`}
         </div>

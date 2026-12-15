@@ -63,7 +63,7 @@ export default async function LessonPage({
       <Link href={`/course/${lvl}`} className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
         ← HSK {lvl}
       </Link>
-      <h1 className="text-2xl sm:text-3xl mt-2 font-display" style={{ color: "var(--text-primary)" }}>
+      <h1 className="text-2xl sm:text-3xl mt-2 font-hanzi" style={{ color: "var(--text-primary)" }}>
         第{num}课 · {detail.lesson.title_hanzi}
       </h1>
       {detail.lesson.title_english && (

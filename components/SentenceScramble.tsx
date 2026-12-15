@@ -193,7 +193,7 @@ function Chip({ chip, onClick, variant }: { chip: { idx: number; t: string; p?: 
           {chip.p}
         </span>
       )}
-      <span className="font-display text-base leading-tight" style={{ fontFamily: "Noto Serif SC, serif" }}>
+      <span className="font-hanzi text-base leading-tight" style={{ fontFamily: "Noto Serif SC, serif" }}>
         {chip.t}
       </span>
     </button>

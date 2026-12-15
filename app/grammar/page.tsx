@@ -55,7 +55,7 @@ export default function GrammarPage() {
               return (
                 <div key={lessonNumber}>
                   <div className="text-xs mb-2" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.05em" }}>
-                    Lesson {lessonNumber} · <span className="font-display" style={{ color: "var(--text-primary)" }}>{slot.title}</span>
+                    Lesson {lessonNumber} · <span className="font-hanzi" style={{ color: "var(--text-primary)" }}>{slot.title}</span>
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     {slot.pts.map((p) => (
@@ -65,7 +65,7 @@ export default function GrammarPage() {
                         className="block rounded-xl p-4 transition-all"
                         style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}
                       >
-                        <div className="font-display text-lg mb-0.5" style={{ color: "var(--text-primary)" }}>
+                        <div className="font-hanzi text-lg mb-0.5" style={{ color: "var(--text-primary)" }}>
                           {p.title.hanzi}
                         </div>
                         <div className="text-xs mb-2" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>

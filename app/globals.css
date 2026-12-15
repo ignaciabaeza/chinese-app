@@ -1,167 +1,164 @@
 @import "tailwindcss";
 
 /* ════════════════════════════════════════════════════════════════
-   墨韵 / INK & CREAM  —  globals.css
-   Warm-paper ink-wash reskin of the HSK app.
-   Token + component-class names are kept identical to the original
-   so existing `var(--*)` and className usages restyle automatically.
+   霓虹 / NEÓN  —  globals.css
+   One dark mode. Lime = current lesson / correct / active tab / focus;
+   lilac (--seal) = main action, chosen, pinyin; orange (--wave) = due,
+   streak, wrong, record. Solid colours only: no gradients, transparency
+   or shadows. Text on lime, lilac, orange and white is always #222.
+   Legacy token names are kept and repointed so older inline styles
+   pick up the palette.
    ════════════════════════════════════════════════════════════════ */
 
-@theme {
-  /* Paper (was navy) */
-  --color-navy-dark: #E9E1CE;
-  --color-navy: #F3ECDA;
-  --color-floral: #4A788F;
-  --color-floral-light: #5E8AA0;
+:root {
+  color-scheme: dark;
 
-  /* Parchment */
-  --color-parchment: #F7F2E6;
-  --color-parchment-dark: #EFE6D0;
+  /* Surfaces and text */
+  --paper: #222222;         /* page background, illustration stroke */
+  --paper-2: #2e2e2e;       /* surface */
+  --paper-3: #2e2e2e;       /* cards */
+  --paper-edge: #4a4a4a;    /* borders, rails */
+  --ink: #ececec;           /* text, light surface */
+  --ink-soft: #b4b4b4;
+  --ink-faint: #9c9c9c;
+  --border-subtle: #4a4a4a;
 
   /* Accents */
-  --color-gold: #A23A4A;            /* primary accent → seal crimson */
-  --color-gold-dim: #EAD6CF;
-  --color-rose-antique: #4A788F;    /* secondary → seigaiha blue */
-  --color-crane: #F4EAD7;
-  --color-ink: #2A2620;
-  --color-muted: #8C8268;
+  --seal: #ab93e0;          /* lilac: main action */
+  --seal-deep: #8f78c4;     /* pressed */
+  --seal-line: #8f78c4;
+  --seal-soft: #3a3348;
+  --seal-tint: #3a3348;
+  --wave: #ec704b;          /* orange: due, streak, wrong */
+  --wave-deep: #d45a36;
+  --wave-line: #d45a36;
+  --wave-soft: #3b2821;
+  --wave-tint: #3b2821;
+  --lime: #dcf57a;          /* current lesson, correct, active tab */
+  --lime-deep: #c3de5c;
+  --lilac-hover: #c5b2f0;
+  --on-color: #222222;      /* text on lime, lilac, orange and white */
+  --white: #ffffff;         /* illustration skin, rail on colour */
 
-  /* Fonts */
-  --font-display: "Noto Serif SC", "STSong", "SimSun", serif;
-  --font-heading: "Cormorant Garamond", "Cinzel", serif;
-  --font-body: "Spectral", "Lora", Georgia, serif;
-  --font-pinyin: "Cormorant Garamond", serif;
-  --font-cally: "Ma Shan Zheng", "Noto Serif SC", cursive;
-}
+  --radius-tile: 24px;
+  --radius-card: 28px;
+  --radius-hero: 36px;
 
-/* ─── Design tokens ─── */
-:root {
-  /* new semantic palette */
-  --seal: #A23A4A;
-  --seal-deep: #7E2636;
-  --wave: #4A788F;
-  --wave-deep: #355A6E;
-  --paper: #E9E1CE;
-  --paper-2: #F3ECDA;
-  --paper-3: #F7F2E6;
-  --paper-edge: #DDD2B8;
-  --ink: #2A2620;
-  --ink-soft: #5A5142;
-  --ink-faint: #8C8268;
+  /* Disabled look (instead of opacity): solid grey. */
+  --dim-filter: grayscale(1) brightness(0.5);
 
-  /* Solid tints. The app uses no transparency: each lighter shade of an
-     accent is that accent mixed onto --paper-3, as a solid colour. */
-  --seal-tint: #F0E3DA;
-  --seal-soft: #EAD6CF;
-  --seal-line: #D19FA0;
-  --wave-tint: #E9E8DF;
-  --wave-soft: #DDE0D9;
-  --wave-line: #A9BBBF;
-  /* Dimmed / disabled look (instead of opacity): a lighter solid grey. */
-  --dim-filter: grayscale(1) contrast(0.55) brightness(1.2);
-
-  /* legacy aliases — keep names, point at new palette */
+  /* Legacy aliases */
   --bg-primary: var(--paper);
-  --bg-secondary: var(--paper-3);
-  --bg-parchment: var(--paper-3);
+  --bg-secondary: var(--paper-2);
+  --bg-parchment: var(--paper-2);
   --bg-parchment-dark: var(--paper-edge);
-  --accent-gold: var(--seal);                  /* primary accent */
-  --accent-rose: var(--wave);                  /* secondary accent */
-  --accent-crane-white: #F4EAD7;               /* cream — legible on the crimson seal/moon */
+  --accent-gold: var(--seal);
+  --accent-rose: var(--wave);
+  --accent-crane-white: var(--on-color);   /* text on a coloured fill */
   --floral-blue: var(--wave);
   --text-primary: var(--ink);
   --text-parchment: var(--ink);
   --text-muted: var(--ink-faint);
   --text-gold: var(--seal);
-  --border-subtle: #DBD5C8;
   --shadow-ink: var(--paper-edge);
 }
 
-/* ─── Base ─── */
-/* Bump the root font-size +3pt (≈ 4px) over the browser default so every
-   `rem`-based size in the app scales up uniformly. text-base goes from
-   12pt (16px) to 15pt (20px); spacing tied to rem grows proportionally. */
-html { font-size: 20px; }
+@theme inline {
+  --color-paper: var(--paper);
+  --color-surface: var(--paper-2);
+  --color-line: var(--paper-edge);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-faint: var(--ink-faint);
+  --color-lilac: var(--seal);
+  --color-lilac-deep: var(--seal-deep);
+  --color-lilac-hover: var(--lilac-hover);
+  --color-lilac-soft: var(--seal-soft);
+  --color-orange: var(--wave);
+  --color-orange-deep: var(--wave-deep);
+  --color-orange-soft: var(--wave-soft);
+  --color-lime: var(--lime);
+  --color-lime-deep: var(--lime-deep);
+  --color-on-color: var(--on-color);
+  --color-white: var(--white);
+  --radius-tile: 24px;
+  --radius-card: 28px;
+  --radius-hero: 36px;
+  --font-display: var(--font-orelega), Rockwell, serif;
+  --font-sans: var(--font-raleway), Verdana, sans-serif;
+  --font-pinyin: var(--font-montserrat), "Noto Sans", sans-serif;
+  --font-hanzi: var(--font-noto-serif-sc), "Songti SC", "STSong", serif;
+  --font-logo: var(--font-ma-shan-zheng), var(--font-noto-serif-sc), serif;
+  /* Legacy names */
+  --font-heading: var(--font-orelega), Rockwell, serif;
+  --font-body: var(--font-raleway), Verdana, sans-serif;
+  --font-cally: var(--font-ma-shan-zheng), serif;
+}
 
-/* Buttons are fully opaque; disabled ones turn a lighter solid grey. */
-button {
-  transition: transform 0.1s ease, box-shadow 0.15s ease, filter 0.15s ease;
+@layer base {
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    /* Noto Serif SC last: any hanzi without its own class still gets the
+       Simplified-Chinese glyphs (the document language is English). */
+    font-family: var(--font-raleway), Verdana, var(--font-noto-serif-sc), sans-serif;
+    font-weight: 500;
+    font-variant-numeric: lining-nums; /* Raleway ships old-style figures */
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+  :focus-visible {
+    outline: 3px solid var(--lime);
+    outline-offset: 3px;
+  }
+  ::placeholder {
+    color: var(--ink-faint);
+    opacity: 1;
+  }
+  [lang="zh-CN"] { font-family: var(--font-hanzi); }
+}
+
+/* ─── Buttons: colour transitions, solid disabled, press feedback ─── */
+button, a {
+  transition: background-color 150ms, color 150ms, border-color 150ms, transform 100ms;
+  -webkit-tap-highlight-color: transparent;
 }
 button:disabled {
   filter: var(--dim-filter);
   cursor: not-allowed;
 }
-
-/* Press feedback on every button (and button-styled links): a small sink
-   plus a gold wash over whatever background the button sets inline. iOS
-   only applies :active with a touchstart listener (components/Navigation). */
+/* Press: a small sink and a darker shade (iOS needs the touchstart
+   listener in components/Navigation for :active). */
 button:active:not(:disabled),
+a.rounded-full:active,
 a.rounded-xl:active,
-a.rounded-lg:active {
-  transform: scale(0.96);
-  box-shadow: inset 0 0 0 100vmax var(--seal-soft);
-}
-button, a.rounded-xl, a.rounded-lg {
-  -webkit-tap-highlight-color: transparent;
+a.rounded-2xl:active,
+a.rounded-card:active,
+a.rounded-tile:active {
+  transform: scale(0.97);
+  filter: brightness(0.9);
 }
 
-/* KnowButtons: the answer just given flashes filled in its colour. */
+/* KnowButtons: the answer just given pops. */
 @keyframes know-flash {
   0%   { transform: scale(0.94); }
   60%  { transform: scale(1.03); }
   100% { transform: scale(1); }
 }
-.know-flash {
-  animation: know-flash 0.35s ease-out;
-}
+.know-flash { animation: know-flash 0.35s ease-out; }
 
-body {
-  position: relative;
-  background-color: var(--paper);
-  color: var(--text-primary);
-  font-family: var(--font-body);
-  -webkit-font-smoothing: antialiased;
-  min-height: 100vh;
-}
+/* ─── Typography helpers ─── */
+.font-pinyin { font-family: var(--font-pinyin); font-weight: 600; font-style: normal; }
+.chinese-xl { font-size: clamp(4.5rem, 14vw, 7.5rem); line-height: 1;   font-family: var(--font-hanzi); font-weight: 700; }
+.chinese-lg { font-size: clamp(2.8rem, 8vw, 4.2rem);  line-height: 1.2; font-family: var(--font-hanzi); font-weight: 700; }
+.chinese-md { font-size: clamp(1.8rem, 5vw, 2.4rem);                    font-family: var(--font-hanzi); font-weight: 700; }
 
-/* keep all real content above the backdrop. Unlayered, so it beats Tailwind's
-   `fixed` / `sticky` utilities: skip those (they set their own z-index), or the
-   sticky nav scrolls away and the mobile menu drops into the page flow. */
-body > :not(.fixed, .sticky) { position: relative; z-index: 1; }
-
-/* ─── Seigaiha wave band (signature blue border) ─── */
-.seigaiha-band {
-  height: 18px;
-  width: 100%;
-  background-color: transparent;
-  background-image:
-    radial-gradient(circle at 50% 100%,
-      transparent 0 26%, var(--wave) 26% 30%, transparent 30% 45%,
-      var(--wave) 45% 49%, transparent 49% 67%, var(--wave) 67% 71%, transparent 71%),
-    radial-gradient(circle at 50% 100%,
-      transparent 0 26%, var(--wave) 26% 30%, transparent 30% 45%,
-      var(--wave) 45% 49%, transparent 49% 67%, var(--wave) 67% 71%, transparent 71%);
-  background-size: 28px 28px;
-  background-position: 0 0, 14px 14px;
-}
-.seigaiha-band.flip { transform: scaleY(-1); }
-
-/* ─── Typography ─── */
-.font-display { font-family: var(--font-display); }
-.font-heading { font-family: var(--font-heading); }
-.font-pinyin  { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; }
-.font-cally   { font-family: var(--font-cally); }
-
-/* ─── Chinese character sizes ─── */
-.chinese-xl { font-size: clamp(4.5rem, 14vw, 7.5rem); line-height: 1;   font-family: var(--font-display); }
-.chinese-lg { font-size: clamp(2.8rem, 8vw, 4.2rem);  line-height: 1.2; font-family: var(--font-display); }
-.chinese-md { font-size: clamp(1.8rem, 5vw, 2.4rem);                    font-family: var(--font-display); }
-
-/* ─── Seal "moon" (flashcard hero) — vermillion stamp disc ─── */
+/* ─── Flashcard hero (was a seal disc): lilac circle ─── */
 .moon-circle {
   width: clamp(240px, 55vw, 300px);
   height: clamp(240px, 55vw, 300px);
   background: var(--seal);
+  color: var(--on-color);
   border-radius: 50%;
   display: flex;
   flex-direction: column;
@@ -169,100 +166,93 @@ body > :not(.fixed, .sticky) { position: relative; z-index: 1; }
   justify-content: center;
   position: relative;
   padding: 1.5rem;
-  box-shadow: 0 8px 0 var(--seal-deep);
 }
 
-/* ─── Parchment panel / card backs ─── */
 .parchment-panel {
-  background: var(--paper-3);
+  background: var(--paper-2);
   color: var(--ink);
-  border: 1px solid var(--paper-edge);
-  border-radius: 1rem;
+  border-radius: var(--radius-card);
 }
 
-/* ─── Primary (seal) button — was .btn-gold ─── */
+/* ─── Primary button (was .btn-gold): lilac pill ─── */
 .btn-gold {
-  background: transparent;
-  border: 1.5px solid var(--seal);
-  color: var(--seal);
-  font-family: var(--font-heading);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  padding: 0.6em 2em;
-  transition: background 0.22s, color 0.22s, box-shadow 0.22s;
+  background: var(--seal);
+  border: none;
+  color: var(--on-color);
+  font-family: var(--font-raleway), sans-serif;
+  font-weight: 700;
+  padding: 0.75em 2em;
+  min-height: 44px;
+  border-radius: 999px;
   cursor: pointer;
 }
-.btn-gold:hover {
-  background: var(--seal);
-  color: #F4EAD7;
-  box-shadow: 0 4px 0 var(--seal-deep);
-}
+.btn-gold:hover { background: var(--lilac-hover); }
 
-/* ─── Card flip ─── */
+/* ─── Card flip (250 ms) ─── */
 .card-flip { perspective: 1200px; }
-.card-inner { transition: transform 0.6s cubic-bezier(0.4,0,0.2,1); transform-style: preserve-3d; }
+.card-inner { transition: transform 250ms ease-out; transform-style: preserve-3d; }
 .card-inner.flipped { transform: rotateY(180deg); }
 .card-front, .card-back { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
 .card-back { transform: rotateY(180deg); }
 
 /* ─── Animations ─── */
-@keyframes float-crane { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
-@keyframes drift-cloud { 0%,100% { transform: translateX(0) translateY(0); } 50% { transform: translateX(4px) translateY(-2px); } }
-@keyframes fade-up { from { transform: translateY(16px); } to { transform: translateY(0); } }
-@keyframes brush-fill { from { width: 0%; } to { width: var(--fill-pct); } }
+@keyframes fade-up { from { transform: translateY(12px); } to { transform: translateY(0); } }
 @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-.animate-float   { animation: float-crane 4s ease-in-out infinite; }
-.animate-drift   { animation: drift-cloud 6s ease-in-out infinite; }
-.animate-fade-up { animation: fade-up 0.5s ease-out both; }
+@keyframes pulse-bg { 0%,100% { background-color: var(--paper-2); } 50% { background-color: var(--paper-edge); } }
+.animate-fade-up { animation: fade-up 0.3s ease-out both; }
 .animate-spin    { animation: spin 1s linear infinite; }
+.skeleton        { animation: pulse-bg 1.4s ease-in-out infinite; background: var(--paper-2); border-radius: 999px; }
 
-/* ─── Hover glow ─── */
-.hover-glow:hover { box-shadow: 0 4px 0 var(--paper-edge); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
 
-/* ─── Input — parchment style ─── */
+/* ─── Text field (was .input-parchment): pill ─── */
 .input-parchment {
-  background: var(--paper-3);
+  background: var(--paper-2);
   color: var(--ink);
-  border: none;
-  border-bottom: 1.5px solid var(--seal);
-  border-radius: 0;
-  outline: none;
-  padding: 0.5rem 0.25rem;
-  font-family: var(--font-body);
-  transition: border-color 0.2s, box-shadow 0.2s;
-}
-.input-parchment::placeholder { color: var(--ink-faint); }
-.input-parchment:focus { border-bottom-color: var(--seal-deep); box-shadow: 0 2px 0 var(--seal-soft); }
-
-/* ─── Badge / tag — was .badge-gold ─── */
-.badge-gold {
-  background: var(--seal-tint);
-  border: 1px solid var(--seal-line);
-  color: var(--seal-deep);
-  font-family: var(--font-heading);
-  font-size: 0.65rem;
-  letter-spacing: 0.12em;
-  padding: 0.15em 0.7em;
+  border: 2px solid var(--paper-edge);
   border-radius: 999px;
-  text-transform: uppercase;
+  outline: none;
+  min-height: 48px;
+  padding: 0.5rem 1.25rem;
+  font-family: var(--font-raleway), sans-serif;
+  font-size: 16px;
+}
+textarea.input-parchment { border-radius: var(--radius-tile); }
+.input-parchment:focus { border-color: var(--seal); }
+.input-parchment[aria-invalid="true"] { border-color: var(--wave); }
+
+/* ─── Chip (was .badge-gold) ─── */
+.badge-gold {
+  background: var(--paper-edge);
+  color: var(--ink);
+  font-family: var(--font-raleway), sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  padding: 0.2em 0.75em;
+  border-radius: 999px;
 }
 
-/* ─── Ink-brush progress bar (now a blue ink wash) ─── */
+/* ─── Progress bar ─── */
 .progress-ink {
-  height: 5px;
+  height: 8px;
   background: var(--paper-edge);
-  border-radius: 3px;
+  border-radius: 999px;
   overflow: hidden;
 }
 .progress-ink-fill {
   height: 100%;
-  background: var(--wave);
-  border-radius: 3px;
-  transition: width 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+  background: var(--lime);
+  border-radius: 999px;
+  transition: width 0.5s ease-out;
 }
 
 /* ─── Scrollbar ─── */
-::-webkit-scrollbar { width: 6px; }
-::-webkit-scrollbar-track { background: var(--paper-2); }
-::-webkit-scrollbar-thumb { background: var(--paper-edge); border-radius: 3px; }
-::-webkit-scrollbar-thumb:hover { background: var(--seal); }
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--paper); }
+::-webkit-scrollbar-thumb { background: var(--paper-edge); border-radius: 999px; }

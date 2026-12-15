@@ -518,7 +518,7 @@ function CardView({
             style={{ background: "var(--bg-parchment)", border: "1px solid var(--accent-gold)" }}
           >
             <div className="flex items-baseline gap-2 mb-2 flex-wrap">
-              <span className="font-display text-2xl" style={{ color: "var(--text-parchment)" }}>{back.simplified}</span>
+              <span className="font-hanzi text-2xl" style={{ color: "var(--text-parchment)" }}>{back.simplified}</span>
               <span className="font-pinyin text-base" style={{ color: "#7A6855", fontStyle: "italic" }}>{back.pinyin}</span>
               {back.audio_path && (
                 <span onClick={(e) => e.stopPropagation()}>
@@ -545,7 +545,7 @@ function CardView({
                 </div>
                 <div className="flex items-start gap-2">
                   <div className="flex-1 min-w-0">
-                    <div className="font-display text-base" style={{ color: "var(--text-parchment)" }}>
+                    <div className="font-hanzi text-base" style={{ color: "var(--text-parchment)" }}>
                       {back.example.simplified}
                     </div>
                     {back.example.pinyin && (

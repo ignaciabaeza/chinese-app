@@ -29,7 +29,7 @@ export default async function GrammarDetailPage({
           ← Grammar
         </Link>
         <div className="mt-2 flex items-baseline gap-2 flex-wrap">
-          <h1 className="text-xl sm:text-2xl font-display" style={{ color: "var(--text-primary)" }}>
+          <h1 className="text-xl sm:text-2xl font-hanzi" style={{ color: "var(--text-primary)" }}>
             {point.title.hanzi}
           </h1>
           <span className="badge-gold">HSK {detail.level}</span>
@@ -61,7 +61,7 @@ export default async function GrammarDetailPage({
                 {point.patternTable.rows.map((row, ri) => (
                   <tr key={ri}>
                     {row.map((cell, ci) => (
-                      <td key={ci} className="px-3 py-2 border-b font-display" style={{ borderColor: "var(--border-subtle)", color: "var(--text-primary)" }}>
+                      <td key={ci} className="px-3 py-2 border-b font-hanzi" style={{ borderColor: "var(--border-subtle)", color: "var(--text-primary)" }}>
                         {cell}
                       </td>
                     ))}
@@ -93,7 +93,7 @@ export default async function GrammarDetailPage({
           <ul className="space-y-3">
             {point.examples.map((e, i) => (
               <li key={i} className="rounded-xl p-4 space-y-1" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
-                <div className="font-display text-lg" style={{ color: "var(--text-primary)" }}>{e.hanzi}</div>
+                <div className="font-hanzi text-lg" style={{ color: "var(--text-primary)" }}>{e.hanzi}</div>
                 <div className="text-sm font-pinyin" style={{ color: "var(--text-muted)", fontStyle: "italic" }}>{e.pinyin}</div>
                 {e.english && (
                   <div className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>{e.english}</div>
@@ -121,7 +121,7 @@ export default async function GrammarDetailPage({
 function SectionHeader({ chinese, english }: { chinese: string; english: string }) {
   return (
     <div className="flex items-baseline gap-3 mb-3">
-      <span className="font-display text-xl" style={{ color: "var(--accent-gold)" }}>{chinese}</span>
+      <span className="font-hanzi text-xl" style={{ color: "var(--accent-gold)" }}>{chinese}</span>
       <span className="text-sm tracking-widest uppercase" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>{english}</span>
       <div className="flex-1 h-px" style={{ background: "var(--border-subtle)" }} />
     </div>

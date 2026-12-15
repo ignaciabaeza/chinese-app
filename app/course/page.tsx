@@ -56,7 +56,7 @@ export default function CoursePage() {
         className="flex items-center gap-4 rounded-xl px-5 py-4 transition-all"
         style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}
       >
-        <span className="font-display text-3xl shrink-0" style={{ color: "var(--ink)" }}>练</span>
+        <span className="font-hanzi text-3xl shrink-0" style={{ color: "var(--ink)" }}>练</span>
         <div className="flex-1">
           <div className="font-semibold" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.04em" }}>
             HSK 2 Workbook

@@ -200,7 +200,7 @@ function Section({ id, n, hanzi, title, children }: {
   return (
     <section id={id} className="rounded-xl p-5 scroll-mt-24" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
       <div className="flex items-center gap-3 mb-3">
-        <span className="font-display text-3xl shrink-0" style={{ color: "var(--ink)" }}>{hanzi}</span>
+        <span className="font-hanzi text-3xl shrink-0" style={{ color: "var(--ink)" }}>{hanzi}</span>
         <h2 className="text-lg sm:text-xl" style={heading}>
           <span style={{ color: "var(--text-muted)" }}>{n}.</span> {title}
         </h2>
@@ -311,7 +311,7 @@ function Example() {
 function Tool({ href, hanzi, title, sub }: { href: string; hanzi: string; title: string; sub: string }) {
   return (
     <Link href={href} className="flex items-center gap-3 rounded-lg px-3 py-3" style={{ background: "var(--bg-primary)", border: "1px solid var(--border-subtle)" }}>
-      <span className="font-display text-2xl shrink-0 w-8 text-center" style={{ color: "var(--ink)" }}>{hanzi}</span>
+      <span className="font-hanzi text-2xl shrink-0 w-8 text-center" style={{ color: "var(--ink)" }}>{hanzi}</span>
       <div className="min-w-0">
         <div className="font-semibold" style={heading}>{title}</div>
         <div className="text-xs" style={muted}>{sub}</div>

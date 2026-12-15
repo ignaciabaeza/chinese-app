@@ -49,7 +49,7 @@ export default function HubPage({ title, subtitle, items, hero, footer }: {
           >
             <div className="flex items-start justify-between gap-2">
               <span
-                className="font-display flex items-center justify-center rounded-xl shrink-0"
+                className="font-hanzi flex items-center justify-center rounded-xl shrink-0"
                 style={{ width: 48, height: 48, fontSize: 28, background: item.highlight ? "var(--seal)" : "var(--paper-2)", color: item.highlight ? "var(--paper-3)" : "var(--ink)" }}
               >
                 {item.hanzi}

@@ -56,7 +56,7 @@ export default function HanziAnimation({ char, size = 140, showOutline = true }:
       <div
         ref={ref}
         id={id}
-        className="font-display rounded-lg flex items-center justify-center"
+        className="font-hanzi rounded-lg flex items-center justify-center"
         style={{
           width: size,
           height: size,

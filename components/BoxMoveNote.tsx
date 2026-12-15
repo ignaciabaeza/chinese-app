@@ -18,7 +18,7 @@ export default function BoxMoveNote({ word, outcome }: { word: string; outcome: 
   else text = `${boxName(from)} → ${boxName(to)}`;
   return (
     <p className="text-xs text-center" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
-      <span className="font-display" style={{ color: "var(--text-primary)" }}>{word}</span>
+      <span className="font-hanzi" style={{ color: "var(--text-primary)" }}>{word}</span>
       {" · "}
       <span style={{ color }}>{text}</span>
     </p>

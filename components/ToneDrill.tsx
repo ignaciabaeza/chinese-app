@@ -159,7 +159,7 @@ export default function ToneDrill({ deckId = null, level = "all" }: { deckId?: n
                 {picked === drill.answerIndex ? "✓ Correct" : "✗ Not quite"}
               </div>
               <div className="flex items-baseline gap-3 flex-wrap">
-                <span className="font-display text-2xl" style={{ color: "var(--text-parchment)" }}>{drill.simplified}</span>
+                <span className="font-hanzi text-2xl" style={{ color: "var(--text-parchment)" }}>{drill.simplified}</span>
                 <span className="font-pinyin text-base" style={{ color: "#7A6855", fontStyle: "italic" }}>{drill.pinyin}</span>
               </div>
               <div className="text-sm" style={{ color: "#7A6855", fontFamily: "Spectral, serif" }}>{drill.english}</div>

@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import Navigation from "@/components/Navigation";
 import AuthProvider from "@/components/AuthProvider";
+import { fontVariables } from "@/lib/fonts";
 
 export const metadata: Metadata = {
   title: "汉语学习 · Chinese Learning",
@@ -12,6 +13,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   maximumScale: 1,
+  themeColor: "#222222",
 };
 
 export default function RootLayout({
@@ -20,17 +22,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="zh">
-      <head>
-        {/* Ink & Cream type system: Noto Serif SC (hanzi), Ma Shan Zheng (calligraphy),
-            Cormorant Garamond (display/pinyin), Spectral (body).
-            Cinzel + Lora are kept loaded so any not-yet-migrated inline font strings
-            keep rendering during the find-replace (see INTEGRATION.md step 4). */}
-        <link
-          href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500;600;700&family=Ma+Shan+Zheng&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&family=Cinzel:wght@400;600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap"
-          rel="stylesheet"
-        />
-      </head>
+    <html lang="en" className={fontVariables}>
       <body className="min-h-screen">
         <AuthProvider>
           <Navigation />

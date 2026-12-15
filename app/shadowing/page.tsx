@@ -173,7 +173,7 @@ export default function ShadowingPage() {
             {sentence.level != null && (
               <div className="text-center"><span className="badge-gold">HSK {sentence.level}</span></div>
             )}
-            <div className="font-display text-5xl sm:text-6xl text-center" style={{ color: "var(--text-primary)", fontFamily: "Noto Serif SC, serif", lineHeight: 1.3 }}>
+            <div className="font-hanzi text-5xl sm:text-6xl text-center" style={{ color: "var(--text-primary)", fontFamily: "Noto Serif SC, serif", lineHeight: 1.3 }}>
               {sentence.simplified}
             </div>
             {showPinyin && (

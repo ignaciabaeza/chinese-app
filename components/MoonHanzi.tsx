@@ -18,7 +18,7 @@ export default function MoonHanzi({ text }: { text: string }) {
         whiteSpace: "nowrap",
         lineHeight: 1,
         color: "var(--accent-crane-white)",
-        fontFamily: "var(--font-display)",
+        fontFamily: "var(--font-hanzi)",
         fontWeight: 700,
         zIndex: 1,
       }}

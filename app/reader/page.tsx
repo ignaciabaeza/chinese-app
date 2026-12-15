@@ -84,7 +84,7 @@ export default async function ReaderListPage() {
 function SectionHeader({ chinese, english }: { chinese: string; english: string }) {
   return (
     <div className="flex items-baseline gap-3 mb-3">
-      <span className="font-display text-xl" style={{ color: "var(--accent-gold)" }}>{chinese}</span>
+      <span className="font-hanzi text-xl" style={{ color: "var(--accent-gold)" }}>{chinese}</span>
       <span className="text-sm tracking-widest uppercase" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>{english}</span>
       <div className="flex-1 h-px" style={{ background: "var(--border-subtle)" }} />
     </div>
@@ -100,7 +100,7 @@ function TextRow({ text }: { text: { id: number; title: string; preview: string;
         style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}
       >
         <div className="flex items-baseline justify-between gap-3">
-          <div className="font-display text-base flex-1 min-w-0" style={{ color: "var(--text-primary)" }}>
+          <div className="font-hanzi text-base flex-1 min-w-0" style={{ color: "var(--text-primary)" }}>
             {text.title}
           </div>
           {text.hsk_level && (

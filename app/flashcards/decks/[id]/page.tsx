@@ -167,7 +167,7 @@ export default function DeckEditorPage() {
           <ul className="rounded-xl divide-y" style={{ ...panel, borderColor: "var(--border-subtle)" }}>
             {deck.cards.map((c) => (
               <li key={c.id} className="flex items-center gap-3 px-3 py-2" style={{ borderColor: "var(--border-subtle)" }}>
-                <span className="font-display text-xl shrink-0" style={{ color: "var(--text-primary)" }}>{c.simplified}</span>
+                <span className="font-hanzi text-xl shrink-0" style={{ color: "var(--text-primary)" }}>{c.simplified}</span>
                 <div className="flex-1 min-w-0">
                   <div className="font-pinyin text-sm" style={{ color: "var(--text-muted)", fontStyle: "italic" }}>
                     {c.pinyin}{c.custom && <span className="badge-gold not-italic text-[10px] ml-2">custom</span>}
@@ -299,7 +299,7 @@ function WordSearch({ inDeck, onAdd }: { inDeck: Set<number>; onAdd: (wordId: nu
             const added = inDeck.has(w.id);
             return (
               <li key={w.id} className="flex items-center gap-3 px-3 py-2" style={{ borderColor: "var(--border-subtle)" }}>
-                <span className="font-display text-xl shrink-0" style={{ color: "var(--text-primary)" }}>{w.simplified}</span>
+                <span className="font-hanzi text-xl shrink-0" style={{ color: "var(--text-primary)" }}>{w.simplified}</span>
                 <div className="flex-1 min-w-0">
                   <div className="font-pinyin text-sm" style={{ color: "var(--text-muted)", fontStyle: "italic" }}>
                     {w.pinyin}{w.hsk2_level != null && <span className="not-italic text-[10px] ml-2" style={label}>HSK {w.hsk2_level}</span>}
@@ -461,7 +461,7 @@ function BulkPaste({ deckId, onAdded }: { deckId: string; onAdded: (cards: DeckC
         onChange={(e) => setText(e.target.value)}
         rows={6}
         placeholder={"你好\n谢谢, 再见\n奶茶\tnǎichá\tmilk tea"}
-        className="input-parchment w-full font-display"
+        className="input-parchment w-full font-hanzi"
       />
       {error && <p className="text-xs" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{error}</p>}
       {done && <p className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "Spectral, serif" }}>{done}</p>}
@@ -472,7 +472,7 @@ function BulkPaste({ deckId, onAdded }: { deckId: string; onAdded: (cards: DeckC
             const ok = it.status === "word" || it.status === "custom";
             return (
               <li key={i} className="flex items-center gap-3 px-3 py-1.5" style={{ borderColor: "var(--border-subtle)", filter: ok ? undefined : "var(--dim-filter)" }}>
-                <span className="font-display text-lg shrink-0" style={{ color: "var(--text-primary)" }}>{it.hanzi}</span>
+                <span className="font-hanzi text-lg shrink-0" style={{ color: "var(--text-primary)" }}>{it.hanzi}</span>
                 <div className="flex-1 min-w-0 text-xs truncate" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
                   {it.card && <span className="font-pinyin italic mr-2">{it.card.pinyin}</span>}
                   {it.card?.meanings.slice(0, 2).join("; ")}

@@ -70,7 +70,7 @@ export default function PasteImporter() {
         onChange={(e) => setBody(e.target.value)}
         placeholder="Paste Chinese text here…"
         rows={8}
-        className="w-full px-3 py-2 rounded-md text-sm font-display"
+        className="w-full px-3 py-2 rounded-md text-sm font-hanzi"
         style={{ background: "var(--bg-parchment)", border: "1px solid var(--border-subtle)", color: "var(--ink)", resize: "vertical" }}
       />
       {error && (
