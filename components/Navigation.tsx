@@ -26,10 +26,10 @@ const links: { href: string; label: string; icon: IconName; match: string[] }[] 
   { href: "/me",       label: "Me",       icon: "me",       match: ["/me", "/auth"] },
 ];
 
-/** Routes that are study screens: no app navigation. */
+/** Routes that are study screens: no app navigation. /review keeps the nav. */
 export function isStudyRoute(pathname: string): boolean {
   return /^\/course\/\d+\/lesson\//.test(pathname)
-    || ["/review", "/writing", "/listening", "/shadowing"].some((p) => pathname === p || pathname.startsWith(p + "/"));
+    || ["/writing", "/listening", "/shadowing"].some((p) => pathname === p || pathname.startsWith(p + "/"));
 }
 
 function isActive(pathname: string, match: string[]): boolean {
@@ -94,7 +94,7 @@ export default function Navigation() {
     return () => document.removeEventListener("touchstart", noop);
   }, []);
 
-  // Lessons, review and drills show only close + progress (their own StudyTopBar).
+  // Lessons and drills show only close + progress (their own StudyTopBar).
   if (isStudyRoute(pathname)) return null;
   // Sign in: the logo only.
   if (pathname === "/auth") {
