@@ -146,7 +146,7 @@ export default function GuidePage() {
           <Tool href="/review" hanzi="复" title="Review" sub="Today's due cards. Recognition or listening mode." />
           <Tool href="/writing" hanzi="写" title="Writing" sub="Stroke-order practice, with its own progress." />
           <Tool href="/listening" hanzi="听" title="Listening" sub="Tone drill (saves progress) and sentence dictation." />
-          <Tool href="/shadowing" hanzi="说" title="Shadowing" sub="Listen, record yourself, compare your pronunciation." />
+          <Tool href="/shadowing" hanzi="说" title="Shadowing" sub="Listen to an HSK word, record yourself, compare your pronunciation." />
           <Tool href="/flashcards" hanzi="卡" title="Flashcards" sub="Shuffle a deck freely. Answers on due cards count as review." />
           <Tool href="/vocab" hanzi="词" title="Dictionary" sub="Every HSK word with examples, audio and stroke order." />
           <Tool href="/reader" hanzi="读" title="Reader" sub="Tap any word in a text to see its meaning. Paste your own texts." />

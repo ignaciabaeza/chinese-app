@@ -1,20 +1,24 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { STUDY_LEVELS, type StudyLevel } from "@/lib/leitner-rules";
 
-interface ShadowSentence {
+interface ShadowWord {
   id: number;
   simplified: string;
-  pinyin: string | null;
+  pinyin: string;
   english: string;
   audio_path: string;
-  max_hsk_level: number | null;
+  level: number | null;
 }
+
+type Level = "all" | StudyLevel;
 
 type RecState = "idle" | "asking" | "recording" | "have-recording" | "denied";
 
 export default function ShadowingPage() {
-  const [sentence, setSentence] = useState<ShadowSentence | null>(null);
+  const [level, setLevel] = useState<Level>("all");
+  const [sentence, setSentence] = useState<ShadowWord | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [showPinyin, setShowPinyin] = useState(true);
@@ -31,7 +35,7 @@ export default function ShadowingPage() {
   const chunksRef = useRef<Blob[]>([]);
   const streamRef = useRef<MediaStream | null>(null);
 
-  const loadNext = useCallback(async (excludeId?: number) => {
+  const loadNext = useCallback(async (excludeId?: number, lvl: Level = level) => {
     setError(null);
     setLoading(true);
     setRecState("idle");
@@ -40,7 +44,10 @@ export default function ShadowingPage() {
       setUserBlobUrl(null);
     }
     try {
-      const qs = excludeId ? `?exclude=${excludeId}` : "";
+      const params = new URLSearchParams();
+      if (lvl !== "all") params.set("level", String(lvl));
+      if (excludeId) params.set("exclude", String(excludeId));
+      const qs = params.size ? `?${params}` : "";
       const res = await fetch(`/api/shadowing/next${qs}`);
       if (!res.ok) {
         const data = await res.json().catch(() => ({}));
@@ -48,14 +55,19 @@ export default function ShadowingPage() {
         setSentence(null);
         return;
       }
-      const data: ShadowSentence = await res.json();
+      const data: ShadowWord = await res.json();
       setSentence(data);
     } catch (e) {
       setError((e as Error).message);
     } finally {
       setLoading(false);
     }
-  }, [userBlobUrl]);
+  }, [userBlobUrl, level]);
+
+  function changeLevel(l: Level) {
+    setLevel(l);
+    loadNext(undefined, l);
+  }
 
   useEffect(() => { loadNext(); }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -129,8 +141,31 @@ export default function ShadowingPage() {
           Shadowing
         </h1>
         <p className="text-xs mt-1" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
-          Listen, record, compare. Build your ear and your mouth.
+          Listen to a word, record yourself, compare. Build your ear and your mouth.
         </p>
+      </div>
+
+      <div className="grid grid-cols-6 gap-1 p-1 rounded-xl" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
+        {(["all", ...STUDY_LEVELS] as Level[]).map((l) => {
+          const active = l === level;
+          return (
+            <button
+              key={String(l)}
+              onClick={() => changeLevel(l)}
+              className="py-2 rounded-lg text-xs"
+              style={{
+                background: active ? "rgba(201,168,76,0.15)" : "transparent",
+                color: active ? "var(--accent-gold)" : "var(--text-muted)",
+                fontFamily: "Cormorant Garamond, serif",
+                letterSpacing: "0.08em",
+                textTransform: "uppercase",
+                cursor: "pointer",
+              }}
+            >
+              {l === "all" ? "All" : `HSK ${l}`}
+            </button>
+          );
+        })}
       </div>
 
       {error && (
@@ -145,12 +180,15 @@ export default function ShadowingPage() {
 
       {sentence && (
         <>
-          {/* Sentence display */}
+          {/* Word display */}
           <div className="rounded-2xl p-5 sm:p-6 space-y-3" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
-            <div className="font-display text-2xl sm:text-3xl text-center" style={{ color: "var(--text-primary)", fontFamily: "Noto Serif SC, serif", lineHeight: 1.4 }}>
+            {sentence.level != null && (
+              <div className="text-center"><span className="badge-gold">HSK {sentence.level}</span></div>
+            )}
+            <div className="font-display text-5xl sm:text-6xl text-center" style={{ color: "var(--text-primary)", fontFamily: "Noto Serif SC, serif", lineHeight: 1.3 }}>
               {sentence.simplified}
             </div>
-            {showPinyin && sentence.pinyin && (
+            {showPinyin && (
               <div className="text-center text-base sm:text-lg font-pinyin" style={{ color: "var(--text-muted)", fontStyle: "italic" }}>
                 {sentence.pinyin}
               </div>
@@ -250,13 +288,13 @@ export default function ShadowingPage() {
             </div>
           )}
 
-          {/* Next sentence */}
+          {/* Next word */}
           <button
             onClick={() => loadNext(sentence.id)}
             className="w-full py-3 rounded-xl text-sm"
             style={{ background: "transparent", border: "1px solid var(--border-subtle)", color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.05em" }}
           >
-            Next sentence →
+            Next word →
           </button>
 
           {sessionCount > 0 && (

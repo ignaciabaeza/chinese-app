@@ -101,7 +101,7 @@ chinese_app/
 │   ├── review/                   # Leitner review (recognition + listening cards), HSK 1–5 level tabs
 │   ├── writing/                  # Leitner stroke-order cards (HanziWriter)
 │   ├── listening/                # Dictation + tone drills
-│   ├── shadowing/                # Listen / record / compare
+│   ├── shadowing/                # Words with audio by HSK level: listen / record / compare
 │   ├── flashcards/               # Shuffled deck + user-made decks (decks/[id] editor); drill answers move boxes
 │   ├── library/page.tsx          # Library tab hub
 │   ├── vocab/                    # Dictionary (DB words) + word detail

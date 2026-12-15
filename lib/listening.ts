@@ -2,7 +2,8 @@
 
 import "server-only";
 import { pool } from "@/lib/db";
-import { STUDY_WORD_SQL } from "@/lib/leitner";
+import { STUDY_WORD_SQL, studyLevelSql, badgeLevelSql } from "@/lib/leitner";
+import type { StudyLevel } from "@/lib/leitner-rules";
 import { tonePattern, tonePatternDistractors } from "@/lib/pinyin";
 
 export interface ShadowSentence {
@@ -14,9 +15,43 @@ export interface ShadowSentence {
   max_hsk_level: number | null;
 }
 
+export interface ShadowWord {
+  id: number;
+  simplified: string;
+  pinyin: string;
+  english: string;
+  audio_path: string;
+  level: number | null;
+}
+
 /**
- * Random HSK 1-2 sentence with audio. Caller can optionally exclude one id
- * (e.g. "give me a different sentence than the one just shown").
+ * Random study-list word with audio for /shadowing, from one HSK level
+ * (studyLevelSql) or all of HSK 1–5. `excludeId` skips the word just shown.
+ */
+export async function pickShadowingWord(level: StudyLevel | null, excludeId?: number): Promise<ShadowWord | null> {
+  const { rows } = await pool.query<{
+    id: number; simplified: string; pinyin: string; meanings: string[]; audio_path: string; level: number | null;
+  }>(
+    `SELECT w.id, w.simplified, w.pinyin, w.meanings, w.audio_path, ${badgeLevelSql()} AS level
+     FROM words w
+     WHERE w.audio_path IS NOT NULL
+       AND ($1::int IS NULL OR w.id <> $1)
+       AND ${level == null ? STUDY_WORD_SQL : studyLevelSql(2)}
+     ORDER BY random()
+     LIMIT 1`,
+    level == null ? [excludeId ?? null] : [excludeId ?? null, level],
+  );
+  const w = rows[0];
+  if (!w) return null;
+  return {
+    id: w.id, simplified: w.simplified, pinyin: w.pinyin,
+    english: (w.meanings ?? []).slice(0, 3).join("; "), audio_path: w.audio_path, level: w.level,
+  };
+}
+
+/**
+ * Random HSK 1-2 sentence with audio (the dictation drill's default). Caller
+ * can optionally exclude one id (a different sentence than the one just shown).
  */
 export async function pickShadowingSentence(excludeId?: number): Promise<ShadowSentence | null> {
   const { rows } = await pool.query<ShadowSentence>(

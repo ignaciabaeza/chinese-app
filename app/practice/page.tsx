@@ -42,7 +42,7 @@ export default function PracticePage() {
           badge: dueBadge(writingDue), highlight: writingDue > 0,
         },
         { href: "/listening", hanzi: "听", title: "Listening", sub: "Dictation and tone drills, from HSK or your decks" },
-        { href: "/shadowing", hanzi: "说", title: "Shadowing", sub: "Listen, record yourself, compare" },
+        { href: "/shadowing", hanzi: "说", title: "Shadowing", sub: "Listen to a word, record yourself, compare" },
         { href: "/flashcards", hanzi: "卡", title: "Flashcards", sub: "Shuffle an HSK deck or build your own — answers count as review" },
       ]}
     />
