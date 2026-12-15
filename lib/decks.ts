@@ -6,6 +6,7 @@ import "server-only";
 import { pool } from "@/lib/db";
 import { attachExamples, type Flashcard } from "@/lib/flashcards";
 import { badgeLevelSql } from "@/lib/leitner";
+import type { BulkItem } from "@/lib/deck-bulk";
 
 export const MAX_DECKS_PER_USER = 100;
 export const MAX_CARDS_PER_DECK = 1000;
@@ -197,6 +198,118 @@ export async function addCard(userId: string, deckId: number, input: AddCardInpu
     await client.query("UPDATE user_decks SET updated_at = NOW() WHERE id = $1", [deckId]);
     await client.query("COMMIT");
     return { ok: true, card };
+  } catch (e) {
+    await client.query("ROLLBACK").catch(() => {});
+    throw e;
+  } finally {
+    client.release();
+  }
+}
+
+export type BulkStatus = "word" | "custom" | "duplicate" | "needs_meaning" | "too_long" | "full";
+
+export interface BulkResultItem {
+  hanzi: string;
+  status: BulkStatus;
+  /** The card as it is (preview) or was (commit) added; set for word/custom. */
+  card?: DeckCard;
+}
+
+/**
+ * Adds a pasted list (lib/deck-bulk.ts) to a deck. Each item is a dictionary
+ * word when its characters match one exactly (given pinyin/meaning ignored),
+ * else a custom word if it has a meaning. Already-in-deck and repeated items
+ * are "duplicate"; items past MAX_CARDS_PER_DECK are "full". `commit: false`
+ * only previews (rolled back). Null if the deck isn't the user's.
+ */
+export async function bulkAddCards(userId: string, deckId: number, items: BulkItem[], commit: boolean): Promise<{
+  items: BulkResultItem[];
+  added: DeckCard[];
+} | null> {
+  const client = await pool.connect();
+  try {
+    await client.query("BEGIN");
+    const { rows: deckRows } = await client.query(
+      "SELECT id FROM user_decks WHERE id = $2 AND user_id = $1 FOR UPDATE",
+      [userId, deckId],
+    );
+    if (deckRows.length === 0) {
+      await client.query("ROLLBACK");
+      return null;
+    }
+    const { rows: existing } = await client.query<{ word_id: number | null; simplified: string | null }>(
+      "SELECT word_id, simplified FROM user_deck_cards WHERE deck_id = $1",
+      [deckId],
+    );
+    let room = MAX_CARDS_PER_DECK - existing.length;
+    const haveWord = new Set(existing.flatMap((r) => (r.word_id != null ? [r.word_id] : [])));
+    const haveCustom = new Set(existing.flatMap((r) => (r.simplified ? [r.simplified] : [])));
+
+    const { rows: words } = await client.query<WordSearchResult>(
+      `SELECT id, simplified, pinyin, meanings, ${badgeLevelSql("words")} AS hsk2_level
+       FROM words WHERE simplified = ANY($1)`,
+      [[...new Set(items.map((i) => i.hanzi))]],
+    );
+    const bySimplified = new Map(words.map((w) => [w.simplified, w]));
+
+    const out: BulkResultItem[] = [];
+    const added: DeckCard[] = [];
+    for (const item of items) {
+      const word = bySimplified.get(item.hanzi);
+      if (word) {
+        if (haveWord.has(word.id)) { out.push({ hanzi: item.hanzi, status: "duplicate" }); continue; }
+        if (room <= 0) { out.push({ hanzi: item.hanzi, status: "full" }); continue; }
+        let id = 0;
+        if (commit) {
+          const { rows } = await client.query<{ id: number }>(
+            `INSERT INTO user_deck_cards (deck_id, word_id) VALUES ($1, $2)
+             ON CONFLICT (deck_id, word_id) WHERE word_id IS NOT NULL DO NOTHING
+             RETURNING id`,
+            [deckId, word.id],
+          );
+          id = rows[0]?.id ?? 0;
+        }
+        haveWord.add(word.id);
+        room--;
+        const card: DeckCard = {
+          id, word_id: word.id, simplified: word.simplified, pinyin: word.pinyin,
+          meanings: word.meanings, hsk2_level: word.hsk2_level, custom: false,
+        };
+        out.push({ hanzi: item.hanzi, status: "word", card });
+        if (commit) added.push(card);
+        continue;
+      }
+      if (haveCustom.has(item.hanzi)) { out.push({ hanzi: item.hanzi, status: "duplicate" }); continue; }
+      if (!item.meaning) { out.push({ hanzi: item.hanzi, status: "needs_meaning" }); continue; }
+      if (item.hanzi.length > MAX_CUSTOM_HANZI || item.pinyin.length > MAX_CUSTOM_PINYIN || item.meaning.length > MAX_CUSTOM_MEANING) {
+        out.push({ hanzi: item.hanzi, status: "too_long" });
+        continue;
+      }
+      if (room <= 0) { out.push({ hanzi: item.hanzi, status: "full" }); continue; }
+      let id = 0;
+      if (commit) {
+        const { rows } = await client.query<{ id: number }>(
+          `INSERT INTO user_deck_cards (deck_id, simplified, pinyin, meaning)
+           VALUES ($1, $2, NULLIF($3, ''), $4) RETURNING id`,
+          [deckId, item.hanzi, item.pinyin, item.meaning],
+        );
+        id = rows[0].id;
+      }
+      haveCustom.add(item.hanzi);
+      room--;
+      const card: DeckCard = {
+        id, word_id: null, simplified: item.hanzi, pinyin: item.pinyin,
+        meanings: [item.meaning], hsk2_level: null, custom: true,
+      };
+      out.push({ hanzi: item.hanzi, status: "custom", card });
+      if (commit) added.push(card);
+    }
+
+    if (commit && added.length > 0) {
+      await client.query("UPDATE user_decks SET updated_at = NOW() WHERE id = $1", [deckId]);
+    }
+    await client.query(commit ? "COMMIT" : "ROLLBACK");
+    return { items: out, added };
   } catch (e) {
     await client.query("ROLLBACK").catch(() => {});
     throw e;

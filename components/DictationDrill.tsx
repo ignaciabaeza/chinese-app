@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import type { LevelChoice } from "@/components/LevelTabs";
 
 interface Sentence {
   id: number;
@@ -10,7 +11,7 @@ interface Sentence {
   audio_path: string;
 }
 
-export default function DictationDrill({ deckId = null }: { deckId?: number | null }) {
+export default function DictationDrill({ deckId = null, level = "all" }: { deckId?: number | null; level?: LevelChoice }) {
   const [sentence, setSentence] = useState<Sentence | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -29,6 +30,7 @@ export default function DictationDrill({ deckId = null }: { deckId?: number | nu
       const params = new URLSearchParams();
       if (excludeId) params.set("exclude", String(excludeId));
       if (deckId != null) params.set("deck", String(deckId));
+      else if (level !== "all") params.set("level", String(level));
       const res = await fetch(`/api/listening/dictation/next?${params}`);
       if (!res.ok) {
         const data = await res.json().catch(() => ({}));
@@ -47,7 +49,7 @@ export default function DictationDrill({ deckId = null }: { deckId?: number | nu
     } finally {
       setLoading(false);
     }
-  }, [deckId]);
+  }, [deckId, level]);
 
   useEffect(() => { loadNext(); }, [loadNext]);
 

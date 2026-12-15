@@ -206,7 +206,10 @@ async def main() -> None:
         label="sentences",
         select_sql=(
             "SELECT id, simplified FROM sentences "
-            "WHERE max_hsk_level <= 2 AND audio_path IS NULL ORDER BY id"
+            # HSK 1–2: every sentence; HSK 3–5: the 4–18 character ones the
+            # dictation drill uses (lib/listening.ts).
+            "WHERE (max_hsk_level <= 2 OR (max_hsk_level <= 5 AND length BETWEEN 4 AND 18)) "
+            "AND audio_path IS NULL ORDER BY max_hsk_level, id"
         ),
         update_sql="UPDATE sentences SET audio_path = %s WHERE id = %s",
         out_dir=SENTS_DIR,

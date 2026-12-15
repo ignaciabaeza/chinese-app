@@ -25,10 +25,19 @@ export interface ShadowWord {
 }
 
 /**
- * Random study-list word with audio for /shadowing, from one HSK level
- * (studyLevelSql) or all of HSK 1–5. `excludeId` skips the word just shown.
+ * Random word with audio for /shadowing: from one of the user's decks (custom
+ * words have no audio), one HSK level (studyLevelSql) or all of HSK 1–5.
+ * `excludeId` skips the word just shown. Deck ownership is the caller's job.
  */
-export async function pickShadowingWord(level: StudyLevel | null, excludeId?: number): Promise<ShadowWord | null> {
+export async function pickShadowingWord(
+  level: StudyLevel | null,
+  excludeId?: number,
+  deckId: number | null = null,
+): Promise<ShadowWord | null> {
+  const scope = deckId != null ? "w.id IN (SELECT word_id FROM user_deck_cards WHERE deck_id = $2)"
+    : level != null ? studyLevelSql(2) : STUDY_WORD_SQL;
+  const params: unknown[] = [excludeId ?? null];
+  if (deckId != null) params.push(deckId); else if (level != null) params.push(level);
   const { rows } = await pool.query<{
     id: number; simplified: string; pinyin: string; meanings: string[]; audio_path: string; level: number | null;
   }>(
@@ -36,10 +45,10 @@ export async function pickShadowingWord(level: StudyLevel | null, excludeId?: nu
      FROM words w
      WHERE w.audio_path IS NOT NULL
        AND ($1::int IS NULL OR w.id <> $1)
-       AND ${level == null ? STUDY_WORD_SQL : studyLevelSql(2)}
+       AND ${scope}
      ORDER BY random()
      LIMIT 1`,
-    level == null ? [excludeId ?? null] : [excludeId ?? null, level],
+    params,
   );
   const w = rows[0];
   if (!w) return null;
@@ -50,7 +59,7 @@ export async function pickShadowingWord(level: StudyLevel | null, excludeId?: nu
 }
 
 /**
- * Random HSK 1-2 sentence with audio (the dictation drill's default). Caller
+ * Random HSK 1–5 sentence with audio (the dictation drill's "All"). Caller
  * can optionally exclude one id (a different sentence than the one just shown).
  */
 export async function pickShadowingSentence(excludeId?: number): Promise<ShadowSentence | null> {
@@ -58,7 +67,7 @@ export async function pickShadowingSentence(excludeId?: number): Promise<ShadowS
     `SELECT id, simplified, pinyin, english, audio_path, max_hsk_level
      FROM sentences
      WHERE audio_path IS NOT NULL
-       AND max_hsk_level <= 2
+       AND max_hsk_level <= 5
        AND length >= 4 AND length <= 18
        AND ($1::int IS NULL OR id <> $1)
      ORDER BY random()
@@ -72,8 +81,27 @@ export async function pickShadowingSentence(excludeId?: number): Promise<ShadowS
  * Dictation sentence: like shadowing, or — with a deck — a sentence with audio
  * that uses at least one of the deck's words. Deck ownership is the caller's job.
  */
-export async function pickDictationSentence(excludeId?: number, deckId?: number | null): Promise<ShadowSentence | null> {
-  if (!deckId) return pickShadowingSentence(excludeId);
+export async function pickDictationSentence(
+  excludeId?: number,
+  deckId?: number | null,
+  level: StudyLevel | null = null,
+): Promise<ShadowSentence | null> {
+  if (!deckId) {
+    if (level == null) return pickShadowingSentence(excludeId);
+    // A level = sentences whose hardest word is at that level (sentences.max_hsk_level).
+    const { rows } = await pool.query<ShadowSentence>(
+      `SELECT id, simplified, pinyin, english, audio_path, max_hsk_level
+       FROM sentences
+       WHERE audio_path IS NOT NULL
+         AND max_hsk_level = $2
+         AND length >= 4 AND length <= 18
+         AND ($1::int IS NULL OR id <> $1)
+       ORDER BY random()
+       LIMIT 1`,
+      [excludeId ?? null, level],
+    );
+    return rows[0] ?? null;
+  }
   const { rows } = await pool.query<ShadowSentence>(
     `SELECT s.id, s.simplified, s.pinyin, s.english, s.audio_path, s.max_hsk_level
      FROM sentences s
@@ -105,13 +133,13 @@ export interface ToneDrill {
 /**
  * A word with audio for the tone drill, with its tone pattern + 3 distractors
  * shuffled and the index of the correct one. HSK mode: multi-syllable HSK 1–5
- * words (single characters are too easy to guess). Deck mode: any deck word
+ * words, or one level's (single characters are too easy to guess). Deck mode: any deck word
  * with audio. Signed in, words whose listening card is due come first, since
  * the answer grades that card. Deck ownership is the caller's job.
  */
 export async function pickToneWord(
   excludeWordId?: number,
-  { userId = null, deckId = null }: { userId?: string | null; deckId?: number | null } = {},
+  { userId = null, deckId = null, level = null }: { userId?: string | null; deckId?: number | null; level?: StudyLevel | null } = {},
 ): Promise<ToneDrill | null> {
   const { rows } = await pool.query<{
     id: number;
@@ -126,12 +154,13 @@ export async function pickToneWord(
      WHERE w.audio_path IS NOT NULL
        AND ($1::int IS NULL OR w.id <> $1)
        AND CASE WHEN $3::int IS NULL
-             THEN ${STUDY_WORD_SQL} AND CHAR_LENGTH(w.simplified) BETWEEN 2 AND 3
+             THEN (CASE WHEN $4::int IS NULL THEN ${STUDY_WORD_SQL} ELSE ${studyLevelSql(4)} END)
+                  AND CHAR_LENGTH(w.simplified) BETWEEN 2 AND 3
              ELSE w.id IN (SELECT word_id FROM user_deck_cards WHERE deck_id = $3)
            END
      ORDER BY (c.box > 0 AND c.due <= NOW()) IS TRUE DESC, random()
      LIMIT 1`,
-    [excludeWordId ?? null, userId, deckId],
+    [excludeWordId ?? null, userId, deckId, level],
   );
   const w = rows[0];
   if (!w) return null;

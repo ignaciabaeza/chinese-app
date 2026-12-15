@@ -1,7 +1,9 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { STUDY_LEVELS, type StudyLevel } from "@/lib/leitner-rules";
+import { useAuth } from "@/components/AuthProvider";
+import DeckPicker from "@/components/DeckPicker";
+import LevelTabs, { type LevelChoice } from "@/components/LevelTabs";
 
 interface ShadowWord {
   id: number;
@@ -12,12 +14,12 @@ interface ShadowWord {
   level: number | null;
 }
 
-type Level = "all" | StudyLevel;
-
 type RecState = "idle" | "asking" | "recording" | "have-recording" | "denied";
 
 export default function ShadowingPage() {
-  const [level, setLevel] = useState<Level>("all");
+  const { user } = useAuth();
+  const [level, setLevel] = useState<LevelChoice>("all");
+  const [deckId, setDeckId] = useState<number | null>(null);
   const [sentence, setSentence] = useState<ShadowWord | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -35,7 +37,7 @@ export default function ShadowingPage() {
   const chunksRef = useRef<Blob[]>([]);
   const streamRef = useRef<MediaStream | null>(null);
 
-  const loadNext = useCallback(async (excludeId?: number, lvl: Level = level) => {
+  const loadNext = useCallback(async (excludeId?: number, lvl: LevelChoice = level, deck: number | null = deckId) => {
     setError(null);
     setLoading(true);
     setRecState("idle");
@@ -45,7 +47,8 @@ export default function ShadowingPage() {
     }
     try {
       const params = new URLSearchParams();
-      if (lvl !== "all") params.set("level", String(lvl));
+      if (deck != null) params.set("deck", String(deck));
+      else if (lvl !== "all") params.set("level", String(lvl));
       if (excludeId) params.set("exclude", String(excludeId));
       const qs = params.size ? `?${params}` : "";
       const res = await fetch(`/api/shadowing/next${qs}`);
@@ -62,11 +65,16 @@ export default function ShadowingPage() {
     } finally {
       setLoading(false);
     }
-  }, [userBlobUrl, level]);
+  }, [userBlobUrl, level, deckId]);
 
-  function changeLevel(l: Level) {
+  function changeLevel(l: LevelChoice) {
     setLevel(l);
     loadNext(undefined, l);
+  }
+
+  function changeDeck(d: number | null) {
+    setDeckId(d);
+    loadNext(undefined, level, d);
   }
 
   useEffect(() => { loadNext(); }, []); // eslint-disable-line react-hooks/exhaustive-deps
@@ -145,28 +153,8 @@ export default function ShadowingPage() {
         </p>
       </div>
 
-      <div className="grid grid-cols-6 gap-1 p-1 rounded-xl" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
-        {(["all", ...STUDY_LEVELS] as Level[]).map((l) => {
-          const active = l === level;
-          return (
-            <button
-              key={String(l)}
-              onClick={() => changeLevel(l)}
-              className="py-2 rounded-lg text-xs"
-              style={{
-                background: active ? "rgba(201,168,76,0.15)" : "transparent",
-                color: active ? "var(--accent-gold)" : "var(--text-muted)",
-                fontFamily: "Cormorant Garamond, serif",
-                letterSpacing: "0.08em",
-                textTransform: "uppercase",
-                cursor: "pointer",
-              }}
-            >
-              {l === "all" ? "All" : `HSK ${l}`}
-            </button>
-          );
-        })}
-      </div>
+      {user && <DeckPicker value={deckId} onChange={changeDeck} />}
+      {deckId == null && <LevelTabs value={level} onChange={changeLevel} />}
 
       {error && (
         <div className="rounded-xl p-4" style={{ background: "rgba(196,133,122,0.08)", border: "1px solid rgba(196,133,122,0.4)" }}>

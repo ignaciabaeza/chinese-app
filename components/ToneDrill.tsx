@@ -5,6 +5,7 @@ import { useAuth } from "@/components/AuthProvider";
 import BoxMoveNote from "@/components/BoxMoveNote";
 import { formatTonePattern } from "@/lib/pinyin";
 import { submitGrade, type GradeOutcome } from "@/lib/review-client";
+import type { LevelChoice } from "@/components/LevelTabs";
 
 interface Drill {
   word_id: number;
@@ -20,7 +21,7 @@ interface Drill {
  * Hear a word, pick its tone pattern. Signed in, the answer grades the word's
  * listening card (right = "Know it", wrong = "Don't know"), like /review.
  */
-export default function ToneDrill({ deckId = null }: { deckId?: number | null }) {
+export default function ToneDrill({ deckId = null, level = "all" }: { deckId?: number | null; level?: LevelChoice }) {
   const { user } = useAuth();
   const [drill, setDrill] = useState<Drill | null>(null);
   const [loading, setLoading] = useState(true);
@@ -40,6 +41,7 @@ export default function ToneDrill({ deckId = null }: { deckId?: number | null })
       const params = new URLSearchParams();
       if (excludeId) params.set("exclude", String(excludeId));
       if (deckId != null) params.set("deck", String(deckId));
+      else if (level !== "all") params.set("level", String(level));
       const res = await fetch(`/api/listening/tones/next?${params}`);
       if (!res.ok) {
         const data = await res.json().catch(() => ({}));
@@ -54,7 +56,7 @@ export default function ToneDrill({ deckId = null }: { deckId?: number | null })
     } finally {
       setLoading(false);
     }
-  }, [deckId]);
+  }, [deckId, level]);
 
   useEffect(() => { loadNext(); }, [loadNext]);
 

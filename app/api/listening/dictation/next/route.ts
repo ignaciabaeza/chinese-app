@@ -2,11 +2,13 @@ import { NextRequest, NextResponse } from "next/server";
 import { getAuthFromRequest } from "@/lib/auth";
 import { getDeck } from "@/lib/decks";
 import { pickDictationSentence } from "@/lib/listening";
+import { parseStudyLevel } from "@/lib/leitner-rules";
 
 /**
- * GET /api/listening/dictation/next?exclude=123&deck=12
- * A random sentence with audio for dictation: HSK 1–2, or one that uses a
- * word from one of the signed-in user's decks.
+ * GET /api/listening/dictation/next?exclude=123&deck=12&level=3
+ * A random sentence with audio for dictation: HSK 1–5 or one level (by the
+ * sentence's hardest word), or one that uses a word from one of the
+ * signed-in user's decks.
  */
 export async function GET(request: NextRequest) {
   const url = new URL(request.url);
@@ -21,7 +23,8 @@ export async function GET(request: NextRequest) {
     if (!deck) return NextResponse.json({ error: "Deck not found" }, { status: 404 });
     deckId = deck.id;
   }
-  const sentence = await pickDictationSentence(excludeId, deckId);
+  const level = deckId ? null : parseStudyLevel(url.searchParams.get("level"));
+  const sentence = await pickDictationSentence(excludeId, deckId, level);
   if (!sentence) {
     return NextResponse.json(
       { error: deckId ? "No sentences with audio use this deck's words yet." : "No audio sentences available" },

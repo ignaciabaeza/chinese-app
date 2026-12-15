@@ -3,7 +3,7 @@
 /**
  * /flashcards/decks/[id] — edit one of the user's own flashcard decks:
  * rename/delete it, add dictionary words (search by hanzi, pinyin or
- * English) or custom words, and remove cards. Studying happens on
+ * English), custom words or a pasted list (BulkPaste), and remove cards. Studying happens on
  * /flashcards?deck=ID.
  */
 
@@ -149,6 +149,10 @@ export default function DeckEditorPage() {
       )}
 
       <WordSearch inDeck={inDeck} onAdd={(wordId) => addCard({ wordId })} />
+      <BulkPaste
+        deckId={id}
+        onAdded={(cards) => setDeck((d) => (d ? { ...d, cards: [...cards, ...d.cards] } : d))}
+      />
       <CustomWordForm onAdd={addCard} />
 
       <section className="space-y-2">
@@ -381,5 +385,126 @@ function CustomWordForm({ onAdd }: {
         {saving ? "Adding…" : "Add to deck"}
       </button>
     </form>
+  );
+}
+
+// ─── Paste a list ────────────────────────────────────────────────────────────
+
+type BulkStatus = "word" | "custom" | "duplicate" | "needs_meaning" | "too_long" | "full";
+interface BulkResultItem { hanzi: string; status: BulkStatus; card?: DeckCard }
+
+const BULK_LABEL: Record<BulkStatus, string> = {
+  word: "dictionary",
+  custom: "custom",
+  duplicate: "already in deck",
+  needs_meaning: "not in dictionary: add a meaning",
+  too_long: "too long",
+  full: "deck is full",
+};
+
+function BulkPaste({ deckId, onAdded }: { deckId: string; onAdded: (cards: DeckCard[]) => void }) {
+  const [open, setOpen] = useState(false);
+  const [text, setText] = useState("");
+  const [preview, setPreview] = useState<{ text: string; items: BulkResultItem[] } | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [done, setDone] = useState<string | null>(null);
+
+  async function send(commit: boolean) {
+    setBusy(true); setError(null); setDone(null);
+    try {
+      const res = await fetch(`/api/decks/${encodeURIComponent(deckId)}/cards/bulk`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ text, commit }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(data.error || `Couldn't read the list (${res.status}).`);
+      if (commit) {
+        onAdded(data.added);
+        const skipped = (data.items as BulkResultItem[]).length - data.added.length;
+        setDone(`Added ${data.added.length} word${data.added.length === 1 ? "" : "s"}${skipped ? ` · ${skipped} skipped` : ""}.`);
+        setText(""); setPreview(null);
+      } else {
+        setPreview({ text, items: data.items });
+      }
+    } catch (e) {
+      setError((e as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  if (!open) {
+    return (
+      <button onClick={() => setOpen(true)} className="block text-xs" style={{ ...label, color: "var(--accent-gold)" }}>
+        Paste a list of words →
+      </button>
+    );
+  }
+
+  const fresh = preview && preview.text === text ? preview.items : null;
+  const toAdd = fresh?.filter((i) => i.status === "word" || i.status === "custom").length ?? 0;
+
+  return (
+    <section className="rounded-xl p-4 space-y-3" style={panel}>
+      <div className="flex items-baseline justify-between">
+        <div className="text-xs uppercase tracking-widest" style={label}>Paste a list</div>
+        <button type="button" onClick={() => setOpen(false)} className="text-xs" style={label}>Close</button>
+      </div>
+      <p className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+        One word per line, or separated by commas. You can also paste rows from Excel or Google Sheets:
+        characters · pinyin · meaning. Words in the dictionary only need the characters.
+      </p>
+      <textarea
+        value={text}
+        onChange={(e) => setText(e.target.value)}
+        rows={6}
+        placeholder={"你好\n谢谢, 再见\n奶茶\tnǎichá\tmilk tea"}
+        className="input-parchment w-full font-display"
+      />
+      {error && <p className="text-xs" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{error}</p>}
+      {done && <p className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "Spectral, serif" }}>{done}</p>}
+
+      {fresh && (
+        <ul className="rounded-lg divide-y max-h-72 overflow-y-auto" style={{ border: "1px solid var(--border-subtle)", borderColor: "var(--border-subtle)" }}>
+          {fresh.map((it, i) => {
+            const ok = it.status === "word" || it.status === "custom";
+            return (
+              <li key={i} className="flex items-center gap-3 px-3 py-1.5" style={{ borderColor: "var(--border-subtle)", opacity: ok ? 1 : 0.6 }}>
+                <span className="font-display text-lg shrink-0" style={{ color: "var(--text-primary)" }}>{it.hanzi}</span>
+                <div className="flex-1 min-w-0 text-xs truncate" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+                  {it.card && <span className="font-pinyin italic mr-2">{it.card.pinyin}</span>}
+                  {it.card?.meanings.slice(0, 2).join("; ")}
+                </div>
+                <span className="text-[10px] shrink-0" style={{ color: ok ? "var(--accent-gold)" : "var(--accent-rose)", fontFamily: "Cormorant Garamond, serif" }}>
+                  {BULK_LABEL[it.status]}
+                </span>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+
+      {fresh ? (
+        <button
+          onClick={() => void send(true)}
+          disabled={busy || toAdd === 0}
+          className="w-full py-2.5 rounded-xl text-sm"
+          style={{ background: "var(--accent-gold)", color: "var(--accent-crane-white)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.08em", opacity: busy || toAdd === 0 ? 0.5 : 1 }}
+        >
+          {busy ? "Adding…" : toAdd === 0 ? "Nothing to add" : `Add ${toAdd} word${toAdd === 1 ? "" : "s"}`}
+        </button>
+      ) : (
+        <button
+          onClick={() => void send(false)}
+          disabled={busy || !text.trim()}
+          className="w-full py-2.5 rounded-xl text-sm"
+          style={{ border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.08em", opacity: busy || !text.trim() ? 0.5 : 1 }}
+        >
+          {busy ? "Checking…" : "Preview"}
+        </button>
+      )}
+    </section>
   );
 }

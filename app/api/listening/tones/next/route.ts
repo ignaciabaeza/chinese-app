@@ -2,11 +2,12 @@ import { NextRequest, NextResponse } from "next/server";
 import { getAuthFromRequest } from "@/lib/auth";
 import { getDeck } from "@/lib/decks";
 import { pickToneWord } from "@/lib/listening";
+import { parseStudyLevel } from "@/lib/leitner-rules";
 
 /**
- * GET /api/listening/tones/next?exclude=42&deck=12
+ * GET /api/listening/tones/next?exclude=42&deck=12&level=3
  * A word with audio plus four tone-pattern options (correct + 3 distractors,
- * shuffled): a multi-syllable HSK 1–5 word, or a word from one of the
+ * shuffled): a multi-syllable HSK 1–5 word (or one level's), or a word from one of the
  * signed-in user's decks. Words whose listening card is due come first.
  */
 export async function GET(request: NextRequest) {
@@ -22,7 +23,8 @@ export async function GET(request: NextRequest) {
     if (!deck) return NextResponse.json({ error: "Deck not found" }, { status: 404 });
     deckId = deck.id;
   }
-  const drill = await pickToneWord(excludeId, { userId: auth?.userId ?? null, deckId });
+  const level = deckId ? null : parseStudyLevel(url.searchParams.get("level"));
+  const drill = await pickToneWord(excludeId, { userId: auth?.userId ?? null, deckId, level });
   if (!drill) {
     return NextResponse.json(
       { error: deckId ? "None of this deck's words have audio yet." : "No words available" },

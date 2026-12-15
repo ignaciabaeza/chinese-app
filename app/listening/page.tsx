@@ -4,6 +4,7 @@ import { Suspense, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
 import DeckPicker from "@/components/DeckPicker";
+import LevelTabs, { type LevelChoice } from "@/components/LevelTabs";
 import DictationDrill from "@/components/DictationDrill";
 import ToneDrill from "@/components/ToneDrill";
 
@@ -27,6 +28,7 @@ function ListeningInner() {
     return d && /^\d+$/.test(d) ? Number(d) : null;
   });
   const deck = user ? deckId : null;
+  const [level, setLevel] = useState<LevelChoice>("all");
 
   return (
     <div className="max-w-xl mx-auto space-y-6 animate-fade-up">
@@ -42,6 +44,7 @@ function ListeningInner() {
       </div>
 
       {user && <DeckPicker value={deckId} onChange={setDeckId} />}
+      {deck == null && <LevelTabs value={level} onChange={setLevel} />}
 
       {/* Mode tabs */}
       <div className="grid grid-cols-2 gap-1 p-1 rounded-xl" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
@@ -68,8 +71,8 @@ function ListeningInner() {
       </div>
 
       {mode === "dictation"
-        ? <DictationDrill key={`d-${deck ?? "hsk"}`} deckId={deck} />
-        : <ToneDrill key={`t-${deck ?? "hsk"}`} deckId={deck} />}
+        ? <DictationDrill key={`d-${deck ?? level}`} deckId={deck} level={level} />
+        : <ToneDrill key={`t-${deck ?? level}`} deckId={deck} level={level} />}
     </div>
   );
 }
