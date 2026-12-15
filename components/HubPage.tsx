@@ -24,10 +24,10 @@ export default function HubPage({ title, subtitle, items, hero, footer }: {
   return (
     <div className="max-w-3xl mx-auto space-y-5 animate-fade-up">
       <div>
-        <h1 className="text-3xl" style={{ color: "var(--ink)", fontFamily: "Cormorant Garamond, serif", fontWeight: 600 }}>
+        <h1 className="text-3xl" style={{ color: "var(--ink)", fontFamily: "var(--font-orelega), Rockwell, serif", fontWeight: 600 }}>
           {title}
         </h1>
-        <p className="text-sm mt-0.5" style={{ color: "var(--ink-soft)", fontFamily: "Spectral, serif" }}>
+        <p className="text-sm mt-0.5" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           {subtitle}
         </p>
       </div>
@@ -43,7 +43,6 @@ export default function HubPage({ title, subtitle, items, hero, footer }: {
             style={{
               background: item.highlight ? "var(--seal-tint)" : "var(--paper-3)",
               border: `1.5px solid ${item.highlight ? "var(--seal-line)" : "var(--paper-edge)"}`,
-              boxShadow: `0 4px 0 ${item.highlight ? "var(--seal-line)" : "var(--paper-edge)"}`,
               minHeight: 150,
             }}
           >
@@ -60,10 +59,10 @@ export default function HubPage({ title, subtitle, items, hero, footer }: {
                 </span>
               )}
             </div>
-            <div style={{ color: "var(--ink)", fontFamily: "Cormorant Garamond, serif", fontWeight: 600, fontSize: "1.2rem", lineHeight: 1.2 }}>
+            <div style={{ color: "var(--ink)", fontFamily: "var(--font-raleway), Verdana, sans-serif", fontWeight: 600, fontSize: "1.2rem", lineHeight: 1.2 }}>
               {item.title}
             </div>
-            <div className="text-xs" style={{ color: "var(--ink-soft)", fontFamily: "Spectral, serif" }}>
+            <div className="text-xs" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
               {item.sub}
             </div>
           </Link>

@@ -13,10 +13,10 @@ export default function CoursePage() {
   return (
     <div className="space-y-6 animate-fade-up">
       <div className="text-center pt-2 pb-2">
-        <h1 className="text-2xl sm:text-3xl mb-1" style={{ fontFamily: "Cormorant Garamond, serif", color: "var(--accent-gold)", letterSpacing: "0.06em" }}>
+        <h1 className="text-2xl sm:text-3xl mb-1" style={{ fontFamily: "var(--font-orelega), Rockwell, serif", color: "var(--accent-gold)", letterSpacing: "0.06em" }}>
           HSK Course
         </h1>
-        <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+        <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           Follows the official HSK syllabus · same lesson order as the HSK Standard Course books
         </p>
       </div>
@@ -34,7 +34,7 @@ export default function CoursePage() {
               style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}
             >
               <div className="flex items-baseline justify-between mb-3">
-                <span className="text-3xl font-bold" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>
+                <span className="text-3xl font-bold" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
                   HSK {level}
                 </span>
                 <span className="badge-gold">{summaries.length > 0 ? `${summaries.length} lessons` : "Coming soon"}</span>
@@ -58,17 +58,17 @@ export default function CoursePage() {
       >
         <span className="font-hanzi text-3xl shrink-0" style={{ color: "var(--ink)" }}>练</span>
         <div className="flex-1">
-          <div className="font-semibold" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.04em" }}>
+          <div className="font-semibold" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.04em" }}>
             HSK 2 Workbook
           </div>
-          <div className="text-xs mt-0.5" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+          <div className="text-xs mt-0.5" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
             Picture matching, fill-in-the-blank and true/false for every lesson
           </div>
         </div>
         <span style={{ color: "var(--text-muted)" }}>→</span>
       </Link>
 
-      <p className="text-xs text-center" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+      <p className="text-xs text-center" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
         Original lessons built on the official HSK word lists — use them on their own
         or alongside the HSK Standard Course textbooks.
       </p>

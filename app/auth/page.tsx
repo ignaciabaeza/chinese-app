@@ -38,20 +38,19 @@ export default function AuthPage() {
         style={{
           background: "var(--bg-secondary)",
           border: "1px solid var(--border-subtle)",
-          boxShadow: "0 6px 0 var(--paper-edge)",
         }}
       >
         {/* Header */}
         <div className="text-center mb-8">
           <div
             className="text-4xl mb-2"
-            style={{ fontFamily: "Noto Serif SC, serif", color: "var(--accent-gold)" }}
+            style={{ fontFamily: "var(--font-noto-serif-sc), serif", color: "var(--accent-gold)" }}
           >
             汉语学习
           </div>
           <p
             className="text-xs tracking-widest"
-            style={{ fontFamily: "Cormorant Garamond, serif", color: "var(--text-muted)" }}
+            style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif", color: "var(--text-muted)" }}
           >
             HÀNYǓ XUÉXÍ
           </p>
@@ -68,7 +67,7 @@ export default function AuthPage() {
               onClick={() => { setMode(m); setError(""); }}
               className="flex-1 py-2 text-sm rounded-md transition-all"
               style={{
-                fontFamily: "Cormorant Garamond, serif",
+                fontFamily: "var(--font-raleway), Verdana, sans-serif",
                 letterSpacing: "0.05em",
                 background: mode === m ? "var(--accent-gold)" : "transparent",
                 color: mode === m ? "var(--bg-primary)" : "var(--text-muted)",
@@ -85,7 +84,7 @@ export default function AuthPage() {
           <div className="flex flex-col gap-1.5">
             <label
               className="text-xs tracking-wider"
-              style={{ fontFamily: "Cormorant Garamond, serif", color: "var(--text-muted)" }}
+              style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif", color: "var(--text-muted)" }}
             >
               EMAIL
             </label>
@@ -100,7 +99,7 @@ export default function AuthPage() {
                 background: "var(--paper-3)",
                 border: "1px solid var(--border-subtle)",
                 color: "var(--text-primary)",
-                fontFamily: "Spectral, serif",
+                fontFamily: "var(--font-raleway), Verdana, sans-serif",
               }}
               onFocus={(e) => (e.currentTarget.style.borderColor = "var(--accent-gold)")}
               onBlur={(e) => (e.currentTarget.style.borderColor = "var(--border-subtle)")}
@@ -110,7 +109,7 @@ export default function AuthPage() {
           <div className="flex flex-col gap-1.5">
             <label
               className="text-xs tracking-wider"
-              style={{ fontFamily: "Cormorant Garamond, serif", color: "var(--text-muted)" }}
+              style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif", color: "var(--text-muted)" }}
             >
               PASSWORD
             </label>
@@ -125,7 +124,7 @@ export default function AuthPage() {
                 background: "var(--paper-3)",
                 border: "1px solid var(--border-subtle)",
                 color: "var(--text-primary)",
-                fontFamily: "Spectral, serif",
+                fontFamily: "var(--font-raleway), Verdana, sans-serif",
               }}
               onFocus={(e) => (e.currentTarget.style.borderColor = "var(--accent-gold)")}
               onBlur={(e) => (e.currentTarget.style.borderColor = "var(--border-subtle)")}
@@ -139,7 +138,7 @@ export default function AuthPage() {
                 color: "var(--accent-rose)",
                 background: "var(--wave-soft)",
                 border: "1px solid var(--wave-line)",
-                fontFamily: "Spectral, serif",
+                fontFamily: "var(--font-raleway), Verdana, sans-serif",
               }}
             >
               {error}
@@ -151,10 +150,10 @@ export default function AuthPage() {
             disabled={loading}
             className="w-full py-3 rounded-lg text-sm font-semibold tracking-wider transition-all mt-2"
             style={{
-              fontFamily: "Cormorant Garamond, serif",
+              fontFamily: "var(--font-raleway), Verdana, sans-serif",
               background: loading
                 ? "var(--seal-line)"
-                : "linear-gradient(135deg, var(--accent-gold), #E8C76A)",
+                : "var(--seal)",
               color: "var(--bg-primary)",
               filter: loading ? "var(--dim-filter)" : undefined,
               cursor: loading ? "not-allowed" : "pointer",
@@ -171,7 +170,7 @@ export default function AuthPage() {
         {mode === "register" && (
           <p
             className="text-center text-xs mt-6"
-            style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}
+            style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}
           >
             Your progress will sync across all your devices.
           </p>

@@ -7,8 +7,8 @@ import { BOX_DAYS, BOX_NAMES, MASTERED_DAYS } from "@/lib/leitner-rules";
 
 export const metadata = { title: "How to use · 汉语学习" };
 
-const muted = { color: "var(--text-muted)", fontFamily: "Spectral, serif" };
-const heading = { color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.04em" };
+const muted = { color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" };
+const heading = { color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.04em" };
 
 export default function GuidePage() {
   return (
@@ -205,7 +205,7 @@ function Section({ id, n, hanzi, title, children }: {
           <span style={{ color: "var(--text-muted)" }}>{n}.</span> {title}
         </h2>
       </div>
-      <div className="text-sm leading-relaxed" style={{ color: "var(--text-primary)", fontFamily: "Spectral, serif" }}>
+      <div className="text-sm leading-relaxed" style={{ color: "var(--text-primary)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
         {children}
       </div>
     </section>
@@ -266,7 +266,7 @@ function BoxDiagram() {
           <div className="shrink-0 w-20">
             <div
               className="text-base font-bold leading-tight"
-              style={{ color: i === 0 ? "var(--accent-rose)" : i === boxes.length - 1 ? "var(--ink)" : "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}
+              style={{ color: i === 0 ? "var(--accent-rose)" : i === boxes.length - 1 ? "var(--ink)" : "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}
             >
               {BOX_NAMES[i + 1]}
             </div>
@@ -295,7 +295,7 @@ function Example() {
   ];
   return (
     <div className="mt-4 rounded-lg p-4" style={{ background: "var(--bg-primary)", border: "1px solid var(--border-subtle)" }}>
-      <div className="text-xs uppercase tracking-widest mb-2" style={{ ...muted, fontFamily: "Cormorant Garamond, serif" }}>Example</div>
+      <div className="text-xs uppercase tracking-widest mb-2" style={{ ...muted, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>Example</div>
       <ul className="space-y-1.5 text-xs">
         {rows.map(([day, text]) => (
           <li key={day} className="flex gap-3">

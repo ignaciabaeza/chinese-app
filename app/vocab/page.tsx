@@ -30,11 +30,11 @@ export default async function VocabPage({
       <div>
         <h1
           className="text-2xl sm:text-3xl mb-1"
-          style={{ fontFamily: "Cormorant Garamond, serif", color: "var(--accent-gold)", letterSpacing: "0.06em" }}
+          style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif", color: "var(--accent-gold)", letterSpacing: "0.06em" }}
         >
           Dictionary
         </h1>
-        <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+        <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           {total.toLocaleString()} {query || level !== "all" ? "matching" : "total"} words
         </p>
       </div>
@@ -50,14 +50,14 @@ export default async function VocabPage({
             background: "var(--bg-secondary)",
             border: "1px solid var(--border-subtle)",
             color: "var(--text-primary)",
-            fontFamily: "Spectral, serif",
+            fontFamily: "var(--font-raleway), Verdana, sans-serif",
             outline: "none",
           }}
         />
 
         <div className="flex gap-1.5 flex-wrap items-center">
           <LevelButton current={level} value="all" label="All" />
-          <span className="text-xs ml-2" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+          <span className="text-xs ml-2" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
             HSK 2.0:
           </span>
           {[1, 2, 3, 4, 5, 6].map((n) => (
@@ -69,7 +69,7 @@ export default async function VocabPage({
               count={levelCounts.hsk2[n]}
             />
           ))}
-          <span className="text-xs ml-3" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+          <span className="text-xs ml-3" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
             HSK 3.0:
           </span>
           {[1, 2, 3, 4, 5, 6, 7].map((n) => (
@@ -95,7 +95,7 @@ export default async function VocabPage({
 
       {rows.length === 0 ? (
         <div className="rounded-2xl p-8 text-center" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
-          <p style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+          <p style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
             No words match this filter. {query && <Link href="/vocab" style={{ color: "var(--accent-gold)" }}>Clear search</Link>}
           </p>
         </div>
@@ -113,16 +113,16 @@ export default async function VocabPage({
               </span>
               <div className="flex-1 min-w-0">
                 <div className="flex items-baseline gap-2 flex-wrap">
-                  <span className="font-pinyin text-sm" style={{ color: "var(--text-muted)", fontStyle: "italic" }}>
+                  <span className="font-pinyin text-sm" style={{ color: "var(--text-muted)" }}>
                     {w.pinyin}
                   </span>
                   {w.hsk2_level != null && (
-                    <span className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>
+                    <span className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
                       HSK {w.hsk2_level}
                     </span>
                   )}
                   {w.hsk2_level == null && w.hsk3_level != null && (
-                    <span className="text-xs" style={{ color: "var(--wave)", fontFamily: "Cormorant Garamond, serif" }}>
+                    <span className="text-xs" style={{ color: "var(--wave)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
                       HSK3.0 {w.hsk3_level}
                     </span>
                   )}
@@ -132,7 +132,7 @@ export default async function VocabPage({
                     </span>
                   )}
                 </div>
-                <div className="text-sm mt-0.5 line-clamp-2" style={{ color: "var(--text-primary)", fontFamily: "Spectral, serif" }}>
+                <div className="text-sm mt-0.5 line-clamp-2" style={{ color: "var(--text-primary)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
                   {w.meanings.slice(0, 3).join("; ")}
                 </div>
               </div>
@@ -143,7 +143,7 @@ export default async function VocabPage({
 
       {/* pagination */}
       {totalPages > 1 && (
-        <div className="flex items-center justify-between text-sm" style={{ fontFamily: "Cormorant Garamond, serif" }}>
+        <div className="flex items-center justify-between text-sm" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           <span style={{ color: "var(--text-muted)" }}>
             Page {page} of {totalPages}
           </span>
@@ -190,7 +190,7 @@ function LevelButton({
       href={value === "all" ? "/vocab" : `/vocab?level=${value}`}
       className="px-2 py-1 rounded-md text-xs font-bold transition-all inline-flex items-center gap-1"
       style={{
-        fontFamily: "Cormorant Garamond, serif",
+        fontFamily: "var(--font-raleway), Verdana, sans-serif",
         background: active ? "var(--accent-gold)" : "transparent",
         color: active ? "var(--bg-primary)" : "var(--text-muted)",
         border: "1px solid var(--border-subtle)",

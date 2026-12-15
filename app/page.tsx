@@ -85,23 +85,23 @@ export default function LearnPage() {
         : <LevelDone level={level} onNext={pickLevel} />}
 
       {user && due > 0 && (
-        <Link href="/review" className="flex items-center gap-3 rounded-2xl px-4" style={{ minHeight: 52, background: "var(--wave)", color: "var(--paper-3)", boxShadow: "0 4px 0 var(--wave-deep)" }}>
+        <Link href="/review" className="flex items-center gap-3 rounded-2xl px-4" style={{ minHeight: 52, background: "var(--wave)", color: "var(--paper-3)" }}>
           <CardsIcon />
-          <span className="flex-1 text-sm" style={{ fontFamily: "Spectral, serif" }}><b>{due} word{due === 1 ? "" : "s"}</b> due for review</span>
-          <span style={{ fontFamily: "Cormorant Garamond, serif", fontWeight: 600, fontSize: "1.05rem" }}>Review →</span>
+          <span className="flex-1 text-sm" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif" }}><b>{due} word{due === 1 ? "" : "s"}</b> due for review</span>
+          <span style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif", fontWeight: 600, fontSize: "1.05rem" }}>Review →</span>
         </Link>
       )}
       {!user && !loading && (
         <Link href="/auth" className="flex items-center justify-between rounded-2xl px-4" style={{ minHeight: 52, background: "var(--paper-3)", border: "1.5px dashed var(--seal-line)", color: "var(--ink)" }}>
-          <span className="text-sm" style={{ fontFamily: "Spectral, serif" }}>Sign in to save your progress and streak</span>
-          <span style={{ color: "var(--seal)", fontFamily: "Cormorant Garamond, serif", fontWeight: 600 }}>Sign in →</span>
+          <span className="text-sm" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>Sign in to save your progress and streak</span>
+          <span style={{ color: "var(--seal)", fontFamily: "var(--font-raleway), Verdana, sans-serif", fontWeight: 600 }}>Sign in →</span>
         </Link>
       )}
 
       {units.map((unit, u) => (
         <section key={u} className="pt-2">
           <div className="flex items-baseline justify-between mb-3">
-            <h2 style={{ fontFamily: "Cormorant Garamond, serif", fontWeight: 600, fontSize: "1.2rem", color: "var(--ink)" }}>
+            <h2 style={{ fontFamily: "var(--font-orelega), Rockwell, serif", fontWeight: 600, fontSize: "1.2rem", color: "var(--ink)" }}>
               Unit {u + 1} · Lessons {unit[0].number}–{unit[unit.length - 1].number}
             </h2>
             <span className="text-xs" style={{ color: "var(--ink-soft)" }}>
@@ -134,7 +134,7 @@ function TopRow({ level, onLevel, dash }: { level: HSKLevel; onLevel: (l: HSKLev
           value={level}
           onChange={(e) => onLevel(Number(e.target.value) as HSKLevel)}
           className="appearance-none rounded-full pl-4 pr-9"
-          style={{ minHeight: 44, border: "1.5px solid var(--ink)", background: "var(--paper-3)", color: "var(--ink)", fontFamily: "Cormorant Garamond, serif", fontWeight: 600, fontSize: "1.05rem" }}
+          style={{ minHeight: 44, border: "1.5px solid var(--ink)", background: "var(--paper-3)", color: "var(--ink)", fontFamily: "var(--font-raleway), Verdana, sans-serif", fontWeight: 600, fontSize: "1.05rem" }}
         >
           {COURSE_LEVELS.map((l) => <option key={l} value={l}>HSK {l}</option>)}
         </select>
@@ -165,18 +165,18 @@ function ContinueCard({ level, lesson, steps }: { level: HSKLevel; lesson: Lesso
   const started = done > 0;
   return (
     <section className="rounded-3xl p-5 space-y-3" style={{ background: "var(--paper-3)", border: "1px solid var(--paper-edge)" }}>
-      <div className="text-xs uppercase tracking-widest" style={{ color: "var(--ink-soft)", fontFamily: "Cormorant Garamond, serif" }}>
+      <div className="text-xs uppercase tracking-widest" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
         HSK {level} · Lesson {lesson.number}{started ? ` · Step ${Math.min(done + 1, STEPS.length)} of ${STEPS.length}` : ""}
       </div>
       <div className="font-hanzi" style={{ fontSize: "2rem", lineHeight: 1.2, color: "var(--ink)", fontWeight: 700 }}>{lesson.title.hanzi}</div>
-      <div className="text-sm" style={{ color: "var(--ink-soft)", fontFamily: "Spectral, serif", marginTop: 2 }}>{lesson.title.english}</div>
+      <div className="text-sm" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif", marginTop: 2 }}>{lesson.title.english}</div>
       <div className="h-1.5 rounded-full" style={{ background: "var(--paper-edge)" }}>
         <div className="h-1.5 rounded-full" style={{ width: `${(done / STEPS.length) * 100}%`, background: "var(--seal)" }} />
       </div>
       <Link
         href={`/course/${level}/lesson/${lesson.number}`}
         className="flex items-center justify-center gap-2 rounded-2xl"
-        style={{ minHeight: 54, background: "var(--seal)", color: "var(--paper-3)", fontFamily: "Cormorant Garamond, serif", fontWeight: 600, fontSize: "1.25rem", letterSpacing: "0.04em", boxShadow: "0 5px 0 var(--seal-deep)" }}
+        style={{ minHeight: 54, background: "var(--seal)", color: "var(--paper-3)", fontFamily: "var(--font-raleway), Verdana, sans-serif", fontWeight: 600, fontSize: "1.25rem", letterSpacing: "0.04em" }}
       >
         {started ? "Continue" : "Start lesson"}
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
@@ -192,7 +192,7 @@ function LevelDone({ level, onNext }: { level: HSKLevel; onNext: (l: HSKLevel) =
       <div className="font-hanzi" style={{ fontSize: "1.6rem", color: "var(--ink)" }}>完成了！</div>
       <p className="text-sm" style={{ color: "var(--ink-soft)" }}>You&apos;ve finished every lesson written so far for HSK {level}.</p>
       {next && (
-        <button onClick={() => onNext(next)} className="w-full rounded-2xl" style={{ minHeight: 52, background: "var(--seal)", color: "var(--paper-3)", fontFamily: "Cormorant Garamond, serif", fontWeight: 600, fontSize: "1.15rem", boxShadow: "0 5px 0 var(--seal-deep)" }}>
+        <button onClick={() => onNext(next)} className="w-full rounded-2xl" style={{ minHeight: 52, background: "var(--seal)", color: "var(--paper-3)", fontFamily: "var(--font-raleway), Verdana, sans-serif", fontWeight: 600, fontSize: "1.15rem" }}>
           Go to HSK {next}
         </button>
       )}
@@ -205,7 +205,7 @@ function PathNode({ level, lesson, state }: { level: HSKLevel; lesson: LessonSum
   const size = big ? 72 : 54;
   const circle: React.CSSProperties =
     state === "done" ? { background: "var(--ink)", color: "var(--paper)" }
-    : state === "current" ? { background: "var(--seal)", color: "var(--paper-3)", boxShadow: "0 0 0 5px var(--paper), 0 0 0 8px var(--seal)" }
+    : state === "current" ? { background: "var(--seal)", color: "var(--paper-3)" }
     : state === "open" ? { background: "var(--paper-3)", color: "var(--ink)", border: "2px solid var(--ink)" }
     : { background: "var(--paper-2)", color: "var(--ink-faint)", border: "2px dashed var(--paper-edge)" };
   return (

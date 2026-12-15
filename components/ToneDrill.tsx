@@ -86,7 +86,7 @@ export default function ToneDrill({ deckId = null, level = "all" }: { deckId?: n
 
   return (
     <div className="space-y-5">
-      <div className="flex items-center justify-between text-xs" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+      <div className="flex items-center justify-between text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
         <span>Listen, then pick the matching tone pattern.</span>
         {score.total > 0 && (
           <span>{score.correct}/{score.total} · {Math.round((score.correct / score.total) * 100)}%</span>
@@ -95,7 +95,7 @@ export default function ToneDrill({ deckId = null, level = "all" }: { deckId?: n
 
       {error && (
         <div className="rounded-xl p-4" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
-          <p className="text-sm" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{error}</p>
+          <p className="text-sm" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{error}</p>
         </div>
       )}
 
@@ -110,7 +110,7 @@ export default function ToneDrill({ deckId = null, level = "all" }: { deckId?: n
           <button
             onClick={replay}
             className="w-full py-4 rounded-xl text-sm"
-            style={{ background: "transparent", border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.05em" }}
+            style={{ background: "transparent", border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}
           >
             ▶ Replay
           </button>
@@ -137,7 +137,7 @@ export default function ToneDrill({ deckId = null, level = "all" }: { deckId?: n
                     background: bg,
                     border: `1.5px solid ${color}`,
                     color,
-                    fontFamily: "Cormorant Garamond, serif",
+                    fontFamily: "var(--font-raleway), Verdana, sans-serif",
                     letterSpacing: "0.08em",
                     cursor: picked === null ? "pointer" : "default",
                   }}
@@ -155,16 +155,16 @@ export default function ToneDrill({ deckId = null, level = "all" }: { deckId?: n
 
           {picked !== null && (
             <div className="rounded-2xl p-5 space-y-2" style={{ background: "var(--bg-parchment)", border: "1px solid var(--accent-gold)" }}>
-              <div className="text-xs uppercase tracking-widest" style={{ color: picked === drill.answerIndex ? "var(--accent-gold)" : "var(--accent-rose)", fontFamily: "Cormorant Garamond, serif" }}>
+              <div className="text-xs uppercase tracking-widest" style={{ color: picked === drill.answerIndex ? "var(--accent-gold)" : "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
                 {picked === drill.answerIndex ? "✓ Correct" : "✗ Not quite"}
               </div>
               <div className="flex items-baseline gap-3 flex-wrap">
                 <span className="font-hanzi text-2xl" style={{ color: "var(--text-parchment)" }}>{drill.simplified}</span>
-                <span className="font-pinyin text-base" style={{ color: "#7A6855", fontStyle: "italic" }}>{drill.pinyin}</span>
+                <span className="font-pinyin text-base" style={{ color: "var(--ink-soft)" }}>{drill.pinyin}</span>
               </div>
-              <div className="text-sm" style={{ color: "#7A6855", fontFamily: "Spectral, serif" }}>{drill.english}</div>
+              <div className="text-sm" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{drill.english}</div>
               {saveError ? (
-                <p className="text-xs" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>
+                <p className="text-xs" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
                   {saveError}{" "}
                   <button onClick={() => void save(drill, picked === drill.answerIndex)} className="underline">Retry</button>
                 </p>
@@ -174,7 +174,7 @@ export default function ToneDrill({ deckId = null, level = "all" }: { deckId?: n
               <button
                 onClick={() => loadNext(drill.word_id)}
                 className="mt-2 w-full py-2 rounded-lg text-sm"
-                style={{ background: "transparent", border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.05em" }}
+                style={{ background: "transparent", border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}
               >
                 Next →
               </button>

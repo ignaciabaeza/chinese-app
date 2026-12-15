@@ -40,7 +40,7 @@ export default async function TextPage({
   return (
     <div className="space-y-5 animate-fade-up">
       <div>
-        <Link href="/reader" className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+        <Link href="/reader" className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           ← Reader
         </Link>
         <h1
@@ -49,7 +49,7 @@ export default async function TextPage({
         >
           {text.title}
         </h1>
-        <div className="flex gap-2 items-center text-xs" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+        <div className="flex gap-2 items-center text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           {text.hsk_level != null && <span className="badge-gold">HSK {text.hsk_level}</span>}
           <span>{text.body.length} chars · {segments.filter((s) => !s.p).length} tokens</span>
         </div>

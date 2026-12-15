@@ -35,11 +35,11 @@ export default function HanziQuiz({ char, size = 280, onComplete, resetKey = 0 }
           padding: 6,
           showCharacter: false,
           showOutline: true,
-          strokeColor: "#A23A4A",
-          outlineColor: "#CFC6B4",
-          drawingColor: "#4A788F",
+          strokeColor: "#222222",
+          outlineColor: "#C8C8C8",
+          drawingColor: "#AB93E0",
           drawingWidth: 30,
-          highlightColor: "#A23A4A",
+          highlightColor: "#AB93E0",
         });
         writerRef.current = writer as unknown as typeof writerRef.current;
         writer.quiz({
@@ -91,7 +91,7 @@ export default function HanziQuiz({ char, size = 280, onComplete, resetKey = 0 }
         }}
       />
       {needsHint && (
-        <p className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+        <p className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           A hint will appear after 3 missed attempts on this stroke.
         </p>
       )}

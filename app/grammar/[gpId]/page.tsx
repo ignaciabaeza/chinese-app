@@ -25,7 +25,7 @@ export default async function GrammarDetailPage({
   return (
     <div className="space-y-7 animate-fade-up">
       <div>
-        <Link href="/grammar" className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+        <Link href="/grammar" className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           ← Grammar
         </Link>
         <div className="mt-2 flex items-baseline gap-2 flex-wrap">
@@ -37,7 +37,7 @@ export default async function GrammarDetailPage({
             Lesson {detail.lessonNumber}
           </span>
         </div>
-        <div className="text-sm mt-1" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.05em" }}>
+        <div className="text-sm mt-1" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}>
           {point.title.english}
         </div>
       </div>
@@ -47,11 +47,11 @@ export default async function GrammarDetailPage({
         <section>
           <SectionHeader chinese="结构" english="Pattern" />
           <div className="rounded-xl overflow-x-auto" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
-            <table className="w-full text-sm" style={{ fontFamily: "Spectral, serif" }}>
+            <table className="w-full text-sm" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
               <thead>
                 <tr>
                   {point.patternTable.columns.map((c, i) => (
-                    <th key={i} className="text-left px-3 py-2 border-b" style={{ borderColor: "var(--border-subtle)", color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.05em" }}>
+                    <th key={i} className="text-left px-3 py-2 border-b" style={{ borderColor: "var(--border-subtle)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}>
                       {c}
                     </th>
                   ))}
@@ -77,10 +77,10 @@ export default async function GrammarDetailPage({
       <section>
         <SectionHeader chinese="解释" english="Explanation" />
         <div className="rounded-xl p-4 space-y-2" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
-          <p className="text-base" style={{ color: "var(--text-primary)", fontFamily: "Noto Serif SC, serif" }}>
+          <p className="text-base" style={{ color: "var(--text-primary)", fontFamily: "var(--font-noto-serif-sc), serif" }}>
             {point.explanation.hanzi}
           </p>
-          <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+          <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
             {point.explanation.english}
           </p>
         </div>
@@ -94,9 +94,9 @@ export default async function GrammarDetailPage({
             {point.examples.map((e, i) => (
               <li key={i} className="rounded-xl p-4 space-y-1" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
                 <div className="font-hanzi text-lg" style={{ color: "var(--text-primary)" }}>{e.hanzi}</div>
-                <div className="text-sm font-pinyin" style={{ color: "var(--text-muted)", fontStyle: "italic" }}>{e.pinyin}</div>
+                <div className="text-sm font-pinyin" style={{ color: "var(--text-muted)" }}>{e.pinyin}</div>
                 {e.english && (
-                  <div className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>{e.english}</div>
+                  <div className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{e.english}</div>
                 )}
               </li>
             ))}
@@ -108,7 +108,7 @@ export default async function GrammarDetailPage({
       {scrambleViable && example && (
         <section>
           <SectionHeader chinese="练习" english="Practice" />
-          <p className="text-sm mb-3" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+          <p className="text-sm mb-3" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
             Tap chips to arrange them into a correct sentence. Translation: <em>{example.english ?? "—"}</em>
           </p>
           <SentenceScramble tokens={scrambleTokens} english={example.english} />
@@ -122,7 +122,7 @@ function SectionHeader({ chinese, english }: { chinese: string; english: string 
   return (
     <div className="flex items-baseline gap-3 mb-3">
       <span className="font-hanzi text-xl" style={{ color: "var(--accent-gold)" }}>{chinese}</span>
-      <span className="text-sm tracking-widest uppercase" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>{english}</span>
+      <span className="text-sm tracking-widest uppercase" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{english}</span>
       <div className="flex-1 h-px" style={{ background: "var(--border-subtle)" }} />
     </div>
   );

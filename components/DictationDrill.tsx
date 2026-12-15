@@ -78,7 +78,7 @@ export default function DictationDrill({ deckId = null, level = "all" }: { deckI
 
   return (
     <div className="space-y-5">
-      <div className="flex items-center justify-between text-xs" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+      <div className="flex items-center justify-between text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
         <span>Listen, then type what you heard (Chinese characters).</span>
         {streak.total > 0 && (
           <span>{streak.correct}/{streak.total} · {Math.round((streak.correct / streak.total) * 100)}%</span>
@@ -87,7 +87,7 @@ export default function DictationDrill({ deckId = null, level = "all" }: { deckI
 
       {error && (
         <div className="rounded-xl p-4" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
-          <p className="text-sm" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{error}</p>
+          <p className="text-sm" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{error}</p>
         </div>
       )}
 
@@ -103,7 +103,7 @@ export default function DictationDrill({ deckId = null, level = "all" }: { deckI
             <button
               onClick={replay}
               className="py-3 rounded-xl text-sm"
-              style={{ background: "transparent", border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.05em" }}
+              style={{ background: "transparent", border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}
             >
               ▶ Replay
             </button>
@@ -116,7 +116,7 @@ export default function DictationDrill({ deckId = null, level = "all" }: { deckI
                   background: "transparent",
                   border: "1.5px solid var(--accent-gold)",
                   color: "var(--accent-gold)",
-                  fontFamily: "Cormorant Garamond, serif",
+                  fontFamily: "var(--font-raleway), Verdana, sans-serif",
                   letterSpacing: "0.05em",
                   filter: input.trim().length === 0 ? "var(--dim-filter)" : undefined,
                 }}
@@ -127,7 +127,7 @@ export default function DictationDrill({ deckId = null, level = "all" }: { deckI
               <button
                 onClick={() => loadNext(sentence.id)}
                 className="py-3 rounded-xl text-sm"
-                style={{ background: "transparent", border: "1.5px solid var(--accent-rose)", color: "var(--accent-rose)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.05em" }}
+                style={{ background: "transparent", border: "1.5px solid var(--accent-rose)", color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}
               >
                 Next →
               </button>
@@ -146,20 +146,20 @@ export default function DictationDrill({ deckId = null, level = "all" }: { deckI
               background: "var(--bg-secondary)",
               border: "1px solid var(--border-subtle)",
               color: "var(--text-primary)",
-              fontFamily: "Noto Serif SC, serif",
+              fontFamily: "var(--font-noto-serif-sc), serif",
             }}
           />
 
           {revealed && (
             <div className="rounded-2xl p-5 space-y-3" style={{ background: "var(--bg-parchment)", border: "1px solid var(--accent-gold)" }}>
-              <div className="text-xs uppercase tracking-widest" style={{ color: "#7A6855", fontFamily: "Cormorant Garamond, serif" }}>
+              <div className="text-xs uppercase tracking-widest" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
                 {stripPunct(input) === stripPunct(sentence.simplified) ? "✓ Correct" : "Compared"}
               </div>
               <CharDiff expected={sentence.simplified} got={input} />
               {sentence.pinyin && (
-                <div className="text-sm font-pinyin" style={{ color: "#7A6855", fontStyle: "italic" }}>{sentence.pinyin}</div>
+                <div className="text-sm font-pinyin" style={{ color: "var(--ink-soft)" }}>{sentence.pinyin}</div>
               )}
-              <div className="text-sm" style={{ color: "#7A6855", fontFamily: "Spectral, serif" }}>{sentence.english}</div>
+              <div className="text-sm" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{sentence.english}</div>
             </div>
           )}
         </>
@@ -183,7 +183,7 @@ function CharDiff({ expected, got }: { expected: string; got: string }) {
       {expChars.map((ec, i) => {
         const isPunct = stripPunct(ec) === "";
         if (isPunct) {
-          return <span key={i} style={{ color: "#7A6855" }}>{ec}</span>;
+          return <span key={i} style={{ color: "var(--ink-soft)" }}>{ec}</span>;
         }
         const guess = gotClean[gi];
         gi++;

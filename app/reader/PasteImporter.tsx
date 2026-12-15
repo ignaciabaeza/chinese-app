@@ -46,7 +46,7 @@ export default function PasteImporter() {
           background: "transparent",
           border: "1.5px dashed var(--accent-gold)",
           color: "var(--accent-gold)",
-          fontFamily: "Cormorant Garamond, serif",
+          fontFamily: "var(--font-raleway), Verdana, sans-serif",
           letterSpacing: "0.08em",
         }}
       >
@@ -63,7 +63,7 @@ export default function PasteImporter() {
         onChange={(e) => setTitle(e.target.value)}
         placeholder="Title (optional)"
         className="w-full px-3 py-2 rounded-md text-sm"
-        style={{ background: "var(--bg-parchment)", border: "1px solid var(--border-subtle)", color: "var(--ink)", fontFamily: "Spectral, serif" }}
+        style={{ background: "var(--bg-parchment)", border: "1px solid var(--border-subtle)", color: "var(--ink)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}
       />
       <textarea
         value={body}
@@ -74,13 +74,13 @@ export default function PasteImporter() {
         style={{ background: "var(--bg-parchment)", border: "1px solid var(--border-subtle)", color: "var(--ink)", resize: "vertical" }}
       />
       {error && (
-        <p className="text-xs" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{error}</p>
+        <p className="text-xs" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{error}</p>
       )}
       <div className="flex gap-2 justify-end">
         <button
           onClick={() => { setOpen(false); setTitle(""); setBody(""); setError(null); }}
           className="px-3 py-1.5 rounded-md text-xs"
-          style={{ border: "1px solid var(--border-subtle)", color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}
+          style={{ border: "1px solid var(--border-subtle)", color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}
         >
           Cancel
         </button>
@@ -91,7 +91,7 @@ export default function PasteImporter() {
           style={{
             background: "var(--accent-gold)",
             color: "var(--bg-primary)",
-            fontFamily: "Cormorant Garamond, serif",
+            fontFamily: "var(--font-raleway), Verdana, sans-serif",
             letterSpacing: "0.05em",
             filter: pending || !body.trim() ? "var(--dim-filter)" : undefined,
           }}

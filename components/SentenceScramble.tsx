@@ -83,7 +83,7 @@ export default function SentenceScramble({ tokens, pinyin, english }: Props) {
   return (
     <div className="rounded-2xl p-5 space-y-4" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
       <div className="flex items-baseline justify-between">
-        <span className="text-xs uppercase tracking-widest" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+        <span className="text-xs uppercase tracking-widest" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           Arrange the sentence
         </span>
         <span className="text-xs" style={{ color: "var(--text-muted)" }}>
@@ -123,7 +123,7 @@ export default function SentenceScramble({ tokens, pinyin, english }: Props) {
 
       {/* Result + buttons */}
       <div className="flex items-center justify-between flex-wrap gap-2">
-        <div className="text-sm" style={{ fontFamily: "Spectral, serif" }}>
+        <div className="text-sm" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           {verdict === "correct" && (
             <span style={{ color: "var(--accent-gold)" }}>
               ✓ Correct{english ? ` — ${english}` : ""}
@@ -145,7 +145,7 @@ export default function SentenceScramble({ tokens, pinyin, english }: Props) {
                 background: "transparent",
                 border: "1.5px solid var(--accent-gold)",
                 color: "var(--accent-gold)",
-                fontFamily: "Cormorant Garamond, serif",
+                fontFamily: "var(--font-raleway), Verdana, sans-serif",
                 letterSpacing: "0.05em",
                 filter: answer.length === tokens.length ? undefined : "var(--dim-filter)",
                 cursor: answer.length === tokens.length ? "pointer" : "default",
@@ -161,7 +161,7 @@ export default function SentenceScramble({ tokens, pinyin, english }: Props) {
                 background: "transparent",
                 border: "1.5px solid var(--accent-gold)",
                 color: "var(--accent-gold)",
-                fontFamily: "Cormorant Garamond, serif",
+                fontFamily: "var(--font-raleway), Verdana, sans-serif",
                 letterSpacing: "0.05em",
               }}
             >
@@ -189,11 +189,11 @@ function Chip({ chip, onClick, variant }: { chip: { idx: number; t: string; p?: 
       }}
     >
       {chip.p && (
-        <span className="text-[10px] font-pinyin" style={{ color: "var(--text-muted)", fontStyle: "italic", lineHeight: 1 }}>
+        <span className="text-[10px] font-pinyin" style={{ color: "var(--text-muted)", lineHeight: 1 }}>
           {chip.p}
         </span>
       )}
-      <span className="font-hanzi text-base leading-tight" style={{ fontFamily: "Noto Serif SC, serif" }}>
+      <span className="font-hanzi text-base leading-tight" style={{ fontFamily: "var(--font-noto-serif-sc), serif" }}>
         {chip.t}
       </span>
     </button>

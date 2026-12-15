@@ -33,10 +33,10 @@ function ListeningInner() {
   return (
     <div className="max-w-xl mx-auto space-y-6 animate-fade-up">
       <div className="text-center">
-        <h1 className="text-2xl" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.08em" }}>
+        <h1 className="text-2xl" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-orelega), Rockwell, serif", letterSpacing: "0.08em" }}>
           Listening
         </h1>
-        <p className="text-xs mt-1" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+        <p className="text-xs mt-1" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           {mode === "dictation"
             ? deck != null ? "Hear sentences that use your deck's words, write them back" : "Hear it, write it back"
             : "Hear the tones — identify the pattern. Answers update the word's listening progress."}
@@ -58,7 +58,7 @@ function ListeningInner() {
               style={{
                 background: active ? "var(--seal-soft)" : "transparent",
                 color: active ? "var(--accent-gold)" : "var(--text-muted)",
-                fontFamily: "Cormorant Garamond, serif",
+                fontFamily: "var(--font-raleway), Verdana, sans-serif",
                 letterSpacing: "0.08em",
                 textTransform: "uppercase",
                 cursor: "pointer",

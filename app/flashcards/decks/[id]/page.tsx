@@ -36,7 +36,7 @@ interface SearchResult {
   hsk2_level: number | null;
 }
 
-const label = { color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" } as const;
+const label = { color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" } as const;
 const panel = { background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" } as const;
 
 export default function DeckEditorPage() {
@@ -116,8 +116,8 @@ export default function DeckEditorPage() {
   if (!user) {
     return (
       <div className="max-w-md mx-auto text-center pt-10 space-y-4 animate-fade-up">
-        <p style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>Sign in to edit your decks.</p>
-        <Link href="/auth" className="inline-block px-4 py-2 rounded-lg text-sm" style={{ border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>
+        <p style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>Sign in to edit your decks.</p>
+        <Link href="/auth" className="inline-block px-4 py-2 rounded-lg text-sm" style={{ border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           Sign In
         </Link>
       </div>
@@ -127,8 +127,8 @@ export default function DeckEditorPage() {
   if (loadError) {
     return (
       <div className="max-w-md mx-auto text-center pt-10 space-y-4 animate-fade-up">
-        <p style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{loadError}</p>
-        <Link href="/flashcards" className="text-sm" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>
+        <p style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{loadError}</p>
+        <Link href="/flashcards" className="text-sm" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           ← Back to flashcards
         </Link>
       </div>
@@ -144,7 +144,7 @@ export default function DeckEditorPage() {
 
       {error && (
         <div className="rounded-xl p-3" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
-          <p className="text-sm text-center" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{error}</p>
+          <p className="text-sm text-center" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{error}</p>
         </div>
       )}
 
@@ -160,7 +160,7 @@ export default function DeckEditorPage() {
           In this deck · {deck.cards.length}
         </div>
         {deck.cards.length === 0 ? (
-          <p className="text-sm text-center py-6 rounded-xl" style={{ ...panel, color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+          <p className="text-sm text-center py-6 rounded-xl" style={{ ...panel, color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
             No words yet — search above to add some.
           </p>
         ) : (
@@ -169,10 +169,10 @@ export default function DeckEditorPage() {
               <li key={c.id} className="flex items-center gap-3 px-3 py-2" style={{ borderColor: "var(--border-subtle)" }}>
                 <span className="font-hanzi text-xl shrink-0" style={{ color: "var(--text-primary)" }}>{c.simplified}</span>
                 <div className="flex-1 min-w-0">
-                  <div className="font-pinyin text-sm" style={{ color: "var(--text-muted)", fontStyle: "italic" }}>
-                    {c.pinyin}{c.custom && <span className="badge-gold not-italic text-[10px] ml-2">custom</span>}
+                  <div className="font-pinyin text-sm" style={{ color: "var(--text-muted)" }}>
+                    {c.pinyin}{c.custom && <span className="badge-gold text-[10px] ml-2">custom</span>}
                   </div>
-                  <div className="text-xs truncate" style={{ color: "var(--text-primary)", fontFamily: "Spectral, serif" }}>
+                  <div className="text-xs truncate" style={{ color: "var(--text-primary)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
                     {c.meanings.slice(0, 2).join("; ")}
                   </div>
                 </div>
@@ -221,7 +221,7 @@ function Header({ deck, onRename, onDelete }: {
             maxLength={80}
             className="input-parchment flex-1 min-w-0"
           />
-          <button type="submit" className="text-xs px-3 rounded-lg" style={{ background: "var(--accent-gold)", color: "var(--accent-crane-white)", fontFamily: "Cormorant Garamond, serif" }}>
+          <button type="submit" className="text-xs px-3 rounded-lg" style={{ background: "var(--accent-gold)", color: "var(--accent-crane-white)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
             Save
           </button>
           <button type="button" onClick={() => { setEditing(false); setName(deck.name); }} className="text-xs px-2" style={label}>
@@ -230,7 +230,7 @@ function Header({ deck, onRename, onDelete }: {
         </form>
       ) : (
         <div className="flex items-baseline gap-3">
-          <h1 className="text-2xl flex-1 min-w-0 break-words" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.06em" }}>
+          <h1 className="text-2xl flex-1 min-w-0 break-words" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-orelega), Rockwell, serif", letterSpacing: "0.06em" }}>
             {deck.name}
           </h1>
           <button onClick={() => setEditing(true)} className="text-xs" style={label}>Rename</button>
@@ -241,7 +241,7 @@ function Header({ deck, onRename, onDelete }: {
         <Link
           href={`/flashcards?deck=${deck.id}`}
           className="block w-full py-3 rounded-xl text-sm font-semibold text-center"
-          style={{ background: "var(--accent-gold)", color: "var(--accent-crane-white)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.1em" }}
+          style={{ background: "var(--accent-gold)", color: "var(--accent-crane-white)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.1em" }}
         >
           Study this deck · {deck.cards.length} word{deck.cards.length === 1 ? "" : "s"}
         </Link>
@@ -301,10 +301,10 @@ function WordSearch({ inDeck, onAdd }: { inDeck: Set<number>; onAdd: (wordId: nu
               <li key={w.id} className="flex items-center gap-3 px-3 py-2" style={{ borderColor: "var(--border-subtle)" }}>
                 <span className="font-hanzi text-xl shrink-0" style={{ color: "var(--text-primary)" }}>{w.simplified}</span>
                 <div className="flex-1 min-w-0">
-                  <div className="font-pinyin text-sm" style={{ color: "var(--text-muted)", fontStyle: "italic" }}>
-                    {w.pinyin}{w.hsk2_level != null && <span className="not-italic text-[10px] ml-2" style={label}>HSK {w.hsk2_level}</span>}
+                  <div className="font-pinyin text-sm" style={{ color: "var(--text-muted)" }}>
+                    {w.pinyin}{w.hsk2_level != null && <span className="text-[10px] ml-2" style={label}>HSK {w.hsk2_level}</span>}
                   </div>
-                  <div className="text-xs truncate" style={{ color: "var(--text-primary)", fontFamily: "Spectral, serif" }}>
+                  <div className="text-xs truncate" style={{ color: "var(--text-primary)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
                     {w.meanings.slice(0, 2).join("; ")}
                   </div>
                 </div>
@@ -315,7 +315,7 @@ function WordSearch({ inDeck, onAdd }: { inDeck: Set<number>; onAdd: (wordId: nu
                   style={{
                     border: `1.5px solid ${added ? "var(--border-subtle)" : "var(--accent-gold)"}`,
                     color: added ? "var(--text-muted)" : "var(--accent-gold)",
-                    fontFamily: "Cormorant Garamond, serif",
+                    fontFamily: "var(--font-raleway), Verdana, sans-serif",
                     filter: adding === w.id ? "var(--dim-filter)" : undefined,
                   }}
                 >
@@ -325,7 +325,7 @@ function WordSearch({ inDeck, onAdd }: { inDeck: Set<number>; onAdd: (wordId: nu
             );
           })}
           {!searching && results.length === 0 && (
-            <li className="px-3 py-3 text-xs text-center" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+            <li className="px-3 py-3 text-xs text-center" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
               No dictionary match — add it as a custom word below.
             </li>
           )}
@@ -380,7 +380,7 @@ function CustomWordForm({ onAdd }: {
         type="submit"
         disabled={!valid || saving}
         className="w-full py-2.5 rounded-xl text-sm"
-        style={{ border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.08em", filter: !valid || saving ? "var(--dim-filter)" : undefined }}
+        style={{ border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.08em", filter: !valid || saving ? "var(--dim-filter)" : undefined }}
       >
         {saving ? "Adding…" : "Add to deck"}
       </button>
@@ -452,7 +452,7 @@ function BulkPaste({ deckId, onAdded }: { deckId: string; onAdded: (cards: DeckC
         <div className="text-xs uppercase tracking-widest" style={label}>Paste a list</div>
         <button type="button" onClick={() => setOpen(false)} className="text-xs" style={label}>Close</button>
       </div>
-      <p className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+      <p className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
         One word per line, or separated by commas. You can also paste rows from Excel or Google Sheets:
         characters · pinyin · meaning. Words in the dictionary only need the characters.
       </p>
@@ -463,8 +463,8 @@ function BulkPaste({ deckId, onAdded }: { deckId: string; onAdded: (cards: DeckC
         placeholder={"你好\n谢谢, 再见\n奶茶\tnǎichá\tmilk tea"}
         className="input-parchment w-full font-hanzi"
       />
-      {error && <p className="text-xs" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{error}</p>}
-      {done && <p className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "Spectral, serif" }}>{done}</p>}
+      {error && <p className="text-xs" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{error}</p>}
+      {done && <p className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{done}</p>}
 
       {fresh && (
         <ul className="rounded-lg divide-y max-h-72 overflow-y-auto" style={{ border: "1px solid var(--border-subtle)", borderColor: "var(--border-subtle)" }}>
@@ -473,11 +473,11 @@ function BulkPaste({ deckId, onAdded }: { deckId: string; onAdded: (cards: DeckC
             return (
               <li key={i} className="flex items-center gap-3 px-3 py-1.5" style={{ borderColor: "var(--border-subtle)", filter: ok ? undefined : "var(--dim-filter)" }}>
                 <span className="font-hanzi text-lg shrink-0" style={{ color: "var(--text-primary)" }}>{it.hanzi}</span>
-                <div className="flex-1 min-w-0 text-xs truncate" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
-                  {it.card && <span className="font-pinyin italic mr-2">{it.card.pinyin}</span>}
+                <div className="flex-1 min-w-0 text-xs truncate" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
+                  {it.card && <span className="font-pinyin mr-2">{it.card.pinyin}</span>}
                   {it.card?.meanings.slice(0, 2).join("; ")}
                 </div>
-                <span className="text-[10px] shrink-0" style={{ color: ok ? "var(--accent-gold)" : "var(--accent-rose)", fontFamily: "Cormorant Garamond, serif" }}>
+                <span className="text-[10px] shrink-0" style={{ color: ok ? "var(--accent-gold)" : "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
                   {BULK_LABEL[it.status]}
                 </span>
               </li>
@@ -491,7 +491,7 @@ function BulkPaste({ deckId, onAdded }: { deckId: string; onAdded: (cards: DeckC
           onClick={() => void send(true)}
           disabled={busy || toAdd === 0}
           className="w-full py-2.5 rounded-xl text-sm"
-          style={{ background: "var(--accent-gold)", color: "var(--accent-crane-white)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.08em", filter: busy || toAdd === 0 ? "var(--dim-filter)" : undefined }}
+          style={{ background: "var(--accent-gold)", color: "var(--accent-crane-white)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.08em", filter: busy || toAdd === 0 ? "var(--dim-filter)" : undefined }}
         >
           {busy ? "Adding…" : toAdd === 0 ? "Nothing to add" : `Add ${toAdd} word${toAdd === 1 ? "" : "s"}`}
         </button>
@@ -500,7 +500,7 @@ function BulkPaste({ deckId, onAdded }: { deckId: string; onAdded: (cards: DeckC
           onClick={() => void send(false)}
           disabled={busy || !text.trim()}
           className="w-full py-2.5 rounded-xl text-sm"
-          style={{ border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.08em", filter: busy || !text.trim() ? "var(--dim-filter)" : undefined }}
+          style={{ border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.08em", filter: busy || !text.trim() ? "var(--dim-filter)" : undefined }}
         >
           {busy ? "Checking…" : "Preview"}
         </button>

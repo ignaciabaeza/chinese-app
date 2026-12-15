@@ -20,7 +20,7 @@ export default function LevelTabs({ value, onChange }: { value: LevelChoice; onC
             style={{
               background: active ? "var(--seal-soft)" : "transparent",
               color: active ? "var(--accent-gold)" : "var(--text-muted)",
-              fontFamily: "Cormorant Garamond, serif",
+              fontFamily: "var(--font-raleway), Verdana, sans-serif",
               letterSpacing: "0.08em",
               textTransform: "uppercase",
               cursor: "pointer",

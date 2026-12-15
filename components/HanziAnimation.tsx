@@ -34,9 +34,9 @@ export default function HanziAnimation({ char, size = 140, showOutline = true }:
           height: size,
           padding: 4,
           showOutline,
-          strokeColor: "#A23A4A",          // seal crimson
-          outlineColor: "#DBD3C0",
-          radicalColor: "#4A788F",         // seigaiha blue (when known)
+          strokeColor: "#AB93E0",          // lilac
+          outlineColor: "#4A4A4A",
+          radicalColor: "#DCF57A",         // lime (when known)
           delayBetweenStrokes: 90,
           strokeAnimationSpeed: 0.9,
         });

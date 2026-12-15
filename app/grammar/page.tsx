@@ -14,17 +14,17 @@ export default function GrammarPage() {
   return (
     <div className="space-y-7 animate-fade-up">
       <div>
-        <h1 className="text-2xl mb-1" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.08em" }}>
+        <h1 className="text-2xl mb-1" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-orelega), Rockwell, serif", letterSpacing: "0.08em" }}>
           Grammar
         </h1>
-        <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+        <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           {points.length} grammar points from the HSK syllabus
         </p>
       </div>
 
       {levels.length === 0 && (
         <div className="rounded-xl p-5" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
-          <p style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+          <p style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
             No grammar points authored yet. Add the <code>notes</code> array to lesson JSON files to populate this page.
           </p>
         </div>
@@ -43,7 +43,7 @@ export default function GrammarPage() {
         return (
           <section key={level} className="space-y-4">
             <div className="flex items-center gap-3">
-              <span className="text-xs uppercase tracking-widest" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>
+              <span className="text-xs uppercase tracking-widest" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
                 HSK {level}
               </span>
               <div className="flex-1 h-px" style={{ background: "var(--border-subtle)" }} />
@@ -54,7 +54,7 @@ export default function GrammarPage() {
               const slot = byLesson.get(lessonNumber)!;
               return (
                 <div key={lessonNumber}>
-                  <div className="text-xs mb-2" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.05em" }}>
+                  <div className="text-xs mb-2" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}>
                     Lesson {lessonNumber} · <span className="font-hanzi" style={{ color: "var(--text-primary)" }}>{slot.title}</span>
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -68,11 +68,11 @@ export default function GrammarPage() {
                         <div className="font-hanzi text-lg mb-0.5" style={{ color: "var(--text-primary)" }}>
                           {p.title.hanzi}
                         </div>
-                        <div className="text-xs mb-2" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>
+                        <div className="text-xs mb-2" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
                           {p.title.english}
                         </div>
                         {p.pattern && (
-                          <div className="text-xs font-pinyin" style={{ color: "var(--text-muted)", fontStyle: "italic" }}>
+                          <div className="text-xs font-pinyin" style={{ color: "var(--text-muted)" }}>
                             {p.pattern}
                           </div>
                         )}

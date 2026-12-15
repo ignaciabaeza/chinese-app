@@ -59,26 +59,26 @@ export default function MePage() {
 
   return (
     <div className="max-w-2xl mx-auto space-y-7 animate-fade-up">
-      <h1 className="text-3xl" style={{ fontFamily: "Cormorant Garamond, serif", fontWeight: 600, color: "var(--ink)" }}>Me</h1>
+      <h1 className="text-3xl" style={{ fontFamily: "var(--font-orelega), Rockwell, serif", fontWeight: 600, color: "var(--ink)" }}>Me</h1>
 
       {/* Account */}
       <div className="rounded-2xl p-5 flex flex-wrap items-center gap-4" style={{ background: "var(--paper-3)", border: "1px solid var(--paper-edge)" }}>
         <div className="flex-1 min-w-0">
           {user ? (
             <>
-              <div className="text-xs uppercase tracking-widest" style={{ color: "var(--ink-soft)", fontFamily: "Cormorant Garamond, serif" }}>Signed in as</div>
-              <div className="truncate" style={{ color: "var(--ink)", fontFamily: "Spectral, serif" }} title={user.email}>{user.email}</div>
+              <div className="text-xs uppercase tracking-widest" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>Signed in as</div>
+              <div className="truncate" style={{ color: "var(--ink)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }} title={user.email}>{user.email}</div>
             </>
           ) : !loading && (
-            <div style={{ color: "var(--ink)", fontFamily: "Spectral, serif" }}>Sign in to save your progress, streak and decks.</div>
+            <div style={{ color: "var(--ink)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>Sign in to save your progress, streak and decks.</div>
           )}
         </div>
         {user ? (
-          <button onClick={() => void signOut()} className="px-4 rounded-xl text-sm" style={{ minHeight: 44, border: "1.5px solid var(--wave)", color: "var(--wave)", background: "transparent", fontFamily: "Cormorant Garamond, serif", fontWeight: 600 }}>
+          <button onClick={() => void signOut()} className="px-4 rounded-xl text-sm" style={{ minHeight: 44, border: "1.5px solid var(--wave)", color: "var(--wave)", background: "transparent", fontFamily: "var(--font-raleway), Verdana, sans-serif", fontWeight: 600 }}>
             Sign out
           </button>
         ) : !loading && (
-          <Link href="/auth" className="px-5 rounded-xl text-sm flex items-center" style={{ minHeight: 44, background: "var(--seal)", color: "var(--paper-3)", fontFamily: "Cormorant Garamond, serif", fontWeight: 600, boxShadow: "0 4px 0 var(--seal-deep)" }}>
+          <Link href="/auth" className="px-5 rounded-xl text-sm flex items-center" style={{ minHeight: 44, background: "var(--seal)", color: "var(--paper-3)", fontFamily: "var(--font-raleway), Verdana, sans-serif", fontWeight: 600 }}>
             Sign in
           </Link>
         )}
@@ -91,7 +91,7 @@ export default function MePage() {
 
       <Link href="/guide" className="flex items-center justify-between rounded-2xl px-5 py-4" style={{ background: "var(--paper-3)", border: "1px solid var(--paper-edge)" }}>
         <div>
-          <div style={{ color: "var(--ink)", fontFamily: "Cormorant Garamond, serif", fontWeight: 600, fontSize: "1.05rem" }}>How to use the app</div>
+          <div style={{ color: "var(--ink)", fontFamily: "var(--font-raleway), Verdana, sans-serif", fontWeight: 600, fontSize: "1.05rem" }}>How to use the app</div>
           <div className="text-xs" style={{ color: "var(--ink-soft)" }}>Stages, review, decks and the study pages</div>
         </div>
         <span style={{ color: "var(--seal)" }}>→</span>
@@ -127,7 +127,7 @@ function SignedInStats({ data, fetching, totalDue }: { data: DashboardData; fetc
           style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}
         >
           <div>
-            <div className="font-semibold" style={{ color: "var(--text-primary)", fontFamily: "Cormorant Garamond, serif" }}>
+            <div className="font-semibold" style={{ color: "var(--text-primary)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
               {totalDue} card{totalDue !== 1 ? "s" : ""} ready for review
             </div>
             <div className="text-xs mt-0.5" style={{ color: "var(--text-muted)" }}>
@@ -172,13 +172,13 @@ function SignedInStats({ data, fetching, totalDue }: { data: DashboardData; fetc
               >
                 <div className="flex items-baseline gap-3 min-w-0">
                   <span className="font-hanzi text-lg" style={{ color: "var(--text-primary)" }}>{w.simplified}</span>
-                  <span className="font-pinyin text-sm truncate" style={{ color: "var(--text-muted)", fontStyle: "italic" }}>{w.pinyin}</span>
+                  <span className="font-pinyin text-sm truncate" style={{ color: "var(--text-muted)" }}>{w.pinyin}</span>
                 </div>
                 <div className="flex items-center gap-3 text-xs shrink-0">
                   <span className="badge-gold" style={{ background: "transparent", borderColor: "var(--accent-rose)", color: "var(--accent-rose)" }}>
                     {w.lapses}× lapsed
                   </span>
-                  <span style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+                  <span style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
                     {w.card_type === "listening" ? "听" : "识"}
                   </span>
                 </div>
@@ -200,7 +200,7 @@ function Section({ title, children }: { title: string; children: React.ReactNode
     <div>
       <div className="flex items-center gap-3 mb-3">
         <div className="flex-1 h-px" style={{ background: "var(--border-subtle)" }} />
-        <span className="text-xs tracking-widest uppercase" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+        <span className="text-xs tracking-widest uppercase" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           {title}
         </span>
         <div className="flex-1 h-px" style={{ background: "var(--border-subtle)" }} />
@@ -222,7 +222,7 @@ function StatCard({ value, label, color, clickable, highlight }: {
         cursor: clickable ? "pointer" : "default",
       }}
     >
-      <div className="text-2xl sm:text-3xl font-bold mb-1" style={{ color, fontFamily: "Cormorant Garamond, serif" }}>{value}</div>
+      <div className="text-2xl sm:text-3xl font-bold mb-1" style={{ color, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{value}</div>
       <div className="text-xs" style={{ color: "var(--text-muted)" }}>{label}</div>
     </div>
   );
@@ -236,7 +236,7 @@ function TypeBreakdownCard({ label, stats, href }: { label: string; stats: TypeS
       style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}
     >
       <div className="flex items-baseline justify-between mb-3">
-        <span className="text-sm" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.05em" }}>
+        <span className="text-sm" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}>
           {label}
         </span>
         <span className="text-xs" style={{ color: stats.due_now > 0 ? "var(--accent-rose)" : "var(--text-muted)" }}>
@@ -252,7 +252,7 @@ function CoverageCard({ level, block }: { level: number; block: CoverageBlock })
   return (
     <div className="rounded-xl p-4" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
       <div className="flex items-baseline justify-between mb-2">
-        <span className="text-sm font-semibold" style={{ color: "var(--text-primary)", fontFamily: "Cormorant Garamond, serif" }}>
+        <span className="text-sm font-semibold" style={{ color: "var(--text-primary)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           HSK {level}
         </span>
         <span className="text-sm font-bold" style={{ color: "var(--accent-gold)" }}>{block.pct}%</span>

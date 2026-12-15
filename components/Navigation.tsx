@@ -57,8 +57,8 @@ export default function Navigation() {
       <nav className="sticky top-0" style={{ background: "var(--paper-3)", borderBottom: "1px solid var(--paper-edge)", zIndex: 50 }}>
         <div className="mx-auto px-4 sm:px-6 flex items-center justify-between h-14" style={{ maxWidth: "1100px" }}>
           <Link href="/" className="flex items-center gap-2 shrink-0">
-            <span className="flex items-center justify-center rounded-lg" style={{ width: 32, height: 32, background: "var(--seal)", color: "var(--paper-3)", fontFamily: "Ma Shan Zheng, serif", fontSize: 20 }}>汉</span>
-            <span className="text-lg" style={{ fontFamily: "Ma Shan Zheng, serif", color: "var(--ink)" }}>汉语学习</span>
+            <span className="flex items-center justify-center rounded-lg" style={{ width: 32, height: 32, background: "var(--seal)", color: "var(--paper-3)", fontFamily: "var(--font-ma-shan-zheng), serif", fontSize: 20 }}>汉</span>
+            <span className="text-lg" style={{ fontFamily: "var(--font-ma-shan-zheng), serif", color: "var(--ink)" }}>汉语学习</span>
           </Link>
 
           <div className="hidden md:flex items-center gap-1">
@@ -72,7 +72,7 @@ export default function Navigation() {
                   className="flex items-center gap-2 px-4 rounded-xl"
                   style={{
                     minHeight: 40,
-                    fontFamily: "Cormorant Garamond, serif",
+                    fontFamily: "var(--font-raleway), Verdana, sans-serif",
                     fontWeight: 600,
                     fontSize: "1.05rem",
                     background: active ? "var(--seal-tint)" : "transparent",
@@ -88,7 +88,7 @@ export default function Navigation() {
 
           {/* Phones: account shortcut in the top bar when signed out */}
           {!user && (
-            <Link href="/auth" className="md:hidden text-sm px-3 rounded-lg flex items-center" style={{ minHeight: 36, color: "var(--seal)", border: "1.5px solid var(--seal)", fontFamily: "Cormorant Garamond, serif", fontWeight: 600 }}>
+            <Link href="/auth" className="md:hidden text-sm px-3 rounded-lg flex items-center" style={{ minHeight: 36, color: "var(--seal)", border: "1.5px solid var(--seal)", fontFamily: "var(--font-raleway), Verdana, sans-serif", fontWeight: 600 }}>
               Sign in
             </Link>
           )}
@@ -112,7 +112,7 @@ export default function Navigation() {
               style={{ minHeight: 60, color: active ? "var(--seal)" : "var(--ink-soft)", fontWeight: active ? 600 : 400 }}
             >
               <Icon name={link.icon} />
-              <span style={{ fontSize: 11, fontFamily: "Spectral, serif" }}>{link.label}</span>
+              <span style={{ fontSize: 11, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{link.label}</span>
             </Link>
           );
         })}

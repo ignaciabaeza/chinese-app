@@ -37,10 +37,10 @@ export default function DeckPicker({
   return (
     <div className="space-y-1.5">
       <div className="flex items-baseline justify-between gap-2">
-        <label htmlFor="deck-picker" className="text-xs uppercase tracking-widest" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+        <label htmlFor="deck-picker" className="text-xs uppercase tracking-widest" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           Study from
         </label>
-        <Link href="/flashcards" className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+        <Link href="/flashcards" className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           {decks.length === 0 ? "Build your own deck →" : "Manage decks →"}
         </Link>
       </div>
@@ -53,7 +53,7 @@ export default function DeckPicker({
           background: "var(--bg-secondary)",
           border: "1px solid var(--border-subtle)",
           color: "var(--text-primary)",
-          fontFamily: "Spectral, serif",
+          fontFamily: "var(--font-raleway), Verdana, sans-serif",
         }}
       >
         <option value="">{hskLabel}</option>

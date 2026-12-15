@@ -17,7 +17,7 @@ export default function BoxMoveNote({ word, outcome }: { word: string; outcome: 
   else if (from === to) text = `${boxName(to)} · next check in ${MASTERED_DAYS} days`;
   else text = `${boxName(from)} → ${boxName(to)}`;
   return (
-    <p className="text-xs text-center" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+    <p className="text-xs text-center" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
       <span className="font-hanzi" style={{ color: "var(--text-primary)" }}>{word}</span>
       {" · "}
       <span style={{ color }}>{text}</span>

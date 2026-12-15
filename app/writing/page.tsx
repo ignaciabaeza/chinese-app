@@ -186,13 +186,13 @@ function WritingInner() {
   if (!user) {
     return (
       <div className="max-w-md mx-auto text-center pt-10 space-y-4 animate-fade-up">
-        <h1 className="text-2xl" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.08em" }}>
+        <h1 className="text-2xl" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-orelega), Rockwell, serif", letterSpacing: "0.08em" }}>
           Writing
         </h1>
-        <p style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+        <p style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           Sign in to track stroke-order practice across sessions.
         </p>
-        <Link href="/auth" className="inline-block px-4 py-2 rounded-lg text-sm" style={{ border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>
+        <Link href="/auth" className="inline-block px-4 py-2 rounded-lg text-sm" style={{ border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           Sign In
         </Link>
       </div>
@@ -233,21 +233,21 @@ function WritingInner() {
         <div className="flex-1 progress-ink">
           <div className="progress-ink-fill" style={{ width: `${(index / queue.length) * 100}%` }} />
         </div>
-        <span className="text-xs shrink-0" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+        <span className="text-xs shrink-0" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           {index + 1} / {queue.length}
         </span>
       </div>
       {lastMove && <BoxMoveNote word={lastMove.word} outcome={lastMove.outcome} />}
 
       <div className="text-center space-y-1">
-        <div className="font-pinyin text-xl" style={{ color: "var(--text-muted)", fontStyle: "italic" }}>
+        <div className="font-pinyin text-xl" style={{ color: "var(--text-muted)" }}>
           {current.pinyin}
         </div>
-        <div className="text-base" style={{ color: "var(--text-primary)", fontFamily: "Spectral, serif" }}>
+        <div className="text-base" style={{ color: "var(--text-primary)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           {current.meanings.slice(0, 2).join("; ")}
         </div>
         {chars.length > 1 && !allCharsDone && (
-          <div className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+          <div className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
             character {charIndex + 1} of {chars.length}
           </div>
         )}
@@ -266,7 +266,7 @@ function WritingInner() {
         <>
           {gradeError && (
             <div className="rounded-xl p-3" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
-              <p className="text-sm text-center" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{gradeError}</p>
+              <p className="text-sm text-center" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{gradeError}</p>
             </div>
           )}
           <GradeButtons
@@ -304,10 +304,10 @@ function Setup({
   return (
     <div className="max-w-md mx-auto space-y-6 animate-fade-up">
       <div className="text-center">
-        <h1 className="text-2xl" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.08em" }}>
+        <h1 className="text-2xl" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-orelega), Rockwell, serif", letterSpacing: "0.08em" }}>
           Writing
         </h1>
-        <p className="text-xs mt-1" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+        <p className="text-xs mt-1" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           Stroke-order practice · saves your progress
         </p>
       </div>
@@ -326,7 +326,7 @@ function Setup({
               style={{
                 background: active ? "var(--seal-soft)" : "transparent",
                 color: active ? "var(--accent-gold)" : "var(--text-muted)",
-                fontFamily: "Cormorant Garamond, serif",
+                fontFamily: "var(--font-raleway), Verdana, sans-serif",
                 letterSpacing: "0.08em",
                 textTransform: "uppercase",
                 cursor: "pointer",
@@ -340,12 +340,12 @@ function Setup({
 
       {error && (
         <div className="rounded-xl p-4" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
-          <p className="text-sm" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{error}</p>
+          <p className="text-sm" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{error}</p>
         </div>
       )}
 
       {seeded > 0 && (
-        <div className="rounded-xl p-4 text-sm" style={{ background: "var(--seal-tint)", border: "1px solid var(--seal-line)", color: "var(--text-primary)", fontFamily: "Spectral, serif" }}>
+        <div className="rounded-xl p-4 text-sm" style={{ background: "var(--seal-tint)", border: "1px solid var(--seal-line)", color: "var(--text-primary)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           ✦ Seeded {seeded.toLocaleString()} new card{seeded === 1 ? "" : "s"} for HSK 1–5 words.
         </div>
       )}
@@ -365,7 +365,7 @@ function Setup({
           background: "transparent",
           border: "1.5px solid var(--accent-gold)",
           color: "var(--accent-gold)",
-          fontFamily: "Cormorant Garamond, serif",
+          fontFamily: "var(--font-raleway), Verdana, sans-serif",
           letterSpacing: "0.1em",
           filter: queue.length === 0 ? "var(--dim-filter)" : undefined,
         }}
@@ -379,7 +379,7 @@ function Setup({
 function Stat({ label, value, color, highlight }: { label: string; value: number; color: string; highlight?: boolean }) {
   return (
     <div className="rounded-xl p-4" style={{ background: highlight ? "var(--wave-tint)" : "var(--bg-secondary)", border: highlight ? "1px solid var(--wave-line)" : "1px solid var(--border-subtle)" }}>
-      <div className="text-3xl font-bold mb-1" style={{ color, fontFamily: "Cormorant Garamond, serif" }}>{value}</div>
+      <div className="text-3xl font-bold mb-1" style={{ color, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{value}</div>
       <div className="text-xs" style={{ color: "var(--text-muted)" }}>{label}</div>
     </div>
   );
@@ -402,7 +402,7 @@ function GradeButtons({
     <div className="rounded-2xl p-5 space-y-4" style={{ background: "var(--bg-parchment)", border: "1px solid var(--accent-gold)" }}>
       <div className="text-center space-y-1">
         <div className="font-hanzi" style={{ fontSize: "3rem", color: "var(--text-parchment)", lineHeight: 1 }}>{word}</div>
-        <div className="text-sm" style={{ color: "#7A6855", fontFamily: "Spectral, serif" }}>
+        <div className="text-sm" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           {mistakes === 0 ? "Perfect — no mistakes" : `${mistakes} mistake${mistakes === 1 ? "" : "s"} across ${totalChars} character${totalChars === 1 ? "" : "s"}`}
         </div>
       </div>
@@ -432,7 +432,7 @@ function Finished({
       <div className="text-5xl py-3" style={{ color: acc >= 80 ? "var(--accent-gold)" : "var(--accent-rose)" }}>
         {acc >= 90 ? "✦" : acc >= 70 ? "◈" : "◉"}
       </div>
-      <h2 style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", fontSize: "1.4rem", letterSpacing: "0.08em" }}>
+      <h2 style={{ color: "var(--accent-gold)", fontFamily: "var(--font-orelega), Rockwell, serif", fontSize: "1.4rem", letterSpacing: "0.08em" }}>
         Writing Session Complete
       </h2>
       <div className="rounded-2xl p-6 grid grid-cols-2 gap-3" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
@@ -441,7 +441,7 @@ function Finished({
           { label: "Know it",    value: stats.known,  color: "var(--accent-gold)" },
         ] as const).map((s) => (
           <div key={s.label}>
-            <div className="text-2xl font-bold" style={{ color: s.color, fontFamily: "Cormorant Garamond, serif" }}>{s.value}</div>
+            <div className="text-2xl font-bold" style={{ color: s.color, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{s.value}</div>
             <div className="text-xs mt-1" style={{ color: "var(--text-muted)" }}>{s.label}</div>
           </div>
         ))}
@@ -449,7 +449,7 @@ function Finished({
       <button
         onClick={onAgain}
         className="w-full py-3 rounded-xl text-sm font-semibold"
-        style={{ background: "transparent", border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.08em" }}
+        style={{ background: "transparent", border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.08em" }}
       >
         Check Queue Again
       </button>

@@ -58,12 +58,12 @@ export default function YourDecks() {
 
   return (
     <section className="space-y-2">
-      <div className="text-xs uppercase tracking-widest" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+      <div className="text-xs uppercase tracking-widest" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
         Your decks
       </div>
 
       {!user ? (
-        <div className="rounded-xl p-4 text-sm text-center" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)", color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+        <div className="rounded-xl p-4 text-sm text-center" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)", color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           <Link href="/auth" style={{ color: "var(--accent-gold)" }}>Sign in</Link> to create your own decks with the words you&apos;re learning.
         </div>
       ) : (
@@ -75,15 +75,15 @@ export default function YourDecks() {
               style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}
             >
               <div className="flex-1 min-w-0">
-                <div className="text-sm truncate" style={{ color: "var(--text-primary)", fontFamily: "Spectral, serif" }}>{d.name}</div>
-                <div className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+                <div className="text-sm truncate" style={{ color: "var(--text-primary)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{d.name}</div>
+                <div className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
                   {d.card_count} word{d.card_count === 1 ? "" : "s"}
                 </div>
               </div>
               <Link
                 href={`/flashcards/decks/${d.id}`}
                 className="text-xs px-3 py-1.5 rounded-lg"
-                style={{ border: "1px solid var(--border-subtle)", color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.05em" }}
+                style={{ border: "1px solid var(--border-subtle)", color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}
               >
                 Edit
               </Link>
@@ -91,7 +91,7 @@ export default function YourDecks() {
                 <Link
                   href={`/flashcards?deck=${d.id}`}
                   className="text-xs px-3 py-1.5 rounded-lg"
-                  style={{ border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.05em" }}
+                  style={{ border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}
                 >
                   Study
                 </Link>
@@ -113,7 +113,7 @@ export default function YourDecks() {
                 type="submit"
                 disabled={saving || !name.trim()}
                 className="text-xs px-3 rounded-lg"
-                style={{ background: "var(--accent-gold)", color: "var(--accent-crane-white)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.05em", filter: saving || !name.trim() ? "var(--dim-filter)" : undefined }}
+                style={{ background: "var(--accent-gold)", color: "var(--accent-crane-white)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em", filter: saving || !name.trim() ? "var(--dim-filter)" : undefined }}
               >
                 {saving ? "Creating…" : "Create"}
               </button>
@@ -121,7 +121,7 @@ export default function YourDecks() {
                 type="button"
                 onClick={() => { setCreating(false); setName(""); }}
                 className="text-xs px-2"
-                style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}
+                style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}
               >
                 Cancel
               </button>
@@ -130,14 +130,14 @@ export default function YourDecks() {
             <button
               onClick={() => setCreating(true)}
               className="w-full py-3 rounded-xl text-sm"
-              style={{ background: "transparent", border: "1.5px dashed var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.08em" }}
+              style={{ background: "transparent", border: "1.5px dashed var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.08em" }}
             >
               + Create your own deck
             </button>
           )}
 
           {error && (
-            <p className="text-xs text-center" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{error}</p>
+            <p className="text-xs text-center" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{error}</p>
           )}
         </>
       )}

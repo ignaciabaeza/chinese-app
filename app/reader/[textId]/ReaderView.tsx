@@ -56,7 +56,7 @@ export default function ReaderView({ segments, initialKnowledge, signedIn }: Pro
 
   return (
     <div className="space-y-5">
-      <div className="flex items-center gap-3 text-xs" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+      <div className="flex items-center gap-3 text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
         <label className="inline-flex items-center gap-1.5 cursor-pointer">
           <input
             type="checkbox"
@@ -81,7 +81,7 @@ export default function ReaderView({ segments, initialKnowledge, signedIn }: Pro
           background: "var(--bg-secondary)",
           border: "1px solid var(--border-subtle)",
           fontSize: "1.5rem",
-          fontFamily: "Noto Serif SC, serif",
+          fontFamily: "var(--font-noto-serif-sc), serif",
         }}
       >
         {paragraphs.map((para, i) => (
@@ -251,11 +251,11 @@ function WordPopover({
         background: "var(--bg-parchment)",
         border: "1px solid var(--accent-gold)",
         color: "var(--ink)",
-        fontFamily: "Spectral, serif",
+        fontFamily: "var(--font-raleway), Verdana, sans-serif",
       }}
     >
       {!word && !error && (
-        <div className="text-sm" style={{ color: "#7A6855" }}>Loading…</div>
+        <div className="text-sm" style={{ color: "var(--ink-soft)" }}>Loading…</div>
       )}
       {error && (
         <div className="text-sm" style={{ color: "var(--accent-rose)" }}>{error}</div>
@@ -264,12 +264,12 @@ function WordPopover({
         <div className="space-y-2">
           <div className="flex items-center gap-2 flex-wrap">
             <span className="font-hanzi text-3xl" style={{ color: "var(--ink)" }}>{word.simplified}</span>
-            <span className="font-pinyin text-lg" style={{ color: "#7A6855", fontStyle: "italic" }}>{word.pinyin}</span>
+            <span className="font-pinyin text-lg" style={{ color: "var(--ink-soft)" }}>{word.pinyin}</span>
             {word.audio_path && (
               <AudioButton src={word.audio_path} size="sm" label={`Play ${word.simplified}`} />
             )}
           </div>
-          <div className="flex gap-1.5 flex-wrap text-xs" style={{ fontFamily: "Cormorant Garamond, serif" }}>
+          <div className="flex gap-1.5 flex-wrap text-xs" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
             {word.hsk2_level != null && (
               <span className="badge-gold">HSK {word.hsk2_level}</span>
             )}
@@ -278,7 +278,7 @@ function WordPopover({
           <ol className="space-y-0.5 text-sm">
             {word.meanings.slice(0, 4).map((m, i) => (
               <li key={i}>
-                <span style={{ color: "#7A6855", fontFamily: "Cormorant Garamond, serif" }}>{i + 1}.</span> {m}
+                <span style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{i + 1}.</span> {m}
               </li>
             ))}
           </ol>
@@ -288,7 +288,7 @@ function WordPopover({
               target="_blank"
               rel="noopener"
               className="text-xs px-3 py-1.5 rounded"
-              style={{ border: "1px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}
+              style={{ border: "1px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}
               onClick={() => onClose()}
             >
               Full detail ↗
@@ -298,7 +298,7 @@ function WordPopover({
                 onClick={addToDeck}
                 disabled={adding}
                 className="text-xs px-3 py-1.5 rounded font-semibold"
-                style={{ background: "var(--accent-gold)", color: "var(--bg-parchment)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.04em" }}
+                style={{ background: "var(--accent-gold)", color: "var(--bg-parchment)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.04em" }}
               >
                 {adding ? "Adding…" : "+ Review deck"}
               </button>

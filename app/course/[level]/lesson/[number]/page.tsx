@@ -60,14 +60,14 @@ export default async function LessonPage({
 
   return (
     <div className="max-w-4xl mx-auto animate-fade-up">
-      <Link href={`/course/${lvl}`} className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+      <Link href={`/course/${lvl}`} className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
         ← HSK {lvl}
       </Link>
       <h1 className="text-2xl sm:text-3xl mt-2 font-hanzi" style={{ color: "var(--text-primary)" }}>
         第{num}课 · {detail.lesson.title_hanzi}
       </h1>
       {detail.lesson.title_english && (
-        <p className="text-sm mt-1" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.05em" }}>
+        <p className="text-sm mt-1" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}>
           {detail.lesson.title_english}
         </p>
       )}

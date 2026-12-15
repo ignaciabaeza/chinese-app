@@ -55,7 +55,7 @@ export default function KnowButtons({
               background: filled ? b.color : "transparent",
               border: `1.5px solid ${b.color}`,
               color: filled ? "var(--bg-parchment)" : b.color,
-              fontFamily: "Cormorant Garamond, serif",
+              fontFamily: "var(--font-raleway), Verdana, sans-serif",
               letterSpacing: "0.05em",
             }}
           >

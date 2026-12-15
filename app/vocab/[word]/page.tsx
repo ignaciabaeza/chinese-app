@@ -25,7 +25,7 @@ export default async function WordDetailPage({
 
   return (
     <div className="space-y-7 animate-fade-up">
-      <Link href="/vocab" className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+      <Link href="/vocab" className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
         ← Dictionary
       </Link>
 
@@ -40,7 +40,7 @@ export default async function WordDetailPage({
           </div>
         )}
         <div className="flex items-center gap-3 flex-wrap">
-          <div className="font-pinyin text-2xl" style={{ color: "var(--text-muted)", fontStyle: "italic" }}>
+          <div className="font-pinyin text-2xl" style={{ color: "var(--text-muted)" }}>
             {word.pinyin}
             {word.pinyin_numbered && (
               <span className="text-sm ml-3" style={{ color: "var(--text-muted)" }}>{word.pinyin_numbered}</span>
@@ -77,8 +77,8 @@ export default async function WordDetailPage({
         <SectionHeader chinese="释义" english="Meanings" />
         <ol className="space-y-1.5 ml-1">
           {word.meanings.map((m, i) => (
-            <li key={i} className="flex gap-3 text-base" style={{ fontFamily: "Spectral, serif", color: "var(--text-primary)" }}>
-              <span style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", minWidth: "1rem" }}>{i + 1}.</span>
+            <li key={i} className="flex gap-3 text-base" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif", color: "var(--text-primary)" }}>
+              <span style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", minWidth: "1rem" }}>{i + 1}.</span>
               <span>{m}</span>
             </li>
           ))}
@@ -99,9 +99,9 @@ export default async function WordDetailPage({
                   style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}
                 >
                   <HanziAnimation char={c} size={120} />
-                  <div className="flex-1 min-w-0 text-sm space-y-1" style={{ fontFamily: "Spectral, serif", color: "var(--text-muted)" }}>
+                  <div className="flex-1 min-w-0 text-sm space-y-1" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif", color: "var(--text-muted)" }}>
                     {info?.etymology?.pinyin && info.etymology.pinyin.length > 0 && (
-                      <div className="font-pinyin" style={{ color: "var(--text-primary)", fontStyle: "italic" }}>
+                      <div className="font-pinyin" style={{ color: "var(--text-primary)" }}>
                         {info.etymology.pinyin.join(" / ")}
                       </div>
                     )}
@@ -138,7 +138,7 @@ export default async function WordDetailPage({
         <SectionHeader chinese="例句" english="Examples" />
         {sentences.length === 0 ? (
           <div className="rounded-2xl p-5 text-center" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
-            <p style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+            <p style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
               No example sentences yet. Run <code style={{ color: "var(--accent-gold)" }}>npm run db:match-sentences</code> to populate from Tatoeba.
             </p>
           </div>
@@ -156,11 +156,11 @@ export default async function WordDetailPage({
                       {highlightTarget(s.simplified, word.simplified)}
                     </div>
                     {s.pinyin && (
-                      <div className="text-sm font-pinyin mt-1" style={{ color: "var(--text-muted)", fontStyle: "italic" }}>
+                      <div className="text-sm font-pinyin mt-1" style={{ color: "var(--text-muted)" }}>
                         {s.pinyin}
                       </div>
                     )}
-                    <div className="text-sm mt-1" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+                    <div className="text-sm mt-1" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
                       {s.english}
                     </div>
                   </div>
@@ -169,7 +169,7 @@ export default async function WordDetailPage({
                   )}
                 </div>
                 {s.max_hsk_level != null && (
-                  <div className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>
+                  <div className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
                     HSK ≤ {s.max_hsk_level}
                   </div>
                 )}
@@ -188,7 +188,7 @@ function SectionHeader({ chinese, english }: { chinese: string; english: string 
       <span className="font-hanzi text-xl" style={{ color: "var(--accent-gold)" }}>
         {chinese}
       </span>
-      <span className="text-sm tracking-widest uppercase" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+      <span className="text-sm tracking-widest uppercase" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
         {english}
       </span>
       <div className="flex-1 h-px" style={{ background: "var(--border-subtle)" }} />

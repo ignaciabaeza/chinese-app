@@ -195,17 +195,17 @@ function ReviewInner() {
       <div className="max-w-md mx-auto text-center pt-10 space-y-4 animate-fade-up">
         <h1
           className="text-2xl"
-          style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.08em" }}
+          style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.08em" }}
         >
           Review
         </h1>
-        <p style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+        <p style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           Sign in to save your progress across sessions.
         </p>
         <Link
           href="/auth"
           className="inline-block px-4 py-2 rounded-lg text-sm"
-          style={{ border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.05em" }}
+          style={{ border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}
         >
           Sign In
         </Link>
@@ -265,7 +265,7 @@ function ReviewInner() {
 function GradeErrorBanner({ message }: { message: string }) {
   return (
     <div className="max-w-xl mx-auto mb-4 rounded-xl p-3" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
-      <p className="text-sm text-center" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{message}</p>
+      <p className="text-sm text-center" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{message}</p>
     </div>
   );
 }
@@ -293,10 +293,10 @@ function Setup({
   return (
     <div className="max-w-md mx-auto space-y-6 animate-fade-up">
       <div className="text-center">
-        <h1 className="text-2xl" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.08em" }}>
+        <h1 className="text-2xl" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-orelega), Rockwell, serif", letterSpacing: "0.08em" }}>
           Review
         </h1>
-        <p className="text-xs mt-1" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+        <p className="text-xs mt-1" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           {subtitle}
         </p>
       </div>
@@ -313,7 +313,7 @@ function Setup({
               style={{
                 background: active ? "var(--seal-soft)" : "transparent",
                 color: active ? "var(--accent-gold)" : "var(--text-muted)",
-                fontFamily: "Cormorant Garamond, serif",
+                fontFamily: "var(--font-raleway), Verdana, sans-serif",
                 letterSpacing: "0.08em",
                 textTransform: "uppercase",
                 cursor: "pointer",
@@ -332,12 +332,12 @@ function Setup({
 
       {error && (
         <div className="rounded-xl p-4" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
-          <p className="text-sm" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{error}</p>
+          <p className="text-sm" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{error}</p>
         </div>
       )}
 
       {seeded > 0 && (
-        <div className="rounded-xl p-4 text-sm" style={{ background: "var(--seal-tint)", border: "1px solid var(--seal-line)", color: "var(--text-primary)", fontFamily: "Spectral, serif" }}>
+        <div className="rounded-xl p-4 text-sm" style={{ background: "var(--seal-tint)", border: "1px solid var(--seal-line)", color: "var(--text-primary)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           ✦ Seeded {seeded.toLocaleString()} new card{seeded === 1 ? "" : "s"} for HSK 1–5 words.
         </div>
       )}
@@ -357,7 +357,7 @@ function Setup({
           background: "transparent",
           border: "1.5px solid var(--accent-gold)",
           color: "var(--accent-gold)",
-          fontFamily: "Cormorant Garamond, serif",
+          fontFamily: "var(--font-raleway), Verdana, sans-serif",
           letterSpacing: "0.1em",
           filter: queue.length === 0 ? "var(--dim-filter)" : undefined,
           cursor: queue.length === 0 ? "default" : "pointer",
@@ -369,7 +369,7 @@ function Setup({
       </button>
 
       {stats && stats.reviewed_today > 0 && (
-        <p className="text-xs text-center" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+        <p className="text-xs text-center" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           {stats.reviewed_today} reviewed today
         </p>
       )}
@@ -394,7 +394,7 @@ function LevelTabs({ level, onChange }: { level: Level; onChange: (l: Level) => 
             style={{
               background: active ? "var(--seal-soft)" : "transparent",
               color: active ? "var(--accent-gold)" : "var(--text-muted)",
-              fontFamily: "Cormorant Garamond, serif",
+              fontFamily: "var(--font-raleway), Verdana, sans-serif",
               letterSpacing: "0.08em",
               textTransform: "uppercase",
               cursor: "pointer",
@@ -417,7 +417,7 @@ function StatCard({ label, value, color, highlight }: { label: string; value: nu
         border: highlight ? "1px solid var(--wave-line)" : "1px solid var(--border-subtle)",
       }}
     >
-      <div className="text-3xl font-bold mb-1" style={{ color, fontFamily: "Cormorant Garamond, serif" }}>{value}</div>
+      <div className="text-3xl font-bold mb-1" style={{ color, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{value}</div>
       <div className="text-xs" style={{ color: "var(--text-muted)" }}>{label}</div>
     </div>
   );
@@ -457,12 +457,12 @@ function ReviewCard({
         <div className="flex-1 progress-ink">
           <div className="progress-ink-fill" style={{ width: `${(index / total) * 100}%` }} />
         </div>
-        <span className="text-xs shrink-0" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+        <span className="text-xs shrink-0" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           {index + 1} / {total}
         </span>
       </div>
 
-      <div className="flex justify-center gap-6 text-sm" style={{ fontFamily: "Cormorant Garamond, serif" }}>
+      <div className="flex justify-center gap-6 text-sm" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
         <span style={{ color: "var(--accent-rose)" }}>↺ {sessionStats.missed}</span>
         <span style={{ color: "var(--accent-gold)" }}>✓ {sessionStats.known}</span>
         {graded > 0 && (
@@ -503,7 +503,7 @@ function ReviewCard({
                 <MoonHanzi text={card.simplified} />
               </div>
             )}
-            <p className="text-xs mt-5" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+            <p className="text-xs mt-5" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
               {isListening ? "press R to replay · space to reveal" : "tap or press space to reveal"}
             </p>
           </div>
@@ -516,14 +516,14 @@ function ReviewCard({
             <div className="badge-gold mb-3" style={{ background: "var(--seal-soft)" }}>
               {boxLabel(back.box)}
             </div>
-            <div className="chinese-md font-bold mb-1 text-center" style={{ color: "var(--text-parchment)", fontFamily: "Noto Serif SC, serif" }}>
+            <div className="chinese-md font-bold mb-1 text-center" style={{ color: "var(--text-parchment)", fontFamily: "var(--font-noto-serif-sc), serif" }}>
               {back.simplified}
             </div>
             {back.traditional && back.traditional !== back.simplified && (
-              <div className="text-sm mb-1" style={{ color: "#7A6855" }}>繁 {back.traditional}</div>
+              <div className="text-sm mb-1" style={{ color: "var(--ink-soft)" }}>繁 {back.traditional}</div>
             )}
             <div className="flex items-center gap-2 mb-3">
-              <div className="text-xl font-pinyin" style={{ color: "#5A3F20", fontStyle: "italic" }}>
+              <div className="text-xl font-pinyin" style={{ color: "var(--seal)" }}>
                 {back.pinyin}
               </div>
               {back.audio_path && flipped && (
@@ -536,10 +536,10 @@ function ReviewCard({
                 />
               )}
             </div>
-            <ol className="space-y-1 text-base text-center max-w-md" style={{ fontFamily: "Spectral, serif", color: "var(--text-parchment)" }}>
+            <ol className="space-y-1 text-base text-center max-w-md" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif", color: "var(--text-parchment)" }}>
               {back.meanings.slice(0, 4).map((m, i) => (
                 <li key={i}>
-                  <span style={{ color: "#7A6855", fontFamily: "Cormorant Garamond, serif" }}>{i + 1}.</span>{" "}
+                  <span style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{i + 1}.</span>{" "}
                   {m}
                 </li>
               ))}
@@ -551,7 +551,7 @@ function ReviewCard({
               rel="noopener"
               className="mt-4 text-xs"
               onClick={(e) => e.stopPropagation()}
-              style={{ color: "#7A6855", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.05em" }}
+              style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}
             >
               full detail ↗
             </Link>}
@@ -569,7 +569,7 @@ function ReviewCard({
             background: "transparent",
             border: "1.5px solid var(--accent-gold)",
             color: "var(--accent-gold)",
-            fontFamily: "Cormorant Garamond, serif",
+            fontFamily: "var(--font-raleway), Verdana, sans-serif",
             letterSpacing: "0.08em",
           }}
         >
@@ -600,7 +600,7 @@ function Finished({
       <div className="text-5xl py-3" style={{ color: acc >= 80 ? "var(--accent-gold)" : "var(--accent-rose)" }}>
         {acc >= 90 ? "✦" : acc >= 70 ? "◈" : "◉"}
       </div>
-      <h2 style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", fontSize: "1.4rem", letterSpacing: "0.08em" }}>
+      <h2 style={{ color: "var(--accent-gold)", fontFamily: "var(--font-orelega), Rockwell, serif", fontSize: "1.4rem", letterSpacing: "0.08em" }}>
         Session Complete
       </h2>
 
@@ -610,7 +610,7 @@ function Finished({
           { label: "Know it",    value: stats.known,  color: "var(--accent-gold)" },
         ] as const).map((s) => (
           <div key={s.label}>
-            <div className="text-2xl font-bold" style={{ color: s.color, fontFamily: "Cormorant Garamond, serif" }}>{s.value}</div>
+            <div className="text-2xl font-bold" style={{ color: s.color, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{s.value}</div>
             <div className="text-xs mt-1" style={{ color: "var(--text-muted)" }}>{s.label}</div>
           </div>
         ))}
@@ -623,7 +623,7 @@ function Finished({
           background: "transparent",
           border: "1.5px solid var(--accent-gold)",
           color: "var(--accent-gold)",
-          fontFamily: "Cormorant Garamond, serif",
+          fontFamily: "var(--font-raleway), Verdana, sans-serif",
           letterSpacing: "0.08em",
         }}
       >

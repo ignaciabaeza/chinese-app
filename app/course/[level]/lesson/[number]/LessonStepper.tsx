@@ -72,7 +72,7 @@ export default function LessonStepper({ level, number, detail, initialProgress, 
   return (
     <div className="space-y-6 mt-6">
       {saveError && (
-        <p className="text-xs text-center" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>
+        <p className="text-xs text-center" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           Couldn&apos;t save your lesson progress — check your connection or sign in again.
         </p>
       )}
@@ -113,7 +113,7 @@ export default function LessonStepper({ level, number, detail, initialProgress, 
               >
                 <div
                   className="text-[10px] uppercase tracking-widest flex items-center gap-1"
-                  style={{ color: fg, fontFamily: "Cormorant Garamond, serif" }}
+                  style={{ color: fg, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}
                 >
                   <span>{String(i + 1).padStart(2, "0")} · {s.label}</span>
                   {isDone && !isActive && <span aria-hidden>✓</span>}
@@ -127,10 +127,10 @@ export default function LessonStepper({ level, number, detail, initialProgress, 
       {/* Step body */}
       <div className="rounded-2xl p-5 sm:p-6" style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)" }}>
         <div className="flex items-baseline justify-between mb-4">
-          <h2 className="text-lg" style={{ color: "var(--text-primary)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.06em" }}>
+          <h2 className="text-lg" style={{ color: "var(--text-primary)", fontFamily: "var(--font-orelega), Rockwell, serif", letterSpacing: "0.06em" }}>
             {step.label}
           </h2>
-          <p className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>{step.description}</p>
+          <p className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{step.description}</p>
         </div>
 
         {step.key === "listen"  && <ListenStep detail={detail} />}
@@ -147,7 +147,7 @@ export default function LessonStepper({ level, number, detail, initialProgress, 
           onClick={() => goTo(activeIdx - 1)}
           disabled={activeIdx === 0}
           className="px-4 py-2 rounded-lg text-sm"
-          style={{ background: "transparent", border: "1px solid var(--border-subtle)", color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.05em" }}
+          style={{ background: "transparent", border: "1px solid var(--border-subtle)", color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}
         >
           ← Previous
         </button>
@@ -155,7 +155,7 @@ export default function LessonStepper({ level, number, detail, initialProgress, 
           <button
             onClick={advance}
             className="px-5 py-2 rounded-lg text-sm"
-            style={{ background: "transparent", border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.06em" }}
+            style={{ background: "transparent", border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.06em" }}
           >
             {step.key === "done" ? "Finish" : "Continue →"}
           </button>
@@ -226,7 +226,7 @@ function ListenStep({ detail }: { detail: LessonDetail }) {
 
   return (
     <div className="space-y-4">
-      <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+      <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
         Try to follow the dialogue by ear. The lines are masked until you reveal them.
       </p>
 
@@ -243,7 +243,7 @@ function ListenStep({ detail }: { detail: LessonDetail }) {
               background: "transparent",
               border: "1.5px solid var(--accent-gold)",
               color: "var(--accent-gold)",
-              fontFamily: "Cormorant Garamond, serif",
+              fontFamily: "var(--font-raleway), Verdana, sans-serif",
               letterSpacing: "0.05em",
             }}
           >
@@ -257,7 +257,7 @@ function ListenStep({ detail }: { detail: LessonDetail }) {
                 background: "transparent",
                 border: "1.5px solid var(--accent-rose)",
                 color: "var(--accent-rose)",
-                fontFamily: "Cormorant Garamond, serif",
+                fontFamily: "var(--font-raleway), Verdana, sans-serif",
                 letterSpacing: "0.05em",
               }}
             >
@@ -282,13 +282,13 @@ function ListenStep({ detail }: { detail: LessonDetail }) {
       <button
         onClick={() => setRevealed((r) => !r)}
         className="w-full py-2 rounded-lg text-sm"
-        style={{ background: "transparent", border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.05em" }}
+        style={{ background: "transparent", border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}
       >
         {revealed ? "Hide text" : "Reveal text"}
       </button>
 
       {allPlayable.length === 0 && (
-        <p className="text-xs text-center" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+        <p className="text-xs text-center" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           No per-line audio yet — re-run <code style={{ color: "var(--accent-gold)" }}>npm run db:generate-audio</code> to populate it.
         </p>
       )}
@@ -308,14 +308,14 @@ function DialogueListenCard({
   return (
     <div className="rounded-xl p-3 space-y-2" style={{ background: "var(--bg-parchment)", border: "1px solid var(--border-subtle)" }}>
       <div className="flex items-center justify-between gap-2">
-        <div className="text-xs uppercase tracking-widest" style={{ color: "#7A6855", fontFamily: "Cormorant Garamond, serif" }}>
+        <div className="text-xs uppercase tracking-widest" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           Situation {dialogue.position}{dialogue.title_hanzi ? ` · ${dialogue.title_hanzi}` : ""}
         </div>
         {hasAudio && (
           <button
             onClick={onPlaySituation}
             className="text-xs px-2 py-0.5 rounded"
-            style={{ color: "var(--accent-gold)", border: "1px solid var(--accent-gold)", background: "transparent", fontFamily: "Cormorant Garamond, serif" }}
+            style={{ color: "var(--accent-gold)", border: "1px solid var(--accent-gold)", background: "transparent", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}
           >
             ▶
           </button>
@@ -356,7 +356,7 @@ function ReadStep({ detail, readerTextId }: { detail: LessonDetail; readerTextId
   }
   return (
     <div className="space-y-4">
-      <div className="flex items-center gap-4 text-xs" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+      <div className="flex items-center gap-4 text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
         <label className="inline-flex items-center gap-1.5 cursor-pointer">
           <input type="checkbox" checked={showPinyin} onChange={(e) => setShowPinyin(e.target.checked)} />Pinyin
         </label>
@@ -372,7 +372,7 @@ function ReadStep({ detail, readerTextId }: { detail: LessonDetail; readerTextId
       <div className="space-y-4">
         {detail.dialogues.map((d) => (
           <div key={d.id} className="rounded-xl p-4 space-y-2" style={{ background: "var(--bg-parchment)", border: "1px solid var(--border-subtle)" }}>
-            <div className="text-xs uppercase tracking-widest mb-2" style={{ color: "#7A6855", fontFamily: "Cormorant Garamond, serif" }}>
+            <div className="text-xs uppercase tracking-widest mb-2" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
               Situation {d.position}{d.title_hanzi ? ` · ${d.title_hanzi}` : ""}{d.title_english ? ` — ${d.title_english}` : ""}
             </div>
             {d.lines.map((l) => (
@@ -381,10 +381,10 @@ function ReadStep({ detail, readerTextId }: { detail: LessonDetail; readerTextId
                 <div className="min-w-0">
                   <div className="font-hanzi text-lg" style={{ color: "var(--text-parchment)" }}>{l.simplified}</div>
                   {showPinyin && l.pinyin && (
-                    <div className="text-sm font-pinyin" style={{ color: "#7A6855", fontStyle: "italic" }}>{l.pinyin}</div>
+                    <div className="text-sm font-pinyin" style={{ color: "var(--ink-soft)" }}>{l.pinyin}</div>
                   )}
                   {showEnglish && l.english && (
-                    <div className="text-sm" style={{ color: "#7A6855", fontFamily: "Spectral, serif" }}>{l.english}</div>
+                    <div className="text-sm" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{l.english}</div>
                   )}
                 </div>
                 {l.audio_path && <AudioButton src={l.audio_path} size="sm" label="Play line" />}
@@ -427,7 +427,7 @@ function VocabStep({
   return (
     <div className="space-y-4">
       <div className="flex items-baseline justify-between gap-3 flex-wrap">
-        <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+        <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           {words.length} word{words.length === 1 ? "" : "s"}{unseen > 0 ? ` · ${unseen} not yet in your deck` : ""}
         </p>
         <div className="flex items-center gap-2 flex-wrap">
@@ -438,7 +438,7 @@ function VocabStep({
               background: "transparent",
               border: "1.5px solid var(--accent-gold)",
               color: "var(--accent-gold)",
-              fontFamily: "Cormorant Garamond, serif",
+              fontFamily: "var(--font-raleway), Verdana, sans-serif",
               letterSpacing: "0.05em",
             }}
           >
@@ -453,7 +453,7 @@ function VocabStep({
                 background: "transparent",
                 border: "1.5px solid var(--accent-gold)",
                 color: "var(--accent-gold)",
-                fontFamily: "Cormorant Garamond, serif",
+                fontFamily: "var(--font-raleway), Verdana, sans-serif",
                 letterSpacing: "0.05em",
                 filter: unseen === 0 ? "var(--dim-filter)" : undefined,
               }}
@@ -465,7 +465,7 @@ function VocabStep({
       </div>
 
       {added !== null && (
-        <p className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "Spectral, serif" }}>
+        <p className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           ✓ {added.toLocaleString()} card{added === 1 ? "" : "s"} added to your recognition deck.
         </p>
       )}
@@ -483,10 +483,10 @@ function VocabStep({
                       style={{ color: "var(--text-parchment)" }}>
                   {w.simplified}
                 </Link>
-                <span className="font-pinyin text-sm" style={{ color: "#7A6855", fontStyle: "italic" }}>{w.pinyin}</span>
+                <span className="font-pinyin text-sm" style={{ color: "var(--ink-soft)" }}>{w.pinyin}</span>
                 <StateBadge state={w.state} />
               </div>
-              <div className="text-xs truncate" style={{ color: "#7A6855", fontFamily: "Spectral, serif" }}>
+              <div className="text-xs truncate" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
                 {w.meanings?.slice(0, 2).join("; ")}
               </div>
             </div>
@@ -509,23 +509,23 @@ function GrammarStep({ detail }: { detail: LessonDetail }) {
           <div className="flex items-baseline justify-between gap-3 flex-wrap mb-2">
             <div>
               <div className="font-hanzi text-lg" style={{ color: "var(--text-parchment)" }}>{g.title_hanzi}</div>
-              <div className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>{g.title_english}</div>
+              <div className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{g.title_english}</div>
             </div>
-            <Link href={`/grammar/${encodeURIComponent(g.gpId)}`} className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>
+            <Link href={`/grammar/${encodeURIComponent(g.gpId)}`} className="text-xs" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
               Practice scramble →
             </Link>
           </div>
           {g.pattern && (
-            <div className="text-sm font-pinyin mb-2" style={{ color: "#7A6855", fontStyle: "italic" }}>{g.pattern}</div>
+            <div className="text-sm font-pinyin mb-2" style={{ color: "var(--ink-soft)" }}>{g.pattern}</div>
           )}
-          <p className="text-sm" style={{ color: "#7A6855", fontFamily: "Spectral, serif" }}>{g.point.explanation.english}</p>
+          <p className="text-sm" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{g.point.explanation.english}</p>
           {g.point.examples && g.point.examples.length > 0 && (
-            <ul className="mt-2 space-y-1 text-sm" style={{ fontFamily: "Spectral, serif" }}>
+            <ul className="mt-2 space-y-1 text-sm" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
               {g.point.examples.slice(0, 3).map((ex, i) => (
                 <li key={i} className="flex flex-col">
                   <span className="font-hanzi" style={{ color: "var(--text-parchment)" }}>{ex.hanzi}</span>
-                  <span className="text-xs font-pinyin" style={{ color: "#7A6855", fontStyle: "italic" }}>{ex.pinyin}</span>
-                  {ex.english && <span className="text-xs" style={{ color: "#7A6855" }}>{ex.english}</span>}
+                  <span className="text-xs font-pinyin" style={{ color: "var(--ink-soft)" }}>{ex.pinyin}</span>
+                  {ex.english && <span className="text-xs" style={{ color: "var(--ink-soft)" }}>{ex.english}</span>}
                 </li>
               ))}
             </ul>
@@ -543,10 +543,10 @@ function DoneStep({ detail, completed, words }: { detail: LessonDetail; complete
   return (
     <div className="space-y-5 text-center">
       <div className="text-4xl py-3" style={{ color: "var(--accent-gold)" }}>✦</div>
-      <h3 className="text-xl" style={{ color: "var(--text-primary)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.08em" }}>
+      <h3 className="text-xl" style={{ color: "var(--text-primary)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.08em" }}>
         Lesson complete
       </h3>
-      <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+      <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
         {done}/{total} steps · {inDeck}/{words.length} vocab in your deck
       </p>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -567,7 +567,7 @@ function DoneStep({ detail, completed, words }: { detail: LessonDetail; complete
           </Link>
         )}
       </div>
-      <Link href="/review" className="inline-block text-sm" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>
+      <Link href="/review" className="inline-block text-sm" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
         Go review your new cards →
       </Link>
     </div>
@@ -586,7 +586,7 @@ function SpeakerBadge({ speaker }: { speaker: string }) {
   return (
     <span
       className="inline-flex shrink-0 items-center justify-center rounded-full text-xs font-bold"
-      style={{ background: colors.bg, color: colors.fg, width: 24, height: 24, fontFamily: "Cormorant Garamond, serif" }}
+      style={{ background: colors.bg, color: colors.fg, width: 24, height: 24, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}
     >
       {speaker || "·"}
     </span>
@@ -611,7 +611,7 @@ function StateBadge({ state }: { state: LessonWord["state"] }) {
 
 function Empty({ message }: { message: string }) {
   return (
-    <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+    <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
       {message}
     </p>
   );

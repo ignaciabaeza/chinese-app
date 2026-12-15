@@ -41,11 +41,11 @@ export default async function ReaderListPage() {
       <div>
         <h1
           className="text-2xl sm:text-3xl mb-1"
-          style={{ fontFamily: "Cormorant Garamond, serif", color: "var(--accent-gold)", letterSpacing: "0.06em" }}
+          style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif", color: "var(--accent-gold)", letterSpacing: "0.06em" }}
         >
           Reader
         </h1>
-        <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+        <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           {shared.length} authored texts {userId ? `· ${mine.length} of yours` : ""}
         </p>
       </div>
@@ -54,7 +54,7 @@ export default async function ReaderListPage() {
       {!userId && (
         <div
           className="rounded-xl p-4 text-sm"
-          style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)", color: "var(--text-muted)", fontFamily: "Spectral, serif" }}
+          style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)", color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}
         >
           <Link href="/auth" style={{ color: "var(--accent-gold)" }}>Sign in</Link> to paste in your own texts and track knowledge state per word.
         </div>
@@ -85,7 +85,7 @@ function SectionHeader({ chinese, english }: { chinese: string; english: string 
   return (
     <div className="flex items-baseline gap-3 mb-3">
       <span className="font-hanzi text-xl" style={{ color: "var(--accent-gold)" }}>{chinese}</span>
-      <span className="text-sm tracking-widest uppercase" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>{english}</span>
+      <span className="text-sm tracking-widest uppercase" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{english}</span>
       <div className="flex-1 h-px" style={{ background: "var(--border-subtle)" }} />
     </div>
   );
@@ -107,7 +107,7 @@ function TextRow({ text }: { text: { id: number; title: string; preview: string;
             <span className="badge-gold shrink-0">HSK {text.hsk_level}</span>
           )}
         </div>
-        <div className="text-xs mt-1 line-clamp-1" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+        <div className="text-xs mt-1 line-clamp-1" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           {text.preview}…
         </div>
       </Link>

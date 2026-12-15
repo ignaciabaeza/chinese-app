@@ -272,10 +272,10 @@ function Setup({
   return (
     <div className="max-w-md mx-auto space-y-6 animate-fade-up">
       <div className="text-center">
-        <h1 className="text-2xl" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.08em" }}>
+        <h1 className="text-2xl" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-orelega), Rockwell, serif", letterSpacing: "0.08em" }}>
           Flashcards
         </h1>
-        <p className="text-xs mt-1" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+        <p className="text-xs mt-1" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           {deckId
             ? "Practising your own deck, shuffled."
             : lessonScope
@@ -289,16 +289,16 @@ function Setup({
       {deckId ? (
         <div className="rounded-xl p-3 flex items-center justify-between"
              style={{ background: "var(--seal-tint)", border: "1px solid var(--seal-line)" }}>
-          <div className="text-xs uppercase tracking-widest" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>
+          <div className="text-xs uppercase tracking-widest" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
             Your deck
           </div>
           <div className="flex gap-4">
             <Link href={`/flashcards/decks/${deckId}`} className="text-xs"
-                  style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+                  style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
               Edit deck
             </Link>
             <Link href="/flashcards" className="text-xs"
-                  style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+                  style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
               All decks →
             </Link>
           </div>
@@ -315,15 +315,15 @@ function Setup({
         <div className="rounded-xl p-3 flex items-center justify-between"
              style={{ background: "var(--seal-tint)", border: "1px solid var(--seal-line)" }}>
           <div>
-            <div className="text-xs uppercase tracking-widest" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif" }}>
+            <div className="text-xs uppercase tracking-widest" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
               Lesson scope
             </div>
-            <div className="text-sm" style={{ color: "var(--ink)", fontFamily: "Spectral, serif" }}>
+            <div className="text-sm" style={{ color: "var(--ink)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
               {lessonScope.param.toUpperCase()}
             </div>
           </div>
           <Link href="/flashcards" className="text-xs"
-                style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+                style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
             Use general deck instead →
           </Link>
         </div>
@@ -331,7 +331,7 @@ function Setup({
         <>
           <YourDecks />
 
-          <div className="pt-2 text-xs uppercase tracking-widest" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif", borderTop: "1px solid var(--border-subtle)" }}>
+          <div className="pt-2 text-xs uppercase tracking-widest" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif", borderTop: "1px solid var(--border-subtle)" }}>
             Or shuffle an HSK deck
           </div>
 
@@ -354,7 +354,7 @@ function Setup({
 
       {error && (
         <div className="rounded-xl p-4" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
-          <p className="text-sm" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{error}</p>
+          <p className="text-sm" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{error}</p>
         </div>
       )}
 
@@ -365,7 +365,7 @@ function Setup({
         style={{
           background: "var(--accent-gold)", color: "var(--accent-crane-white)",
           border: "1.5px solid var(--accent-gold)",
-          fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.1em",
+          fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.1em",
         }}
       >
         {loading ? "Shuffling…" : "Start"}
@@ -390,10 +390,10 @@ function Picker<T extends string | number>({
   return (
     <div className="space-y-1.5">
       <div className="flex items-baseline justify-between">
-        <span className="text-xs uppercase tracking-widest" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+        <span className="text-xs uppercase tracking-widest" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           {label}
         </span>
-        {hint && <span className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>{hint}</span>}
+        {hint && <span className="text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{hint}</span>}
       </div>
       <div className={`grid gap-1 p-1 rounded-xl`} style={{ background: "var(--bg-secondary)", border: "1px solid var(--border-subtle)", gridTemplateColumns: `repeat(${items.length}, minmax(0,1fr))` }}>
         {items.map(({ k, l }) => {
@@ -406,7 +406,7 @@ function Picker<T extends string | number>({
               style={{
                 background: active ? "var(--accent-gold)" : "transparent",
                 color: active ? "var(--accent-crane-white)" : "var(--text-muted)",
-                fontFamily: "Cormorant Garamond, serif",
+                fontFamily: "var(--font-raleway), Verdana, sans-serif",
                 letterSpacing: "0.08em",
                 textTransform: "uppercase",
                 cursor: "pointer",
@@ -453,7 +453,7 @@ function CardView({
   return (
     <div className="max-w-xl mx-auto space-y-5 animate-fade-up">
       {lessonTitle && (
-        <p className="text-xs text-center" style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.05em" }}>
+        <p className="text-xs text-center" style={{ color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.05em" }}>
           {lessonTitle}
         </p>
       )}
@@ -463,20 +463,20 @@ function CardView({
         <button
           onClick={onQuit}
           className="text-xs"
-          style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}
+          style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}
         >
           ← Setup
         </button>
         <div className="flex-1 progress-ink">
           <div className="progress-ink-fill" style={{ width: `${((index + 1) / total) * 100}%` }} />
         </div>
-        <span className="text-xs shrink-0" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+        <span className="text-xs shrink-0" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           {index + 1} / {total}
         </span>
       </div>
 
       {mode === "drill" && (
-        <div className="flex justify-center gap-5 text-xs" style={{ fontFamily: "Cormorant Garamond, serif" }}>
+        <div className="flex justify-center gap-5 text-xs" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           <span style={{ color: "var(--accent-gold)" }}>✓ {stats.passed}</span>
           <span style={{ color: "var(--accent-rose)" }}>↺ {stats.skipped}</span>
         </div>
@@ -498,7 +498,7 @@ function CardView({
               <MoonHanzi text={card.simplified} />
             </div>
             {showPinyinFront && (
-              <div className="text-xl mt-4 font-pinyin" style={{ color: "var(--text-muted)", fontStyle: "italic" }}>
+              <div className="text-xl mt-4 font-pinyin" style={{ color: "var(--text-muted)" }}>
                 {card.pinyin}
               </div>
             )}
@@ -507,7 +507,7 @@ function CardView({
                 <AudioButton src={card.audio_path} size="sm" label="Play word" />
               </div>
             )}
-            <p className="text-xs mt-4" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+            <p className="text-xs mt-4" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
               tap or press space to flip
             </p>
           </div>
@@ -519,7 +519,7 @@ function CardView({
           >
             <div className="flex items-baseline gap-2 mb-2 flex-wrap">
               <span className="font-hanzi text-2xl" style={{ color: "var(--text-parchment)" }}>{back.simplified}</span>
-              <span className="font-pinyin text-base" style={{ color: "#7A6855", fontStyle: "italic" }}>{back.pinyin}</span>
+              <span className="font-pinyin text-base" style={{ color: "var(--ink-soft)" }}>{back.pinyin}</span>
               {back.audio_path && (
                 <span onClick={(e) => e.stopPropagation()}>
                   <AudioButton src={back.audio_path} size="sm" label="Play word" />
@@ -527,10 +527,10 @@ function CardView({
               )}
             </div>
 
-            <ol className="space-y-0.5 text-sm mb-3" style={{ fontFamily: "Spectral, serif", color: "var(--text-parchment)" }}>
+            <ol className="space-y-0.5 text-sm mb-3" style={{ fontFamily: "var(--font-raleway), Verdana, sans-serif", color: "var(--text-parchment)" }}>
               {back.meanings.slice(0, 4).map((m, i) => (
                 <li key={i}>
-                  <span style={{ color: "#7A6855", fontFamily: "Cormorant Garamond, serif" }}>{i + 1}.</span> {m}
+                  <span style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{i + 1}.</span> {m}
                 </li>
               ))}
             </ol>
@@ -540,7 +540,7 @@ function CardView({
                 className="rounded-lg p-3 space-y-1"
                 style={{ background: "var(--paper-3)", border: "1px solid var(--border-subtle)" }}
               >
-                <div className="text-[10px] uppercase tracking-widest" style={{ color: "#7A6855", fontFamily: "Cormorant Garamond, serif" }}>
+                <div className="text-[10px] uppercase tracking-widest" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
                   Example
                 </div>
                 <div className="flex items-start gap-2">
@@ -549,12 +549,12 @@ function CardView({
                       {back.example.simplified}
                     </div>
                     {back.example.pinyin && (
-                      <div className="text-xs font-pinyin" style={{ color: "#7A6855", fontStyle: "italic" }}>
+                      <div className="text-xs font-pinyin" style={{ color: "var(--ink-soft)" }}>
                         {back.example.pinyin}
                       </div>
                     )}
                     {showEnglishBack && (
-                      <div className="text-xs mt-0.5" style={{ color: "#7A6855", fontFamily: "Spectral, serif" }}>
+                      <div className="text-xs mt-0.5" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
                         {back.example.english}
                       </div>
                     )}
@@ -567,7 +567,7 @@ function CardView({
                 </div>
               </div>
             ) : (
-              <div className="text-xs" style={{ color: "#7A6855", fontFamily: "Spectral, serif" }}>
+              <div className="text-xs" style={{ color: "var(--ink-soft)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
                 No example sentence in DB for this word.
               </div>
             )}
@@ -576,7 +576,7 @@ function CardView({
       </div>
 
       {/* Toggles */}
-      <div className="flex items-center justify-center gap-4 text-xs" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+      <div className="flex items-center justify-center gap-4 text-xs" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
         <label className="inline-flex items-center gap-1.5 cursor-pointer">
           <input type="checkbox" checked={showPinyinFront} onChange={onTogglePinyinFront} />
           Pinyin on front
@@ -590,7 +590,7 @@ function CardView({
       {/* Action buttons */}
       {saveError && (
         <div className="rounded-xl p-3" style={{ background: "var(--wave-tint)", border: "1px solid var(--wave-line)" }}>
-          <p className="text-sm text-center" style={{ color: "var(--accent-rose)", fontFamily: "Spectral, serif" }}>{saveError}</p>
+          <p className="text-sm text-center" style={{ color: "var(--accent-rose)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{saveError}</p>
         </div>
       )}
       {mode === "drill" ? (
@@ -605,7 +605,7 @@ function CardView({
               background: "transparent",
               border: "1.5px solid var(--border-subtle)",
               color: "var(--text-muted)",
-              fontFamily: "Cormorant Garamond, serif",
+              fontFamily: "var(--font-raleway), Verdana, sans-serif",
               letterSpacing: "0.06em",
               filter: index === 0 ? "var(--dim-filter)" : undefined,
             }}
@@ -615,7 +615,7 @@ function CardView({
           <button
             onClick={onNext}
             className="py-3 rounded-xl text-sm"
-            style={{ background: "transparent", border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.06em" }}
+            style={{ background: "transparent", border: "1.5px solid var(--accent-gold)", color: "var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.06em" }}
           >
             Next →
           </button>
@@ -637,7 +637,7 @@ function Finished({
   return (
     <div className="max-w-md mx-auto text-center space-y-5 animate-fade-up">
       <div className="text-5xl py-3" style={{ color: "var(--accent-gold)" }}>✦</div>
-      <h2 style={{ color: "var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", fontSize: "1.4rem", letterSpacing: "0.08em" }}>
+      <h2 style={{ color: "var(--accent-gold)", fontFamily: "var(--font-orelega), Rockwell, serif", fontSize: "1.4rem", letterSpacing: "0.08em" }}>
         Deck Complete
       </h2>
       {mode === "drill" ? (
@@ -646,13 +646,13 @@ function Finished({
           <Stat label="Know it"    value={passed}  color="var(--accent-gold)" />
           <Stat label="Don't know" value={skipped} color="var(--accent-rose)" />
           {passed + skipped > 0 && (
-            <div className="col-span-3 text-sm" style={{ color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif" }}>
+            <div className="col-span-3 text-sm" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
               {acc}% known
             </div>
           )}
         </div>
       ) : (
-        <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "Spectral, serif" }}>
+        <p className="text-sm" style={{ color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>
           {total} card{total === 1 ? "" : "s"} reviewed.
         </p>
       )}
@@ -660,14 +660,14 @@ function Finished({
         <button
           onClick={onChangeDeck}
           className="py-3 rounded-xl text-sm"
-          style={{ background: "transparent", border: "1.5px solid var(--border-subtle)", color: "var(--text-muted)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.06em" }}
+          style={{ background: "transparent", border: "1.5px solid var(--border-subtle)", color: "var(--text-muted)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.06em" }}
         >
           New deck
         </button>
         <button
           onClick={onAgain}
           className="py-3 rounded-xl text-sm"
-          style={{ background: "var(--accent-gold)", color: "var(--accent-crane-white)", border: "1.5px solid var(--accent-gold)", fontFamily: "Cormorant Garamond, serif", letterSpacing: "0.06em" }}
+          style={{ background: "var(--accent-gold)", color: "var(--accent-crane-white)", border: "1.5px solid var(--accent-gold)", fontFamily: "var(--font-raleway), Verdana, sans-serif", letterSpacing: "0.06em" }}
         >
           Shuffle again
         </button>
@@ -679,7 +679,7 @@ function Finished({
 function Stat({ label, value, color }: { label: string; value: number; color: string }) {
   return (
     <div>
-      <div className="text-2xl font-bold" style={{ color, fontFamily: "Cormorant Garamond, serif" }}>{value}</div>
+      <div className="text-2xl font-bold" style={{ color, fontFamily: "var(--font-raleway), Verdana, sans-serif" }}>{value}</div>
       <div className="text-xs mt-1" style={{ color: "var(--text-muted)" }}>{label}</div>
     </div>
   );
